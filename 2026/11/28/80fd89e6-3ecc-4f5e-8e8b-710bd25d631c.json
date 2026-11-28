@@ -1,0 +1,22 @@
+{
+    "round_id": "80fd89e6-3ecc-4f5e-8e8b-710bd25d631c",
+    "draw_title": "Odds Booster - £5000 Low Odds",
+    "competition_url": "https://paramountprizes.co.uk/admin/products/odds-booster-ps5000-low-odds",
+    "operator": {
+        "name": "Paramount Prizes",
+        "website": "https://paramountprizes.co.uk",
+        "company_number": "Paramount Prizes"
+    },
+    "drand_server_seed": "3746d45e3b2e948528ed05b25be9f8303fb545703af9592bb429c6b00349b8f9",
+    "drand_seed_hash": "b8a79f3a468ab9c40a64329fdd70bd04a329c9acb9169c0ba1f1fcec16bceb4203b37819ff658807f19ea0d99d0caf7d",
+    "client_seed": "1795896679337",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 354127,
+    "max_tickets": 700000,
+    "combined_hash": "703bedf267869b9cff5090536b31ac9a4ce04a9bdd1e95a76992a7a9924fc4df",
+    "result": "233521",
+    "external_round_id": "34364441",
+    "processing_status": "completed",
+    "created_at": "2026-11-28T20:11:19.000000Z",
+    "revealed_at": "2026-11-28T20:11:27.000000Z"
+}
