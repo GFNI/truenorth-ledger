@@ -1,0 +1,22 @@
+{
+    "round_id": "aeb3ce23-4ef6-443a-aa7a-4cbc445dcc34",
+    "draw_title": "test",
+    "competition_url": "https://fullswingcomps.com/admin/products/test1",
+    "operator": {
+        "name": "Fullswingcomps",
+        "website": "https://fullswingcomps.com",
+        "company_number": "16266699"
+    },
+    "drand_server_seed": "615627b9e37197621a2159577d03563a4daa65ed6a2c026245a978433b256028",
+    "drand_seed_hash": "a5b9b91f280b43f6b342b1d0207fc0ca060a0cc7efa3d6e04309bc5c4b9fee4f61bd02cea082d67b5d69b33ed78902b0",
+    "client_seed": "1795891291901",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 4,
+    "max_tickets": 10,
+    "combined_hash": "aa3d96790c8d81791a76f49eac22fe932f7058b8c3ff71639fca8b93f28c35c0",
+    "result": "3",
+    "external_round_id": "34362645",
+    "processing_status": "completed",
+    "created_at": "2026-11-28T18:41:31.000000Z",
+    "revealed_at": "2026-11-28T18:41:39.000000Z"
+}
