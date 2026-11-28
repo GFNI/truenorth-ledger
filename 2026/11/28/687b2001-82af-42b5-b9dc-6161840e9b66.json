@@ -1,0 +1,22 @@
+{
+    "round_id": "687b2001-82af-42b5-b9dc-6161840e9b66",
+    "draw_title": "Late Night Loot",
+    "competition_url": "https://chaotic.co.uk/competition/late-night-loot-6344",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "9d658e106e6dc6ae0599ad50d089f5ed3fe98a1dbd0a14a2aa85611a3aeeb6b5",
+    "drand_seed_hash": "8086813f4ae96b1b75f08e5eca3ba79e1c280579361c3a3c9b1db9ec73952c885b8da3c9e20568aa728866469368a838",
+    "client_seed": "1795898191183",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 2000,
+    "max_tickets": 2000,
+    "combined_hash": "b696f6a3e316e4c43db0e28e76a44f0576f9726189ea7573e3558d6ef766a1f9",
+    "result": "647",
+    "external_round_id": "34364945",
+    "processing_status": "completed",
+    "created_at": "2026-11-28T20:36:31.000000Z",
+    "revealed_at": "2026-11-28T20:36:39.000000Z"
+}
