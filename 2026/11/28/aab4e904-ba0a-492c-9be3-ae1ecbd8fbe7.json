@@ -1,0 +1,22 @@
+{
+    "round_id": "aab4e904-ba0a-492c-9be3-ae1ecbd8fbe7",
+    "draw_title": "Strike it Rich",
+    "competition_url": "https://chaotic.co.uk/competition/strike-it-rich",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "17120baffb65a8ceb9513e524cf421feb95c156a63dce952e1d6b32ea3bb2ffe",
+    "drand_seed_hash": "80f975b6fc069171689c6d736a3ff2febcaac24ce127138e77d6d5813d95e61f0375e80d964977adb018aede7aee0da9",
+    "client_seed": "1795898920804",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 9999,
+    "max_tickets": 9999,
+    "combined_hash": "34119656bd00a5b034f660d6b78efdc2018228db1891a2a0923d2440530b5b61",
+    "result": "663",
+    "external_round_id": "34365188",
+    "processing_status": "completed",
+    "created_at": "2026-11-28T20:48:40.000000Z",
+    "revealed_at": "2026-11-28T20:48:48.000000Z"
+}
