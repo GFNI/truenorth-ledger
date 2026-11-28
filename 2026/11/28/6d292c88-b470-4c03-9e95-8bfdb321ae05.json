@@ -1,0 +1,22 @@
+{
+    "round_id": "6d292c88-b470-4c03-9e95-8bfdb321ae05",
+    "draw_title": "TICKET BUNDLE 2500X Hermes Kelly 25 TICKETS",
+    "competition_url": "https://ryscompetitions.com/admin/products/ticket-bundle-2500x-hermes-kelly-25-tickets",
+    "operator": {
+        "name": "NW CAPITAL INVESTMENTS GROUP LTD",
+        "website": "https://ryscompetitions.rafflex.uk",
+        "company_number": "14838367"
+    },
+    "drand_server_seed": "333acd175a479347ac4541b5bbf869669b3ae5ed84352d40cc7128d0c4d59136",
+    "drand_seed_hash": "825488c9ad17d8238e8bce87be9a3d69daa7b90af96e6926830285d357bc9f23c1294619d6547bdbf26fd434eae7ce84",
+    "client_seed": "1795896712720",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 8185,
+    "max_tickets": 11500,
+    "combined_hash": "e38c124873874959ab5eea05a6d2bf426988ea781187250716f2a9629200b553",
+    "result": "7768",
+    "external_round_id": "34364452",
+    "processing_status": "completed",
+    "created_at": "2026-11-28T20:11:52.000000Z",
+    "revealed_at": "2026-11-28T20:12:01.000000Z"
+}
