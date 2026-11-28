@@ -1,0 +1,22 @@
+{
+    "round_id": "d3df858b-30f4-46d4-a666-1260de182893",
+    "draw_title": "Iron Bolt",
+    "competition_url": "https://chaotic.co.uk/competition/iron-bolt-1477",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "f3c4e6f90f9411d8fe823d89c2af6275799fb590782ec5e22f6f4133dee91604",
+    "drand_seed_hash": "8a310d67d4ada3475df36a1ec9ad25a8161365f9b0d56edab6ec3f21a73ffd94e9693e41667328358f79750949dfec77",
+    "client_seed": "1795899234110",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 499999,
+    "max_tickets": 499999,
+    "combined_hash": "405d9a2f932fe363de8463ef00d3443337f91a84b67bacd16cf5a55151c2854d",
+    "result": "147166",
+    "external_round_id": "34365292",
+    "processing_status": "completed",
+    "created_at": "2026-11-28T20:53:54.000000Z",
+    "revealed_at": "2026-11-28T20:54:00.000000Z"
+}
