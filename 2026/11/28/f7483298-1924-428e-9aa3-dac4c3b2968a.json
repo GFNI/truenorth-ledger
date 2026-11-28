@@ -1,0 +1,22 @@
+{
+    "round_id": "f7483298-1924-428e-9aa3-dac4c3b2968a",
+    "draw_title": "LED Boxing Pad",
+    "competition_url": "https://paramountprizes.co.uk/admin/products/led-boxing-pad",
+    "operator": {
+        "name": "Paramount Prizes",
+        "website": "https://paramountprizes.co.uk",
+        "company_number": "Paramount Prizes"
+    },
+    "drand_server_seed": "a8a3940f47845b9abd0f17185aa494b188f0710723bf7d0df8b25bb512559e3e",
+    "drand_seed_hash": "b67929f6d7fd1e9c30acd45c9807f88d0608c2ab51563e87c8eb435e104a71713205a5aba8973073ecab19457da66f7b",
+    "client_seed": "1795896687659",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 801,
+    "max_tickets": 1500,
+    "combined_hash": "673bda97607759e510935c956537ce36f7fc2bedae60108184af4081fe6920c2",
+    "result": "172",
+    "external_round_id": "34364443",
+    "processing_status": "completed",
+    "created_at": "2026-11-28T20:11:27.000000Z",
+    "revealed_at": "2026-11-28T20:11:33.000000Z"
+}
