@@ -1,0 +1,22 @@
+{
+    "round_id": "667a50ff-9b92-49c6-9c68-d5cf03e23bbf",
+    "draw_title": "WIN A £100 B&M GIFT CARD",
+    "competition_url": "https://geardowncompetitions.com/admin/products/win-a-ps100-bm-gift-card",
+    "operator": {
+        "name": "Gear Down Competitions",
+        "website": "https://geardowncompetitions.com",
+        "company_number": "12753994"
+    },
+    "drand_server_seed": "55f0a04066b80f5f7c0db913d244b30f232e8fdaca9e0de392f6bdcd4419a3b9",
+    "drand_seed_hash": "a4ca6367647abdeb42758dd2a9d8368b8eda0656fad4014ebf23e2e8d13b3c87f5f58653e1cbe7772e87e58d53b7ba14",
+    "client_seed": "1795904033660",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 921,
+    "max_tickets": 1999,
+    "combined_hash": "27c7e62e665198155cb1be751540d96f63ce52a18a696b8dbe30f69c59746d75",
+    "result": "1834",
+    "external_round_id": "34366892",
+    "processing_status": "completed",
+    "created_at": "2026-11-28T22:13:53.000000Z",
+    "revealed_at": "2026-11-28T22:14:00.000000Z"
+}
