@@ -1,0 +1,22 @@
+{
+    "round_id": "cbea3b36-6f0e-4ae9-bfc9-7a9d26045fd3",
+    "draw_title": "Quackers for Cash",
+    "competition_url": "https://chaotic.co.uk/competition/quackers-for-cash-3831",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "c865837a02eb26dcbb05b2bb55c46c469e7af4effbf350772dc653eecae7886d",
+    "drand_seed_hash": "a9746b61334b645c3cfe256581e8722ee0dd23060c1230ddf9d1c4838ba5202e70b708faccb77a3d0cef8e6154f7ca68",
+    "client_seed": "1795898132716",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1999999,
+    "max_tickets": 1999999,
+    "combined_hash": "0d4f2d9fb2f085f62fd471f8bd54cf425213919ffb9f096b5a5464102d32d744",
+    "result": "548037",
+    "external_round_id": "34364925",
+    "processing_status": "completed",
+    "created_at": "2026-11-28T20:35:32.000000Z",
+    "revealed_at": "2026-11-28T20:35:39.000000Z"
+}
