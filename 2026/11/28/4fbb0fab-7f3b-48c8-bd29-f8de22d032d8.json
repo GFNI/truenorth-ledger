@@ -1,0 +1,22 @@
+{
+    "round_id": "4fbb0fab-7f3b-48c8-bd29-f8de22d032d8",
+    "draw_title": "Catch The Fish",
+    "competition_url": "https://chaotic.co.uk/competition/catch-the-fish-5527",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "35db6f13fab68367f32830ffda7c5865e23937883826293746f4b2d2108aea92",
+    "drand_seed_hash": "965d30c1591c22ed0fcf5b4195946ac7cba60d42c0b2bc6d35065dd2e53f8e4eaf548108e769a77e500887f1f813f076",
+    "client_seed": "1795898236149",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 2000,
+    "max_tickets": 2000,
+    "combined_hash": "0a5c02bdaa5ee895601f57f5d7a7de78e672cfd0acfc43a96e2e4786d11fa9f9",
+    "result": "459",
+    "external_round_id": "34364959",
+    "processing_status": "completed",
+    "created_at": "2026-11-28T20:37:16.000000Z",
+    "revealed_at": "2026-11-28T20:37:21.000000Z"
+}
