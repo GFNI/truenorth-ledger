@@ -1,0 +1,22 @@
+{
+    "round_id": "76b72ae8-682e-4a16-95fa-4c17687ebd66",
+    "draw_title": "Daily Autodraw 7 to win ticket Bundle into this weeks live draws on 29/11",
+    "competition_url": "https://nuclearcompetitions.co.uk/admin/products/daily-autodraw-7-to-win-ticket-bundle-into-this-weeks-live-draws-on-2911",
+    "operator": {
+        "name": "Nuclear competitions Ltd",
+        "website": "https://nuclearcompetitions.co.uk",
+        "company_number": "16220841"
+    },
+    "drand_server_seed": "2040c0af80cd08e0f628e3c3b89b74421addadae2b80679a8f4c5bdc163c66e3",
+    "drand_seed_hash": "b44584740f7b0783fca081f916599ee1a8eaaae9175036cf92c9f4f8e5fe29f65af291028b51468ec1f6b77261566aa7",
+    "client_seed": "1795900481610",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 22,
+    "max_tickets": 50,
+    "combined_hash": "9138eaa78ad0021d80ad946f50d4165e4051a0e61b327ce4f6b902f9c5b0e569",
+    "result": "28",
+    "external_round_id": "34365708",
+    "processing_status": "completed",
+    "created_at": "2026-11-28T21:14:41.000000Z",
+    "revealed_at": "2026-11-28T21:14:48.000000Z"
+}
