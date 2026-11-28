@@ -1,0 +1,22 @@
+{
+    "round_id": "160684e7-2a80-44ac-aa5e-76dd1b32dc11",
+    "draw_title": "Fast Fours",
+    "competition_url": "https://luckypupprizes.co.uk/admin/products/fast-fours",
+    "operator": {
+        "name": "Lucky Pup Prizes Limited",
+        "website": "https://luckypupprizes.co.uk",
+        "company_number": "16808618"
+    },
+    "drand_server_seed": "85a1279574211e2d416acad966876d2ffa50efbb49a80ee75fc222f0606cb347",
+    "drand_seed_hash": "83263f2ede013e4a8dae716d2526b84ee8d1de7fc1bf924e202ac4969b66d21361c8c5e76a7920e0aa57b80d6709bcdb",
+    "client_seed": "1795900846852",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 213036,
+    "max_tickets": 499999,
+    "combined_hash": "f98d696b089ad6d5277a51ddf7d946e383deb02f37aa4e7c2818ff691e7e394f",
+    "result": "83342",
+    "external_round_id": "34365830",
+    "processing_status": "completed",
+    "created_at": "2026-11-28T21:20:46.000000Z",
+    "revealed_at": "2026-11-28T21:20:54.000000Z"
+}
