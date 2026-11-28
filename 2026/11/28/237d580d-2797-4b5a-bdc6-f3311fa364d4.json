@@ -1,0 +1,22 @@
+{
+    "round_id": "237d580d-2797-4b5a-bdc6-f3311fa364d4",
+    "draw_title": "Alien Invasion",
+    "competition_url": "https://chaotic.co.uk/competition/alien-invasion-6490",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "3b7a4d8084592daab6ef7f3e93ac6b1ffd8cc458317eff0b5fcca28eed81d1ec",
+    "drand_seed_hash": "8acd3c37b34578353ea55856f2060697b819bd466a692fc6fa4639bc8513b66e59ac6044b2d372ea3683e0f29dba4e22",
+    "client_seed": "1795899023096",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 150000,
+    "max_tickets": 150000,
+    "combined_hash": "15891a9b528703b5ef94bbdfbef80a887252d97c7dbe8a29f21b8136fe12d93c",
+    "result": "7510",
+    "external_round_id": "34365222",
+    "processing_status": "completed",
+    "created_at": "2026-11-28T20:50:23.000000Z",
+    "revealed_at": "2026-11-28T20:50:30.000000Z"
+}
