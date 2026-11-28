@@ -1,0 +1,22 @@
+{
+    "round_id": "5bf7b140-ccda-42c4-ab62-eba0a455cf5b",
+    "draw_title": "WIN Winmau MvG TS-PRO SP Darts",
+    "competition_url": "https://dartgearcompetitions.co.uk/admin/products/win-winmau-mvg-ts-pro-sp-darts-4",
+    "operator": {
+        "name": "Dart Gear ltd",
+        "website": "https://dartgear.rafflex.uk",
+        "company_number": "16239672"
+    },
+    "drand_server_seed": "defdb4440f796e77d048be348d9596c2b34ae930bb97ca2a99afcfe51962a4e9",
+    "drand_seed_hash": "b4d22f32d84fcfd2a37889fab3cf21d551b6186974889664eb515efa8971540e46758e1c82d95d0675be06e7bf66fa33",
+    "client_seed": "1795903989507",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 77,
+    "max_tickets": 130,
+    "combined_hash": "6febe5c4ffe11c0dffbedbb3c5b5116fd38a411ecb20c61ba726e54ae05fc86c",
+    "result": "42",
+    "external_round_id": "34366877",
+    "processing_status": "completed",
+    "created_at": "2026-11-28T22:13:09.000000Z",
+    "revealed_at": "2026-11-28T22:13:15.000000Z"
+}
