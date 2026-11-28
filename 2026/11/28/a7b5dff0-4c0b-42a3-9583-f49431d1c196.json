@@ -1,0 +1,22 @@
+{
+    "round_id": "a7b5dff0-4c0b-42a3-9583-f49431d1c196",
+    "draw_title": "10x £100 instants!",
+    "competition_url": "https://njcomps.co.uk/admin/products/10x-ps100-instants-2",
+    "operator": {
+        "name": "N&J ENTERTAINMENT LTD",
+        "website": "https://njcomps.co.uk",
+        "company_number": "16826732"
+    },
+    "drand_server_seed": "ff009ae995d1ce2744b7c6385b099c6c9d61cf4d30ef12d5b5d3c19de76593f2",
+    "drand_seed_hash": "a7d10900764be20e33a963a6c758527e8e91d3a2ba28779a11d684e472aa0b297a116141b2cbfd10135f33c0f14c8adc",
+    "client_seed": "1795896671713",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 23622,
+    "max_tickets": 35000,
+    "combined_hash": "cb3323769ad063f73811e1689ec35a155203dadafada83710fec057beadcfb92",
+    "result": "3508",
+    "external_round_id": "34364438",
+    "processing_status": "completed",
+    "created_at": "2026-11-28T20:11:11.000000Z",
+    "revealed_at": "2026-11-28T20:11:18.000000Z"
+}
