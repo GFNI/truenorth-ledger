@@ -1,0 +1,22 @@
+{
+    "round_id": "15279772-184b-458e-9450-026b399c7234",
+    "draw_title": "£300 FOR 3P",
+    "competition_url": "https://daydreamdraws.co.uk/admin/products/ps300-for-3p",
+    "operator": {
+        "name": "Daydream Draws Ltd",
+        "website": "https://daydream.rafflex.uk",
+        "company_number": "SC800000"
+    },
+    "drand_server_seed": "00368a21a19a0e96014e9ac0ea85f101e4eeb088b222e84fe52df48385ec72cb",
+    "drand_seed_hash": "977254e697f9d89da42d94a8e2bb0bc1a7e64671ce0b2c2ec1043294a582eb588bea12999c98f5f8bcf328278fdcb78f",
+    "client_seed": "1795986951515",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 10797,
+    "max_tickets": 19999,
+    "combined_hash": "6893cae43625914e8b43e07c012e79aebc96c0d37bd5410dec3c9cdb9b1eecba",
+    "result": "13190",
+    "external_round_id": "34394531",
+    "processing_status": "completed",
+    "created_at": "2026-11-29T21:15:51.000000Z",
+    "revealed_at": "2026-11-29T21:15:57.000000Z"
+}
