@@ -1,0 +1,22 @@
+{
+    "round_id": "c6d1b81a-c52f-4099-97f6-13f9b307ccf1",
+    "draw_title": "SCRATCH 2 WIN",
+    "competition_url": "https://anotheroneraffles.co.uk/admin/products/scratch-2-win-5000",
+    "operator": {
+        "name": "anotherone ltd",
+        "website": "https://anotheroneraffles.co.uk",
+        "company_number": "15002488"
+    },
+    "drand_server_seed": "681e19e26c4e3fb573aaceb32bc6f1365f24edd66b8757e2395ce6caa11ecbc1",
+    "drand_seed_hash": "b12931ecab7ab736798d96b76cd793ebc11bfc5657fc28b2d7205b1bc62f04847cac6bcd82d3fc03d85d17095da8ae50",
+    "client_seed": "1795986907336",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 24899,
+    "max_tickets": 157150,
+    "combined_hash": "e96e21d817568d0a1748efce7c16b82feb401ca41d21f5f06403fc659bb6bb0e",
+    "result": "147788",
+    "external_round_id": "34394516",
+    "processing_status": "completed",
+    "created_at": "2026-11-29T21:15:07.000000Z",
+    "revealed_at": "2026-11-29T21:15:12.000000Z"
+}
