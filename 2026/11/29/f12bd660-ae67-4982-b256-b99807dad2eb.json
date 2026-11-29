@@ -1,0 +1,22 @@
+{
+    "round_id": "f12bd660-ae67-4982-b256-b99807dad2eb",
+    "draw_title": "BUSTING BAUBLES - Instant win",
+    "competition_url": "https://anotheroneraffles.co.uk/admin/products/busting-baubles-instant-win",
+    "operator": {
+        "name": "anotherone ltd",
+        "website": "https://anotheroneraffles.co.uk",
+        "company_number": "15002488"
+    },
+    "drand_server_seed": "5632189568abf9b1e1fadcbc3861ad8935d0bc70918acfd202ee34f6b6fb8fad",
+    "drand_seed_hash": "a8b0904b97837ee626725fe6696bbab3df128952ac266d49e287d2aa62f3b0b93d19ba4e98951c0c8ebf3e01ff7de04d",
+    "client_seed": "1795987082469",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 90503,
+    "max_tickets": 160000,
+    "combined_hash": "ff29acebd45b024489f8b9b240131e440ad314f315b4484ac549b7d24c83562d",
+    "result": "8704",
+    "external_round_id": "34394575",
+    "processing_status": "completed",
+    "created_at": "2026-11-29T21:18:02.000000Z",
+    "revealed_at": "2026-11-29T21:18:09.000000Z"
+}
