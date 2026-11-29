@@ -1,0 +1,22 @@
+{
+    "round_id": "6815fcce-1c41-40ac-bbfa-a9bedec3dcc3",
+    "draw_title": "Ford Bantam",
+    "competition_url": "https://retroshite.com/competition/ford-bantam",
+    "operator": {
+        "name": "Unit Road Creative LTD",
+        "website": "https://retroshite.com/",
+        "company_number": "SC818301"
+    },
+    "drand_server_seed": "87d726b2cd2a676b571d12ee7e756137cee79a95bdda7021f2686fc5572d4fa3",
+    "drand_seed_hash": "813f3de8676066801ec0093185c07137f5728008b4f8a0db0701db9b797780e4faa633fd1b98a9fe54d2327560ad07e0",
+    "client_seed": "1795986764971",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1,
+    "max_tickets": 1219,
+    "combined_hash": "543c79e60cc7f5010632271c71a60b7c32612ac0106cdd861bea4b82594bb39a",
+    "result": "411",
+    "external_round_id": "34394469",
+    "processing_status": "completed",
+    "created_at": "2026-11-29T21:12:45.000000Z",
+    "revealed_at": "2026-11-29T21:12:54.000000Z"
+}
