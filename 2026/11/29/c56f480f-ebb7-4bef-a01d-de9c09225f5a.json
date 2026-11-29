@@ -1,0 +1,22 @@
+{
+    "round_id": "c56f480f-ebb7-4bef-a01d-de9c09225f5a",
+    "draw_title": "2021 ROLEX SUBMARINER + 10 SILVER INSTANT WINS",
+    "competition_url": "https://goldbankcomps.co.uk/admin/products/2021-rolex-submariner-10-silver-instant-wins",
+    "operator": {
+        "name": "JWE Competitions Limited",
+        "website": "https://www.goldbankcomps.co.uk",
+        "company_number": "16174576"
+    },
+    "drand_server_seed": "dec207559c9c17e88444c80e2530f7e5c0b7bd04782f1bf6934999658f28b11c",
+    "drand_seed_hash": "b03324e7901c313275089337edac16a303721a8431b8af7ba29116a7c328e4a3d49f2762ee16e170a58af01c6ff55142",
+    "client_seed": "1795986364125",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 19030,
+    "max_tickets": 40000,
+    "combined_hash": "38df3c1bd2a9b2fffda5b4503f664cdc3452ea4fb0c347c3f5d07195fec37515",
+    "result": "14137",
+    "external_round_id": "34394336",
+    "processing_status": "completed",
+    "created_at": "2026-11-29T21:06:04.000000Z",
+    "revealed_at": "2026-11-29T21:06:12.000000Z"
+}
