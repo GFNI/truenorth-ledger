@@ -1,0 +1,22 @@
+{
+    "round_id": "e2120689-81c2-4f4d-8b55-40852177d9ac",
+    "draw_title": "2 TICKETS TO SEE FOO FIGHTERS LIVE IN DARLINGTON! - best seat experience tickets!",
+    "competition_url": "https://redhotraffles.co.uk/admin/products/2-tickets-to-see-foo-fighters-live-in-darlington-best-seat-experience",
+    "operator": {
+        "name": "Red Hot Raffles Ltd",
+        "website": "https://redhotraffles.rafflex.uk",
+        "company_number": "13853424"
+    },
+    "drand_server_seed": "05dc7ce1960a48e89023a49d8fa46a27bab99df054773cdc1ccff1f1940569a9",
+    "drand_seed_hash": "b442d83e6703301e0e66aa57718869c421a8a051e5378a7587b43887661fda85faa16888cf533dc1c4ea0c5c68e6b33c",
+    "client_seed": "1795989155263",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1000,
+    "max_tickets": 1000,
+    "combined_hash": "c49c6ee410794d1b991668063842d4260f06c88701b9dd2b2a1d6ebcd88ca6d0",
+    "result": "341",
+    "external_round_id": "34395266",
+    "processing_status": "completed",
+    "created_at": "2026-11-29T21:52:35.000000Z",
+    "revealed_at": "2026-11-29T21:52:42.000000Z"
+}
