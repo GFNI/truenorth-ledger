@@ -1,0 +1,22 @@
+{
+    "round_id": "96ac5f0a-e879-47f0-ac89-5b7d3043735f",
+    "draw_title": "Win an OLED Steam Deck 512GB!",
+    "competition_url": "https://retrocompetitions.co.uk/admin/products/win-an-oled-steam-deck-512gb",
+    "operator": {
+        "name": "Retro Competitions",
+        "website": "https://retrocompetitions.co.uk",
+        "company_number": "15787178"
+    },
+    "drand_server_seed": "6c2a96f773e901f5b02b0a67094dcd1322c60bf3f8dacf8d273834950e712b82",
+    "drand_seed_hash": "b51f7158e171f65650528b0232e1d04ab0000eaa477b4338e7b09fad7510c74ce48ae20b9495b9e27f4a5a3f1a473968",
+    "client_seed": "1795981400564",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 311,
+    "max_tickets": 1199,
+    "combined_hash": "54857dc46557b43398052fb68409b0a183bb973f05bb6e307b284b5ee141ded4",
+    "result": "1093",
+    "external_round_id": "34392681",
+    "processing_status": "completed",
+    "created_at": "2026-11-29T19:43:20.000000Z",
+    "revealed_at": "2026-11-29T19:43:27.000000Z"
+}
