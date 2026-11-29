@@ -1,0 +1,22 @@
+{
+    "round_id": "77be3af5-71db-4d21-bf1a-9d832e194442",
+    "draw_title": "25k Gem Hunt",
+    "competition_url": "https://ecnicompetitions.com/admin/products/25k-gem-hunt",
+    "operator": {
+        "name": "ecni competitions",
+        "website": "https://ecnicompetitions.com",
+        "company_number": "ni726050"
+    },
+    "drand_server_seed": "b853395d4e7a67096385d2116f0d232387da1f27102919d48e450a7471c85ec2",
+    "drand_seed_hash": "b0f8e9a946b9c34663d982800abcd7fb7ce490ae82c5e638e7c0be0b79b89cfe2d341a37f9c03193ebc0df358f4e1450",
+    "client_seed": "1795990278310",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 16882,
+    "max_tickets": 1000000,
+    "combined_hash": "af609db6a317c5cc4c09cd347290d09e3d4919c540bdf168e4c2d09694612c75",
+    "result": "767216",
+    "external_round_id": "34395640",
+    "processing_status": "completed",
+    "created_at": "2026-11-29T22:11:18.000000Z",
+    "revealed_at": "2026-11-29T22:11:24.000000Z"
+}
