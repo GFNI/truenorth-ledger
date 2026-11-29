@@ -1,0 +1,22 @@
+{
+    "round_id": "279f5d63-ccbd-4669-b9ae-9a49927604e6",
+    "draw_title": "£777 for £7",
+    "competition_url": "https://onthepodiumprizes.com/admin/products/ps777-for-ps7",
+    "operator": {
+        "name": "On The Podium Prizes",
+        "website": "https://onthepodiumprizes.com",
+        "company_number": "NI699937"
+    },
+    "drand_server_seed": "19694be6fed459d3443db2ff705552057510b3312d0e6c3a64e538eb308f2af5",
+    "drand_seed_hash": "8514c2c002c3ebc4cb54e7db706d00a2191d5e411b346603ee2c340b72d1f3d692b40e4ede3694f00ac174394cf57562",
+    "client_seed": "1795985218423",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 104,
+    "max_tickets": 222,
+    "combined_hash": "b0b955f3141448f9aeaf209c85fc3b4209815632e88b52dce8c94ee3c8640ef3",
+    "result": "153",
+    "external_round_id": "34393953",
+    "processing_status": "completed",
+    "created_at": "2026-11-29T20:46:58.000000Z",
+    "revealed_at": "2026-11-29T20:47:03.000000Z"
+}
