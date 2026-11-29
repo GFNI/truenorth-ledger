@@ -1,0 +1,22 @@
+{
+    "round_id": "d2603aed-4ca3-41e1-ad79-1d24a40d99c6",
+    "draw_title": "🥝🍇Fruit frenzy scratchcards 🍓🍌",
+    "competition_url": "https://spin2wincompetitions.co.uk/admin/products/fruit-frenzy-scratchcards2",
+    "operator": {
+        "name": "Spin2wincompetitions",
+        "website": "https://spin2wincompetitions.co.uk",
+        "company_number": "16414401"
+    },
+    "drand_server_seed": "1ed1ee479d9187c4a86bfe1e6732e0a34a5e8b129f22deedb89affc92f708a20",
+    "drand_seed_hash": "893716afe483f732f70f5bb385112827f3bfbb61d42012af875352a5d12c4e92406aac0d7c7b9c2d645544d88acfe964",
+    "client_seed": "1795986598119",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 200000,
+    "max_tickets": 200000,
+    "combined_hash": "d8d79faa1a7b75eab4717e35dba4926025a4c2b99c9b81a2ed69b5b4f0b6f1a8",
+    "result": "2201",
+    "external_round_id": "34394414",
+    "processing_status": "completed",
+    "created_at": "2026-11-29T21:09:58.000000Z",
+    "revealed_at": "2026-11-29T21:10:06.000000Z"
+}
