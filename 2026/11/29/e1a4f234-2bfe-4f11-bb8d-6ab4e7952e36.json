@@ -1,0 +1,22 @@
+{
+    "round_id": "e1a4f234-2bfe-4f11-bb8d-6ab4e7952e36",
+    "draw_title": "LOW ODDS - Win a £1,000 Golden Ticket Into 3 Bedroom House or £200,000 CASH Main Draw #7",
+    "competition_url": "https://kiltedcompetitions.co.uk/admin/products/low-odds-win-a-ps1000-golden-ticket-into-3-bedroom-house-or-ps200000-cash-4",
+    "operator": {
+        "name": "Kilted Competitions Limited",
+        "website": "https://kilted.rafflex.uk",
+        "company_number": "Kilted Competitions Limited"
+    },
+    "drand_server_seed": "3b60df3d6c342ff2ff19d936fe11e5f3af3279b698c530276473153636632b89",
+    "drand_seed_hash": "b20d63f4576b84bdaaf035c69ac4ac6d7a45cab1ef6843551ccf2e08454fabcd51b0d801eb922cde1845cfa5ab96539a",
+    "client_seed": "1795986909752",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 100,
+    "max_tickets": 100,
+    "combined_hash": "edca8fcdca1d4e767f12d6577c8e2399241b851e598ab62c4ee99932c207ad22",
+    "result": "78",
+    "external_round_id": "34394517",
+    "processing_status": "completed",
+    "created_at": "2026-11-29T21:15:09.000000Z",
+    "revealed_at": "2026-11-29T21:15:15.000000Z"
+}
