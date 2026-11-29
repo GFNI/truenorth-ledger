@@ -1,0 +1,22 @@
+{
+    "round_id": "71ab8545-f2f4-4045-80a5-7ac68e02fc51",
+    "draw_title": "📱🎉 APP EXCLUSIVE – WIN £250 CASH! 💷 LIMITED TO 300 TICKETS! 🎟️",
+    "competition_url": "https://twofatladiescomps.co.uk/admin/products/app-exclusive-win-ps250-cash-limited-to-300-tickets",
+    "operator": {
+        "name": "Two Fat Ladies Competitions Limited",
+        "website": "https://twofatladiescomps.co.uk",
+        "company_number": "16243731"
+    },
+    "drand_server_seed": "60aaafba01e2a7631f7266dc9d28f3fa8ff04f03e7ae84ef5539419f907b511d",
+    "drand_seed_hash": "a988be8efab5531289ce18a6ebf6ad295233ba92b41ad4879e337442ea6c08b075fd98224669d37fce86200b6769aea2",
+    "client_seed": "1795982124333",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 185,
+    "max_tickets": 300,
+    "combined_hash": "f3ee6a2c01694028fa4ff56897c944c6cc9583c3701c26c6621dc8914f4c7f3a",
+    "result": "92",
+    "external_round_id": "34392922",
+    "processing_status": "completed",
+    "created_at": "2026-11-29T19:55:24.000000Z",
+    "revealed_at": "2026-11-29T19:55:30.000000Z"
+}
