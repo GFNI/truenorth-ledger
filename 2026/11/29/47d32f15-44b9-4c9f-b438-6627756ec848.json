@@ -1,0 +1,22 @@
+{
+    "round_id": "47d32f15-44b9-4c9f-b438-6627756ec848",
+    "draw_title": "X-Terra Elite",
+    "competition_url": "https://woldscompetitions.co.uk/admin/products/x-terra-elite-2",
+    "operator": {
+        "name": "Wolds Competitions Ltd",
+        "website": "https://woldscompetitions.co.uk",
+        "company_number": "16194134"
+    },
+    "drand_server_seed": "7d13a7f07139a2a355c203d9dd7d99898334c4df12483930401040b35930e964",
+    "drand_seed_hash": "8d4229729efc4325f8329d96d4c378458ee9c1fbbdcc8c789e09a212777e28e5b0086464df9628790bfa3e8ad1ff5e05",
+    "client_seed": "1795984062810",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 177,
+    "max_tickets": 450,
+    "combined_hash": "60a061b303689caa0d5f66970c872cfda2611d5efe7584210a7ad577ff4b866f",
+    "result": "263",
+    "external_round_id": "34393568",
+    "processing_status": "completed",
+    "created_at": "2026-11-29T20:27:42.000000Z",
+    "revealed_at": "2026-11-29T20:27:48.000000Z"
+}
