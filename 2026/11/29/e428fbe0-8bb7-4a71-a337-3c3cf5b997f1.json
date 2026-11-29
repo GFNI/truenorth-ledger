@@ -1,0 +1,22 @@
+{
+    "round_id": "e428fbe0-8bb7-4a71-a337-3c3cf5b997f1",
+    "draw_title": "The Everlasting Ticket Takeover 🧚",
+    "competition_url": "https://everlastingluck.co.uk/admin/products/the-everlasting-ticket-takeover-4",
+    "operator": {
+        "name": "Everlasting Luck LTD",
+        "website": "https://everlastingluck.co.uk",
+        "company_number": "16132653"
+    },
+    "drand_server_seed": "5736ff704f83c70c51f098dbcb211a5f379e18fbe6324fe9db96f5b9071d0149",
+    "drand_seed_hash": "abd9d83c197725ce2a1cdae88f7342fd0e21853c74b07ecd31df135fa8f68f6f6f2b741bfe7fc7092dc612c9989ac94b",
+    "client_seed": "1795984006275",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1447,
+    "max_tickets": 13000,
+    "combined_hash": "54f599f49b79f83a2f784de27d08d75a53d861ee15bd982c2c935a1fe9b1dddd",
+    "result": "7517",
+    "external_round_id": "34393550",
+    "processing_status": "completed",
+    "created_at": "2026-11-29T20:26:46.000000Z",
+    "revealed_at": "2026-11-29T20:26:54.000000Z"
+}
