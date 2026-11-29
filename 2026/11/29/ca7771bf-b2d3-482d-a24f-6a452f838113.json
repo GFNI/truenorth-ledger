@@ -1,0 +1,22 @@
+{
+    "round_id": "ca7771bf-b2d3-482d-a24f-6a452f838113",
+    "draw_title": "Ford Cortina 2000E",
+    "competition_url": "https://retroshite.com/competition/ford-cortina-2000e",
+    "operator": {
+        "name": "Unit Road Creative LTD",
+        "website": "https://retroshite.com/",
+        "company_number": "SC818301"
+    },
+    "drand_server_seed": "66f2247b003f2cb0230ca093b559f8999b4cce36fb5a9113a34b871ecb2c269c",
+    "drand_seed_hash": "b505c91a60c5d55c084e2e8cbc18ef0f6abacbc5b7a3c87c42dd4af409b8e4ba4c669063ab8ae3dfbd6e3d67a1f68a0b",
+    "client_seed": "1795986555010",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1,
+    "max_tickets": 6534,
+    "combined_hash": "413dec95da129ed1c39dff192ca01ee29b24dea650ea4f3c1f5abb995433aa59",
+    "result": "4460",
+    "external_round_id": "34394399",
+    "processing_status": "completed",
+    "created_at": "2026-11-29T21:09:15.000000Z",
+    "revealed_at": "2026-11-29T21:09:24.000000Z"
+}
