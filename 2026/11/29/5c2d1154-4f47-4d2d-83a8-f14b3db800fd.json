@@ -1,0 +1,22 @@
+{
+    "round_id": "5c2d1154-4f47-4d2d-83a8-f14b3db800fd",
+    "draw_title": "Hotel Chocolat Velvetiser Bundle",
+    "competition_url": "https://dreamtechcompetitions.co.uk/admin/products/hotel-chocolat-velvetiser-bundle",
+    "operator": {
+        "name": "DreamTech Competitions Ltd",
+        "website": "https://dreamtechcompetitions.co.uk",
+        "company_number": "11789110"
+    },
+    "drand_server_seed": "3b7c1c53ae615c5d3f9ac8376d5701a4578ced4078cb84e4ba5f270516281af9",
+    "drand_seed_hash": "830bf741532ae95710d21e54f8290c438a6a136bb9f85f7618c7f1744f995de295915314df899fb522515d3d5ae36f99",
+    "client_seed": "1795984677527",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 298,
+    "max_tickets": 625,
+    "combined_hash": "d0718cf467e5d14d3325875b4dc8f82e168a9d2cb2b036c4371b9df6a9c33f5c",
+    "result": "506",
+    "external_round_id": "34393773",
+    "processing_status": "completed",
+    "created_at": "2026-11-29T20:37:57.000000Z",
+    "revealed_at": "2026-11-29T20:38:03.000000Z"
+}
