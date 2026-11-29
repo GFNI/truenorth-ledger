@@ -1,0 +1,22 @@
+{
+    "round_id": "bcb02e76-6e44-4aab-a448-92c703f37b40",
+    "draw_title": "World Darts Championship 26/27 - Gold Package plus hotel Ally Pally + instant wins!",
+    "competition_url": "https://redhotraffles.co.uk/admin/products/world-darts-championship-2627-gold-package-plus-hotel-ally-pally-instant",
+    "operator": {
+        "name": "Red Hot Raffles Ltd",
+        "website": "https://redhotraffles.rafflex.uk",
+        "company_number": "13853424"
+    },
+    "drand_server_seed": "b3e9f73ac7517e54f1257673f4452bc9af30201d87f5fe87b8a8e3389e3ca298",
+    "drand_seed_hash": "a135000ea03bfb9cc6143154ef5e7083360b25967fe906850a67e32b42f1ca0d749232bd2e142662f1a437a1f851a8c4",
+    "client_seed": "1795989298334",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 9891,
+    "max_tickets": 25200,
+    "combined_hash": "1e34f441515a11f2e5b9a0ca9d72cafc6a79623da3af43c4372e405aa88252e8",
+    "result": "16367",
+    "external_round_id": "34395314",
+    "processing_status": "completed",
+    "created_at": "2026-11-29T21:54:58.000000Z",
+    "revealed_at": "2026-11-29T21:55:06.000000Z"
+}
