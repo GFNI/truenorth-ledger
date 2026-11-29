@@ -1,0 +1,22 @@
+{
+    "round_id": "634ade7e-acbf-4720-8096-13e3984ff4eb",
+    "draw_title": "Titanic Distillery Whisky Collectors Box",
+    "competition_url": "https://woldscompetitions.co.uk/admin/products/titanic-distillery-whisky-collectors-box",
+    "operator": {
+        "name": "Wolds Competitions Ltd",
+        "website": "https://woldscompetitions.co.uk",
+        "company_number": "16194134"
+    },
+    "drand_server_seed": "5f17c5872f452a8598651aea45137a9dd0e4991946ded09fda3edeeedb59c59c",
+    "drand_seed_hash": "820761a771c25a17cc547b162d276bed27022940306ba0fcf45f327740228bf7b2c92cb87e49ee00b8570c12a1babc5b",
+    "client_seed": "1795983798235",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 83,
+    "max_tickets": 220,
+    "combined_hash": "2489c2a919af99fdd1d304951dde3250388cfeca0138e4c9726cc84f9999420e",
+    "result": "157",
+    "external_round_id": "34393480",
+    "processing_status": "completed",
+    "created_at": "2026-11-29T20:23:18.000000Z",
+    "revealed_at": "2026-11-29T20:23:24.000000Z"
+}
