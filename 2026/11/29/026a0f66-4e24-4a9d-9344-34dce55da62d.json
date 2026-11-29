@@ -1,0 +1,22 @@
+{
+    "round_id": "026a0f66-4e24-4a9d-9344-34dce55da62d",
+    "draw_title": "EVERY FLIP WINS UPTO £1,000 CASH",
+    "competition_url": "https://acecompetitions.co.uk/admin/products/every-flip-wins-upto-ps1000-cash",
+    "operator": {
+        "name": "ACE COMPS GROUP LTD",
+        "website": "https://acecompetitions.co.uk",
+        "company_number": "SC686957"
+    },
+    "drand_server_seed": "a86f5a93373b887b850f615838e22999d636f031b081a2eb9d03d97b79a2e675",
+    "drand_seed_hash": "8ba5e15022fce72c01d0cadcccdb90aaf97755804cdf85c46fda10e9222f79aca0767f5b6089db4351d35764dca088d9",
+    "client_seed": "1795986609639",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 6445,
+    "max_tickets": 10000,
+    "combined_hash": "cb86bf295f85d5e16778efaaef6013cb4284f992accfc3f92ae9ee5bdccffa66",
+    "result": "7740",
+    "external_round_id": "34394417",
+    "processing_status": "completed",
+    "created_at": "2026-11-29T21:10:09.000000Z",
+    "revealed_at": "2026-11-29T21:10:15.000000Z"
+}
