@@ -1,0 +1,22 @@
+{
+    "round_id": "7b95f26b-ff69-464e-b379-a71b7bcebcd9",
+    "draw_title": "The Comfy® Original Wearable Blanket - FIRE ODDS",
+    "competition_url": "https://fireprizes.co.uk/admin/products/the-comfy-original-wearable-blanket-fire-odds",
+    "operator": {
+        "name": "Fire Prizes Ltd",
+        "website": "https://fireprizes.co.uk",
+        "company_number": "12693046"
+    },
+    "drand_server_seed": "b8c1f1e51a3d254a545cc37a3116c0ae2e9108f4caa3d69f74b481aff495b53f",
+    "drand_seed_hash": "825f34647ef0c4cdcff3d67d81a1bf9e39c53bf7d0baa21cc8257f8fb57ba1be2f14ab616f06942cae888b954fa3638a",
+    "client_seed": "1795987829976",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 14,
+    "max_tickets": 33,
+    "combined_hash": "5a0aa9d70b8dbbcbf2e0298b6a98b02cd936398b16bc274399256ddc9d015bcc",
+    "result": "11",
+    "external_round_id": "34394824",
+    "processing_status": "completed",
+    "created_at": "2026-11-29T21:30:29.000000Z",
+    "revealed_at": "2026-11-29T21:30:36.000000Z"
+}
