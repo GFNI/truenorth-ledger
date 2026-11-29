@@ -1,0 +1,22 @@
+{
+    "round_id": "f6aedb24-923b-4533-b837-dd6d9f64285a",
+    "draw_title": "GOAT'S BINGO - WIN UP TO £2,000 INSTANTLY!! 29/11 (AUTODRAWN)",
+    "competition_url": "https://goatcompetitionsni.co.uk/admin/products/goats-bingo-win-up-to-ps2000-instantly-2911-autodrawn",
+    "operator": {
+        "name": "GOAT COMPETITIONS NI",
+        "website": "https://goatcompetitionsni.co.uk",
+        "company_number": "NI696153"
+    },
+    "drand_server_seed": "f78f523e04d6c94e685512c40df9029ac96085578a70662a1c4e178bcb9c8d1a",
+    "drand_seed_hash": "b1d6032c950c5660d26e8a894ad58e422f071e04dfaf8cebc64c5ade47d26d36d593876b02e3a90259dcafbfc116c807",
+    "client_seed": "1795995654645",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 77524,
+    "max_tickets": 450000,
+    "combined_hash": "61b9a639dc9956795e0aed1128ff907ad983bb3346cf760c82db69e990f064d4",
+    "result": "177746",
+    "external_round_id": "34397432",
+    "processing_status": "completed",
+    "created_at": "2026-11-29T23:40:54.000000Z",
+    "revealed_at": "2026-11-29T23:41:00.000000Z"
+}
