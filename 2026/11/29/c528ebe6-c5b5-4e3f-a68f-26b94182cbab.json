@@ -1,0 +1,22 @@
+{
+    "round_id": "c528ebe6-c5b5-4e3f-a68f-26b94182cbab",
+    "draw_title": "Christmas in the City – Win a Luxury Night at Tigerlily Edinburgh",
+    "competition_url": "https://kiltedcompetitions.co.uk/admin/products/christmas-in-the-city-win-a-luxury-night-at-tigerlily-edinburgh",
+    "operator": {
+        "name": "Kilted Competitions Limited",
+        "website": "https://kilted.rafflex.uk",
+        "company_number": "Kilted Competitions Limited"
+    },
+    "drand_server_seed": "db29b767717f4bb04f4bdbae77efbaa5727899369e04e66996af2a32fec8a599",
+    "drand_seed_hash": "a8846dcdc7328e3bee0f90f33e1572ef61e01c277810258db159f240307b5e71fe686f49658d70f113b7dd3bd548baa3",
+    "client_seed": "1795986652368",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 300,
+    "max_tickets": 300,
+    "combined_hash": "0345df9a2cd7298a94d7cdeb17bed7152e7807c5438ba462b916ec9f843df922",
+    "result": "60",
+    "external_round_id": "34394432",
+    "processing_status": "completed",
+    "created_at": "2026-11-29T21:10:52.000000Z",
+    "revealed_at": "2026-11-29T21:11:00.000000Z"
+}
