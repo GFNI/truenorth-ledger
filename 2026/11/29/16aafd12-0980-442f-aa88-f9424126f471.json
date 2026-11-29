@@ -1,0 +1,22 @@
+{
+    "round_id": "16aafd12-0980-442f-aa88-f9424126f471",
+    "draw_title": "WIN £100 FREE! OR £200 WHEN YOU SPEND £2+",
+    "competition_url": "https://championwincompetitions.co.uk/admin/products/win-ps100-free-or-ps200-when-you-spend-ps2-10",
+    "operator": {
+        "name": "Champion Win Competitions Ltd",
+        "website": "https://championwincompetitions.co.uk",
+        "company_number": "16303779"
+    },
+    "drand_server_seed": "3c9d4abdf80af1d6ef2b1a82c94a79d7bb31c5f9b80dc9b56713b8855a93584e",
+    "drand_seed_hash": "8bfccbccc44b005263211db6e547f9f7ca394ed212263186bc6bfb6487f179a22fe52a883f829d39e698bf894bcdbb43",
+    "client_seed": "1795983724239",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 141,
+    "max_tickets": 1000,
+    "combined_hash": "c70d877c4256df4640f80b864935482ef8b367af3971c8134ba2e418bb8c42d5",
+    "result": "672",
+    "external_round_id": "34393456",
+    "processing_status": "completed",
+    "created_at": "2026-11-29T20:22:04.000000Z",
+    "revealed_at": "2026-11-29T20:22:12.000000Z"
+}
