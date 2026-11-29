@@ -1,0 +1,22 @@
+{
+    "round_id": "ed2d2664-5623-4bd8-b816-a6fa3eb41908",
+    "draw_title": "EVERY POP WINS (x10 MAIN PRIZE WINNERS OF £100) 29/11 (AUTODRAWN)",
+    "competition_url": "https://goatcompetitionsni.co.uk/admin/products/every-pop-wins-x10-main-prize-winners-of-ps100-2911-autodrawn",
+    "operator": {
+        "name": "GOAT COMPETITIONS NI",
+        "website": "https://goatcompetitionsni.co.uk",
+        "company_number": "NI696153"
+    },
+    "drand_server_seed": "c5e48ac71276c854d58f114c6d5461239695505e770c5942647d21bd6c687094",
+    "drand_seed_hash": "a01a6659a5ef7d4dffe486bfe6ebc592868be0b8b2f909f4bf4fe923679685fe9b2d27256644255655f5b79fb557bb9a",
+    "client_seed": "1795995646647",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 4454,
+    "max_tickets": 30000,
+    "combined_hash": "e2a044b33a3ce3ce66010aa41af1820fe8b47cbd83fc7957923da4ea5a839096",
+    "result": "29299",
+    "external_round_id": "34397430",
+    "processing_status": "completed",
+    "created_at": "2026-11-29T23:40:46.000000Z",
+    "revealed_at": "2026-11-29T23:40:54.000000Z"
+}
