@@ -1,0 +1,22 @@
+{
+    "round_id": "41ba8a1b-63a9-4b0b-91c4-88ec1fae7836",
+    "draw_title": "💚Sunday Spends 💚",
+    "competition_url": "https://cocolococomps.co.uk/admin/products/sunday-spends",
+    "operator": {
+        "name": "CocoLoco Comps Ltd",
+        "website": "https://cocoloco.rafflex.uk",
+        "company_number": "16659215"
+    },
+    "drand_server_seed": "af589cfbff381586246cc7d07a6763718e03e12bed69084202a1d8dc8a66a56b",
+    "drand_seed_hash": "968474f2f07a732f3e0ee003ceab2242c3d6b6acf8d6751e254a22d1b3bc5b373f12403262e45ff14c41b1890686053f",
+    "client_seed": "1795986660559",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 38,
+    "max_tickets": 50,
+    "combined_hash": "afce6b16766bf7577094081316fb11aa5742fb2d96d5048ae771b5039e55a297",
+    "result": "16",
+    "external_round_id": "34394434",
+    "processing_status": "completed",
+    "created_at": "2026-11-29T21:11:00.000000Z",
+    "revealed_at": "2026-11-29T21:11:06.000000Z"
+}
