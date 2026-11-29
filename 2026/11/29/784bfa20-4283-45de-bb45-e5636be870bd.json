@@ -1,0 +1,22 @@
+{
+    "round_id": "784bfa20-4283-45de-bb45-e5636be870bd",
+    "draw_title": "£3K XMAS REELS",
+    "competition_url": "https://trinityclubcompetitions.co.uk/admin/products/ps3k-xmas-reels",
+    "operator": {
+        "name": "TRINITY CLUB COMPETITIONS",
+        "website": "https://trinityclub.rafflex.uk",
+        "company_number": "12594164"
+    },
+    "drand_server_seed": "19694be6fed459d3443db2ff705552057510b3312d0e6c3a64e538eb308f2af5",
+    "drand_seed_hash": "8514c2c002c3ebc4cb54e7db706d00a2191d5e411b346603ee2c340b72d1f3d692b40e4ede3694f00ac174394cf57562",
+    "client_seed": "1795985215080",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 28501,
+    "max_tickets": 50000,
+    "combined_hash": "9b0c01f1834c9846ecfc667466ce6afd827103a4989292ce8232b1a4d848c9cc",
+    "result": "27820",
+    "external_round_id": "34393953",
+    "processing_status": "completed",
+    "created_at": "2026-11-29T20:46:55.000000Z",
+    "revealed_at": "2026-11-29T20:47:03.000000Z"
+}
