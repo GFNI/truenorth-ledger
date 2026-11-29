@@ -1,0 +1,22 @@
+{
+    "round_id": "e4c9e8d7-5155-4dae-89e8-726fbd8709e6",
+    "draw_title": "DEWALT 18V XR 6-Piece Cordless Kit",
+    "competition_url": "https://allstarprizes.co.uk/admin/products/dewalt-18v-xr-6-piece-cordless-kit",
+    "operator": {
+        "name": "All Star Prizes Limited",
+        "website": "https://allstar.rafflex.uk",
+        "company_number": "13128010"
+    },
+    "drand_server_seed": "1106115df652cd3db72d350600ad02e95236b6ce8278ee0ca7101992568f84b8",
+    "drand_seed_hash": "ad8d80e2726a18f4cead2433f4553c143db38789ab2e999cb4544929d6e3a5ff33c7c512b86adc16c33a2c74ae8cd599",
+    "client_seed": "1795986627579",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 20264,
+    "max_tickets": 32640,
+    "combined_hash": "0fb2fe9645c311d06c477cd1c55ed3c4c4f2173356072e59d54e3d523dc9b45c",
+    "result": "18448",
+    "external_round_id": "34394423",
+    "processing_status": "completed",
+    "created_at": "2026-11-29T21:10:27.000000Z",
+    "revealed_at": "2026-11-29T21:10:33.000000Z"
+}
