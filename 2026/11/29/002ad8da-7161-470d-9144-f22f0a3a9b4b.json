@@ -1,0 +1,22 @@
+{
+    "round_id": "002ad8da-7161-470d-9144-f22f0a3a9b4b",
+    "draw_title": "WINTER CANDY",
+    "competition_url": "https://acecompetitions.co.uk/admin/products/winter-candy",
+    "operator": {
+        "name": "ACE COMPS GROUP LTD",
+        "website": "https://acecompetitions.co.uk",
+        "company_number": "SC686957"
+    },
+    "drand_server_seed": "e62b25110ae2cff00700ef8126e98b0adf94078f71084f75c65c111e3b318ddd",
+    "drand_seed_hash": "824fb2e220ac4ee7147638dfe9a83642f2eefed0e28ecb646238ad85d0d3c9553bbc96ad291b8f4253c653cd35295bea",
+    "client_seed": "1795986603025",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 2230,
+    "max_tickets": 30000,
+    "combined_hash": "c2fbaa8a6abb5d78a58834c10df9a1ddba374448d82db0a9bba964553fea40a5",
+    "result": "21379",
+    "external_round_id": "34394415",
+    "processing_status": "completed",
+    "created_at": "2026-11-29T21:10:03.000000Z",
+    "revealed_at": "2026-11-29T21:10:09.000000Z"
+}
