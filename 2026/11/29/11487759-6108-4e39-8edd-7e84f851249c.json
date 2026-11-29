@@ -1,0 +1,22 @@
+{
+    "round_id": "11487759-6108-4e39-8edd-7e84f851249c",
+    "draw_title": "SUCKER FOR A SURRON",
+    "competition_url": "https://enhancedlifecompetitions.co.uk/admin/products/surron",
+    "operator": {
+        "name": "Enhanced Life Competitions",
+        "website": "https://enhancedlifecompetitions.co.uk",
+        "company_number": "15187903"
+    },
+    "drand_server_seed": "cb64bfbc7956ee96af6208aaaa5fa91582a9c6d9a37cbbef3c168f1578325243",
+    "drand_seed_hash": "a87e051289d84be9527136d88b5aabd60d2d1ec6e2883d699e9304b1f2ec4a8f3bde3fd9e54bab84598d74a118ead59d",
+    "client_seed": "1795985119044",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 117325,
+    "max_tickets": 200000,
+    "combined_hash": "7298ea3213c51e89498198d554de4ad782673b3bc460ab20e980df1099438822",
+    "result": "35251",
+    "external_round_id": "34393921",
+    "processing_status": "completed",
+    "created_at": "2026-11-29T20:45:19.000000Z",
+    "revealed_at": "2026-11-29T20:45:27.000000Z"
+}
