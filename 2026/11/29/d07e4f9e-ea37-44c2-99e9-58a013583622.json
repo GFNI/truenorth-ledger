@@ -1,0 +1,22 @@
+{
+    "round_id": "d07e4f9e-ea37-44c2-99e9-58a013583622",
+    "draw_title": "Have Yourself A Very Jellycat Christmas",
+    "competition_url": "https://enhancedlifecompetitions.co.uk/admin/products/christmasjc",
+    "operator": {
+        "name": "Enhanced Life Competitions",
+        "website": "https://enhancedlifecompetitions.co.uk",
+        "company_number": "15187903"
+    },
+    "drand_server_seed": "d9706778cad82a2cd468232fdf08cb34312a37c96804b63f238564891c240d81",
+    "drand_seed_hash": "a2937c9443db1237d69518a653191e0eeafd138da02fbcd713c0d2408f2637f01a01a63b4e7263b8dd583aa1c052ce34",
+    "client_seed": "1795984701247",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 50000,
+    "max_tickets": 50000,
+    "combined_hash": "e69c2b19f4365485993c7a094a26fea9d6d9f1a4d7566824ad8482757da11977",
+    "result": "38615",
+    "external_round_id": "34393781",
+    "processing_status": "completed",
+    "created_at": "2026-11-29T20:38:21.000000Z",
+    "revealed_at": "2026-11-29T20:38:27.000000Z"
+}
