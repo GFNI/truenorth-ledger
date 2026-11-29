@@ -1,0 +1,22 @@
+{
+    "round_id": "c72aeb3d-a2a4-45e7-bf0c-a2047390b0a1",
+    "draw_title": "🏆Audi Q3 S-Line Black Edition Quattro 🏆",
+    "competition_url": "https://bountycompetitions.co.uk/admin/products/audi-q3-s-line-black-edition-quattro",
+    "operator": {
+        "name": "Bounty Competitions",
+        "website": "https://bountycompetitions.co.uk",
+        "company_number": "SC659814"
+    },
+    "drand_server_seed": "2480cd14e688eb03c834892d6afafecd3126bec520fffef9da3f4f30a5f1b51c",
+    "drand_seed_hash": "86250e2398ba37e924be523e6a71a8d7afd5b852495e3d3f5a8113c43449b5f6c07f3f6cc5c2fe02f31c55abe3926d6f",
+    "client_seed": "1795983001353",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 22368,
+    "max_tickets": 27000,
+    "combined_hash": "4bb103381b16be45d8f6129d62d8c35dc094a3098a5fa52335171c19366b32fb",
+    "result": "4092",
+    "external_round_id": "34393214",
+    "processing_status": "completed",
+    "created_at": "2026-11-29T20:10:01.000000Z",
+    "revealed_at": "2026-11-29T20:10:06.000000Z"
+}
