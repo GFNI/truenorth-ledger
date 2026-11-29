@@ -1,0 +1,22 @@
+{
+    "round_id": "3052f183-9d0f-4b68-9487-d2f9dc8da989",
+    "draw_title": "🎆 The Big Bang 🎆",
+    "competition_url": "https://enhancedlifecompetitions.co.uk/admin/products/bigbang",
+    "operator": {
+        "name": "Enhanced Life Competitions",
+        "website": "https://enhancedlifecompetitions.co.uk",
+        "company_number": "15187903"
+    },
+    "drand_server_seed": "dc01be80ff8d89b419acea2cf181ee66d34ca9c3a728367324cbd1cf9366468d",
+    "drand_seed_hash": "8aec732560aaf2550272bd5b3b8aa0d930e2d64692f7ff49f5e22201b60bb0ac1fbbb46c7336710762ffabf075685e4d",
+    "client_seed": "1795984796951",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 30036,
+    "max_tickets": 100000,
+    "combined_hash": "ab0d91b9eb7764dc4e959d7f2bb8dcdff06ba1ed3bbfdc27665e167806c7c04c",
+    "result": "91180",
+    "external_round_id": "34393813",
+    "processing_status": "completed",
+    "created_at": "2026-11-29T20:39:57.000000Z",
+    "revealed_at": "2026-11-29T20:40:03.000000Z"
+}
