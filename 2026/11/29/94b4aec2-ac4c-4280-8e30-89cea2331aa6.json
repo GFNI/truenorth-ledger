@@ -1,0 +1,22 @@
+{
+    "round_id": "94b4aec2-ac4c-4280-8e30-89cea2331aa6",
+    "draw_title": "Topps Palatial R9 Auto 4/5",
+    "competition_url": "https://collectiblecompetitions.co.uk/admin/products/topps-palatial-r9-auto-45",
+    "operator": {
+        "name": "Collectible Competitions LTD",
+        "website": "https://collectiblecompetitions.co.uk",
+        "company_number": "15470913"
+    },
+    "drand_server_seed": "25e50484be876ba6bfc408070a3936090e71728b65689941c3c736d4ce6aceb6",
+    "drand_seed_hash": "8da5ac935c1be4104d24e2a8792c39df6509d80b01406edf1d5c54c6f5284bff085e405fce7484beeecc9ac6baa50a18",
+    "client_seed": "1795984591554",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 8430,
+    "max_tickets": 15500,
+    "combined_hash": "999f269f86d587a60cf27e0f3c7f3cb4b84c84ebf9bc2c9b5c4a3fa1a3cb1c4e",
+    "result": "1070",
+    "external_round_id": "34393744",
+    "processing_status": "completed",
+    "created_at": "2026-11-29T20:36:31.000000Z",
+    "revealed_at": "2026-11-29T20:36:36.000000Z"
+}
