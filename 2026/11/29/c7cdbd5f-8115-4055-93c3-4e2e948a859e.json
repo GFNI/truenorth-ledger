@@ -1,0 +1,22 @@
+{
+    "round_id": "c7cdbd5f-8115-4055-93c3-4e2e948a859e",
+    "draw_title": "A9 £100,000K Autumn Jackpot",
+    "competition_url": "https://a9competitions.co.uk/admin/products/a9-ps100000k-autumn-jackpot",
+    "operator": {
+        "name": "A9 Competitions Ltd",
+        "website": "https://a9competitions.co.uk",
+        "company_number": "SC729793"
+    },
+    "drand_server_seed": "d8cb2330e35be0a9b62212e28ac85ff86ee5fc1a62edc69eabdc712e79878e88",
+    "drand_seed_hash": "86dc654bbb6547e42e262f65e7e062f9229fc0955d84889767f9c4e6705e0acda01a67773f2d991198e98b39c5c9ed7e",
+    "client_seed": "1795988068705",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 5260,
+    "max_tickets": 105999,
+    "combined_hash": "e4edf4409bd6a5fffb1b715e6df00555a8e59fdf49889d957fcee84cff92b95e",
+    "result": "17790",
+    "external_round_id": "34394904",
+    "processing_status": "completed",
+    "created_at": "2026-11-29T21:34:28.000000Z",
+    "revealed_at": "2026-11-29T21:34:36.000000Z"
+}
