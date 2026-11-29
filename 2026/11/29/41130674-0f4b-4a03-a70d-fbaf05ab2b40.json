@@ -1,0 +1,22 @@
+{
+    "round_id": "41130674-0f4b-4a03-a70d-fbaf05ab2b40",
+    "draw_title": "Ford Fiesta ST Non Profit Ticket & Cash Explosion",
+    "competition_url": "https://enhancedlifecompetitions.co.uk/admin/products/fiestaexplosion",
+    "operator": {
+        "name": "Enhanced Life Competitions",
+        "website": "https://enhancedlifecompetitions.co.uk",
+        "company_number": "15187903"
+    },
+    "drand_server_seed": "d4675a8299c141c26dba0d25176228124448cf13afe555948badfb0d8ab41b14",
+    "drand_seed_hash": "8e622120085972c420157a96ec645d4e3e030d4936ab82596c77b46284159e9ce3d1d5b544f1d252a3adda20d7b6e6b5",
+    "client_seed": "1795981436447",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 21417,
+    "max_tickets": 80000,
+    "combined_hash": "16ab872f77a4bf904b2a112dea063d07efec364f967c942a76c93360687f37cb",
+    "result": "60311",
+    "external_round_id": "34392693",
+    "processing_status": "completed",
+    "created_at": "2026-11-29T19:43:56.000000Z",
+    "revealed_at": "2026-11-29T19:44:03.000000Z"
+}
