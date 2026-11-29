@@ -1,0 +1,22 @@
+{
+    "round_id": "6f384a82-371a-45eb-9a07-0fec8f39bb22",
+    "draw_title": "Heat your home this winter",
+    "competition_url": "https://ecnicompetitions.com/admin/products/heat-your-home-this-winter",
+    "operator": {
+        "name": "ecni competitions",
+        "website": "https://ecnicompetitions.com",
+        "company_number": "ni726050"
+    },
+    "drand_server_seed": "91230caa8c2455e19835ec6f0de29586732a2b07ca3d78a5806296117e551639",
+    "drand_seed_hash": "b709591e328f6151d2d73e7d014ba4c29a70d26272602025400b2b3726ac5f649f5cc9bc7c74f9959a3219e396a50005",
+    "client_seed": "1795990342300",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 727,
+    "max_tickets": 999,
+    "combined_hash": "ad2136a11bb8b5605d1259617322457c34fbe00ae17046b8126b352f7cb6324b",
+    "result": "728",
+    "external_round_id": "34395662",
+    "processing_status": "completed",
+    "created_at": "2026-11-29T22:12:22.000000Z",
+    "revealed_at": "2026-11-29T22:12:30.000000Z"
+}
