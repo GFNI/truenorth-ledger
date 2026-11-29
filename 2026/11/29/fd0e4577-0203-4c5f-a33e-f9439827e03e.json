@@ -1,0 +1,22 @@
+{
+    "round_id": "fd0e4577-0203-4c5f-a33e-f9439827e03e",
+    "draw_title": "The Christmas Cracker Hamper",
+    "competition_url": "https://woldscompetitions.co.uk/admin/products/the-christmas-cracker-hamper",
+    "operator": {
+        "name": "Wolds Competitions Ltd",
+        "website": "https://woldscompetitions.co.uk",
+        "company_number": "16194134"
+    },
+    "drand_server_seed": "a36f91e6b11caaa8a7a804adfe086129e50c51136cddbaec82be5b78126d7df8",
+    "drand_seed_hash": "aa04aa6c50d3319a6c000bbd79ed76125c3bad1d88350c94394881a4a586e216ac1daddd77428ebc0688457ee292f441",
+    "client_seed": "1795983748872",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 97,
+    "max_tickets": 330,
+    "combined_hash": "c0c98972035b8d674bc289fcb8806616eb501c4a62c922b933bf7d7af1b5be82",
+    "result": "135",
+    "external_round_id": "34393464",
+    "processing_status": "completed",
+    "created_at": "2026-11-29T20:22:28.000000Z",
+    "revealed_at": "2026-11-29T20:22:36.000000Z"
+}
