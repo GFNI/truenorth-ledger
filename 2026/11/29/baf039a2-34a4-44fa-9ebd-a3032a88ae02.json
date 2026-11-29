@@ -1,0 +1,22 @@
+{
+    "round_id": "baf039a2-34a4-44fa-9ebd-a3032a88ae02",
+    "draw_title": "GRAB A MONKEY",
+    "competition_url": "https://easybigwins.co.uk/admin/products/grab-a-monkey-5",
+    "operator": {
+        "name": "Easy Big Wins Ltd",
+        "website": "https://easybigwins.co.uk",
+        "company_number": "15448425"
+    },
+    "drand_server_seed": "bc08b38a2ac09c9b557658b7b99fb460a4693faee3b9694b304a3c5a5d70a1eb",
+    "drand_seed_hash": "b545b21a746b1a4d821ff30e72715bdfea5c0a08713ebfd4e48c9e040292c2ddce2bf0da09ce7c969d62c660dc8fcf69",
+    "client_seed": "1795987606716",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 167665,
+    "max_tickets": 220000,
+    "combined_hash": "6c315003909b4b4fb65a4c79517290b802f2a97cecd3cde104b0253427594947",
+    "result": "147181",
+    "external_round_id": "34394750",
+    "processing_status": "completed",
+    "created_at": "2026-11-29T21:26:46.000000Z",
+    "revealed_at": "2026-11-29T21:26:54.000000Z"
+}
