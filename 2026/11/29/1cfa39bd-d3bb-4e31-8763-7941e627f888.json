@@ -1,0 +1,22 @@
+{
+    "round_id": "1cfa39bd-d3bb-4e31-8763-7941e627f888",
+    "draw_title": "Win a Ford Fiesta ST3 or £12,500 Cash",
+    "competition_url": "https://enhancedlifecompetitions.co.uk/admin/products/win-a-ford-fiesta-st3-or-ps12500-cash",
+    "operator": {
+        "name": "Enhanced Life Competitions",
+        "website": "https://enhancedlifecompetitions.co.uk",
+        "company_number": "15187903"
+    },
+    "drand_server_seed": "0add48f91527c13e365350221d9b14b8e0d8200c8385ab0ef7af4c4aed21d46c",
+    "drand_seed_hash": "b85a659270699187341bef52d0e81f2601e7d0a9ad3c6ccac73db7be22cd550276b2aa4a46cb6637d38628eacc44f5c1",
+    "client_seed": "1795985540272",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 63275,
+    "max_tickets": 90000,
+    "combined_hash": "1986e9ccde219bbb65b4b267b77860d9647c2c49b0ce3db0e7066753b1f94a05",
+    "result": "36282",
+    "external_round_id": "34394061",
+    "processing_status": "completed",
+    "created_at": "2026-11-29T20:52:20.000000Z",
+    "revealed_at": "2026-11-29T20:52:27.000000Z"
+}
