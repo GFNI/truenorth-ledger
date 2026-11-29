@@ -1,0 +1,22 @@
+{
+    "round_id": "c926519e-7317-4c1f-84e1-826750e2a55d",
+    "draw_title": "2K FROST DROP",
+    "competition_url": "https://trinityclubcompetitions.co.uk/admin/products/2k-frost-drop",
+    "operator": {
+        "name": "TRINITY CLUB COMPETITIONS",
+        "website": "https://trinityclub.rafflex.uk",
+        "company_number": "12594164"
+    },
+    "drand_server_seed": "50eab716578ec3e1bde9da55ee38d3d55239995d7277b84bc80104bf4d85e9b4",
+    "drand_seed_hash": "83fd840cd623f86ee738d18b699c0fd5f9edf6f6df72db6462aff23a7486dbd67cbccffbd889e0edfc5cc44172501df6",
+    "client_seed": "1795985037089",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 252194,
+    "max_tickets": 350000,
+    "combined_hash": "8dea718b628ea34e69cbb4cde095827558d4343af54189e47361532f6d530d39",
+    "result": "98638",
+    "external_round_id": "34393893",
+    "processing_status": "completed",
+    "created_at": "2026-11-29T20:43:57.000000Z",
+    "revealed_at": "2026-11-29T20:44:03.000000Z"
+}
