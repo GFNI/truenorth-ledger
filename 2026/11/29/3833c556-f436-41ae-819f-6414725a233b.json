@@ -1,0 +1,22 @@
+{
+    "round_id": "3833c556-f436-41ae-819f-6414725a233b",
+    "draw_title": "€50 Prime Credits",
+    "competition_url": "https://primecompetitions.com/admin/products/eur50-prime-credits-4",
+    "operator": {
+        "name": "Prime Competitionz Limited",
+        "website": "https://primecompetitions.eu",
+        "company_number": "14920535"
+    },
+    "drand_server_seed": "ea796960cac25b43fab75a189f657d1591570f96ae5089509f95d0aa7b596657",
+    "drand_seed_hash": "94b5f594bd2313bb12900bd030d878887252d02a16de81584bf9fa391ff098583dd08c573aad727b7eb89e4e2b56673e",
+    "client_seed": "1795986676298",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 2261,
+    "max_tickets": 4000,
+    "combined_hash": "1464f123b4759b5ab248a3ed784840cd297a007e91986d20ad8355e96fa6476e",
+    "result": "2357",
+    "external_round_id": "34394440",
+    "processing_status": "completed",
+    "created_at": "2026-11-29T21:11:16.000000Z",
+    "revealed_at": "2026-11-29T21:11:24.000000Z"
+}
