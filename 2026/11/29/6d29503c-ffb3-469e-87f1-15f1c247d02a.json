@@ -1,0 +1,22 @@
+{
+    "round_id": "6d29503c-ffb3-469e-87f1-15f1c247d02a",
+    "draw_title": "£400k Cash Kings | 75,000 Cash Prizes upto £10,000 + £2,000 End Prize",
+    "competition_url": "https://dreamtechcompetitions.co.uk/admin/products/ps400k-cash-kings-75000-cash-prizes-upto-ps10000-ps2000-end-prize",
+    "operator": {
+        "name": "DreamTech Competitions Ltd",
+        "website": "https://dreamtechcompetitions.co.uk",
+        "company_number": "11789110"
+    },
+    "drand_server_seed": "ef27985ed1a98774a380e20c1795c663c3ef8adbe9037c7e4ca1dfa4ee9961d8",
+    "drand_seed_hash": "a47679cc7c2d74ae7509eb5a0c3407a3d4f2c2f4cfba92a76d2d4ff2fc58d770a3ac556b7c069fa7ae7bd2b253681a83",
+    "client_seed": "1795984804141",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 323009,
+    "max_tickets": 3000000,
+    "combined_hash": "0f4db649b8b97b72729ef7040c700921a8cb3d590eab153a72d24d7a01015a48",
+    "result": "684048",
+    "external_round_id": "34393816",
+    "processing_status": "completed",
+    "created_at": "2026-11-29T20:40:04.000000Z",
+    "revealed_at": "2026-11-29T20:40:12.000000Z"
+}
