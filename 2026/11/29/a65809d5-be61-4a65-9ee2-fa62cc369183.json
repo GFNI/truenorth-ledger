@@ -1,0 +1,22 @@
+{
+    "round_id": "a65809d5-be61-4a65-9ee2-fa62cc369183",
+    "draw_title": "Instant Madness!",
+    "competition_url": "https://collectiblecompetitions.co.uk/admin/products/instant-madness",
+    "operator": {
+        "name": "Collectible Competitions LTD",
+        "website": "https://collectiblecompetitions.co.uk",
+        "company_number": "15470913"
+    },
+    "drand_server_seed": "71c054efa97813ad90c64c44e40ff0a41cf19e264c8f544af2b1c49a4b98a2f1",
+    "drand_seed_hash": "8da0b534d813927f8d22f3ee4887b1f16f321b9f25afe1644b9b0bdc9ff648d3df3f8230980ceb585c5b1cdce952f6bd",
+    "client_seed": "1795984753056",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 99565,
+    "max_tickets": 385000,
+    "combined_hash": "3ed5ac0bb9bd636373aacb37a21612154fe32ed5ddaa47ece0cfd03ae3724c50",
+    "result": "296159",
+    "external_round_id": "34393799",
+    "processing_status": "completed",
+    "created_at": "2026-11-29T20:39:13.000000Z",
+    "revealed_at": "2026-11-29T20:39:21.000000Z"
+}
