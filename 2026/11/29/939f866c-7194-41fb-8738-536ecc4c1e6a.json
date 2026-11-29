@@ -1,0 +1,22 @@
+{
+    "round_id": "939f866c-7194-41fb-8738-536ecc4c1e6a",
+    "draw_title": "BIG JOLLY SANTA JELLYCAT CHARITY DRAW",
+    "competition_url": "https://daydreamdraws.co.uk/admin/products/big-jolly-santa-jellycat-charity-draw",
+    "operator": {
+        "name": "Daydream Draws Ltd",
+        "website": "https://daydream.rafflex.uk",
+        "company_number": "SC800000"
+    },
+    "drand_server_seed": "584eae42070bbf85cf15d1a708c59394649e0c182825d79a58a88f7f58c8a4b3",
+    "drand_seed_hash": "a3e245fdc325625d95cd2483f187274edb0ee21be063b0db84882533d58e48384e1daf9cc0d7ed5771b8429eb6a434ce",
+    "client_seed": "1795987098080",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 533,
+    "max_tickets": 999,
+    "combined_hash": "b6db365fd3b6092a6e41c9a8be4ab86f252e795d20ecbfc85e40468a6342d425",
+    "result": "740",
+    "external_round_id": "34394580",
+    "processing_status": "completed",
+    "created_at": "2026-11-29T21:18:18.000000Z",
+    "revealed_at": "2026-11-29T21:18:24.000000Z"
+}
