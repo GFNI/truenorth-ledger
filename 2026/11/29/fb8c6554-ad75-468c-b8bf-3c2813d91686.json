@@ -1,0 +1,22 @@
+{
+    "round_id": "fb8c6554-ad75-468c-b8bf-3c2813d91686",
+    "draw_title": "WIN EVERYTIME WIN UP TO £2,000",
+    "competition_url": "https://magmacomps.co.uk/admin/products/win-everytime-win-up-to-ps2000",
+    "operator": {
+        "name": "Magma Competitions Ltd",
+        "website": "https://magmacomps.rafflex.uk",
+        "company_number": "16657592"
+    },
+    "drand_server_seed": "09fe88e2c29ccad069ec9897bcc76967d7c092dbcada1f38d1b99462f94d6717",
+    "drand_seed_hash": "951efbce5521a95e09ac4a666926f13bcebd095b7c35299572703be7f5501be2c55953a6e6e793b13b68b69dcc620a66",
+    "client_seed": "1795990201016",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 3418,
+    "max_tickets": 99999,
+    "combined_hash": "c88bf12b2da52b7a06d8cad6855aa1a1cbffd7d11a1f1637ab87da63c9d1678f",
+    "result": "57621",
+    "external_round_id": "34395615",
+    "processing_status": "completed",
+    "created_at": "2026-11-29T22:10:01.000000Z",
+    "revealed_at": "2026-11-29T22:10:09.000000Z"
+}
