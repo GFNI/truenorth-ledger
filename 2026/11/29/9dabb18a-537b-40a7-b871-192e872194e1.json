@@ -1,0 +1,22 @@
+{
+    "round_id": "9dabb18a-537b-40a7-b871-192e872194e1",
+    "draw_title": "Prince Penny III",
+    "competition_url": "https://everlastingluck.co.uk/admin/products/prince-penny-iii",
+    "operator": {
+        "name": "Everlasting Luck LTD",
+        "website": "https://everlastingluck.co.uk",
+        "company_number": "16132653"
+    },
+    "drand_server_seed": "902279a691093d578f8327d9ce5e0b009cd3e076ed914cb4ade74a478e7eaf6d",
+    "drand_seed_hash": "8ab5070c71e41f4b0cd36e6f1df26777d574e903c047fc91271f3fed41ac4abc945d64e77980378a78ca954ac3f4a067",
+    "client_seed": "1795984129810",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 857038,
+    "max_tickets": 1000000,
+    "combined_hash": "f6bbc719d23054bfefff52fd513e657da60c05a94b61605d39e2b59dbe213b21",
+    "result": "520183",
+    "external_round_id": "34393591",
+    "processing_status": "completed",
+    "created_at": "2026-11-29T20:28:49.000000Z",
+    "revealed_at": "2026-11-29T20:28:57.000000Z"
+}
