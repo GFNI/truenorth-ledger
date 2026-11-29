@@ -1,0 +1,22 @@
+{
+    "round_id": "53885e2e-cce5-4a09-aa5c-d7f85928440b",
+    "draw_title": "£300 Mega Bundle",
+    "competition_url": "https://a9competitions.co.uk/admin/products/ps300-mega-bundle-3",
+    "operator": {
+        "name": "A9 Competitions Ltd",
+        "website": "https://a9competitions.co.uk",
+        "company_number": "SC729793"
+    },
+    "drand_server_seed": "62e19ec17d2e8219c38b2b6ba098515efb6bac5d958df5c34864d1897c23baf5",
+    "drand_seed_hash": "8b594241dbdd256b61cab03c62304a0a16fd8ff233614feb3cc926f88e6f874b479fa204e5fdc83683ebe6b0d6410716",
+    "client_seed": "1795988021949",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 372,
+    "max_tickets": 575,
+    "combined_hash": "ea74ba1f6c2e58ee84acb42f33ca59bbae1980b17ec42d16cb8131d47aa95d91",
+    "result": "173",
+    "external_round_id": "34394888",
+    "processing_status": "completed",
+    "created_at": "2026-11-29T21:33:41.000000Z",
+    "revealed_at": "2026-11-29T21:33:48.000000Z"
+}
