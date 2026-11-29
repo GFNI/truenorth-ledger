@@ -1,0 +1,22 @@
+{
+    "round_id": "855a794b-33e6-40e3-9a18-50d399f17d4c",
+    "draw_title": "2 x £20 site credit - free comp to current customers spent at least £5 on new site",
+    "competition_url": "https://redhotraffles.co.uk/admin/products/2-x-ps20-site-credit-free-comp-to-current-customers-spent-at-least-ps5-on",
+    "operator": {
+        "name": "Red Hot Raffles Ltd",
+        "website": "https://redhotraffles.rafflex.uk",
+        "company_number": "13853424"
+    },
+    "drand_server_seed": "84bb18f3cb2efd5c7390ffd624bf9e2755bb13970738ea86ddae12602d0d4376",
+    "drand_seed_hash": "a84fa7022b78487542778176c488d18c1a70394e416cdf818ffa23a767550cb0599c2c152f57eca3672cc41d1b6b08a1",
+    "client_seed": "1795986684966",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 265,
+    "max_tickets": 1000,
+    "combined_hash": "dedab1d68f67e918ca5ca1895e1b0a257353940719fbe1739f3047793d00e5ef",
+    "result": "127",
+    "external_round_id": "34394443",
+    "processing_status": "completed",
+    "created_at": "2026-11-29T21:11:25.000000Z",
+    "revealed_at": "2026-11-29T21:11:33.000000Z"
+}
