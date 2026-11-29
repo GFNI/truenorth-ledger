@@ -1,0 +1,22 @@
+{
+    "round_id": "d97341e6-b961-41e5-a397-fe21e77edeec",
+    "draw_title": "£100 COLLECTOR'S SPREE",
+    "competition_url": "https://scdcomps.co.uk/admin/products/ps100-collectors-spree",
+    "operator": {
+        "name": "SCD",
+        "website": "https://scdcomps.co.uk",
+        "company_number": "17297585"
+    },
+    "drand_server_seed": "846e698b1392c8abd9b87d67da36d28a1e5725e48c9d541b0776a436e2ede4fc",
+    "drand_seed_hash": "a019b84a21279b4b692062a9d717f1b44dd4e363554b7e21a7c163fcbb3ba2221c7e9484742463e25a5953f6116d5593",
+    "client_seed": "1795911306070",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 3000,
+    "max_tickets": 3000,
+    "combined_hash": "f47c2d504085d665316d250e87b487a67d00a2df68ebb8d3ef5db30e6d042815",
+    "result": "389",
+    "external_round_id": "34369316",
+    "processing_status": "completed",
+    "created_at": "2026-11-29T00:15:06.000000Z",
+    "revealed_at": "2026-11-29T00:15:12.000000Z"
+}
