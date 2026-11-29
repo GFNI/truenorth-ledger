@@ -1,0 +1,22 @@
+{
+    "round_id": "6a9946df-ec13-4dce-867b-cb6e7923d4a4",
+    "draw_title": "£5,000 HOLIDAY VOUCHER OR £4,000 CASH",
+    "competition_url": "https://magmacomps.co.uk/admin/products/ps5000-holiday-voucher-or-ps4000-cash",
+    "operator": {
+        "name": "Magma Competitions Ltd",
+        "website": "https://magmacomps.rafflex.uk",
+        "company_number": "16657592"
+    },
+    "drand_server_seed": "46d597ea72f70378657df6b91274308346b337a369edbdf024f3b76c563e7e5d",
+    "drand_seed_hash": "b704c0f3bd919f71c80ea9db2303925e945b6be74bc73fe402722ccc9e8826d31861a7c51f5b0e16a939271561ce52c3",
+    "client_seed": "1795987930875",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 3203,
+    "max_tickets": 9999,
+    "combined_hash": "2016216c7b8e74f885ddd534256658cb62030e1e19f9938f1aa165cce98038c1",
+    "result": "9109",
+    "external_round_id": "34394858",
+    "processing_status": "completed",
+    "created_at": "2026-11-29T21:32:10.000000Z",
+    "revealed_at": "2026-11-29T21:32:18.000000Z"
+}
