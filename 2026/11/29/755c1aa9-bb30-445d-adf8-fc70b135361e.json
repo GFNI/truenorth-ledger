@@ -1,0 +1,22 @@
+{
+    "round_id": "755c1aa9-bb30-445d-adf8-fc70b135361e",
+    "draw_title": "Win £2000 cash",
+    "competition_url": "https://luxuriousgiveaways.com/admin/products/win-ps2000-cash-3",
+    "operator": {
+        "name": "Luxurious Giveaways Ltd",
+        "website": "https://luxuriousgiveaways.com",
+        "company_number": "12979755"
+    },
+    "drand_server_seed": "e9b82f1d11ec68235618a830dea9e17e092fc83b7f93a9fc0f1a9ffc6f05da3e",
+    "drand_seed_hash": "a3c2043d29292213d68212ec19e83db40a9e6d0ca0fa76d86f7a72dbde58fb328b26e4e9fd1a3f4ab02c6d8718d9aae6",
+    "client_seed": "1795990678478",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 971,
+    "max_tickets": 1400,
+    "combined_hash": "d20b1da5b937b250ff623e5b19b9f541867c0bac9c3bfa45d5251fe001492577",
+    "result": "611",
+    "external_round_id": "34395774",
+    "processing_status": "completed",
+    "created_at": "2026-11-29T22:17:58.000000Z",
+    "revealed_at": "2026-11-29T22:18:06.000000Z"
+}
