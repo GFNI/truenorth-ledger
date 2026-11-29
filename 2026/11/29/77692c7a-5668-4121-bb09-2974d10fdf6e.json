@@ -1,0 +1,22 @@
+{
+    "round_id": "77692c7a-5668-4121-bb09-2974d10fdf6e",
+    "draw_title": "£1000 CASH",
+    "competition_url": "https://wynnbigg.co.uk/admin/products/ps1000-cash-2",
+    "operator": {
+        "name": "Tool Vault Comps Limited",
+        "website": "https://wynnbigg.co.uk",
+        "company_number": "17222475"
+    },
+    "drand_server_seed": "c48fb72c01007553c0b77900d6a7683c36b8893ca92d1edcb614957b58331d2d",
+    "drand_seed_hash": "99ea924b98d38d89dc598660db68a4860eec1f9ef0ea666c6cd1c5182cb8ec58f6b4167a31ff2307f85b1a228755c274",
+    "client_seed": "1795910631312",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 4,
+    "max_tickets": 4,
+    "combined_hash": "40ddf8b00f2938c43fc93cef1186c485193c540981f098e26920bec1bce91b32",
+    "result": "1",
+    "external_round_id": "34369091",
+    "processing_status": "completed",
+    "created_at": "2026-11-29T00:03:51.000000Z",
+    "revealed_at": "2026-11-29T00:03:57.000000Z"
+}
