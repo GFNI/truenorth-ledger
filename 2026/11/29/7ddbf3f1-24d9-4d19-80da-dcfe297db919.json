@@ -1,0 +1,22 @@
+{
+    "round_id": "7ddbf3f1-24d9-4d19-80da-dcfe297db919",
+    "draw_title": "Dreamy Cash Catcher | £8,250 in Prizes | £250 End Prize",
+    "competition_url": "https://dreamtechcompetitions.co.uk/admin/products/dreamy-cash-catcher-ps8250-in-prizes-ps250-end-prize",
+    "operator": {
+        "name": "DreamTech Competitions Ltd",
+        "website": "https://dreamtechcompetitions.co.uk",
+        "company_number": "11789110"
+    },
+    "drand_server_seed": "490a556414aaae407993de11f2cff25a6d01d185924f0203acea92731569c2e0",
+    "drand_seed_hash": "92682354df351d1a84c00464c9de0867564f89b81ec009023d6159d127a28e917da1c70f8a0c9b9fdda7a937a029ed43",
+    "client_seed": "1795985165257",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1647,
+    "max_tickets": 5895,
+    "combined_hash": "be65510f2e416905a9b4b3f3b689fc03d84628cd4432b431118d986ce8cbc9a5",
+    "result": "178",
+    "external_round_id": "34393936",
+    "processing_status": "completed",
+    "created_at": "2026-11-29T20:46:05.000000Z",
+    "revealed_at": "2026-11-29T20:46:12.000000Z"
+}
