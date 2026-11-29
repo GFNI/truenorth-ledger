@@ -1,0 +1,22 @@
+{
+    "round_id": "e13d575c-c653-4cf4-ac5b-0fdb873737f9",
+    "draw_title": "£500 FOR YOU... £500 FOR WHO?",
+    "competition_url": "https://goldcoastcomps.co.uk/admin/products/ps500-for-you-ps500-for-who",
+    "operator": {
+        "name": "Gold Coast Comps",
+        "website": "https://goldcoastcomps.co.uk",
+        "company_number": "NI734582"
+    },
+    "drand_server_seed": "52d6072912892f70abf0a64f00a651050dc47c4c1458c2e3df065c9c7038a586",
+    "drand_seed_hash": "91014948b2744d37fbf7eb7022b9df820de4b161ad390c3a188519b23166c17903c9c173a76919f0b3b7e2f16e909027",
+    "client_seed": "1795988108971",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 18415,
+    "max_tickets": 100000,
+    "combined_hash": "c33f3202baffaf461ecfcef051657f50bd410db314e8c922c417fa878875ff41",
+    "result": "47556",
+    "external_round_id": "34394917",
+    "processing_status": "completed",
+    "created_at": "2026-11-29T21:35:09.000000Z",
+    "revealed_at": "2026-11-29T21:35:15.000000Z"
+}
