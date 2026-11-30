@@ -1,0 +1,22 @@
+{
+    "round_id": "95dc4e96-afc6-4aa8-a794-731d7bc474ea",
+    "draw_title": "SUNSHINE MINTING 10OZ .999 FINE SILVER BAR OR £300 CASH",
+    "competition_url": "https://goldbankcomps.co.uk/admin/products/sunshine-minting-10oz-999-fine-silver-bar-or-ps300-cash",
+    "operator": {
+        "name": "JWE Competitions Limited",
+        "website": "https://www.goldbankcomps.co.uk",
+        "company_number": "16174576"
+    },
+    "drand_server_seed": "c2043170acc22a62f4ec9ac5e6731042bc6591341aa6666620e3ed66a1967584",
+    "drand_seed_hash": "b639df485fb1129bfc0cf2275dd393df3ad74f8e19f8cae8a1ae57b2d939ad127520540b1cf69462432c1a095bbf2919",
+    "client_seed": "1796082972551",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 575,
+    "max_tickets": 1000,
+    "combined_hash": "3d72f60d7693400d021a2ff39ea619bf398ee7b819a5095d1290a5da205d94cc",
+    "result": "910",
+    "external_round_id": "34426538",
+    "processing_status": "completed",
+    "created_at": "2026-11-30T23:56:12.000000Z",
+    "revealed_at": "2026-11-30T23:56:18.000000Z"
+}
