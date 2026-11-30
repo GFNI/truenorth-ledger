@@ -1,0 +1,22 @@
+{
+    "round_id": "08e24d13-51d0-4c1e-85b8-e4540979cc74",
+    "draw_title": "Range Rover Vogue L322",
+    "competition_url": "https://thegentsdraw.com/admin/products/range-rover-vogue-l322",
+    "operator": {
+        "name": "The Gentleman's Draw",
+        "website": "https://thegentsdraw.com",
+        "company_number": "17012993"
+    },
+    "drand_server_seed": "c07694c0d287c6ec061bcfb0874d68acca10430576c807e34b0918fb7743b072",
+    "drand_seed_hash": "b22f3aafaaa21433b4f0d35c0ad9455e401b4606ff9c2d1c66294f49df5c8789708ee9b3d77a8be8d35289193418c166",
+    "client_seed": "1796073763067",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 959,
+    "max_tickets": 999,
+    "combined_hash": "38350715dc7e6783fa1e131ef29de08db20263b5394a9e6f1690e8ed5fca0885",
+    "result": "60",
+    "external_round_id": "34423469",
+    "processing_status": "completed",
+    "created_at": "2026-11-30T21:22:43.000000Z",
+    "revealed_at": "2026-11-30T21:22:51.000000Z"
+}
