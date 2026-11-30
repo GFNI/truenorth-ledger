@@ -1,0 +1,22 @@
+{
+    "round_id": "6a9efa78-2008-4351-9495-2946c8819cc8",
+    "draw_title": "Chaotic Catch",
+    "competition_url": "https://chaotic.co.uk/competition/chaotic-catch-4648",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "b54b3dcdc6959be2c30dbf5d19ec9ec48b9477dbb2512610696fafe15259e4da",
+    "drand_seed_hash": "886d6955df5df8027d44382ba02ee51d7067c0ca72e0f7e53fe30183de952d74a106930a373ca116d7d825101ce04320",
+    "client_seed": "1796071181974",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 250000,
+    "max_tickets": 250000,
+    "combined_hash": "56263afb7e914447a544c7be13b4acb7ad78882dff8bb63a118fe4ce4fcf8571",
+    "result": "142119",
+    "external_round_id": "34422608",
+    "processing_status": "completed",
+    "created_at": "2026-11-30T20:39:42.000000Z",
+    "revealed_at": "2026-11-30T20:39:48.000000Z"
+}
