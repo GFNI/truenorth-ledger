@@ -1,0 +1,22 @@
+{
+    "round_id": "9251591c-dd44-430a-a219-2a7e1307481c",
+    "draw_title": "BMW 1 Series Giveaway",
+    "competition_url": "https://www.cassbigcompetitions.co.uk/09182",
+    "operator": {
+        "name": "Cass Big Competition",
+        "website": "https://www.cassbigcompetitions.co.uk",
+        "company_number": "98273647"
+    },
+    "drand_server_seed": "f10127f85c998245080316f915ee983ab1f43281a04280e21360864caaba7911",
+    "drand_seed_hash": "b07e0bd0541699b6a8314f2cf138355f2e430d67785b74f4c330971aadc2965f7447784458b86cf46aca3c49f928b41b",
+    "client_seed": "1796077369872",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1,
+    "max_tickets": 100,
+    "combined_hash": "1080c7817280b4c15bd3706931d593cbeedb5ac58c0d3b3d88ec3d24e6577109",
+    "result": "13",
+    "external_round_id": "34424671",
+    "processing_status": "completed",
+    "created_at": "2026-11-30T22:22:49.000000Z",
+    "revealed_at": "2026-11-30T22:23:00.000000Z"
+}
