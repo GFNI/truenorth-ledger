@@ -1,0 +1,22 @@
+{
+    "round_id": "cc96c0ad-f51f-4643-b70e-778c7e86c66f",
+    "draw_title": "10 TICKETS INTO MASSIVE 100G GOLD BAR OR £8000 CASH WORTH £200#1",
+    "competition_url": "https://magmacomps.co.uk/admin/products/10-tickets-into-massive-100g-gold-bar-or-ps8000-cash-worth-ps2001",
+    "operator": {
+        "name": "Magma Competitions Ltd",
+        "website": "https://magmacomps.rafflex.uk",
+        "company_number": "16657592"
+    },
+    "drand_server_seed": "890b992b13479e705c33719159ddf103d31f9d590447300da2e0f1925caecd7a",
+    "drand_seed_hash": "b01c65e470dd83dd90ab2321e4f1975fd0240fb08a73bc450606290b8829393faed8381ffd2b840a68429c58b0d970e1",
+    "client_seed": "1796063773491",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 300,
+    "max_tickets": 300,
+    "combined_hash": "2fe8e920c7eeec5ddb4fff20fe2c29ff144faf1c32fd23df212cc933a6a9dfa5",
+    "result": "140",
+    "external_round_id": "34420139",
+    "processing_status": "completed",
+    "created_at": "2026-11-30T18:36:13.000000Z",
+    "revealed_at": "2026-11-30T18:36:21.000000Z"
+}
