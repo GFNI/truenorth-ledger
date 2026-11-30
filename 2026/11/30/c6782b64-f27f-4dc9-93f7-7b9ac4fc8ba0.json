@@ -1,0 +1,22 @@
+{
+    "round_id": "c6782b64-f27f-4dc9-93f7-7b9ac4fc8ba0",
+    "draw_title": "💻 100 TICKETS INTO THE MACBOOK NEO OR £525 CASH! 💰",
+    "competition_url": "https://carleycomps.co.uk/admin/products/100-tickets-into-the-macbook-neo-or-ps525-cash",
+    "operator": {
+        "name": "CarleyComps",
+        "website": "https://carleycomps.co.uk",
+        "company_number": "15848123"
+    },
+    "drand_server_seed": "baff9ca077eb4cbbb8e4274f0c204fa55d713b33ad72cd6b63b261d232350781",
+    "drand_seed_hash": "99ab716291debddc3ac9f2a871ff95751b0872f21e1453190568ce5e2eaa8767ca776f9747329d21839a827703f792dc",
+    "client_seed": "1796058601807",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1463,
+    "max_tickets": 2000,
+    "combined_hash": "558f6decfbe39e4fb4a5521c08ab40c622b7ad15dc0da995ae0a01ec2bb82bc2",
+    "result": "1094",
+    "external_round_id": "34418415",
+    "processing_status": "completed",
+    "created_at": "2026-11-30T17:10:01.000000Z",
+    "revealed_at": "2026-11-30T17:10:09.000000Z"
+}
