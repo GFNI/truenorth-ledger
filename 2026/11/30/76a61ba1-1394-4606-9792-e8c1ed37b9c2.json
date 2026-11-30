@@ -1,0 +1,22 @@
+{
+    "round_id": "76a61ba1-1394-4606-9792-e8c1ed37b9c2",
+    "draw_title": "JACKPOT BOOST - WIN ENTRIES INTO OUR BIGGEST COMPETITIONS!",
+    "competition_url": "https://geardowncompetitions.com/admin/products/jackpot-boost-win-entries-into-our-biggest-competitions",
+    "operator": {
+        "name": "Gear Down Competitions",
+        "website": "https://geardowncompetitions.com",
+        "company_number": "12753994"
+    },
+    "drand_server_seed": "5907829486e09da60c97e9dea08f19aa848828b1504c75254582cc625c2eda9b",
+    "drand_seed_hash": "8328f65cfc60d1f083f95af3f107fbf4277d962db42b1df5c9b011d1f45403c51d00eea60c27df0f8dc9c254f60914a3",
+    "client_seed": "1796076760124",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 9109,
+    "max_tickets": 75000,
+    "combined_hash": "f38eb443e6b5820a16f22412564cd86253f32dfc159b209b1f9250bf16821982",
+    "result": "31548",
+    "external_round_id": "34424467",
+    "processing_status": "completed",
+    "created_at": "2026-11-30T22:12:40.000000Z",
+    "revealed_at": "2026-11-30T22:12:45.000000Z"
+}
