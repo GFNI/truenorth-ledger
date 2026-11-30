@@ -1,0 +1,22 @@
+{
+    "round_id": "9290abeb-0074-43d9-a2fd-ddc5b6bcd590",
+    "draw_title": "WIN Winmau MvG W-Max SP 90% Darts",
+    "competition_url": "https://dartgearcompetitions.co.uk/admin/products/win-winmau-mvg-w-max-sp-90-darts-5",
+    "operator": {
+        "name": "Dart Gear ltd",
+        "website": "https://dartgear.rafflex.uk",
+        "company_number": "16239672"
+    },
+    "drand_server_seed": "9f39d1e5ce2a172d2443aa84a6bdaae8e7f5e953d2ebc2aeeb456d093b2cc5be",
+    "drand_seed_hash": "b1f41acc641a7cb0abaa4d8b241edb2216df0b8b0b7ead3e62c3cc6f3bd47abe481de9a44cb3bfd4beeb31b597fc8777",
+    "client_seed": "1796076684551",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 59,
+    "max_tickets": 110,
+    "combined_hash": "f782616d1664b29d616871e18560b7cecf2c11af880025d25fd1697d91610add",
+    "result": "54",
+    "external_round_id": "34424442",
+    "processing_status": "completed",
+    "created_at": "2026-11-30T22:11:24.000000Z",
+    "revealed_at": "2026-11-30T22:11:30.000000Z"
+}
