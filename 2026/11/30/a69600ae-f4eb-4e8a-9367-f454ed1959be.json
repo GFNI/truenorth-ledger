@@ -1,0 +1,22 @@
+{
+    "round_id": "a69600ae-f4eb-4e8a-9367-f454ed1959be",
+    "draw_title": "TUI Voucher or Cash",
+    "competition_url": "https://chaotic.co.uk/competition/tui-voucher-or-cash-4847",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "afab8e1b59b9ed86cdc60469129f6b0061c330fa66d309660e06739fd1146996",
+    "drand_seed_hash": "a4707584a45c3102b98b4dfba9530e012d39f672cca73eb1c6ceb2f4c52b00c8d593edaee5b72113faf43e09630f0704",
+    "client_seed": "1796072481988",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 49999,
+    "max_tickets": 49999,
+    "combined_hash": "af3e1e2907c8a36f53aac9eb5969ad67341dcb4c728fb4235d1e1a0949364bbd",
+    "result": "11781",
+    "external_round_id": "34423041",
+    "processing_status": "completed",
+    "created_at": "2026-11-30T21:01:21.000000Z",
+    "revealed_at": "2026-11-30T21:01:27.000000Z"
+}
