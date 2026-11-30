@@ -1,0 +1,22 @@
+{
+    "round_id": "165e44f2-28f3-4907-a57a-66caf7f84c5b",
+    "draw_title": "JellyCat Tumblie Duck",
+    "competition_url": "https://jetcomps.co.uk/admin/products/jellycat-tumblie-duck",
+    "operator": {
+        "name": "Jet Comps",
+        "website": "https://jetcomps.co.uk",
+        "company_number": "15305176"
+    },
+    "drand_server_seed": "47e6bb996cadddf25ea35bae3261d71cee05bbbf7b0e94f229a454b607e0cccd",
+    "drand_seed_hash": "861f7f1827e48b639c554204de7c8db4c155de35bc615d4f9587d31a8a0e1e5bc0950353f1c3309349fd8680dccc5e71",
+    "client_seed": "1796071062395",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 99,
+    "max_tickets": 99,
+    "combined_hash": "a38deddbc62a6ee272db545acd3ceb03c0bc6e74ef346d6ff035a8685a5eff6a",
+    "result": "86",
+    "external_round_id": "34422568",
+    "processing_status": "completed",
+    "created_at": "2026-11-30T20:37:42.000000Z",
+    "revealed_at": "2026-11-30T20:37:48.000000Z"
+}
