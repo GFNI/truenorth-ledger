@@ -1,0 +1,22 @@
+{
+    "round_id": "e2c438d9-b7de-4472-9745-4fb3719181f9",
+    "draw_title": "£100 FORTNITE GIFT CARD",
+    "competition_url": "https://carleycomps.co.uk/admin/products/ps100-fortnite-gift-card",
+    "operator": {
+        "name": "CarleyComps",
+        "website": "https://carleycomps.co.uk",
+        "company_number": "15848123"
+    },
+    "drand_server_seed": "313b7630d0a0e51952486ea98ec9f48439877a2a8588f34b86568e14850a3ed2",
+    "drand_seed_hash": "a8ed23b9ffcd9d5f9ca46f600b9bb82ffd0d2e47c1984074ff7f652b18ff97c01fc8ccf393c3a0d93c9b3ec57f5cb49d",
+    "client_seed": "1796060158139",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 2048,
+    "max_tickets": 9999,
+    "combined_hash": "b4c07c71110e27480c4f603af2911a5619ec12a3c8524ac5995f6a1eb4de521d",
+    "result": "1624",
+    "external_round_id": "34418934",
+    "processing_status": "completed",
+    "created_at": "2026-11-30T17:35:58.000000Z",
+    "revealed_at": "2026-11-30T17:36:06.000000Z"
+}
