@@ -1,0 +1,22 @@
+{
+    "round_id": "d930bfe1-3687-4fa4-82d3-1f48da011339",
+    "draw_title": "£600 ENTER FOR 10P",
+    "competition_url": "https://bountycompetitions.co.uk/admin/products/ps600-enter-for-10p",
+    "operator": {
+        "name": "Bounty Competitions",
+        "website": "https://bountycompetitions.co.uk",
+        "company_number": "SC659814"
+    },
+    "drand_server_seed": "160701b562154fa7d25ffa96d9afcfdab94101821b8884a841ba69073a4daba8",
+    "drand_seed_hash": "97e92969e9b8a4f34d47e9d577f2f3c977452e3578069eadbe56b8dc3825b0fc8f72e9a1cf41745711ef01181e7e369c",
+    "client_seed": "1796069035020",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 10000,
+    "max_tickets": 10000,
+    "combined_hash": "b298bdad3c845512432555bd80059f95a50a125a7b9157b910f17113e470108c",
+    "result": "3763",
+    "external_round_id": "34421893",
+    "processing_status": "completed",
+    "created_at": "2026-11-30T20:03:55.000000Z",
+    "revealed_at": "2026-11-30T20:04:03.000000Z"
+}
