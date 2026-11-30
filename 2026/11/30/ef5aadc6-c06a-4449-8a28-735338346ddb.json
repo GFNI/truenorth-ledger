@@ -1,0 +1,22 @@
+{
+    "round_id": "ef5aadc6-c06a-4449-8a28-735338346ddb",
+    "draw_title": "Digging For Gold",
+    "competition_url": "https://chaotic.co.uk/competition/digging-for-gold-6176",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "ac6de5aeab7de14bc78f71a7d684ee92148f4277fa7cd6f0da3278dcfd8d9d7d",
+    "drand_seed_hash": "8d37b6cc8dbd436d0d74ef4de72556147a9e6609880e56fb991acb74776848f10595ecc78ec2e110a458d0723df504b9",
+    "client_seed": "1796071618427",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 100000,
+    "max_tickets": 100000,
+    "combined_hash": "360e6222f6195f6744639c3129f1e8607e89bb5e23582b305e2f069f98cc5858",
+    "result": "51511",
+    "external_round_id": "34422754",
+    "processing_status": "completed",
+    "created_at": "2026-11-30T20:46:58.000000Z",
+    "revealed_at": "2026-11-30T20:47:06.000000Z"
+}
