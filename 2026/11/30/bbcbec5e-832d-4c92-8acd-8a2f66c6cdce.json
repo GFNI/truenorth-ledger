@@ -1,0 +1,22 @@
+{
+    "round_id": "bbcbec5e-832d-4c92-8acd-8a2f66c6cdce",
+    "draw_title": "18 inch Revvi Bike",
+    "competition_url": "https://chaotic.co.uk/competition/18-inch-revvi-bike",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "e16c3614fb7691fb7e0a74c63df7a769aae2e1a4ec9dd34675dfced104607df3",
+    "drand_seed_hash": "87a6be308477891c6f9002a84138da835f5d82872ef2d6cf38f73f9c28a75a62330c2675389fb81139b8fb4a24a4206c",
+    "client_seed": "1796071765551",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 20999,
+    "max_tickets": 20999,
+    "combined_hash": "40645bf1ba018f78a515addcd5904498cb565120dd7da9856894d742939f7406",
+    "result": "19329",
+    "external_round_id": "34422803",
+    "processing_status": "completed",
+    "created_at": "2026-11-30T20:49:25.000000Z",
+    "revealed_at": "2026-11-30T20:49:33.000000Z"
+}
