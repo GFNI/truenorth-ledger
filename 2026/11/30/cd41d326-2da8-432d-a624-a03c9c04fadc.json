@@ -1,0 +1,22 @@
+{
+    "round_id": "cd41d326-2da8-432d-a624-a03c9c04fadc",
+    "draw_title": "Every Ticket Wins, £200 Cash",
+    "competition_url": "https://ogcompetitions.co.uk/lists/every-ticket-wins-ps200-cash",
+    "operator": {
+        "name": "OG Competitions",
+        "website": "https://ogcompetitions.co.uk",
+        "company_number": "OG Competitions"
+    },
+    "drand_server_seed": "1b9bf1ca4707daf3f7b9c67b944ca820cfd87dc53394750498b9fe307c49df1a",
+    "drand_seed_hash": "b8ce0f65f79a312c22b9a43bc3f7996a5d65a51cf7fc7fa70caf29f9277b60192a41a7c7b48f222d7405a82e0359ddd5",
+    "client_seed": "1796077286429",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1,
+    "max_tickets": 3000,
+    "combined_hash": "c838a317ead0ab4bec62955daec0bfa96f75dd6797de1f8e1f5e71faafd3cb93",
+    "result": "2873",
+    "external_round_id": "34424643",
+    "processing_status": "completed",
+    "created_at": "2026-11-30T22:21:26.000000Z",
+    "revealed_at": "2026-11-30T22:21:35.000000Z"
+}
