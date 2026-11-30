@@ -1,0 +1,22 @@
+{
+    "round_id": "bad361d4-4797-4de3-bf66-df58c62251bc",
+    "draw_title": "Chaotic is Calling",
+    "competition_url": "https://chaotic.co.uk/competition/chaotic-is-calling",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "be82acf4fc0d7172cbb68cd45cc4fee04bb1f65a52caa96a263d4a9e5316ed64",
+    "drand_seed_hash": "8c8d4e2d100e1e305af2bec02c5142f421cdf46e386f1278b34a25341c4d29192c8306f0eff0f3df50364a427f5622bc",
+    "client_seed": "1796071920201",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 29999,
+    "max_tickets": 29999,
+    "combined_hash": "8d7c6327a673e5d87414b29d7092cd97213ad8f4e11ca937f8300ed8bdc4865e",
+    "result": "13402",
+    "external_round_id": "34422854",
+    "processing_status": "completed",
+    "created_at": "2026-11-30T20:52:00.000000Z",
+    "revealed_at": "2026-11-30T20:52:06.000000Z"
+}
