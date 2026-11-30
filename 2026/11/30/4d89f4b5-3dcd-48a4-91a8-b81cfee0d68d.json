@@ -1,0 +1,22 @@
+{
+    "round_id": "4d89f4b5-3dcd-48a4-91a8-b81cfee0d68d",
+    "draw_title": "🎁 THE ADVENT DROP 🎁",
+    "competition_url": "https://goldenticketcompetitions.com/admin/products/the-advent-drop-2",
+    "operator": {
+        "name": "Golden Ticket Competitions Ltd",
+        "website": "https://goldenticketcompetitions.com",
+        "company_number": "15809779"
+    },
+    "drand_server_seed": "5da277905d0f70acd55820a23f92279ab3c550793b243494c453aee2f8f6848f",
+    "drand_seed_hash": "a8f5d924d8fec4eb33c987970ea3ee32d7596b242077584d618b6e4a9016090ad09a4affd8dca8d24b5d5fb9f07ed2f9",
+    "client_seed": "1796072856041",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 8187,
+    "max_tickets": 12500,
+    "combined_hash": "7df059019b8e81af69a60ef9ca1ffbcbf9bb9f62c8ee2b9de854b51304de67ce",
+    "result": "8986",
+    "external_round_id": "34423166",
+    "processing_status": "completed",
+    "created_at": "2026-11-30T21:07:36.000000Z",
+    "revealed_at": "2026-11-30T21:07:42.000000Z"
+}
