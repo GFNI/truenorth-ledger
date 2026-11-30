@@ -1,0 +1,22 @@
+{
+    "round_id": "b99612a2-97c2-4f1b-a8ea-3f2f58dd1e21",
+    "draw_title": "WIN FULLSWING PROV1'S",
+    "competition_url": "https://fullswingcomps.com/admin/products/win-fullswing-prov1s",
+    "operator": {
+        "name": "Fullswingcomps",
+        "website": "https://fullswingcomps.com",
+        "company_number": "16266699"
+    },
+    "drand_server_seed": "4962a474c7f3437be111a83b7135110e01f3de2f0b1d0e8ab2ccf0e650ea6399",
+    "drand_seed_hash": "af167b1515b0bd4621dbb464c95481fddf5787688e09c8a624f01dbfeaf27618625d75ac80eb8d3d52c7142d1111ec16",
+    "client_seed": "1796070654704",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 794,
+    "max_tickets": 1300,
+    "combined_hash": "ebf20a0bcad78912bb2478631c6696691218b2ed82fe9c527aef7a839795a6e5",
+    "result": "24",
+    "external_round_id": "34422432",
+    "processing_status": "completed",
+    "created_at": "2026-11-30T20:30:54.000000Z",
+    "revealed_at": "2026-11-30T20:31:00.000000Z"
+}
