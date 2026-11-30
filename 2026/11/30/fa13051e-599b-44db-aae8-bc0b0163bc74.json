@@ -1,0 +1,22 @@
+{
+    "round_id": "fa13051e-599b-44db-aae8-bc0b0163bc74",
+    "draw_title": "WIN Mission Neptune R2.5 Darts",
+    "competition_url": "https://dartgearcompetitions.co.uk/admin/products/win-mission-neptune-r25-darts",
+    "operator": {
+        "name": "Dart Gear ltd",
+        "website": "https://dartgear.rafflex.uk",
+        "company_number": "16239672"
+    },
+    "drand_server_seed": "15a1bdaaf40e4e8631da109a2e3e4a3076a8f532d20df5ee0ac0e05c9e3ee32e",
+    "drand_seed_hash": "8b621338a2c1122f2edd26df315823bcab4d053e7e2eb0e44dc405d2b6a3a0ee131dd9c14f1ec7a9fc48cb62e28e8d79",
+    "client_seed": "1796076672540",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 64,
+    "max_tickets": 170,
+    "combined_hash": "96aee09472db9220ed7f52d6c382760b98cb8cdbe9794b3579ca796a9d43f5f5",
+    "result": "17",
+    "external_round_id": "34424438",
+    "processing_status": "completed",
+    "created_at": "2026-11-30T22:11:12.000000Z",
+    "revealed_at": "2026-11-30T22:11:18.000000Z"
+}
