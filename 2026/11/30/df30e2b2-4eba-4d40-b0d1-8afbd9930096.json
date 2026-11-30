@@ -1,0 +1,22 @@
+{
+    "round_id": "df30e2b2-4eba-4d40-b0d1-8afbd9930096",
+    "draw_title": "£250 Tax-Cash Free",
+    "competition_url": "https://payoutcompetitions.co.uk/admin/products/ps250-tax-cash-free",
+    "operator": {
+        "name": "SJ Competitions NW LTD",
+        "website": "https://payoutcompetitions.co.uk",
+        "company_number": "16299709"
+    },
+    "drand_server_seed": "a5b1e75f165e22bdc288e2e054824012929eff40f309d296ab2e82995415167a",
+    "drand_seed_hash": "a734d53e39dca29719ed6ad9d5283e4cceff5445563c15f42fb3b0cb42c88b6ccdc2447e2dcadd00492d2c228cf844b6",
+    "client_seed": "1796073219564",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 220,
+    "max_tickets": 500,
+    "combined_hash": "c9011848c5d1cc2912f9c3c5fdeae65a3d97fdbb48a6ad380c651eb7b4d63052",
+    "result": "374",
+    "external_round_id": "34423287",
+    "processing_status": "completed",
+    "created_at": "2026-11-30T21:13:39.000000Z",
+    "revealed_at": "2026-11-30T21:13:45.000000Z"
+}
