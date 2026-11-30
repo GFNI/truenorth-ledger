@@ -1,0 +1,22 @@
+{
+    "round_id": "a037e8e7-8a3b-4d61-9357-54f18d7b76f3",
+    "draw_title": "£100 CASH",
+    "competition_url": "https://classycompetitions.co.uk/admin/products/ps100-cash-5",
+    "operator": {
+        "name": "Classy Competitions Ltd",
+        "website": "https://classycompetitions.rafflex.uk",
+        "company_number": "17126704"
+    },
+    "drand_server_seed": "c754e72c0729880328b25aa3dbcdb5a04c40bf319d3d8f9d87b959c560ef51f5",
+    "drand_seed_hash": "8a04b1f76bf16d73fad68308f66ac95b228583ea37f6828de58fad7944022b2067f0eff5ec16e994405d49bbb141b94e",
+    "client_seed": "1796073027576",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 26,
+    "max_tickets": 100,
+    "combined_hash": "39a4ed77d8c95b289c0abf786a9d35b7f62d5bed1c0e03ba19923d1058810e21",
+    "result": "78",
+    "external_round_id": "34423223",
+    "processing_status": "completed",
+    "created_at": "2026-11-30T21:10:27.000000Z",
+    "revealed_at": "2026-11-30T21:10:33.000000Z"
+}
