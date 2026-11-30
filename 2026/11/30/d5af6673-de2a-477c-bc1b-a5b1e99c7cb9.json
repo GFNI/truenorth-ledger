@@ -1,0 +1,22 @@
+{
+    "round_id": "d5af6673-de2a-477c-bc1b-a5b1e99c7cb9",
+    "draw_title": "The Penny Arcade",
+    "competition_url": "https://spinsnwins.co.uk/admin/products/the-penny-arcade-10",
+    "operator": {
+        "name": "Spins N Wins Ltd",
+        "website": "https://spinsnwins.co.uk",
+        "company_number": "NI690563"
+    },
+    "drand_server_seed": "c7a58f25925e8327046e9abf01b22f2d32dd566ca56bfc35f296f596aa175970",
+    "drand_seed_hash": "88c99f3d8fb2232f50aa0a44a26993ff2fd86b510b17339ac95e9b5db3d5d0d76ea533bee8649f87562a1b451639f3a5",
+    "client_seed": "1796076788018",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1432619,
+    "max_tickets": 2900000,
+    "combined_hash": "711b15c2b8de8b16e700020a7eef1b8db90020a43977c961150ad88b0c2f25c3",
+    "result": "2363186",
+    "external_round_id": "34424477",
+    "processing_status": "completed",
+    "created_at": "2026-11-30T22:13:08.000000Z",
+    "revealed_at": "2026-11-30T22:13:15.000000Z"
+}
