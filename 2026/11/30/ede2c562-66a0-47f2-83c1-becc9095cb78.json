@@ -1,0 +1,22 @@
+{
+    "round_id": "ede2c562-66a0-47f2-83c1-becc9095cb78",
+    "draw_title": "XL Sweets & Chocolate Hamper!",
+    "competition_url": "https://paramountprizes.co.uk/admin/products/xl-sweets-chocolate-hamper-2",
+    "operator": {
+        "name": "Paramount Prizes",
+        "website": "https://paramountprizes.co.uk",
+        "company_number": "Paramount Prizes"
+    },
+    "drand_server_seed": "586ced9bd2319643642cdbc9ab4b51d5d35699cf58a554617cbe8a16cfce682c",
+    "drand_seed_hash": "b42c50e96f15cbd10e3135b0b3ec1ed22f65f1ad66dcb24f5d27f4a3f1cbce1f7fdde6f753cbed2430a89e1da740d523",
+    "client_seed": "1796069428135",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1346,
+    "max_tickets": 2800,
+    "combined_hash": "137f86e61524b9ed1afad92c28276491df02b31f6ed14b1a43b11104b01deeaa",
+    "result": "1236",
+    "external_round_id": "34422023",
+    "processing_status": "completed",
+    "created_at": "2026-11-30T20:10:28.000000Z",
+    "revealed_at": "2026-11-30T20:10:33.000000Z"
+}
