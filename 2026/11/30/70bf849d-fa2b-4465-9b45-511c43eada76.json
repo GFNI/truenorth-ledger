@@ -1,0 +1,22 @@
+{
+    "round_id": "70bf849d-fa2b-4465-9b45-511c43eada76",
+    "draw_title": "All The Fours",
+    "competition_url": "https://chaotic.co.uk/competition/all-the-fours-6181",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "e208eb3e26c7c6d529f58dde2421a3526979c5a02404fa52b09d8cdc3c6e3fda",
+    "drand_seed_hash": "8d8b4d76b2362cee6637bb0c8c23c8f36eb3964a7c48a01135503f4ff74bc105e5c573ff79231fa9db4324a83505fd85",
+    "client_seed": "1796071382729",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 444444,
+    "max_tickets": 444444,
+    "combined_hash": "a1e7bfc00b9b7f444ade127c9634d3dccb5a104e52a94be56e3834c89a9fd442",
+    "result": "27602",
+    "external_round_id": "34422675",
+    "processing_status": "completed",
+    "created_at": "2026-11-30T20:43:02.000000Z",
+    "revealed_at": "2026-11-30T20:43:09.000000Z"
+}
