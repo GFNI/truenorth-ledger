@@ -1,0 +1,22 @@
+{
+    "round_id": "0764d88b-bc20-48e9-b16a-1bbdf664d5f4",
+    "draw_title": "Win £150 Website Credit for £3",
+    "competition_url": "https://cobra-competitions.co.uk/admin/products/win-ps150-website-credit-for-ps3",
+    "operator": {
+        "name": "Cobra Competitions",
+        "website": "https://cobra-competitions.co.uk",
+        "company_number": "SC746386"
+    },
+    "drand_server_seed": "274d7175bb24f6bef4355d4cf0f726320a3755d14d48a5e4b25c1b7f7e93181f",
+    "drand_seed_hash": "a41df33a9dfa1c9f097bbaf3216a6d818605ec26520ab0107d461452f5cf6cb0944a254d08b3201627392edbdaf61f3c",
+    "client_seed": "1796073039868",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 26,
+    "max_tickets": 96,
+    "combined_hash": "a30dc9a7e7b6eb86b0482860324c829c6a04ec299128b35dc66c2b4ddf93307d",
+    "result": "68",
+    "external_round_id": "34423227",
+    "processing_status": "completed",
+    "created_at": "2026-11-30T21:10:39.000000Z",
+    "revealed_at": "2026-11-30T21:10:45.000000Z"
+}
