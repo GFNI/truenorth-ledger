@@ -1,0 +1,22 @@
+{
+    "round_id": "de95233b-b1ad-4f4c-9e90-bb26f4c48de3",
+    "draw_title": "£30 WORTH OF SCRATCHCARDS",
+    "competition_url": "https://kerchinggiveaways.co.uk/admin/products/ps30-worth-of-scratchcards-2",
+    "operator": {
+        "name": "Kerching Giveaways Limited",
+        "website": "https://kerching.rafflex.uk",
+        "company_number": "17244464"
+    },
+    "drand_server_seed": "f4f80cfc2a0ef1f83de890a8537275eef484019c0fc1a289622035ce5593d206",
+    "drand_seed_hash": "b7b6fbd675d157de5bd6f6f44d73a9473b211cf855a3da7c838c4bff61d1496116ebd8f3d2132725f5af0b445b739c96",
+    "client_seed": "1796069410165",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 234,
+    "max_tickets": 300,
+    "combined_hash": "f6a5c4d53169c269bdd60c36355080780e55fd2dfc6167985a742dce00d50edd",
+    "result": "251",
+    "external_round_id": "34422018",
+    "processing_status": "completed",
+    "created_at": "2026-11-30T20:10:10.000000Z",
+    "revealed_at": "2026-11-30T20:10:18.000000Z"
+}
