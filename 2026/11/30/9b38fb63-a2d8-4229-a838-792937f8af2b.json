@@ -1,0 +1,22 @@
+{
+    "round_id": "9b38fb63-a2d8-4229-a838-792937f8af2b",
+    "draw_title": "Rewind To The 80s ⏪",
+    "competition_url": "https://redlemonx.co.uk/admin/products/rewind-to-the-80s",
+    "operator": {
+        "name": "Ruby Reds Competitions Limited TA Red Lemon X",
+        "website": "https://redlemonx.co.uk",
+        "company_number": "16212159"
+    },
+    "drand_server_seed": "d6696ecee8875a67fcb4f897aee25449d9c54651a398f51f4565530b9a732188",
+    "drand_seed_hash": "940e8783d3acd3d414a312dc6c2ef5f7edd413028524842437d9a298a58fda902f29fca94114adcb6b331f006e7297d0",
+    "client_seed": "1796069716548",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 11492,
+    "max_tickets": 35000,
+    "combined_hash": "c2a6fa9eff8d9d1c905c7b5c55cfe220afd0f9deb5516da63fae7142deb952dc",
+    "result": "16819",
+    "external_round_id": "34422120",
+    "processing_status": "completed",
+    "created_at": "2026-11-30T20:15:16.000000Z",
+    "revealed_at": "2026-11-30T20:15:24.000000Z"
+}
