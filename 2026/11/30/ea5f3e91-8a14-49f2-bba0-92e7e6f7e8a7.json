@@ -1,0 +1,22 @@
+{
+    "round_id": "ea5f3e91-8a14-49f2-bba0-92e7e6f7e8a7",
+    "draw_title": "Amazon Bundle or £250 Cash",
+    "competition_url": "https://ogcompetitions.co.uk/lists/amazon-bundle-or-ps250-cash",
+    "operator": {
+        "name": "OG Competitions",
+        "website": "https://ogcompetitions.co.uk",
+        "company_number": "OG Competitions"
+    },
+    "drand_server_seed": "6d86cbc926d5d77f83f7d4e0a5535f83258918e5e1208e820e10ccd36b9b1217",
+    "drand_seed_hash": "99effebd14c3204664787fafef9eaf33089aa1f032241be84d92a85392d648db5caea2f4988d6c5cd0e50a4f364ef417",
+    "client_seed": "1796077426858",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1,
+    "max_tickets": 1000,
+    "combined_hash": "495c299e332c93004246bfcda5e1a87d95b87f1fbe1c12c567fa82be5ed32b60",
+    "result": "730",
+    "external_round_id": "34424690",
+    "processing_status": "completed",
+    "created_at": "2026-11-30T22:23:46.000000Z",
+    "revealed_at": "2026-11-30T22:23:56.000000Z"
+}
