@@ -1,0 +1,22 @@
+{
+    "round_id": "c1aadd3d-0d0e-4f17-9b3e-b8b8ce9fed07",
+    "draw_title": "DAILY 1oz FINE SILVER BRITANNIA #0113",
+    "competition_url": "https://goldbankcomps.co.uk/admin/products/daily-1oz-fine-silver-britannia-0113",
+    "operator": {
+        "name": "JWE Competitions Limited",
+        "website": "https://www.goldbankcomps.co.uk",
+        "company_number": "16174576"
+    },
+    "drand_server_seed": "4f6124737f9d1134b7492f2d2cf17cadbe7e33634b41840b5e4471ed9136fedd",
+    "drand_seed_hash": "ac63535787b471c0758fc7c1adaae7e293b26a160b57899fdda92d7b84434ec1926907a12618ae7602811fd0967806db",
+    "client_seed": "1796169302553",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 109,
+    "max_tickets": 200,
+    "combined_hash": "322eb136fa046905ab909d4ca6e98a03d448d3614fdebda8bb74ae464c917199",
+    "result": "163",
+    "external_round_id": "34455315",
+    "processing_status": "completed",
+    "created_at": "2026-12-01T23:55:02.000000Z",
+    "revealed_at": "2026-12-01T23:55:09.000000Z"
+}
