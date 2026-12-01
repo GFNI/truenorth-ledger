@@ -1,0 +1,22 @@
+{
+    "round_id": "fd99698f-8602-4204-ae29-599208e8c3cc",
+    "draw_title": "1oz Liberty Bell Fine Silver Bar or £40 Cash!",
+    "competition_url": "https://goldbankcomps.co.uk/admin/products/1oz-liberty-bell-fine-silver-bar-or-ps40-cash",
+    "operator": {
+        "name": "JWE Competitions Limited",
+        "website": "https://www.goldbankcomps.co.uk",
+        "company_number": "16174576"
+    },
+    "drand_server_seed": "81cfb29c28e6f85b3af0d8fb94ced1b19efec293f61c08c32de0707f17a7a26d",
+    "drand_seed_hash": "85b42aa6f7bf8af6c0155131220eaf809ca6bbc5c9f178c8338fa7f72ea9046e8eb807480c620b63948bc8873c80a3c6",
+    "client_seed": "1796169315555",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 42,
+    "max_tickets": 100,
+    "combined_hash": "654632e94a10d4d376032d9e9e0b6e178e93fa704f9265bed46eda0059682ef4",
+    "result": "50",
+    "external_round_id": "34455319",
+    "processing_status": "completed",
+    "created_at": "2026-12-01T23:55:15.000000Z",
+    "revealed_at": "2026-12-01T23:55:21.000000Z"
+}
