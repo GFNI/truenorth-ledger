@@ -1,0 +1,22 @@
+{
+    "round_id": "ffe66d46-b40b-45a1-b422-2abfb31eba5e",
+    "draw_title": "In For A Penny - WIN £1,000 CASH",
+    "competition_url": "https://kiltedcompetitions.co.uk/admin/products/in-for-a-penny-win-ps1000-cash",
+    "operator": {
+        "name": "Kilted Competitions Limited",
+        "website": "https://kilted.rafflex.uk",
+        "company_number": "Kilted Competitions Limited"
+    },
+    "drand_server_seed": "4862d079269e0aa02e4a604e80d33bc9ca584a5a89b7ef97e7d7c22afca64ab2",
+    "drand_seed_hash": "a00157b2cfe99014af91de2f84abff17df4ee3e25ff62751d8e4d06abf743b88af5c914aa25a83504506f8987c270361",
+    "client_seed": "1796159531270",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 200000,
+    "max_tickets": 200000,
+    "combined_hash": "dd407fb882a863f057f9d387196bce27ca87b3e0f3cab8f083d3710b08544685",
+    "result": "147422",
+    "external_round_id": "34452058",
+    "processing_status": "completed",
+    "created_at": "2026-12-01T21:12:11.000000Z",
+    "revealed_at": "2026-12-01T21:12:18.000000Z"
+}
