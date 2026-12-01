@@ -1,0 +1,22 @@
+{
+    "round_id": "35e2758f-1a64-4eab-a97e-e6ad284fa936",
+    "draw_title": "Door 1 – Silver Twin Leopard Head Bangle",
+    "competition_url": "https://goldbankcomps.co.uk/admin/products/advent-2026-door-1",
+    "operator": {
+        "name": "JWE Competitions Limited",
+        "website": "https://www.goldbankcomps.co.uk",
+        "company_number": "16174576"
+    },
+    "drand_server_seed": "107e98b3845adfa61f4591d589ec67f3985264ae8949377247480225d7e1a47e",
+    "drand_seed_hash": "a80bd79f9ebdb6b44aebe53dfd646ce3b1d1d306653f1e5f0971489bea9ab54be5d61277d33b6c5f150167d127ffd8c3",
+    "client_seed": "1796111760200",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 355,
+    "max_tickets": 1000,
+    "combined_hash": "4fcf302668aecabf5a4307699c006c20c7364f4196f6d0e49e0d72174702ea8a",
+    "result": "8",
+    "external_round_id": "34436134",
+    "processing_status": "completed",
+    "created_at": "2026-12-01T07:56:00.000000Z",
+    "revealed_at": "2026-12-01T07:56:06.000000Z"
+}
