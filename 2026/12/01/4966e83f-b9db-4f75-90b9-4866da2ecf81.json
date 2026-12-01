@@ -1,0 +1,22 @@
+{
+    "round_id": "4966e83f-b9db-4f75-90b9-4866da2ecf81",
+    "draw_title": "✨ Coin Flipper Mini Game ✨",
+    "competition_url": "https://cocolococomps.co.uk/admin/products/coin-flipper-mini-game-2",
+    "operator": {
+        "name": "CocoLoco Comps Ltd",
+        "website": "https://cocoloco.rafflex.uk",
+        "company_number": "16659215"
+    },
+    "drand_server_seed": "325412fc9069344a180ced63e2c519fa41dc7bf994d593962bbe8d52f843cd0e",
+    "drand_seed_hash": "aa71947a563c3a86283fdcf3ae63f22f33b070d5d7d8833aa75dbf5b7eece056992da89880d54fd4ecfb19a448b25fdc",
+    "client_seed": "1796127603635",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1000,
+    "max_tickets": 1000,
+    "combined_hash": "dd0b9d0bd53a30a72872a5191bcf02bad8c548e5fbd77ee5441054c160b908a3",
+    "result": "566",
+    "external_round_id": "34441415",
+    "processing_status": "completed",
+    "created_at": "2026-12-01T12:20:03.000000Z",
+    "revealed_at": "2026-12-01T12:20:09.000000Z"
+}
