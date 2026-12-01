@@ -1,0 +1,22 @@
+{
+    "round_id": "c056ebc5-ce76-4338-8443-79e96cdb9b9f",
+    "draw_title": "£1000 MAIN PRIZE PLUS 10 x £100 INSTANT WINS!",
+    "competition_url": "https://lockoscompetitions.com/admin/products/ps1000-main-prize-plus-10-x-ps100-instant-wins",
+    "operator": {
+        "name": "lockoscompetitions",
+        "website": "https://lockoscompetitions.com",
+        "company_number": "15596757"
+    },
+    "drand_server_seed": "faabe0bcc06d597521ce648ffa4f92129f6f501e541be192819a4336e833e405",
+    "drand_seed_hash": "b16e8492420a4f9803f43e791be183225fb90ecb576a393e1872487fcd16ac3a10c49827e77e1df0bd76a1244cc3e8a1",
+    "client_seed": "1796156052514",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 44677,
+    "max_tickets": 200000,
+    "combined_hash": "c1508f7f7e681ef2fccb097519d9d9db3b37326cd85d51e63f30855752ea9aa8",
+    "result": "98754",
+    "external_round_id": "34450898",
+    "processing_status": "completed",
+    "created_at": "2026-12-01T20:14:12.000000Z",
+    "revealed_at": "2026-12-01T20:14:18.000000Z"
+}
