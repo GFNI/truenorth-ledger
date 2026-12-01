@@ -1,0 +1,22 @@
+{
+    "round_id": "82f75985-d2d4-42d9-8f78-bdde0276bc9d",
+    "draw_title": "DAY ONE! - PEAR ON A CHAIR",
+    "competition_url": "https://sweepstarz.co.uk/admin/products/day-one-pear-on-a-chair",
+    "operator": {
+        "name": "sweepstarz LTD",
+        "website": "https://sweepstarz.co.uk",
+        "company_number": "15392271"
+    },
+    "drand_server_seed": "2150eb79d3af12a5a35747fe365f4452fd225630dc90114af9b7535135aab7cc",
+    "drand_seed_hash": "b44cf729b6e6c35d61310e274984ba45d020c0010225850056b879cfb80f581aee7ab6098f5afea5ae75a8cd6a0e83b5",
+    "client_seed": "1796123346267",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 30,
+    "max_tickets": 30,
+    "combined_hash": "172fa1db4a318de7aa767a7122d008dffc213f5f9dfc4b2952299652eea72b76",
+    "result": "16",
+    "external_round_id": "34439996",
+    "processing_status": "completed",
+    "created_at": "2026-12-01T11:09:06.000000Z",
+    "revealed_at": "2026-12-01T11:09:12.000000Z"
+}
