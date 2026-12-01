@@ -1,0 +1,22 @@
+{
+    "round_id": "055f721e-84ae-42ff-913c-5ba5fd50568b",
+    "draw_title": "Lucky Elevens",
+    "competition_url": "https://luckypupprizes.co.uk/admin/products/lucky-elevens",
+    "operator": {
+        "name": "Lucky Pup Prizes Limited",
+        "website": "https://luckypupprizes.co.uk",
+        "company_number": "16808618"
+    },
+    "drand_server_seed": "8493503dd64c1d3d65a298998cfd696f53754750a560abf30ac3ed30d2020f55",
+    "drand_seed_hash": "b43be2affb77e7c0ac08f85ec987d35a702de2c42915bc66fbf2968945fd5fc2845481e3880ffb3ce4e3b6570e867c0e",
+    "client_seed": "1796161884393",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 599999,
+    "max_tickets": 599999,
+    "combined_hash": "c9fb4bc7e972d4d45d940d03b18d4419892df969fb7dc9c0c8d9689b007d90dc",
+    "result": "451214",
+    "external_round_id": "34452842",
+    "processing_status": "completed",
+    "created_at": "2026-12-01T21:51:24.000000Z",
+    "revealed_at": "2026-12-01T21:51:30.000000Z"
+}
