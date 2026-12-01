@@ -1,0 +1,22 @@
+{
+    "round_id": "321d0183-4923-412b-895a-f2b568e50ba7",
+    "draw_title": "TWO MAIN WINNERS EACH WIN A 500g SILVER BAR",
+    "competition_url": "https://goldbankcomps.co.uk/admin/products/two-main-winners-each-win-a-500g-silver-bar",
+    "operator": {
+        "name": "JWE Competitions Limited",
+        "website": "https://www.goldbankcomps.co.uk",
+        "company_number": "16174576"
+    },
+    "drand_server_seed": "e1a363b08d216bcd243ab1ccda59c9c6658116f3c538474a0e2acf385a6c7c28",
+    "drand_seed_hash": "99786e918de6ab893e17c4431f4a5fb1f0b5f2ee396beb73fc7d2b2706e943799b92a8c0e760ff8ac7ae2e0a705d86db",
+    "client_seed": "1796159685575",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1916,
+    "max_tickets": 3000,
+    "combined_hash": "7fea3d3190dd85310c1da037c7b678fdfc645e49ad32dffcb2de18c4db4312ec",
+    "result": "1312",
+    "external_round_id": "34452109",
+    "processing_status": "completed",
+    "created_at": "2026-12-01T21:14:45.000000Z",
+    "revealed_at": "2026-12-01T21:14:51.000000Z"
+}
