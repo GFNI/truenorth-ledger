@@ -1,0 +1,22 @@
+{
+    "round_id": "98f089a0-fe68-493c-85a5-917dfb3eb6b4",
+    "draw_title": "Credit Crunch #10",
+    "competition_url": "https://fireprizes.co.uk/admin/products/credit-crunch-10",
+    "operator": {
+        "name": "Fire Prizes Ltd",
+        "website": "https://fireprizes.co.uk",
+        "company_number": "12693046"
+    },
+    "drand_server_seed": "624a4b48a16726570d15d43268ef79b393ecf917c87e43d28191b5ab57b70e94",
+    "drand_seed_hash": "a6d9f579e2c25e71ad50a7361c28dc050bd65dba0c745a806d1457b244f4a684dc1516dee0e39710a0cd9c8ac8f30fba",
+    "client_seed": "1796083815820",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 189,
+    "max_tickets": 9999,
+    "combined_hash": "4e921467544a08c497945d59a46c13458cfb21c5cdbdfd31767ba3e8f15a46a5",
+    "result": "4380",
+    "external_round_id": "34426819",
+    "processing_status": "completed",
+    "created_at": "2026-12-01T00:10:15.000000Z",
+    "revealed_at": "2026-12-01T00:10:21.000000Z"
+}
