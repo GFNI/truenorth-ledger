@@ -1,0 +1,22 @@
+{
+    "round_id": "25f109a9-1f80-45ed-8854-00e726983dd3",
+    "draw_title": "Win £250 Tax Free Cash",
+    "competition_url": "https://fullswingcomps.com/admin/products/win-ps250-tax-free-cash",
+    "operator": {
+        "name": "Fullswingcomps",
+        "website": "https://fullswingcomps.com",
+        "company_number": "16266699"
+    },
+    "drand_server_seed": "26e1f92b08f1b30969907846b913dd16ef6331ba78126fead4965816d253b5b6",
+    "drand_seed_hash": "8a4a11f202e3d659e14b3e67dcd669f33cd6b0d47aca76e557ae7c467040b8a5da72fc2c3f69c1ad1ab5fabeabcffa99",
+    "client_seed": "1796159410733",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 709,
+    "max_tickets": 1840,
+    "combined_hash": "71e2cf8732d64ff02acdc645c058e67e9814bfaf9e34ffa8704020dcba1fa7af",
+    "result": "642",
+    "external_round_id": "34452018",
+    "processing_status": "completed",
+    "created_at": "2026-12-01T21:10:10.000000Z",
+    "revealed_at": "2026-12-01T21:10:18.000000Z"
+}
