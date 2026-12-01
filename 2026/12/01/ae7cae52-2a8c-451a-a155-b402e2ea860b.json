@@ -1,0 +1,22 @@
+{
+    "round_id": "ae7cae52-2a8c-451a-a155-b402e2ea860b",
+    "draw_title": "SPOOKY SANTA: WIN THE BIG JELLYCAT JOLLY SANTA OR £95 CASH",
+    "competition_url": "https://spookycompetitions.com/admin/products/spooky-santa",
+    "operator": {
+        "name": "Spooky Competitions Ltd",
+        "website": "https://spookycompetitions.com",
+        "company_number": "16323850"
+    },
+    "drand_server_seed": "292f106ea3f35ac162b331784e02d4d09fb824dd97e27dd5b1d616b5cf596737",
+    "drand_seed_hash": "a2505e0362f62023e7d4e3d671afe6a0979e8ccc02f7413afee5a88608e221a442792e8555bcb1ada9ebc67713f53fd8",
+    "client_seed": "1796154073585",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 277,
+    "max_tickets": 1000,
+    "combined_hash": "8e5ae6239c1efad4d55e2ffbfa8e61e343b118c63322691055b490647553dd7a",
+    "result": "23",
+    "external_round_id": "34450239",
+    "processing_status": "completed",
+    "created_at": "2026-12-01T19:41:13.000000Z",
+    "revealed_at": "2026-12-01T19:41:21.000000Z"
+}
