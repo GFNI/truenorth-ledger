@@ -1,0 +1,22 @@
+{
+    "round_id": "e9f40860-7aae-49b3-a2ae-bcb34033830f",
+    "draw_title": "HAPPY 1ST OF DECEMBER! £500 MAIN PRIZE!",
+    "competition_url": "https://lockoscompetitions.com/admin/products/happy-1st-of-december-ps500-main-prize",
+    "operator": {
+        "name": "lockoscompetitions",
+        "website": "https://lockoscompetitions.com",
+        "company_number": "15596757"
+    },
+    "drand_server_seed": "8afc1f31f976933c8fc1fdf7cca9ea5de18af1a548c0d9d2bba1d74ad1fd70b1",
+    "drand_seed_hash": "985faa84aeab55e419f4f3d246cc3a6da67fe338e96956315b7bdce8a3e8fad695c2d251920ccc99c195ba961339491d",
+    "client_seed": "1796155999358",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 77182,
+    "max_tickets": 380000,
+    "combined_hash": "115fb3f03cf93df66fba71b958cefe19464c7d1ae82c5c9977e3b5ed4404f0a7",
+    "result": "27122",
+    "external_round_id": "34450881",
+    "processing_status": "completed",
+    "created_at": "2026-12-01T20:13:19.000000Z",
+    "revealed_at": "2026-12-01T20:13:27.000000Z"
+}
