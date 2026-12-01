@@ -1,0 +1,22 @@
+{
+    "round_id": "82803c75-a136-466f-9ab0-5a8bdb7f9a2e",
+    "draw_title": "25 X ENTRIES - FLIP FOR A GRAND + £10,000 JACKPOT",
+    "competition_url": "https://geardowncompetitions.com/admin/products/25-x-entries-flip-for-a-grand-ps10000-jackpot",
+    "operator": {
+        "name": "Gear Down Competitions",
+        "website": "https://geardowncompetitions.com",
+        "company_number": "12753994"
+    },
+    "drand_server_seed": "6e582a496df23e271bc5037dcf6ec9f969d4e4f44d73d7bfc4fc2269f65cfec0",
+    "drand_seed_hash": "b8dc5510ba691ace1c1679102c67f31cd9f4bdea0a31d562515b8d855f5ef9d93b7ee99200ab7ba6b316d16aa5e9e340",
+    "client_seed": "1796148364982",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 999,
+    "max_tickets": 999,
+    "combined_hash": "20fcfb0d3fb3b228109837905a38cf261f7a3e59b08c16d20013f3e8bf8d49dc",
+    "result": "741",
+    "external_round_id": "34448336",
+    "processing_status": "completed",
+    "created_at": "2026-12-01T18:06:05.000000Z",
+    "revealed_at": "2026-12-01T18:06:12.000000Z"
+}
