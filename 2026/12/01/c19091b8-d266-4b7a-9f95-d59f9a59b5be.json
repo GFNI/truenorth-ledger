@@ -1,0 +1,22 @@
+{
+    "round_id": "c19091b8-d266-4b7a-9f95-d59f9a59b5be",
+    "draw_title": "CHRISTMAS CASH DASH - OVER £5,000 INSTANT CASH",
+    "competition_url": "https://acecompetitions.co.uk/admin/products/christmas-cash-dash",
+    "operator": {
+        "name": "ACE COMPS GROUP LTD",
+        "website": "https://acecompetitions.co.uk",
+        "company_number": "SC686957"
+    },
+    "drand_server_seed": "1bf90c06e24e9ff76c4a3c455e65584b6847cc9d7381620214ed3e5d73783a68",
+    "drand_seed_hash": "8f06aa4f8346d5718783c9a31222306f88618108c25b3873a4c144d081b7edb5440966ea1aa702af599b7368691ebd9b",
+    "client_seed": "1796152108229",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 700,
+    "max_tickets": 700,
+    "combined_hash": "c5ed8fcd5116fcdb85f904f001519ea65c4d972b723c360ff211ccb8b9fe6424",
+    "result": "398",
+    "external_round_id": "34449584",
+    "processing_status": "completed",
+    "created_at": "2026-12-01T19:08:28.000000Z",
+    "revealed_at": "2026-12-01T19:08:36.000000Z"
+}
