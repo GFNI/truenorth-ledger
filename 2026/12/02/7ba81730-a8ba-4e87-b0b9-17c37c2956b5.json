@@ -1,0 +1,22 @@
+{
+    "round_id": "7ba81730-a8ba-4e87-b0b9-17c37c2956b5",
+    "draw_title": "24 Days of Christmas - Door 02 - £25 supermarket gift card",
+    "competition_url": "https://everlastingluck.co.uk/admin/products/24-days-of-christmas-door-02-ps25-supermarket-gift-card",
+    "operator": {
+        "name": "Everlasting Luck LTD",
+        "website": "https://everlastingluck.co.uk",
+        "company_number": "16132653"
+    },
+    "drand_server_seed": "80fb43ff56276b365ca3a3536771beaff66a6c616ad70fbc8f26c314394f1ca3",
+    "drand_seed_hash": "914dc6dbf3eebf60c1aa56f9a9373358962be1c116a50dc37e366b1630d6054c1c68cded78ef60caf63bc3c13b8f6768",
+    "client_seed": "1796243157093",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 667,
+    "max_tickets": 1000,
+    "combined_hash": "3f79273940f6d6232ad753d13e1848b38f611c7319f1f625936c73840b0bd30a",
+    "result": "256",
+    "external_round_id": "34479933",
+    "processing_status": "completed",
+    "created_at": "2026-12-02T20:25:57.000000Z",
+    "revealed_at": "2026-12-02T20:26:03.000000Z"
+}
