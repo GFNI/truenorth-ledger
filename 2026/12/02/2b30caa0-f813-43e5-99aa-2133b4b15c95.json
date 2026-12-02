@@ -1,0 +1,22 @@
+{
+    "round_id": "2b30caa0-f813-43e5-99aa-2133b4b15c95",
+    "draw_title": "Spin The Seven Seas",
+    "competition_url": "https://chaotic.co.uk/competition/spin-the-seven-seas-4852",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "fa93198d652e0e9c47701fd0e043261ea4d97e513610a73ffed9b17fbe102e4c",
+    "drand_seed_hash": "b69c3df644a21d3867995d1777e6854e801d77ed5bfa624cfe52ff92b6c1e182312af0d33dfd7f1893f6dca2a0d682d7",
+    "client_seed": "1796244359567",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 2000,
+    "max_tickets": 2000,
+    "combined_hash": "1da0441ce4b9572e078807b605339c5a53423e2763c03a1f198d3f87e9d845f2",
+    "result": "1486",
+    "external_round_id": "34480334",
+    "processing_status": "completed",
+    "created_at": "2026-12-02T20:45:59.000000Z",
+    "revealed_at": "2026-12-02T20:46:06.000000Z"
+}
