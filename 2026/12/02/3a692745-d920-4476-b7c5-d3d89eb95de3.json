@@ -1,0 +1,22 @@
+{
+    "round_id": "3a692745-d920-4476-b7c5-d3d89eb95de3",
+    "draw_title": "test test test",
+    "competition_url": "https://luxuriousgiveaways.com/admin/products/test-test-test",
+    "operator": {
+        "name": "Luxurious Giveaways Ltd",
+        "website": "https://luxuriousgiveaways.com",
+        "company_number": "12979755"
+    },
+    "drand_server_seed": "45427a9c61a5da0a932ccc48994437038b705a4075d6fca96ee511c05de4b3b9",
+    "drand_seed_hash": "8c60326198d6753490282fd6c8a46e70b4ed1dec63922658ef21f1a644f4e09cb6800c0119fbd33efb12b5caf6cae883",
+    "client_seed": "1796215925503",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 10,
+    "max_tickets": 10,
+    "combined_hash": "146c2af2117f75c9110e2b678eff9315db920d2a97ec9d4246cdf154cd0e794a",
+    "result": "3",
+    "external_round_id": "34470856",
+    "processing_status": "completed",
+    "created_at": "2026-12-02T12:52:05.000000Z",
+    "revealed_at": "2026-12-02T12:52:12.000000Z"
+}
