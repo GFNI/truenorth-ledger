@@ -1,0 +1,22 @@
+{
+    "round_id": "f244c887-18f0-40ee-9cf6-2637473d9760",
+    "draw_title": "Win a £500 Marks & Spencer Voucher",
+    "competition_url": "https://kiltedcompetitions.co.uk/admin/products/win-a-ps500-marks-spencer-voucher-3",
+    "operator": {
+        "name": "Kilted Competitions Limited",
+        "website": "https://kilted.rafflex.uk",
+        "company_number": "Kilted Competitions Limited"
+    },
+    "drand_server_seed": "62d0945fc6a07d49e5c575415a0ead8c28adf80887981183bc95a333fbaf0c5c",
+    "drand_seed_hash": "988b7eb4d29d09d0cd16c411d8c5a3e722ee779e3c3f22642b66b2c774213143cd0ae9f943ca4a8f25c5c0528f6344e3",
+    "client_seed": "1796245653381",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 425,
+    "max_tickets": 425,
+    "combined_hash": "a45490f8f3df521710a6ef141c55dd5a44fc0fc934993233474a4671bee0fdba",
+    "result": "46",
+    "external_round_id": "34480765",
+    "processing_status": "completed",
+    "created_at": "2026-12-02T21:07:33.000000Z",
+    "revealed_at": "2026-12-02T21:07:39.000000Z"
+}
