@@ -1,0 +1,22 @@
+{
+    "round_id": "08261df1-cc5a-4c21-8466-10e6d5756cd1",
+    "draw_title": "20G GOLD BAR OR £1,800 CASH #3",
+    "competition_url": "https://magmacomps.co.uk/admin/products/20g-gold-bar-or-ps1800-cash-3",
+    "operator": {
+        "name": "Magma Competitions Ltd",
+        "website": "https://magmacomps.rafflex.uk",
+        "company_number": "16657592"
+    },
+    "drand_server_seed": "b1b07451a7e3441474ba3666e4a9ffcc299716b4a1baa250310c02e3a2650f2a",
+    "drand_seed_hash": "8e62ad9e0a1810f7808e8d4dc791818200fd95b2c6a582a2722110ff6f96b2624967f06d7af0f41ad74d833e6984ea10",
+    "client_seed": "1796246237094",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 187,
+    "max_tickets": 399,
+    "combined_hash": "92034572988244138f8cae13bc51750ce75780399b1038288fcc4edd2786b705",
+    "result": "348",
+    "external_round_id": "34480960",
+    "processing_status": "completed",
+    "created_at": "2026-12-02T21:17:17.000000Z",
+    "revealed_at": "2026-12-02T21:17:24.000000Z"
+}
