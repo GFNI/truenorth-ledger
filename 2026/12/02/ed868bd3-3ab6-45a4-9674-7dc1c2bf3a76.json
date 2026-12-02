@@ -1,0 +1,22 @@
+{
+    "round_id": "ed868bd3-3ab6-45a4-9674-7dc1c2bf3a76",
+    "draw_title": "Ninja Kitchen Bundle",
+    "competition_url": "https://allstarprizes.co.uk/admin/products/ninja-kitchen-bundle",
+    "operator": {
+        "name": "All Star Prizes Limited",
+        "website": "https://allstar.rafflex.uk",
+        "company_number": "13128010"
+    },
+    "drand_server_seed": "b3477e11378e6cc38bad3580b532711eec6b53d6bf93f50dd5f3d030da2cbadb",
+    "drand_seed_hash": "aee123142de8191b661346ff8dd1b144e99f30c834bbb5f65e2e3f8ee0a03004352b62340affb2d7946b7c1583823186",
+    "client_seed": "1796244715521",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 34750,
+    "max_tickets": 42000,
+    "combined_hash": "52443a0f427ecc7b29aa844af44aabc59ea61f7e342e21defe78d8de6ef3584f",
+    "result": "32819",
+    "external_round_id": "34480453",
+    "processing_status": "completed",
+    "created_at": "2026-12-02T20:51:55.000000Z",
+    "revealed_at": "2026-12-02T20:52:03.000000Z"
+}
