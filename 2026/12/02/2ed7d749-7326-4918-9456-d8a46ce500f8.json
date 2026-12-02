@@ -1,0 +1,22 @@
+{
+    "round_id": "2ed7d749-7326-4918-9456-d8a46ce500f8",
+    "draw_title": "Iconic Japanese Whisky Duo",
+    "competition_url": "https://thewhiskyconnection.com/admin/products/iconic-japanese-whisky-duo",
+    "operator": {
+        "name": "The Whisky Connection",
+        "website": "https://thewhiskyconnection.com",
+        "company_number": "SC866375"
+    },
+    "drand_server_seed": "0ba7c26c862b0b92d5231cbf7378cbec4607af4f762c7a436a2efce9e1836752",
+    "drand_seed_hash": "927b0e852a8e82aa4b1ed7018ca80cf6daee90a2f8c08b0b08310d9e59540ce0903026e927f319980d7bd50f004656db",
+    "client_seed": "1796246758885",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 85,
+    "max_tickets": 85,
+    "combined_hash": "78c4a486412e98329922996171182835caaa26f788e62ae81eac36e10ef452fd",
+    "result": "20",
+    "external_round_id": "34481133",
+    "processing_status": "completed",
+    "created_at": "2026-12-02T21:25:58.000000Z",
+    "revealed_at": "2026-12-02T21:26:03.000000Z"
+}
