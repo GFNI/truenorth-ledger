@@ -1,0 +1,22 @@
+{
+    "round_id": "382be35e-dec3-4b59-8981-ffa46cd478a0",
+    "draw_title": "WIN a 65\" Samsung TV",
+    "competition_url": "https://kiltedcompetitions.co.uk/admin/products/win-a-65-samsung-tv",
+    "operator": {
+        "name": "Kilted Competitions Limited",
+        "website": "https://kilted.rafflex.uk",
+        "company_number": "Kilted Competitions Limited"
+    },
+    "drand_server_seed": "e3027af0abd019c5fa9f04c05293c0ec2dac3ca949a8c6ca2f2f397e5e57984f",
+    "drand_seed_hash": "a2d2362b6fa8b999c3ab1ff7df8e377b68c349077d0120bab869af21fa3b1514e23cbb1fdd4a461a1a3b186ee596eb18",
+    "client_seed": "1796245622732",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 999,
+    "max_tickets": 999,
+    "combined_hash": "9c2488f20c1877a57e4c21d00c49b70a4c575fe136fd8a020ed15e63c49921e4",
+    "result": "622",
+    "external_round_id": "34480755",
+    "processing_status": "completed",
+    "created_at": "2026-12-02T21:07:02.000000Z",
+    "revealed_at": "2026-12-02T21:07:09.000000Z"
+}
