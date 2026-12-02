@@ -1,0 +1,22 @@
+{
+    "round_id": "a8048fca-e773-4a20-8b0a-04d1b61cc4f3",
+    "draw_title": "Christmas CRACKERS! Win Your Christmas Day Dram!",
+    "competition_url": "https://whiskyclubuk.com/admin/products/christmas-crackers-win-your-christmas-day-dram",
+    "operator": {
+        "name": "Club Comps LTD",
+        "website": "https://whiskyclubuk.com",
+        "company_number": "SC691153"
+    },
+    "drand_server_seed": "7987ca3a04cadce29879df3daaf899ea8eaa105fadc218f4e5c7cbd5d6804318",
+    "drand_seed_hash": "b701850ffcbfc2411d891d1c0b90b07bb7076bb0028f7f86ce946ba1e11faf510db18e66751edd5a94310fb9d3579ceb",
+    "client_seed": "1796249586793",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1337,
+    "max_tickets": 2000,
+    "combined_hash": "a62e60de03163c0541c068b8298bd152650ad24ff96ed113621829937c7457f3",
+    "result": "1351",
+    "external_round_id": "34482076",
+    "processing_status": "completed",
+    "created_at": "2026-12-02T22:13:06.000000Z",
+    "revealed_at": "2026-12-02T22:13:12.000000Z"
+}
