@@ -1,0 +1,22 @@
+{
+    "round_id": "33d855a9-ea24-4fea-b0db-75dfe8d597f2",
+    "draw_title": "WEDNESDAY - £400 CASH + £200 INSTANTS",
+    "competition_url": "https://geardowncompetitions.com/admin/products/wednesday-ps400-cash-ps200-instants-2",
+    "operator": {
+        "name": "Gear Down Competitions",
+        "website": "https://geardowncompetitions.com",
+        "company_number": "12753994"
+    },
+    "drand_server_seed": "81633c2e6c9dc7f8f20b5ac13a9d47f518077d0a0b0f4eefd1995d235e14284a",
+    "drand_seed_hash": "a014da91a324bd67d22b7b310e1fc47b660136ef950661f3009f8537c85e35e7f756a707148ca69aea056c6bae2c3a65",
+    "client_seed": "1796219143622",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 2034,
+    "max_tickets": 2999,
+    "combined_hash": "b558b3343ad0ae47039b569afd7fe610eef6b1624119d0da646fd35de61f23e9",
+    "result": "707",
+    "external_round_id": "34471929",
+    "processing_status": "completed",
+    "created_at": "2026-12-02T13:45:43.000000Z",
+    "revealed_at": "2026-12-02T13:45:51.000000Z"
+}
