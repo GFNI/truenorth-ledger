@@ -1,0 +1,22 @@
+{
+    "round_id": "e9bd4902-2231-49f8-9106-04800c6a7756",
+    "draw_title": "WIN Winmau Gian van Veen TS-PRO SP Darts",
+    "competition_url": "https://dartgearcompetitions.co.uk/admin/products/win-winmau-gian-van-veen-ts-pro-sp-darts-7",
+    "operator": {
+        "name": "Dart Gear ltd",
+        "website": "https://dartgear.rafflex.uk",
+        "company_number": "16239672"
+    },
+    "drand_server_seed": "aa6e821e6d0dd6e41ae974492b3bccbbc3c6f5e5e1b0699814ffa45061e45f9c",
+    "drand_seed_hash": "87daec3e2f4bc7510329df1186e4de2be626d27223097c52d8732276bf21aab6237d36f6040b7b0ef3e90db0625a1cef",
+    "client_seed": "1796249508502",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 47,
+    "max_tickets": 60,
+    "combined_hash": "d5e72d43f23d73917825d26eab0c4f3c36b8873dfea9fe822b7b90fbd652dd6e",
+    "result": "2",
+    "external_round_id": "34482050",
+    "processing_status": "completed",
+    "created_at": "2026-12-02T22:11:48.000000Z",
+    "revealed_at": "2026-12-02T22:11:54.000000Z"
+}
