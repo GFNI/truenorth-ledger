@@ -1,0 +1,22 @@
+{
+    "round_id": "381a07f5-23e8-4226-b367-90a8d9650705",
+    "draw_title": "£75 Tax Free Cash",
+    "competition_url": "https://Skylinecomps.co.uk/admin/products/ps75-tax-free-cash-15",
+    "operator": {
+        "name": "Skyline Competitions ltd",
+        "website": "https://Skylinecomps.co.uk",
+        "company_number": "16072553"
+    },
+    "drand_server_seed": "1daefad0e0bc0061334e245ce5aa3e944f8c0b08952783a20e8626dbe3aa8ff5",
+    "drand_seed_hash": "a962fd3f2e0f85ec1d14804ebcc8d57edcf796319e8ec5d414ac01e49beffcb07cc77a28477bd135ebb9ec1d952e8b30",
+    "client_seed": "1796234461288",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 2614,
+    "max_tickets": 15000,
+    "combined_hash": "3c39cf31a0b9928e5eab6d205aa3c8ef28084f5886a5b032b7ad3486c909566c",
+    "result": "14189",
+    "external_round_id": "34477035",
+    "processing_status": "completed",
+    "created_at": "2026-12-02T18:01:01.000000Z",
+    "revealed_at": "2026-12-02T18:01:09.000000Z"
+}
