@@ -1,0 +1,22 @@
+{
+    "round_id": "5b360e53-215f-4a39-b72a-a4899c780cd4",
+    "draw_title": "The Rare Find Vault! 50 Bottles PLUS Macallan 36 Year Old End Prize!",
+    "competition_url": "https://whiskyclubuk.com/admin/products/the-rare-find-vault-50-bottles-plus-macallan-36-year-old-end-prize",
+    "operator": {
+        "name": "Club Comps LTD",
+        "website": "https://whiskyclubuk.com",
+        "company_number": "SC691153"
+    },
+    "drand_server_seed": "98d520dc55167ec8b5504011c9ca77e5ee8b9adc45f5bbd87113732f7c0cfcf2",
+    "drand_seed_hash": "a12241476a996445eef06d883373734340d19a988b54bfd7fbc89699eaed9deb0edebbbe4a836cf5c121efbab44dd2e5",
+    "client_seed": "1796249592651",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 3208,
+    "max_tickets": 5000,
+    "combined_hash": "782ac8d007ecf5a0bfa71ab277908d8abab069420fa277961dbc2fb3cf535cee",
+    "result": "4001",
+    "external_round_id": "34482078",
+    "processing_status": "completed",
+    "created_at": "2026-12-02T22:13:12.000000Z",
+    "revealed_at": "2026-12-02T22:13:18.000000Z"
+}
