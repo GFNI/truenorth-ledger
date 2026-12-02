@@ -1,0 +1,22 @@
+{
+    "round_id": "487ac5b0-7c3c-49f8-bf13-361e84754ef6",
+    "draw_title": "BAIRD & CO 100g 999.9 FINE SILVER BAR OR £120 CASH",
+    "competition_url": "https://goldbankcomps.co.uk/admin/products/baird-co-100g-9999-fine-silver-bar-or-ps120-cash",
+    "operator": {
+        "name": "JWE Competitions Limited",
+        "website": "https://www.goldbankcomps.co.uk",
+        "company_number": "16174576"
+    },
+    "drand_server_seed": "4e6feb42be1ff588d4f812bbdf188abbed1b2886d2861051f2a5bb2aefb549d2",
+    "drand_seed_hash": "aeb9c5909f3f9735fbd8e4d8bc5af88cb5ab53a795b9c9a7c32acbc426880e4613a5d14e3a554d5a1ac0a6e1f7fcd0b9",
+    "client_seed": "1796255718498",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 213,
+    "max_tickets": 360,
+    "combined_hash": "de2fe84cbe8f5f55aa6a6d680317ea3153c9e6f9257c84c717393501bb1ce794",
+    "result": "23",
+    "external_round_id": "34484120",
+    "processing_status": "completed",
+    "created_at": "2026-12-02T23:55:18.000000Z",
+    "revealed_at": "2026-12-02T23:55:24.000000Z"
+}
