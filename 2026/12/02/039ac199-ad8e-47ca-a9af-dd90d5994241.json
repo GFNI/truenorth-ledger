@@ -1,0 +1,22 @@
+{
+    "round_id": "039ac199-ad8e-47ca-a9af-dd90d5994241",
+    "draw_title": "Rudolphs Nose",
+    "competition_url": "https://chaotic.co.uk/competition/rudolphs-nose-4527-8569",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "4a376f0288adaf904c27b72c7f8f5838e607432591c93a5ed4d6e570eae07cc6",
+    "drand_seed_hash": "b823d8c0d9e7b062d8ae367b359012815e2336ae724b8dcfd9a9cde21c0554113ab4d21551718ae6c4fd96b9399ce6a4",
+    "client_seed": "1796244666377",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 999999,
+    "max_tickets": 999999,
+    "combined_hash": "bbe208e1eadca48732f0630b6a7f4cf9559877217df834a716dd6683ad88873b",
+    "result": "459707",
+    "external_round_id": "34480436",
+    "processing_status": "completed",
+    "created_at": "2026-12-02T20:51:06.000000Z",
+    "revealed_at": "2026-12-02T20:51:12.000000Z"
+}
