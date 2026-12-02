@@ -1,0 +1,22 @@
+{
+    "round_id": "faea28f4-444b-468d-a816-245a849acd29",
+    "draw_title": "Box A Mole",
+    "competition_url": "https://Skylinecomps.co.uk/admin/products/box-a-mole",
+    "operator": {
+        "name": "Skyline Competitions ltd",
+        "website": "https://Skylinecomps.co.uk",
+        "company_number": "16072553"
+    },
+    "drand_server_seed": "302e679e85bada364407ffb47b9ec8d5113bfcf23392222859b3c0b37f5764d8",
+    "drand_seed_hash": "987759e4cbc1afde396effb828a2e5acb3f16a3b3c4eef831dfa90fdb42ba8cceda41ee551ed8a8163507dd7957fd3eb",
+    "client_seed": "1796234326950",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 108990,
+    "max_tickets": 400000,
+    "combined_hash": "0b594317478a515c5784b5d408d187aebfe03f74f00ebee35ce6653526a11e59",
+    "result": "289676",
+    "external_round_id": "34476990",
+    "processing_status": "completed",
+    "created_at": "2026-12-02T17:58:46.000000Z",
+    "revealed_at": "2026-12-02T17:58:54.000000Z"
+}
