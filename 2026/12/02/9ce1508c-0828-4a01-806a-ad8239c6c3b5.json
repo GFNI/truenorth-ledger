@@ -1,0 +1,22 @@
+{
+    "round_id": "9ce1508c-0828-4a01-806a-ad8239c6c3b5",
+    "draw_title": "£100 CASH DRAW FROM COMPS LAUNCHED 28TH OCTOBER (DRAWN 2ND DECEMBER)",
+    "competition_url": "https://itsworthapunt.co.uk/admin/products/ps100-cash-draw-from-comps-launched-28th-october-drawn-2nd-december",
+    "operator": {
+        "name": "Its Worth a Punt LTD",
+        "website": "https://itsworthapunt.co.uk",
+        "company_number": "NI695995"
+    },
+    "drand_server_seed": "5a462b6563957ee81d6712a0da0659e900f81df11389e23063bc5f80b726636f",
+    "drand_seed_hash": "a83af03cfc562f7d39ea173b393c067d1de960ca380a2645fda47283a4e2f31388a7f631a0e48534b334df6516f62529",
+    "client_seed": "1796243607279",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 11456,
+    "max_tickets": 150000,
+    "combined_hash": "5844ab62a6d108926f86bce69dd5a6bf6c494b7bef9d07ecccbe9c5eae7ec5c3",
+    "result": "141321",
+    "external_round_id": "34480083",
+    "processing_status": "completed",
+    "created_at": "2026-12-02T20:33:27.000000Z",
+    "revealed_at": "2026-12-02T20:33:33.000000Z"
+}
