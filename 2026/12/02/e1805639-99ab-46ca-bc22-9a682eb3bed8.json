@@ -1,0 +1,22 @@
+{
+    "round_id": "e1805639-99ab-46ca-bc22-9a682eb3bed8",
+    "draw_title": "Fortune",
+    "competition_url": "https://chaotic.co.uk/competition/fortune-1264",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "d3435131d49761d488f9c610f8deb2dc6f8a383cdb2a8aab925fa09029e9bdcd",
+    "drand_seed_hash": "8a4e2ff8746c22ccb9c402df961cbfce15a5fe854d2bd1e5c44531416fa757ffebe604dea1f5937c1b938524739c0dd7",
+    "client_seed": "1796244420859",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 99999,
+    "max_tickets": 99999,
+    "combined_hash": "b39739fda73637935089e598babf4c344b5b7401f304db70ecce65923245a300",
+    "result": "52520",
+    "external_round_id": "34480354",
+    "processing_status": "completed",
+    "created_at": "2026-12-02T20:47:00.000000Z",
+    "revealed_at": "2026-12-02T20:47:06.000000Z"
+}
