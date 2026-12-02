@@ -1,0 +1,22 @@
+{
+    "round_id": "fb849395-df16-41c2-ab94-125f39692d09",
+    "draw_title": "Pearl of Fortune 🧜‍♀️",
+    "competition_url": "https://njcomps.co.uk/admin/products/pearl-of-fortune",
+    "operator": {
+        "name": "N&J ENTERTAINMENT LTD",
+        "website": "https://njcomps.co.uk",
+        "company_number": "16826732"
+    },
+    "drand_server_seed": "a814086081f5afc5a8361a0304051365355dd8097396e922d6737305dbf1c9b7",
+    "drand_seed_hash": "a179cb0f6d8016ac7beec0c9531fdd0ee9c498dd8238bf8bc4b85d53891daf8be392d2552bfab6e8658f346d186b302b",
+    "client_seed": "1796255165994",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 25500,
+    "max_tickets": 25500,
+    "combined_hash": "2822f98d6a09edd6ec8cc745de7008f885542f771333c36d662a34e9c2471ff4",
+    "result": "10665",
+    "external_round_id": "34483936",
+    "processing_status": "completed",
+    "created_at": "2026-12-02T23:46:06.000000Z",
+    "revealed_at": "2026-12-02T23:46:12.000000Z"
+}
