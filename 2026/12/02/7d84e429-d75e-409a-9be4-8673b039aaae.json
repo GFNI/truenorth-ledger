@@ -1,0 +1,22 @@
+{
+    "round_id": "7d84e429-d75e-409a-9be4-8673b039aaae",
+    "draw_title": "Can You Catch Santa",
+    "competition_url": "https://chaotic.co.uk/competition/can-you-catch-santa",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "485ab6bf5e8df1ef9ddcde281d3787e4895a98085dbb0bb0ec5a39f0cbd7f36b",
+    "drand_seed_hash": "a61d4f40afd9bcb2e295207b96ea5bd3758ac9a0c8213ce4b3ed1f2c5baff31bab8b5e4c2ad131e6b07df72a8ed45fed",
+    "client_seed": "1796244286339",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 2000,
+    "max_tickets": 2000,
+    "combined_hash": "3c10676e7c23755fd01e46b45050d97e4c20104d50ece6a5ebe36ba914d6ed31",
+    "result": "125",
+    "external_round_id": "34480310",
+    "processing_status": "completed",
+    "created_at": "2026-12-02T20:44:46.000000Z",
+    "revealed_at": "2026-12-02T20:44:54.000000Z"
+}
