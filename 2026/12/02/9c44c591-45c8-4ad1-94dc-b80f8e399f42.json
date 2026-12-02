@@ -1,0 +1,22 @@
+{
+    "round_id": "9c44c591-45c8-4ad1-94dc-b80f8e399f42",
+    "draw_title": "The Money Melt!🔥",
+    "competition_url": "https://competitionsne.co.uk/admin/products/the-money-melt",
+    "operator": {
+        "name": "Competitions North East Limited",
+        "website": "https://competitionsne.co.uk",
+        "company_number": "15523698"
+    },
+    "drand_server_seed": "1bd3d69139c58899149d09d6a44bc0b10854807a9adfac19e695c71731e1623b",
+    "drand_seed_hash": "92b3732530ce482e4fa2436d7cbb6f47996c06c0c686cdfd2ab3027f874c780d1672e509baba4157d5d59364ab46034a",
+    "client_seed": "1796245827593",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 32281,
+    "max_tickets": 255000,
+    "combined_hash": "f98578b362abf13d8eccbb79126c8b34cdd1b722ca286648e75084dda5951926",
+    "result": "235282",
+    "external_round_id": "34480823",
+    "processing_status": "completed",
+    "created_at": "2026-12-02T21:10:27.000000Z",
+    "revealed_at": "2026-12-02T21:10:33.000000Z"
+}
