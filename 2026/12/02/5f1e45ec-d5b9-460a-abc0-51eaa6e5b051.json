@@ -1,0 +1,22 @@
+{
+    "round_id": "5f1e45ec-d5b9-460a-abc0-51eaa6e5b051",
+    "draw_title": "Advent Calendar Day 2",
+    "competition_url": "https://dreamcashgiveaways.co.uk/admin/products/advent-calendar-day-2",
+    "operator": {
+        "name": "Dream Cash Giveaways",
+        "website": "https://dreamcashgiveaways.co.uk",
+        "company_number": "15880861"
+    },
+    "drand_server_seed": "9d0cb8183da13b3a13f22cc90125df9b8b4b3979a198578d3c7733088a1a2fb2",
+    "drand_seed_hash": "b4a01ec85ca77bea67f8b72f8b9280c37a07fe8cfb20f170f004107cf241be1e068ca19d667a57411f63d2a72ba5516b",
+    "client_seed": "1796242208075",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 71,
+    "max_tickets": 100,
+    "combined_hash": "0b896e38aa36b4bce49ccaa9af7ff48af86746b431c722b165ebaeaec75833a2",
+    "result": "40",
+    "external_round_id": "34479617",
+    "processing_status": "completed",
+    "created_at": "2026-12-02T20:10:08.000000Z",
+    "revealed_at": "2026-12-02T20:10:15.000000Z"
+}
