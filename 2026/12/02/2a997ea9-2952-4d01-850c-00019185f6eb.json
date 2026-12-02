@@ -1,0 +1,22 @@
+{
+    "round_id": "2a997ea9-2952-4d01-850c-00019185f6eb",
+    "draw_title": "Win £25 worth of tickets into Elevate Baits Winter Bucket Bundle - 10p",
+    "competition_url": "https://ultimatecarpcompetitions.co.uk/admin/products/win-ps25-worth-of-tickets-into-elevate-baits-winter-bucket-bundle-10p",
+    "operator": {
+        "name": "Ultimate Carp Competitions Ltd",
+        "website": "https://ultimatecarpcompetitions.co.uk",
+        "company_number": "16986862"
+    },
+    "drand_server_seed": "65c56e72331c5938c653305fb94e2ca4250f4ca0ad297f9b3196d0cd658384bd",
+    "drand_seed_hash": "9426e8b55e25bee125caf6ae5768cb0a274e1bb4c55b6a39002c2360239029f5925fe4d34366e3f0afe7c9b94cfd835c",
+    "client_seed": "1796235011282",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 247,
+    "max_tickets": 350,
+    "combined_hash": "e0bede24ee82ae8c1dbed46cb554e63e802cd0e13352fc3de5e4e147d1447b3d",
+    "result": "233",
+    "external_round_id": "34477218",
+    "processing_status": "completed",
+    "created_at": "2026-12-02T18:10:11.000000Z",
+    "revealed_at": "2026-12-02T18:10:18.000000Z"
+}
