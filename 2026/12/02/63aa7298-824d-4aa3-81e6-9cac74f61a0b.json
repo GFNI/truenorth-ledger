@@ -1,0 +1,22 @@
+{
+    "round_id": "63aa7298-824d-4aa3-81e6-9cac74f61a0b",
+    "draw_title": "🍀 1p Pot of Fortune! 💰",
+    "competition_url": "https://gamechangercomps.co.uk/admin/products/1p-pot-of-fortune",
+    "operator": {
+        "name": "Game Changer Comps Ltd",
+        "website": "https://gamechangercomps.co.uk",
+        "company_number": "SC607610"
+    },
+    "drand_server_seed": "e850092ea0df57414a8c045b97148a878202e41d99a6c62bcf5c4e89b8fa0317",
+    "drand_seed_hash": "b9e1da6a6d89c4fa34b1e5f69ddf07c951a3b5c423c3ed43ce7c9c42f751b2bbbee3139c02ddfda3675dd6dc3f766bca",
+    "client_seed": "1796244385444",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 723808,
+    "max_tickets": 999999,
+    "combined_hash": "e955feb0f7584a7b23979ff04b9f0aac8153b3e7f374469a5f24230ebac3c293",
+    "result": "461123",
+    "external_round_id": "34480343",
+    "processing_status": "completed",
+    "created_at": "2026-12-02T20:46:25.000000Z",
+    "revealed_at": "2026-12-02T20:46:33.000000Z"
+}
