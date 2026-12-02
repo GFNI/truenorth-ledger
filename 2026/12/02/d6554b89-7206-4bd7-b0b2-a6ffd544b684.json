@@ -1,0 +1,22 @@
+{
+    "round_id": "d6554b89-7206-4bd7-b0b2-a6ffd544b684",
+    "draw_title": "Bunnahabhain 2008 Single Cask",
+    "competition_url": "https://thewhiskyconnection.com/admin/products/bunnahabhain-2008-single-cask",
+    "operator": {
+        "name": "The Whisky Connection",
+        "website": "https://thewhiskyconnection.com",
+        "company_number": "SC866375"
+    },
+    "drand_server_seed": "34c97750b294de2b99e141e68e364db54a3fc26c58c8d0055b881dc26bc61d9e",
+    "drand_seed_hash": "b9d87244e8024a5cfcbe92b402d6bbe1dba1db21ab0f8aaa3de7c924cf4db9e79392815874a73dba9e209169814786fe",
+    "client_seed": "1796231152698",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 20,
+    "max_tickets": 20,
+    "combined_hash": "bf26d3cb53339a273fe80bf59252aeda6288461260fe95b6671eb5a5a4a78c33",
+    "result": "4",
+    "external_round_id": "34475932",
+    "processing_status": "completed",
+    "created_at": "2026-12-02T17:05:52.000000Z",
+    "revealed_at": "2026-12-02T17:06:00.000000Z"
+}
