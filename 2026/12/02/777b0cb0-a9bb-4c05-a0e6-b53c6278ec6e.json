@@ -1,0 +1,22 @@
+{
+    "round_id": "777b0cb0-a9bb-4c05-a0e6-b53c6278ec6e",
+    "draw_title": "1.4Kg Celebrations Tube",
+    "competition_url": "https://woldscompetitions.co.uk/admin/products/14kg-celebrations-tube",
+    "operator": {
+        "name": "Wolds Competitions Ltd",
+        "website": "https://woldscompetitions.co.uk",
+        "company_number": "16194134"
+    },
+    "drand_server_seed": "a8629758745bf42e97c8ff2fd7a414901bb3b32a01897dc662dad8a4f1d52902",
+    "drand_seed_hash": "af7a9c862b1599c5b6ea7ac53cdf8e3ed6f66eec753708414f2ae177ab937c8bccab57bea605782ae31d38c00f9163b4",
+    "client_seed": "1796243441313",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 115,
+    "max_tickets": 250,
+    "combined_hash": "f92878b30ca80054983726914800c808304d14b5657e98c1c6b5aaa181fcab91",
+    "result": "224",
+    "external_round_id": "34480028",
+    "processing_status": "completed",
+    "created_at": "2026-12-02T20:30:41.000000Z",
+    "revealed_at": "2026-12-02T20:30:48.000000Z"
+}
