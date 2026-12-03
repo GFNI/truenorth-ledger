@@ -1,0 +1,22 @@
+{
+    "round_id": "c0adba39-1cdb-463e-af0d-2388564dbd4e",
+    "draw_title": "20g UMICORE FINE GOLD BAR + 10 SILVER INSTANT WINS",
+    "competition_url": "https://goldbankcomps.co.uk/admin/products/20g-umicore-fine-gold-bar-10-silver-instant-wins",
+    "operator": {
+        "name": "JWE Competitions Limited",
+        "website": "https://www.goldbankcomps.co.uk",
+        "company_number": "16174576"
+    },
+    "drand_server_seed": "173d687ef82c4154027dfa41ffd59cdea4bd93bd6fb77ef5a93b9aef8afcc8c2",
+    "drand_seed_hash": "8b95212ef60a02ef0b67f338b44a0e7eb554cce08e166af3b6934be82d5520a7877c52bdd719bc9731f5207184943df3",
+    "client_seed": "1796332184976",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 4902,
+    "max_tickets": 9000,
+    "combined_hash": "0028f163e551d139d8992061d22eae4670b1c9606b5521312f68d45b5ef92233",
+    "result": "3801",
+    "external_round_id": "34509609",
+    "processing_status": "completed",
+    "created_at": "2026-12-03T21:09:45.000000Z",
+    "revealed_at": "2026-12-03T21:09:51.000000Z"
+}
