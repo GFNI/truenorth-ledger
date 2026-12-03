@@ -1,0 +1,22 @@
+{
+    "round_id": "88ae5fdb-f095-40c9-877a-ddb6a1db8ea0",
+    "draw_title": "1915 FULL GOLD SOVEREIGN",
+    "competition_url": "https://goldbankcomps.co.uk/admin/products/1915-full-gold-sovereign",
+    "operator": {
+        "name": "JWE Competitions Limited",
+        "website": "https://www.goldbankcomps.co.uk",
+        "company_number": "16174576"
+    },
+    "drand_server_seed": "be7524704e225f57b9220d15415c6765f853467f7a31817c27de208cbc831c2a",
+    "drand_seed_hash": "8124ae5d1d2d649b7d5645abe9793163d0755330efde419fb79b1f312fcffedbea371fac5afc3fd523a79f9bfbc821e8",
+    "client_seed": "1796332122816",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 2109,
+    "max_tickets": 3000,
+    "combined_hash": "2a15317ed089af500647ee11ce7cfd6d9df8724ac46c6d9bfe1c82cc2ac40dd7",
+    "result": "899",
+    "external_round_id": "34509588",
+    "processing_status": "completed",
+    "created_at": "2026-12-03T21:08:42.000000Z",
+    "revealed_at": "2026-12-03T21:08:48.000000Z"
+}
