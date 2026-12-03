@@ -1,0 +1,22 @@
+{
+    "round_id": "8d9d5a4a-1609-444e-a8e8-61cdbf79e2b8",
+    "draw_title": "Sweet Treats",
+    "competition_url": "https://jetcomps.co.uk/admin/products/sweet-treats",
+    "operator": {
+        "name": "Jet Comps",
+        "website": "https://jetcomps.co.uk",
+        "company_number": "15305176"
+    },
+    "drand_server_seed": "c0e2f179cff77880cdfd0e6e8904ba04cc64c8f2aefeba979866ce86b6ac776c",
+    "drand_seed_hash": "9607b4f372c8ee11dca579732c480b8f041f52d1cb3c4ef090fa600a5aaadaf659034656659759504ece2c0ff8bbe049",
+    "client_seed": "1796329592259",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 177358,
+    "max_tickets": 375000,
+    "combined_hash": "c51db5d518cea207fe7eb1fb9f1546fe2cd71527645e93e6c6d5ace750a9d33c",
+    "result": "41646",
+    "external_round_id": "34508745",
+    "processing_status": "completed",
+    "created_at": "2026-12-03T20:26:32.000000Z",
+    "revealed_at": "2026-12-03T20:26:39.000000Z"
+}
