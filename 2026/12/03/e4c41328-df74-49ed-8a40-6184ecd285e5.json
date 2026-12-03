@@ -1,0 +1,22 @@
+{
+    "round_id": "e4c41328-df74-49ed-8a40-6184ecd285e5",
+    "draw_title": "£15K CHRISTMAS CASH VAULT",
+    "competition_url": "https://geardowncompetitions.com/admin/products/ps15k-christmas-cash-vault",
+    "operator": {
+        "name": "Gear Down Competitions",
+        "website": "https://geardowncompetitions.com",
+        "company_number": "12753994"
+    },
+    "drand_server_seed": "e2a78b358485cf7c626a71d169ff515e315102b7b2b80860e9eaee3429a6a6bd",
+    "drand_seed_hash": "a92b5370279a2d23329ec992f8bf2e2c7a4eaf280fcbeefdc64722d8fb3095fc68b5a76648dd35e1f70a4cc7cc2c3ec8",
+    "client_seed": "1796332805146",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 275764,
+    "max_tickets": 750000,
+    "combined_hash": "d3482211a39b1b6785ef70b927979b63358a17d73585af2603605de5d275492e",
+    "result": "209540",
+    "external_round_id": "34509816",
+    "processing_status": "completed",
+    "created_at": "2026-12-03T21:20:05.000000Z",
+    "revealed_at": "2026-12-03T21:20:12.000000Z"
+}
