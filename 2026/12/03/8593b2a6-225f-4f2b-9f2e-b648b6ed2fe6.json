@@ -1,0 +1,22 @@
+{
+    "round_id": "8593b2a6-225f-4f2b-9f2e-b648b6ed2fe6",
+    "draw_title": "AUDI Q5 BLACK EDITION",
+    "competition_url": "https://winbigcompetitions.co.uk/admin/products/audi-q5-black-edition",
+    "operator": {
+        "name": "Win Big Competitions Ltd",
+        "website": "https://winbigcompetitions.co.uk",
+        "company_number": "16085605"
+    },
+    "drand_server_seed": "e5f9a1c5e2847e1c12569589d17ee9b32a0f97b9b3b9bffa92aeb8366eb9ae77",
+    "drand_seed_hash": "89bd925b522a8c4c34940123ff803d9b4c13ec7537c33c43a9faf3a111a7f1ed1954626c77cbd793c15549b5e2d0bbc8",
+    "client_seed": "1796332842390",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 121458,
+    "max_tickets": 150000,
+    "combined_hash": "3cbd83953bde56fce6c7be555f268cfc495fbd271649373edffa8447b504859e",
+    "result": "138845",
+    "external_round_id": "34509828",
+    "processing_status": "completed",
+    "created_at": "2026-12-03T21:20:42.000000Z",
+    "revealed_at": "2026-12-03T21:20:48.000000Z"
+}
