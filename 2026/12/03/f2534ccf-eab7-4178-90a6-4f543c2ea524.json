@@ -1,0 +1,22 @@
+{
+    "round_id": "f2534ccf-eab7-4178-90a6-4f543c2ea524",
+    "draw_title": "Plouise 2026 Advent",
+    "competition_url": "https://getluckycompetitions.co.uk/admin/products/plouise-2026-advent",
+    "operator": {
+        "name": "Get Lucky Promotions Ltd",
+        "website": "https://get-lucky.rafflex.uk",
+        "company_number": "16790915"
+    },
+    "drand_server_seed": "b5e2e3d3d0343715b1117fd339c6b66dbba474b28ed320e9c2576f764d16435e",
+    "drand_seed_hash": "82e5907114962f5dd93b0bc7c3b71c2013935b52a2bcd55489e8036577f66db3e65d34161b49b35866384b244f3250fe",
+    "client_seed": "1796336732841",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 357,
+    "max_tickets": 799,
+    "combined_hash": "23d664a187d4cb0fb85263f01f791ae9a59e365811470b7e8c9262f22546719b",
+    "result": "307",
+    "external_round_id": "34511125",
+    "processing_status": "completed",
+    "created_at": "2026-12-03T22:25:32.000000Z",
+    "revealed_at": "2026-12-03T22:25:39.000000Z"
+}
