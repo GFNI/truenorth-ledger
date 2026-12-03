@@ -1,0 +1,22 @@
+{
+    "round_id": "4e43d842-11da-4ff3-a79e-a6512c3d7735",
+    "draw_title": "£50 freebie!",
+    "competition_url": "https://jbcompetitions.co.uk/admin/products/ps50-freebie-2",
+    "operator": {
+        "name": "JB EVENTS AND TICKETS LTD",
+        "website": "https://jbcompetitions.co.uk",
+        "company_number": "16017702"
+    },
+    "drand_server_seed": "290a03d0aabb886208a92bc1b49d99fcfae9cfe7984474a500e0e32c80b7e7d7",
+    "drand_seed_hash": "80b68b17e4b9f2fe285243bb03003b97c0a75fefeafa75e81f9cfb51552ada6999944044583c682e5c9518ffd5b8c6b7",
+    "client_seed": "1796333700753",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 467,
+    "max_tickets": 500,
+    "combined_hash": "72b61dcb786594e5b909207c826ac355205966509a4863067b24fb1dc60217a3",
+    "result": "99",
+    "external_round_id": "34510114",
+    "processing_status": "completed",
+    "created_at": "2026-12-03T21:35:00.000000Z",
+    "revealed_at": "2026-12-03T21:35:06.000000Z"
+}
