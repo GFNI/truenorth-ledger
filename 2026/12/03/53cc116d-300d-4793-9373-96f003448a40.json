@@ -1,0 +1,22 @@
+{
+    "round_id": "53cc116d-300d-4793-9373-96f003448a40",
+    "draw_title": "FREE TO ENTER - £100 SUPERMARKET GIFTCARD!",
+    "competition_url": "https://jbcompetitions.co.uk/admin/products/free-to-enter-ps100-supermarket-giftcard",
+    "operator": {
+        "name": "JB EVENTS AND TICKETS LTD",
+        "website": "https://jbcompetitions.co.uk",
+        "company_number": "16017702"
+    },
+    "drand_server_seed": "157eb57acbb326604f7ea0ab45f28cdd6611c7023545858e6676d4f9d23068fd",
+    "drand_seed_hash": "94a579c5c0f4635e67205504d657d7134662f4a6f8b45c4fd9b489e1fe3cf75a9181d55c8a078f96247368fe837a4c09",
+    "client_seed": "1796333737703",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1000,
+    "max_tickets": 1000,
+    "combined_hash": "3c8e797cc3afff7ae4a71622383ce83ca283816a3dd6aeac478e69408e17a936",
+    "result": "53",
+    "external_round_id": "34510127",
+    "processing_status": "completed",
+    "created_at": "2026-12-03T21:35:37.000000Z",
+    "revealed_at": "2026-12-03T21:35:45.000000Z"
+}
