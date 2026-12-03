@@ -1,0 +1,22 @@
+{
+    "round_id": "9a645d42-60e4-44ba-9dbc-29304806ac34",
+    "draw_title": "3rd Dec - Lego Mercedes-AMG G63 & SL63",
+    "competition_url": "https://classycompetitions.co.uk/admin/products/3rd-dec-lego-mercedes-amg-g63-sl63",
+    "operator": {
+        "name": "Classy Competitions Ltd",
+        "website": "https://classycompetitions.rafflex.uk",
+        "company_number": "17126704"
+    },
+    "drand_server_seed": "5cb54fdb67fc240f6fc92be0f8722c79b755a3f1170c8542562fccc0ed505f29",
+    "drand_seed_hash": "817697187fd7a1a329cc3062960eb886b9e2cec86dc580e9fbd83cad4b98543576a76fdac5c3579017c274121b5b0331",
+    "client_seed": "1796332213637",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 110,
+    "max_tickets": 1000,
+    "combined_hash": "c80a3dce4417e8632aa134e29fba6e94fa1ec7dd77ec3f7e282fc245f0baedc8",
+    "result": "953",
+    "external_round_id": "34509619",
+    "processing_status": "completed",
+    "created_at": "2026-12-03T21:10:13.000000Z",
+    "revealed_at": "2026-12-03T21:10:21.000000Z"
+}
