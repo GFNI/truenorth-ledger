@@ -1,0 +1,22 @@
+{
+    "round_id": "dfc43f28-be2f-457f-a9b9-af805b51ab09",
+    "draw_title": "Elf Race",
+    "competition_url": "https://jetcomps.co.uk/admin/products/elf-race",
+    "operator": {
+        "name": "Jet Comps",
+        "website": "https://jetcomps.co.uk",
+        "company_number": "15305176"
+    },
+    "drand_server_seed": "86ff65431467282a2c86a6960da70e23f4cb066a6bab9c76dc0c279f6aa62163",
+    "drand_seed_hash": "ab2b78389be095ae0d9f579091c4b18e6484b36d2d50729a9521666e9564e609875b6c751cca6df5a975f016568860ef",
+    "client_seed": "1796329656034",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 172786,
+    "max_tickets": 350000,
+    "combined_hash": "8cb5341a72e9c08544389f0ce11b2540eb73c3eafd434f883f95867944b45be9",
+    "result": "61965",
+    "external_round_id": "34508766",
+    "processing_status": "completed",
+    "created_at": "2026-12-03T20:27:36.000000Z",
+    "revealed_at": "2026-12-03T20:27:42.000000Z"
+}
