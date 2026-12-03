@@ -1,0 +1,22 @@
+{
+    "round_id": "7a93ba6d-1803-4cc9-94c6-ef5bba6364a9",
+    "draw_title": "R&P BULLION 100g 999 FINE SILVER BAR OR £120 CASH",
+    "competition_url": "https://goldbankcomps.co.uk/admin/products/rp-bullion-100g-999-fine-silver-bar-or-ps120-cash",
+    "operator": {
+        "name": "JWE Competitions Limited",
+        "website": "https://www.goldbankcomps.co.uk",
+        "company_number": "16174576"
+    },
+    "drand_server_seed": "2ffa998ea01ea31b8164f0421e8b35bc774a8f47234ab990489a11093084c5f9",
+    "drand_seed_hash": "a22956f49b8c5f9bfa10fa210020f1fc1c5b9d4601f4d6f88f33832d7bba4d5e91384a638066e51131e7e251d1bdfe5f",
+    "client_seed": "1796342104564",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 246,
+    "max_tickets": 360,
+    "combined_hash": "4805c347fe6689637c93eb41c42f2c5073fbc30c7ba8a0dfb1a7feec6e29f578",
+    "result": "89",
+    "external_round_id": "34512916",
+    "processing_status": "completed",
+    "created_at": "2026-12-03T23:55:04.000000Z",
+    "revealed_at": "2026-12-03T23:55:12.000000Z"
+}
