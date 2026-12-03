@@ -1,0 +1,22 @@
+{
+    "round_id": "6b68d62a-6c50-40f6-a140-a0bac191af4f",
+    "draw_title": "Win Christmas Stocking",
+    "competition_url": "https://xpdraws.co.uk/admin/products/win-christmas-stocking",
+    "operator": {
+        "name": "XP DRAWS",
+        "website": "https://xpdraws.co.uk",
+        "company_number": "16686875"
+    },
+    "drand_server_seed": "6530deb14c3baf157139464e8dfc98768ab24ab600a6f684f7065d78ba099881",
+    "drand_seed_hash": "acd9bf24d5d3861d46a31cf3c3898f1bab7844a46c451ca18ff22689e597ad23dd1c34a53cb02c0107df16b7c65fcc3b",
+    "client_seed": "1796327133347",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 21,
+    "max_tickets": 40,
+    "combined_hash": "568998c4bf21c872a2d488cbd93ccae5a641610e219ac163b8620856783abc04",
+    "result": "7",
+    "external_round_id": "34507925",
+    "processing_status": "completed",
+    "created_at": "2026-12-03T19:45:33.000000Z",
+    "revealed_at": "2026-12-03T19:45:39.000000Z"
+}
