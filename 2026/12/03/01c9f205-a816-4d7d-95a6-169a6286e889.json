@@ -1,0 +1,22 @@
+{
+    "round_id": "01c9f205-a816-4d7d-95a6-169a6286e889",
+    "draw_title": "Win Lumibricks Christmas Pub",
+    "competition_url": "https://xpdraws.co.uk/admin/products/win-lumibricks-christmas-pub",
+    "operator": {
+        "name": "XP DRAWS",
+        "website": "https://xpdraws.co.uk",
+        "company_number": "16686875"
+    },
+    "drand_server_seed": "aeddf611a1bcfcb7307b93c59e1f39126e8709bc157505488faa86117a81c74c",
+    "drand_seed_hash": "933f8b89b98904c550ba73466e2767fd56df8b0bbb97b6b51113b803a2925e7c82d274c358bed8521077d5f0579125b1",
+    "client_seed": "1796327374558",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 31,
+    "max_tickets": 60,
+    "combined_hash": "aba369a6bb955d519fb5959b8e1006d416efacba234d520a62277541bcf25527",
+    "result": "36",
+    "external_round_id": "34508006",
+    "processing_status": "completed",
+    "created_at": "2026-12-03T19:49:34.000000Z",
+    "revealed_at": "2026-12-03T19:49:42.000000Z"
+}
