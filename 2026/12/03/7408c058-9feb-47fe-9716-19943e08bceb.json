@@ -1,0 +1,22 @@
+{
+    "round_id": "7408c058-9feb-47fe-9716-19943e08bceb",
+    "draw_title": "Liberty London Jellycats 🐰",
+    "competition_url": "https://punterprizes.com/admin/products/liberty-london-jellycats-3",
+    "operator": {
+        "name": "Punter Prizes",
+        "website": "https://punterprizes.com",
+        "company_number": "16092650"
+    },
+    "drand_server_seed": "43b753591fd1680ab83111a8193eb2ae4d1e968e2e4271818d8aeebed5909760",
+    "drand_seed_hash": "a9ec1d025b1565a4581cf070879b1541a0bd6e8731985b0850d51b6aeca26e513366c6faaf1280185bae9196b9cee367",
+    "client_seed": "1796330941662",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 10000,
+    "max_tickets": 10000,
+    "combined_hash": "9a7fbe4d3fe5c133eecf23d882b8006a871d50e2b1ffd31d88a1c3c93c01b77a",
+    "result": "139",
+    "external_round_id": "34509195",
+    "processing_status": "completed",
+    "created_at": "2026-12-03T20:49:01.000000Z",
+    "revealed_at": "2026-12-03T20:49:09.000000Z"
+}
