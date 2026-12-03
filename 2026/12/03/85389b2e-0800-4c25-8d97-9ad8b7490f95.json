@@ -1,0 +1,22 @@
+{
+    "round_id": "85389b2e-0800-4c25-8d97-9ad8b7490f95",
+    "draw_title": "THUNDER IS FRIGHTENING",
+    "competition_url": "https://qualityprizesqp.com/admin/products/thunder-is-frightening",
+    "operator": {
+        "name": "Quality Prizes QP LTD",
+        "website": "https://qualityprizesqp.com",
+        "company_number": "13193494"
+    },
+    "drand_server_seed": "7360a038b3cabc502a327de45d366b0587e4d3a7e7f1bab67c05fcebaa08aa64",
+    "drand_seed_hash": "ad3a3d3d19d78de830cc9896ac07f80c34b8371c44f77c9b99b917328d9de3da0adaa51f9256995af6788803a68f1e83",
+    "client_seed": "1796287892574",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 895,
+    "max_tickets": 3000,
+    "combined_hash": "2deea3cf55f23dbff6a6e4550b0a6a7608a8e7cb067c411b3f0586a1dd7524ab",
+    "result": "54",
+    "external_round_id": "34494845",
+    "processing_status": "completed",
+    "created_at": "2026-12-03T08:51:32.000000Z",
+    "revealed_at": "2026-12-03T08:51:39.000000Z"
+}
