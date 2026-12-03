@@ -1,0 +1,22 @@
+{
+    "round_id": "5b70d573-1c03-4f7a-84f6-9b2f980ca792",
+    "draw_title": "Win a £50 Smyths Gift Card",
+    "competition_url": "https://topdogprizes.com/admin/products/win-a-ps50-smyths-gift-card-2",
+    "operator": {
+        "name": "TopDog Prizes",
+        "website": "https://topdogprizes.com",
+        "company_number": "NI726650"
+    },
+    "drand_server_seed": "9d9da42ad8ed4d4eb260304d4de060fb54d7d87c575510c29290d0712ac5a7b2",
+    "drand_seed_hash": "b341fd9b2027f91f868f4f9ef1f36b9cd0e64ec8965eac965d4d0919e1379dd540b80a50242b101d4f57230ccaf7e7d2",
+    "client_seed": "1796328642976",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 854,
+    "max_tickets": 2400,
+    "combined_hash": "1ba6b5f93d0ae34f79e4b0d0d513a9e956bf7395546a877473c88ec93e63f9da",
+    "result": "924",
+    "external_round_id": "34508429",
+    "processing_status": "completed",
+    "created_at": "2026-12-03T20:10:43.000000Z",
+    "revealed_at": "2026-12-03T20:10:51.000000Z"
+}
