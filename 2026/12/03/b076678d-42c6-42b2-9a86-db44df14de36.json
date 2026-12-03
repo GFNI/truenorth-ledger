@@ -1,0 +1,22 @@
+{
+    "round_id": "b076678d-42c6-42b2-9a86-db44df14de36",
+    "draw_title": "KATY'S CHRISTMAS CASH",
+    "competition_url": "https://daydreamdraws.co.uk/admin/products/katys-christmas-cash",
+    "operator": {
+        "name": "Daydream Draws Ltd",
+        "website": "https://daydream.rafflex.uk",
+        "company_number": "SC800000"
+    },
+    "drand_server_seed": "fdec4de38e129c7b22ef401d24497440c29a9de315904c0891974f116e1f664a",
+    "drand_seed_hash": "a62e97b84b7472cd41a997ac417c8b91f901a93179dc1d2b1b3dd9b420cae4f6d997e8bcef1ccb5f0d9437776d4e560e",
+    "client_seed": "1796332233741",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 12033,
+    "max_tickets": 19999,
+    "combined_hash": "15a56133f8e1f80d7786d036a0cb5078ea0136962910ebbbbd83867bda762a9d",
+    "result": "374",
+    "external_round_id": "34509625",
+    "processing_status": "completed",
+    "created_at": "2026-12-03T21:10:33.000000Z",
+    "revealed_at": "2026-12-03T21:10:39.000000Z"
+}
