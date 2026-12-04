@@ -1,0 +1,22 @@
+{
+    "round_id": "297c6725-6402-4fa0-958d-68546c715451",
+    "draw_title": "🔨BOUNTYS WHACKY INSTANTS🔨",
+    "competition_url": "https://bountycompetitions.co.uk/admin/products/bountys-whacky-instants",
+    "operator": {
+        "name": "Bounty Competitions",
+        "website": "https://bountycompetitions.co.uk",
+        "company_number": "SC659814"
+    },
+    "drand_server_seed": "d846000d454c388c966438f32c37d79bb6b1073fb8e43cab92d06e7e8563e52f",
+    "drand_seed_hash": "aefbae3368257c3bfa473e48b1eb5e0e3686e05ec01821ffc6366e0bb0e8ecf046b30a7e0a48dc2dd5982269118bcc73",
+    "client_seed": "1796389816140",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 78239,
+    "max_tickets": 615000,
+    "combined_hash": "106b437e71df5176e1baa2c7cd0503d99593aff45cf46e25f72348a6edc17d74",
+    "result": "287537",
+    "external_round_id": "34528820",
+    "processing_status": "completed",
+    "created_at": "2026-12-04T13:10:16.000000Z",
+    "revealed_at": "2026-12-04T13:10:24.000000Z"
+}
