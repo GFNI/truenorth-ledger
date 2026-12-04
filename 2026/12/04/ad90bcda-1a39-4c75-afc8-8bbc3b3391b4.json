@@ -1,0 +1,22 @@
+{
+    "round_id": "ad90bcda-1a39-4c75-afc8-8bbc3b3391b4",
+    "draw_title": "4th Dec - 1g Gold Bar",
+    "competition_url": "https://classycompetitions.co.uk/admin/products/4th-dec-1g-gold-bar",
+    "operator": {
+        "name": "Classy Competitions Ltd",
+        "website": "https://classycompetitions.rafflex.uk",
+        "company_number": "17126704"
+    },
+    "drand_server_seed": "e2adf85d8bbbd84643024617a7f88760c6a9d1dff8cbf0ae63001271f4dbdd44",
+    "drand_seed_hash": "a457a57cbda00bf6e7e7ad1e3714ccd21d936cc0f0a8f1c5f04aa08e5b7b9ba7baac27ad0dcff7ceac31303ab4b7489d",
+    "client_seed": "1796418625274",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 143,
+    "max_tickets": 199,
+    "combined_hash": "a269cc84ba281ea73373aa028ee48a0c7f94ec3a9d86fc61418f2ad286841a54",
+    "result": "23",
+    "external_round_id": "34538422",
+    "processing_status": "completed",
+    "created_at": "2026-12-04T21:10:25.000000Z",
+    "revealed_at": "2026-12-04T21:10:30.000000Z"
+}
