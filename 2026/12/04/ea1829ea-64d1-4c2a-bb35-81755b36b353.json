@@ -1,0 +1,22 @@
+{
+    "round_id": "ea1829ea-64d1-4c2a-bb35-81755b36b353",
+    "draw_title": "SPARK SURPRISE - 20P SPIN - MEGA TOP UP COMP",
+    "competition_url": "https://sparkcompetitions.com/admin/products/spark-surprise-20p-spin-mega-top-up-comp",
+    "operator": {
+        "name": "Spark Competitions Ltd",
+        "website": "https://sparkcompetitions.com",
+        "company_number": "14887831"
+    },
+    "drand_server_seed": "1f8be41920fe0346229d333359adeb2a39c0fb9cf40c28f4ec5b9621cf1c881b",
+    "drand_seed_hash": "964e4260583f54d7cf0c902cf46651ab49a4d2c86607c8bd46f90369979fa16c14d1e91dae7d591ce47f7483b5c22ade",
+    "client_seed": "1796418679377",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 12478,
+    "max_tickets": 250000,
+    "combined_hash": "f40b081041537a535d5c6053a16d0758dfffd6fc82df620d9a3587ba67340f69",
+    "result": "212805",
+    "external_round_id": "34538441",
+    "processing_status": "completed",
+    "created_at": "2026-12-04T21:11:19.000000Z",
+    "revealed_at": "2026-12-04T21:11:27.000000Z"
+}
