@@ -1,0 +1,22 @@
+{
+    "round_id": "f8e8f7ba-3137-4736-9648-38c643e371da",
+    "draw_title": "NYEDecs",
+    "competition_url": "https://rushcompetitions.co.uk/admin/products/nyedecs",
+    "operator": {
+        "name": "Rush Competitions Ltd",
+        "website": "https://rushcompetitions.co.uk",
+        "company_number": "13689949"
+    },
+    "drand_server_seed": "eb31a37a665fb9cede565907cf0657ec5c2781fb1e2d9003cb1163d7a14d1a1e",
+    "drand_seed_hash": "86c9b97ae3fe19f34fb556de4c7e771adc4cdfde4f89fa34aec1012db5656c4d0d4bd4ad0453ccc22adacc30d580e513",
+    "client_seed": "1796385282136",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 399,
+    "max_tickets": 399,
+    "combined_hash": "a5342f5f6e0400a6ac0950b0a8eacbbf6eabdbe4b6997b7944dfadb210dad771",
+    "result": "318",
+    "external_round_id": "34527308",
+    "processing_status": "completed",
+    "created_at": "2026-12-04T11:54:42.000000Z",
+    "revealed_at": "2026-12-04T11:54:48.000000Z"
+}
