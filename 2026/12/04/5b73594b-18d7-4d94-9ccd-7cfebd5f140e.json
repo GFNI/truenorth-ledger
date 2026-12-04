@@ -1,0 +1,22 @@
+{
+    "round_id": "5b73594b-18d7-4d94-9ccd-7cfebd5f140e",
+    "draw_title": "*BRAND NEW* LUKE HUMPHRIES W-MAX",
+    "competition_url": "https://northwestdartcomps.co.uk/admin/products/brand-new-luke-humphries-w-max",
+    "operator": {
+        "name": "THE NORTHERN DART GROUP LTD",
+        "website": "https://northwestdartcomps.co.uk",
+        "company_number": "16850312"
+    },
+    "drand_server_seed": "5ea0d67e067a4274de316e8c65016951a12edf402a62a54942afede6beb9c2e4",
+    "drand_seed_hash": "b73b893373d7ff21306d42d7da4084ed5ac8d5dd39b205f5028e9981e89c186c45e7308794a4630555ef6dd28a2cd635",
+    "client_seed": "1796416826318",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 170,
+    "max_tickets": 170,
+    "combined_hash": "28175b90f7e8630aa2e5a3a0962c87abd697cffe845d1a21d63691d745763db1",
+    "result": "129",
+    "external_round_id": "34537823",
+    "processing_status": "completed",
+    "created_at": "2026-12-04T20:40:26.000000Z",
+    "revealed_at": "2026-12-04T20:40:33.000000Z"
+}
