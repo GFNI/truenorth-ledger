@@ -1,0 +1,22 @@
+{
+    "round_id": "ff7a415d-affa-4a1a-a8a4-d30b0e0a0817",
+    "draw_title": "Lego Disney Beauty & The Beast Castle",
+    "competition_url": "https://thecashkings.co.uk/admin/products/lego-disney-beauty-the-beast-castle",
+    "operator": {
+        "name": "The Cash Kings",
+        "website": "https://thecashkings.rafflex.uk",
+        "company_number": "16150769"
+    },
+    "drand_server_seed": "ccf09ca31d66d69e1dd79a4fa624ef89f804e8f9a58e0b0785d153637605e28e",
+    "drand_seed_hash": "8d09fcc3cb71b85c9777367fa1589d551cfc799e2deebbbfc89e233458335f8448e4f3df6b58a2d6113632f034f11452",
+    "client_seed": "1796397551818",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 750,
+    "max_tickets": 750,
+    "combined_hash": "4ac38ddef76cf950269de48ac23a3fdf800db7caa00add5709b6cad785d797ee",
+    "result": "273",
+    "external_round_id": "34531398",
+    "processing_status": "completed",
+    "created_at": "2026-12-04T15:19:11.000000Z",
+    "revealed_at": "2026-12-04T15:19:18.000000Z"
+}
