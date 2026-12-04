@@ -1,0 +1,22 @@
+{
+    "round_id": "5dd4a66b-f509-4044-ad58-aa2108dd3de3",
+    "draw_title": "St. Nicks Spins!",
+    "competition_url": "https://luxuriousgiveaways.com/admin/products/st-nicks-spins",
+    "operator": {
+        "name": "Luxurious Giveaways Ltd",
+        "website": "https://luxuriousgiveaways.com",
+        "company_number": "12979755"
+    },
+    "drand_server_seed": "ea64906067fbd19200b4e5c7fb3280fe0f687814f794052f760814b415e374dd",
+    "drand_seed_hash": "a6a4d6fa907d910084e4c186930dc77d2887285c9a555c084ed73f76285858e9dbefa3076a1e7bed452ffa8e47bb43fa",
+    "client_seed": "1796422690511",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 180480,
+    "max_tickets": 280000,
+    "combined_hash": "9d838ce83b930e6cb4f29bf63becadf649f9c7c09ebcfb8f46999e520c0953ff",
+    "result": "2846",
+    "external_round_id": "34539777",
+    "processing_status": "completed",
+    "created_at": "2026-12-04T22:18:10.000000Z",
+    "revealed_at": "2026-12-04T22:18:15.000000Z"
+}
