@@ -1,0 +1,22 @@
+{
+    "round_id": "ed069927-1120-4ce5-bae8-d0e76ce756ee",
+    "draw_title": "£1000 For 1p",
+    "competition_url": "https://epiccompetitions.co.uk/admin/products/ps1000-for-1p-5",
+    "operator": {
+        "name": "Epic Competitions",
+        "website": "https://epiccompetitions.co.uk",
+        "company_number": "Epic Competitions"
+    },
+    "drand_server_seed": "2f3e1ac4e1f958a73b9ce804a1a65e39d1fd50c64bf8a9cd21433ba394f1a8f3",
+    "drand_seed_hash": "95662bb76a76b843387c45d465acf7cf7c57ea86800511b1c6744926a0595835db544d51c5935aa5502224e227b2ff5b",
+    "client_seed": "1796418279952",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 186988,
+    "max_tickets": 250000,
+    "combined_hash": "892a3edfe3d1bf904b4d952de92e04c00e1543d7dc2e6fe05f05c1b3b171e07c",
+    "result": "143290",
+    "external_round_id": "34538307",
+    "processing_status": "completed",
+    "created_at": "2026-12-04T21:04:40.000000Z",
+    "revealed_at": "2026-12-04T21:04:45.000000Z"
+}
