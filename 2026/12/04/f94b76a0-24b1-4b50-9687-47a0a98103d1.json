@@ -1,0 +1,22 @@
+{
+    "round_id": "f94b76a0-24b1-4b50-9687-47a0a98103d1",
+    "draw_title": "1993 ALDERNEY CORONATION ANNIVERSARY £1 SILVER PROOF COIN OR £10 CASH",
+    "competition_url": "https://goldbankcomps.co.uk/admin/products/1993-alderney-coronation-anniversary-ps1-silver-proof-coin-or-ps10-cash",
+    "operator": {
+        "name": "JWE Competitions Limited",
+        "website": "https://www.goldbankcomps.co.uk",
+        "company_number": "16174576"
+    },
+    "drand_server_seed": "10a60480699ef7f04166e8d630ac7e894523a347c477cce11f62322ca6d4fa48",
+    "drand_seed_hash": "b3bcfdbd25de2b30183ce70599c87d1f54ea621705f1e8267bd73bcd97e18da8ceb384bbd397a31be47bd5f10acdc457",
+    "client_seed": "1796428505806",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 22,
+    "max_tickets": 50,
+    "combined_hash": "86a48e7f14e2a9884c5e3a6bce15104f6cb0e0d2eae62863d758026cae1cceb2",
+    "result": "13",
+    "external_round_id": "34541716",
+    "processing_status": "completed",
+    "created_at": "2026-12-04T23:55:05.000000Z",
+    "revealed_at": "2026-12-04T23:55:12.000000Z"
+}
