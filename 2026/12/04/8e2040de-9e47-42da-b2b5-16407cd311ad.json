@@ -1,0 +1,22 @@
+{
+    "round_id": "8e2040de-9e47-42da-b2b5-16407cd311ad",
+    "draw_title": "THE VELVETISER - PEBBLE",
+    "competition_url": "https://epiccompetitions.co.uk/admin/products/the-velvetiser-pebble",
+    "operator": {
+        "name": "Epic Competitions",
+        "website": "https://epiccompetitions.co.uk",
+        "company_number": "Epic Competitions"
+    },
+    "drand_server_seed": "f3a9668d004a8b108a5048fc253510b98fc74b0028bb77056148f8149e3526b7",
+    "drand_seed_hash": "8714af8dd600d3db01b24560d72c6e180350ae4c1d90c28df75d190efb782e8d14f7316fc0e9d2f2237f47c92e6d8072",
+    "client_seed": "1796418096317",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 267,
+    "max_tickets": 800,
+    "combined_hash": "a831a973a7b4122d9240719e43c494f227078b0f4c66bf31cdad71e11f72b8d9",
+    "result": "137",
+    "external_round_id": "34538246",
+    "processing_status": "completed",
+    "created_at": "2026-12-04T21:01:36.000000Z",
+    "revealed_at": "2026-12-04T21:01:42.000000Z"
+}
