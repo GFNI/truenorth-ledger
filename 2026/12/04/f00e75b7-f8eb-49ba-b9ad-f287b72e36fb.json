@@ -1,0 +1,22 @@
+{
+    "round_id": "f00e75b7-f8eb-49ba-b9ad-f287b72e36fb",
+    "draw_title": "🐍 Marv's In The Jungle Get Him Out Of There! 🐍",
+    "competition_url": "https://marvalouscompetitions.co.uk/admin/products/marvs-in-the-jungle-get-him-out-of-there",
+    "operator": {
+        "name": "Marvalous Competitions LTD",
+        "website": "https://marvalouscompetitions.co.uk",
+        "company_number": "16752993"
+    },
+    "drand_server_seed": "ddea27c6e53ce306811890b7c249d2943e0e9bf8325d87befff3a11dc3c7d22d",
+    "drand_seed_hash": "8ddf1907d4360d128da18ad469ba7cba599973e6df2cb6d8f8c13f6db8c88748a72deb7ace703113650e4100674111d4",
+    "client_seed": "1796413051142",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 69545,
+    "max_tickets": 365000,
+    "combined_hash": "1004bb883d1b3317f004f15511f0c7ba271a28349cec5d63259f868a84f279c4",
+    "result": "297649",
+    "external_round_id": "34536565",
+    "processing_status": "completed",
+    "created_at": "2026-12-04T19:37:31.000000Z",
+    "revealed_at": "2026-12-04T19:37:39.000000Z"
+}
