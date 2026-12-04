@@ -1,0 +1,22 @@
+{
+    "round_id": "cd5ccae5-d620-4ad5-bd0b-1db815987aa9",
+    "draw_title": "THE MEAT MEN STEAK BOX 🥩",
+    "competition_url": "https://paramountprizes.co.uk/admin/products/the-meat-men-steak-box",
+    "operator": {
+        "name": "Paramount Prizes",
+        "website": "https://paramountprizes.co.uk",
+        "company_number": "Paramount Prizes"
+    },
+    "drand_server_seed": "d9e5d8d93fb1ae4de033362ea60496ff7adcf74cd07bbd5b0747476851aa571f",
+    "drand_seed_hash": "95bf2468b1fa789e6cf5454d10d655a1bf307b43f7d82ca0090e796dcc7cc48a497ce3860c3cb4f69f1f3abcae086eea",
+    "client_seed": "1796415030930",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 2260,
+    "max_tickets": 3500,
+    "combined_hash": "4b24e93aab5cab613fc2104c24bb0e6c24c7f339598e02105d95b55f54c4637b",
+    "result": "3208",
+    "external_round_id": "34537224",
+    "processing_status": "completed",
+    "created_at": "2026-12-04T20:10:30.000000Z",
+    "revealed_at": "2026-12-04T20:10:36.000000Z"
+}
