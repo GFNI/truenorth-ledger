@@ -1,0 +1,22 @@
+{
+    "round_id": "26e383cb-9b6b-43ad-a287-0f1a983a65c9",
+    "draw_title": "2022 TUVALU BART SIMPSON 1oz 999.9 FINE SILVER COIN OR £40 CASH",
+    "competition_url": "https://goldbankcomps.co.uk/admin/products/2022-tuvalu-bart-simpson-1oz-9999-fine-silver-coin-or-ps40-cash",
+    "operator": {
+        "name": "JWE Competitions Limited",
+        "website": "https://www.goldbankcomps.co.uk",
+        "company_number": "16174576"
+    },
+    "drand_server_seed": "d2d53947ba7e2fe60be5be06137f23f38ed3e4631775c613fc0bca712f64f5dd",
+    "drand_seed_hash": "80dc21ca224b36692ac88cdf23d1c6508534316473f46fa323cd3d3d1b76c2202dcd3607846f78026f876a32b944f4d3",
+    "client_seed": "1796428512648",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 124,
+    "max_tickets": 200,
+    "combined_hash": "be30eed009781606006546edff967809f46e763c8c02f9f083dac0f9be1b8819",
+    "result": "175",
+    "external_round_id": "34541718",
+    "processing_status": "completed",
+    "created_at": "2026-12-04T23:55:12.000000Z",
+    "revealed_at": "2026-12-04T23:55:18.000000Z"
+}
