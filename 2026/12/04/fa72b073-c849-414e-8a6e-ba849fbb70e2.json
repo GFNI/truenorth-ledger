@@ -1,0 +1,22 @@
+{
+    "round_id": "fa72b073-c849-414e-8a6e-ba849fbb70e2",
+    "draw_title": "GTA VI PLINKO EDITION",
+    "competition_url": "https://geardowncompetitions.com/admin/products/gta-vi-plinko-edition",
+    "operator": {
+        "name": "Gear Down Competitions",
+        "website": "https://geardowncompetitions.com",
+        "company_number": "12753994"
+    },
+    "drand_server_seed": "9f7dae4b896cba1ea156da5d4dec58021fd46efa83f7eadb5e96c599cc7895ed",
+    "drand_seed_hash": "b4312de7a5db9c332e5d752d6266b3217056ce602b5eb05e48cc614a282700ba43bf3d6307562af85937c9fef492e4eb",
+    "client_seed": "1796422360189",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 5431,
+    "max_tickets": 80000,
+    "combined_hash": "445122d54b725978ffab6c1bf51fad9455f7a46643e2c0a4ec57845518608b30",
+    "result": "36037",
+    "external_round_id": "34539667",
+    "processing_status": "completed",
+    "created_at": "2026-12-04T22:12:40.000000Z",
+    "revealed_at": "2026-12-04T22:12:45.000000Z"
+}
