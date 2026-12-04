@@ -1,0 +1,22 @@
+{
+    "round_id": "9c51e2a9-ef1d-4adc-be21-70d50e56888c",
+    "draw_title": "DAILY DRAW £250 CASH 4TH DECEMBER '26",
+    "competition_url": "https://magmacomps.co.uk/admin/products/daily-draw-ps250-cash-4th-december-26",
+    "operator": {
+        "name": "Magma Competitions Ltd",
+        "website": "https://magmacomps.rafflex.uk",
+        "company_number": "16657592"
+    },
+    "drand_server_seed": "9c24004421f66884f04ad9e65253e8d745cd05bcbf201a071224b2349be5081b",
+    "drand_seed_hash": "95b75dac7b0a19d528d1e2238dd0d68904bcdacfecac919ad1b36e7afd4890f5dcd6006d3971aecc456693a28fc876d2",
+    "client_seed": "1796422377815",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 298,
+    "max_tickets": 499,
+    "combined_hash": "89278dd1e3ff16266d6d6836b9e3955a54feb9a45d14efe147cf42c247674f34",
+    "result": "310",
+    "external_round_id": "34539673",
+    "processing_status": "completed",
+    "created_at": "2026-12-04T22:12:57.000000Z",
+    "revealed_at": "2026-12-04T22:13:03.000000Z"
+}
