@@ -1,0 +1,22 @@
+{
+    "round_id": "c688e001-b74c-4e3f-b8b9-cad7363f28f9",
+    "draw_title": "Forbidden Fruit",
+    "competition_url": "https://playerentry.co.uk/admin/products/forbidden-fruit",
+    "operator": {
+        "name": "Player Entry LTD",
+        "website": "https://playerentry.co.uk",
+        "company_number": "16263044"
+    },
+    "drand_server_seed": "a6dff0f54f86313a789880eee826190157b20d34d241ad6dbc5745ed778ab5ae",
+    "drand_seed_hash": "b22c9d7ed22cb8478f866d186a19767ccbdfd51fc70788770717e7f66e0770a64d6f22869392d449aacf2789162a9097",
+    "client_seed": "1796414434683",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 21195,
+    "max_tickets": 250000,
+    "combined_hash": "ff529fe6f11064abcc4d2203e478ffb3c342972de3e337131b39f2eaa623c06a",
+    "result": "201152",
+    "external_round_id": "34537026",
+    "processing_status": "completed",
+    "created_at": "2026-12-04T20:00:34.000000Z",
+    "revealed_at": "2026-12-04T20:00:42.000000Z"
+}
