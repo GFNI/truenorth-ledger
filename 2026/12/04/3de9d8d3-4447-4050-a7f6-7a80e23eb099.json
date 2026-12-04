@@ -1,0 +1,22 @@
+{
+    "round_id": "3de9d8d3-4447-4050-a7f6-7a80e23eb099",
+    "draw_title": "Disco Plinko – Win Up to £250! 🎶🪩",
+    "competition_url": "https://carleycomps.co.uk/admin/products/disco-plinko-win-up-to-ps250",
+    "operator": {
+        "name": "CarleyComps",
+        "website": "https://carleycomps.co.uk",
+        "company_number": "15848123"
+    },
+    "drand_server_seed": "f21d512c75a996ba8cc500beec2e78ad70af31f23e592c52f8bfaaa57cc0c6c8",
+    "drand_seed_hash": "80d0da265a6f5d93284444e558d249c22a7d9564e12ef0f29e782233653788f98af676fe1bdea3c1275c9b8b8acf0916",
+    "client_seed": "1796407356195",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 16341,
+    "max_tickets": 99999,
+    "combined_hash": "07538aaaf32d39434fdfc35cc6affa1f4cfe13e41859a096a874093f4a052c22",
+    "result": "20556",
+    "external_round_id": "34534666",
+    "processing_status": "completed",
+    "created_at": "2026-12-04T18:02:36.000000Z",
+    "revealed_at": "2026-12-04T18:02:42.000000Z"
+}
