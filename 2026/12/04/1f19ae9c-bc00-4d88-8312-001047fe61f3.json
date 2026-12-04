@@ -1,0 +1,22 @@
+{
+    "round_id": "1f19ae9c-bc00-4d88-8312-001047fe61f3",
+    "draw_title": "💜 DAY TWO! - PLUM ON THE DRUM! 💜",
+    "competition_url": "https://sweepstarz.co.uk/admin/products/plum-on-the-drum",
+    "operator": {
+        "name": "sweepstarz LTD",
+        "website": "https://sweepstarz.co.uk",
+        "company_number": "15392271"
+    },
+    "drand_server_seed": "b4d53752a48f050c5c7ce82a50899e54139eb69d28af7b156e3f17d226e32c61",
+    "drand_seed_hash": "85ea0adb01d1511543b872470186432a88e7e886bfc5d3c3bdd984d13659555714363e381f8a622aaf214cd300cb26ce",
+    "client_seed": "1796392450992",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 45,
+    "max_tickets": 45,
+    "combined_hash": "464edb474f5c3030331077a1abda812e5d7f21e4be34e7d2763a6491edc253cf",
+    "result": "34",
+    "external_round_id": "34529697",
+    "processing_status": "completed",
+    "created_at": "2026-12-04T13:54:10.000000Z",
+    "revealed_at": "2026-12-04T13:54:15.000000Z"
+}
