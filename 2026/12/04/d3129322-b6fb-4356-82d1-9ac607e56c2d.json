@@ -1,0 +1,22 @@
+{
+    "round_id": "d3129322-b6fb-4356-82d1-9ac607e56c2d",
+    "draw_title": "10k Fridays !!",
+    "competition_url": "https://epiccompetitions.co.uk/admin/products/10k-fridays",
+    "operator": {
+        "name": "Epic Competitions",
+        "website": "https://epiccompetitions.co.uk",
+        "company_number": "Epic Competitions"
+    },
+    "drand_server_seed": "807ab5ebdbc1c395355f779d5d7f53831a63a151c6bb46f58eb295aea7da0223",
+    "drand_seed_hash": "974ef5a3a4f2e10dfd6e0438f874dc9d7f7267e0c76c6b89116e5a78b2f91ebf7fde937c19d55e9eee97469f1b45fe23",
+    "client_seed": "1796418533980",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 429435,
+    "max_tickets": 430000,
+    "combined_hash": "bd3beb49a8ba5874a005520640f6d0386820725bd00e6de1c44707a59e9cbfd0",
+    "result": "33022",
+    "external_round_id": "34538392",
+    "processing_status": "completed",
+    "created_at": "2026-12-04T21:08:54.000000Z",
+    "revealed_at": "2026-12-04T21:09:00.000000Z"
+}
