@@ -1,0 +1,22 @@
+{
+    "round_id": "352f9ad9-a868-48c5-90f5-9170bba3487f",
+    "draw_title": "25K DIBBY AND DASHERS SAFE CRACKER",
+    "competition_url": "https://epiccompetitions.co.uk/admin/products/25k-dibby-and-dashers-safe-cracker",
+    "operator": {
+        "name": "Epic Competitions",
+        "website": "https://epiccompetitions.co.uk",
+        "company_number": "Epic Competitions"
+    },
+    "drand_server_seed": "e0b19a058aa83ddc81b90d3b2b17df3528afa1b78c74cff55083df09381decac",
+    "drand_seed_hash": "b853347c13441d2f1b169f3046ea7f3de2fa2198e531d145ae4f27692f1dc76da59c60e3694775f699e851a92c9ca86f",
+    "client_seed": "1796418457489",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 122832,
+    "max_tickets": 520000,
+    "combined_hash": "664e2db460b746c3a4b11471fd2c04e6528fb2289665b7fd5182ccdc72fc0f4a",
+    "result": "108071",
+    "external_round_id": "34538367",
+    "processing_status": "completed",
+    "created_at": "2026-12-04T21:07:37.000000Z",
+    "revealed_at": "2026-12-04T21:07:45.000000Z"
+}
