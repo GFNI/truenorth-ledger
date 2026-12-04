@@ -1,0 +1,22 @@
+{
+    "round_id": "5cb6ab43-d234-463a-bb21-bd0ba29a36b3",
+    "draw_title": "Advent Calendar Day 4",
+    "competition_url": "https://dreamcashgiveaways.co.uk/admin/products/advent-calendar-day-4",
+    "operator": {
+        "name": "Dream Cash Giveaways",
+        "website": "https://dreamcashgiveaways.co.uk",
+        "company_number": "15880861"
+    },
+    "drand_server_seed": "f789e5ffc6738bdf3799ca9e7d2cb82707365d728d70e7b12bf8ef006a808af4",
+    "drand_seed_hash": "8ea898726a0a926c252fc732fec2f273205bf258e3c75f914b127518b784691899173e69c669f43862b6f3897a674080",
+    "client_seed": "1796415012666",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 39,
+    "max_tickets": 100,
+    "combined_hash": "b77e87ea1958fa54a4ebb2393328ebc16c7d09738b2eeabf83c00b3e006fa2a4",
+    "result": "44",
+    "external_round_id": "34537218",
+    "processing_status": "completed",
+    "created_at": "2026-12-04T20:10:12.000000Z",
+    "revealed_at": "2026-12-04T20:10:18.000000Z"
+}
