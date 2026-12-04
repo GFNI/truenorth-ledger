@@ -1,0 +1,22 @@
+{
+    "round_id": "fc93c842-3523-4a6c-a7f4-849749f59c38",
+    "draw_title": "DAMO HETA GEO QP 90%",
+    "competition_url": "https://northwestdartcomps.co.uk/admin/products/damo-heta-geo-qp-90",
+    "operator": {
+        "name": "THE NORTHERN DART GROUP LTD",
+        "website": "https://northwestdartcomps.co.uk",
+        "company_number": "16850312"
+    },
+    "drand_server_seed": "8bcb553bc81f27e3262c6da135f76370ed2ba5a3c1a5107c0e16eaa1bca066a6",
+    "drand_seed_hash": "acd0ddc9bae7c0c6690b0374325bac0887a11614d17c1563ea1c1eca094d341cfee57a94ca5fd589e9dd698693cffc7d",
+    "client_seed": "1796415918777",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 66,
+    "max_tickets": 100,
+    "combined_hash": "6a3588541e7d4501af34d88be5a8f158da3e4879ed093d807902fa05e05e2d86",
+    "result": "15",
+    "external_round_id": "34537520",
+    "processing_status": "completed",
+    "created_at": "2026-12-04T20:25:18.000000Z",
+    "revealed_at": "2026-12-04T20:25:24.000000Z"
+}
