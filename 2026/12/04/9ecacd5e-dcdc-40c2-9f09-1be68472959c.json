@@ -1,0 +1,22 @@
+{
+    "round_id": "9ecacd5e-dcdc-40c2-9f09-1be68472959c",
+    "draw_title": "Domino DOUGH!🁗",
+    "competition_url": "https://competitionsne.co.uk/admin/products/domino-dough",
+    "operator": {
+        "name": "Competitions North East Limited",
+        "website": "https://competitionsne.co.uk",
+        "company_number": "15523698"
+    },
+    "drand_server_seed": "633c0b99cf9ed26c6991a4c86e2c707f95e2ee57292f7d646eae74149fc42ed9",
+    "drand_seed_hash": "9168bac4c61d798c66569dfb304df657314206639332572fadec3f1b77c519d6af7733fa32507fabe9054163e8bbff13",
+    "client_seed": "1796418636651",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 6954,
+    "max_tickets": 200000,
+    "combined_hash": "bb1c65447fd3fb2ac79fb3854ae71ca099479ebf7b6c69303abe244585d9f3a0",
+    "result": "77180",
+    "external_round_id": "34538426",
+    "processing_status": "completed",
+    "created_at": "2026-12-04T21:10:36.000000Z",
+    "revealed_at": "2026-12-04T21:10:42.000000Z"
+}
