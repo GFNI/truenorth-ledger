@@ -1,0 +1,22 @@
+{
+    "round_id": "319c1c23-be12-4fa2-9d18-a3fa336aa74f",
+    "draw_title": "WISH WHEEL WEDNESDAYS",
+    "competition_url": "https://luckypupprizes.co.uk/admin/products/wish-wheel-wednesdays-19",
+    "operator": {
+        "name": "Lucky Pup Prizes Limited",
+        "website": "https://luckypupprizes.co.uk",
+        "company_number": "16808618"
+    },
+    "drand_server_seed": "efc51033ac4d552ee901a95d40f7500c617ba8d152e3f03b57ea2d186b183ac0",
+    "drand_seed_hash": "92d6b4db494729ff1ac94b2fee256e14f88e4e879409f4e69929875fbed601de9e74f634008cd08fc98f3850bb069cb1",
+    "client_seed": "1796416496680",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 60,
+    "max_tickets": 100,
+    "combined_hash": "f10207d0fa7bd29771d2f8922b2e6d28c40e6579d0314ea9e39f4f28ddfd0903",
+    "result": "34",
+    "external_round_id": "34537713",
+    "processing_status": "completed",
+    "created_at": "2026-12-04T20:34:56.000000Z",
+    "revealed_at": "2026-12-04T20:35:03.000000Z"
+}
