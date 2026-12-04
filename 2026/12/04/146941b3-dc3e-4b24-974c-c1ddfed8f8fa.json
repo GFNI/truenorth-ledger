@@ -1,0 +1,22 @@
+{
+    "round_id": "146941b3-dc3e-4b24-974c-c1ddfed8f8fa",
+    "draw_title": "Apple AirPods Pro 3",
+    "competition_url": "https://allstarprizes.co.uk/admin/products/apple-airpods-pro-3",
+    "operator": {
+        "name": "All Star Prizes Limited",
+        "website": "https://allstar.rafflex.uk",
+        "company_number": "13128010"
+    },
+    "drand_server_seed": "02652b744b6585a7215902a3f223fe80195839aa9c3bd9b9e87114a543588721",
+    "drand_seed_hash": "98d984ec6d29707dc84ea83c72b81272d54140598c21eb5b84ba7914ed9ab775fb3f7ec370aebfb5a6be48680d0aec7f",
+    "client_seed": "1796418612645",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 7103,
+    "max_tickets": 10000,
+    "combined_hash": "118936ca0ae5b8f475c24234f5b2d06838eeafe583331725d41f69ca6eed8d5f",
+    "result": "1666",
+    "external_round_id": "34538418",
+    "processing_status": "completed",
+    "created_at": "2026-12-04T21:10:12.000000Z",
+    "revealed_at": "2026-12-04T21:10:18.000000Z"
+}
