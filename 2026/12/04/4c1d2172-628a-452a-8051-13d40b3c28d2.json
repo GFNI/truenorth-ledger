@@ -1,0 +1,22 @@
+{
+    "round_id": "4c1d2172-628a-452a-8051-13d40b3c28d2",
+    "draw_title": "VOUCHER VAULT FRIDAY",
+    "competition_url": "https://luckypupprizes.co.uk/admin/products/voucher-vault-friday-17",
+    "operator": {
+        "name": "Lucky Pup Prizes Limited",
+        "website": "https://luckypupprizes.co.uk",
+        "company_number": "16808618"
+    },
+    "drand_server_seed": "86e6b3a8d9c463ecfd34758571f4e9959538296fb2510ec360311083e5668d0c",
+    "drand_seed_hash": "b34bd7aa4c86b2591464be35d7a9d0a9cf5eda12b77217cebfb06272d452f063b3105303f4ee8d1f11cc939662279112",
+    "client_seed": "1796418650134",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 59,
+    "max_tickets": 100,
+    "combined_hash": "55a85317e7dd4c6bddf24d4ee4c10f5c4cdd6d1989d750c2a07f91b28f78ff52",
+    "result": "50",
+    "external_round_id": "34538431",
+    "processing_status": "completed",
+    "created_at": "2026-12-04T21:10:50.000000Z",
+    "revealed_at": "2026-12-04T21:10:57.000000Z"
+}
