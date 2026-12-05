@@ -1,0 +1,22 @@
+{
+    "round_id": "364f45af-22bc-4e88-99ab-90b4df7d9751",
+    "draw_title": "Sofa Club Sofa or Cash",
+    "competition_url": "https://chaotic.co.uk/competition/sofa-club-sofa-or-cash-5894",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "244f9b93fcfe16e1b33c1a610d6161605c5cae14c0230b0c4d10218694f880cd",
+    "drand_seed_hash": "b8f6df59dabdd7e0202be765ab16d5cb2bbbf36e8735f1825b5fbad554b819dcc9ceeaeadb971b620aa6ca3af81135ff",
+    "client_seed": "1796505204173",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 27999,
+    "max_tickets": 27999,
+    "combined_hash": "9da0ec39a2b8cb5c11a25f77f8e8dbfd578d98d27abe2f4054ef8249e3a3a9c9",
+    "result": "19634",
+    "external_round_id": "34567282",
+    "processing_status": "completed",
+    "created_at": "2026-12-05T21:13:24.000000Z",
+    "revealed_at": "2026-12-05T21:13:30.000000Z"
+}
