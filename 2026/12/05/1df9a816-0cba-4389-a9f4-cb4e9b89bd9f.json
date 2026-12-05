@@ -1,0 +1,22 @@
+{
+    "round_id": "1df9a816-0cba-4389-a9f4-cb4e9b89bd9f",
+    "draw_title": "Horoscope Hunter",
+    "competition_url": "https://chaotic.co.uk/competition/horoscope-hunter-2204",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "44bfc33feb05cf68701b99b78d73f9b4bd093b8834a878958a2b1f8b96fa269b",
+    "drand_seed_hash": "a01a08534745cfbe9392be53316fb9e992ea94d8cb6a91fdd15924dff90c6191f97f2470bf8907983dc54dbba8a48db0",
+    "client_seed": "1796504931040",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 299999,
+    "max_tickets": 299999,
+    "combined_hash": "131bd51ec0f58caa25f3a76ac749129ca210544b33093f7dab4c1e3bc5171b12",
+    "result": "84304",
+    "external_round_id": "34567191",
+    "processing_status": "completed",
+    "created_at": "2026-12-05T21:08:51.000000Z",
+    "revealed_at": "2026-12-05T21:08:57.000000Z"
+}
