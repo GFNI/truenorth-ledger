@@ -1,0 +1,22 @@
+{
+    "round_id": "90988a07-227e-4386-b71a-273288ac8303",
+    "draw_title": "Apple Pencil Pro",
+    "competition_url": "https://thecashkings.co.uk/admin/products/apple-pencil-pro",
+    "operator": {
+        "name": "The Cash Kings",
+        "website": "https://thecashkings.rafflex.uk",
+        "company_number": "16150769"
+    },
+    "drand_server_seed": "69dbbcb7fa6f7e69721cde758ebf284a7c003907c8a2f6808b1aec320a98dc65",
+    "drand_seed_hash": "b651aeeb153ab35f13ba0b4a752000f58def9312bcd037e9f7b588a9406646dcaa0b0cd04d29f7b42fff1ebc13112748",
+    "client_seed": "1796505132515",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 650,
+    "max_tickets": 650,
+    "combined_hash": "d8461e3872181aa61e0cacf8591f1b7a8191a54473e6dab5f9555132a67eded9",
+    "result": "213",
+    "external_round_id": "34567258",
+    "processing_status": "completed",
+    "created_at": "2026-12-05T21:12:12.000000Z",
+    "revealed_at": "2026-12-05T21:12:18.000000Z"
+}
