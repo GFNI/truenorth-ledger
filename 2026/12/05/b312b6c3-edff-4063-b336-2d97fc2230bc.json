@@ -1,0 +1,22 @@
+{
+    "round_id": "b312b6c3-edff-4063-b336-2d97fc2230bc",
+    "draw_title": "Cash After Dark",
+    "competition_url": "https://chaotic.co.uk/competition/cash-after-dark-5247",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "cf9944a9b90b848599c9223f8b8de5aca41a9994aad674f835ff8e243eea4943",
+    "drand_seed_hash": "a7acd594183f4f8ccc0161d2a679e2785fb5b42fbbf1ec7b7dee87bd4f7bcf764c50ca59f435d237a957690b2424b7cf",
+    "client_seed": "1796503603393",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 2000,
+    "max_tickets": 2000,
+    "combined_hash": "ff0d252fdebe26d4208767bb9b860e3a1b305ec3e8aee35df44078b45d836f11",
+    "result": "1568",
+    "external_round_id": "34566749",
+    "processing_status": "completed",
+    "created_at": "2026-12-05T20:46:43.000000Z",
+    "revealed_at": "2026-12-05T20:46:51.000000Z"
+}
