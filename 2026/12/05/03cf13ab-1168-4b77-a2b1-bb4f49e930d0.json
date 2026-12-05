@@ -1,0 +1,22 @@
+{
+    "round_id": "03cf13ab-1168-4b77-a2b1-bb4f49e930d0",
+    "draw_title": "£500 Daily Cash Draw 4 Dec 2026",
+    "competition_url": "https://kiltedcompetitions.co.uk/admin/products/club-daily-1-20261204",
+    "operator": {
+        "name": "Kilted Competitions Limited",
+        "website": "https://kilted.rafflex.uk",
+        "company_number": "Kilted Competitions Limited"
+    },
+    "drand_server_seed": "3c2f9a6f5797e3a2cd4f7ac4ca49177dc79fed630ef64bfe28bedeaf08ebf0f8",
+    "drand_seed_hash": "a0ef46ebced2b1dc6e12ffa6c1fdc31bdf86a5fe55686d7935d8d049ef487676e139b242c55eea7aaabd498574696616",
+    "client_seed": "1796463985110",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 13891,
+    "max_tickets": 17290,
+    "combined_hash": "fd0d06224b1b04da1caefa8dfd7b31d46f3e5746ee751eaff715f7a26161aca0",
+    "result": "10082",
+    "external_round_id": "34553543",
+    "processing_status": "completed",
+    "created_at": "2026-12-05T09:46:25.000000Z",
+    "revealed_at": "2026-12-05T09:46:33.000000Z"
+}
