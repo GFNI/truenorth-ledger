@@ -1,0 +1,22 @@
+{
+    "round_id": "b34ef5e7-9b71-4d28-8d8e-4c2d7133bc81",
+    "draw_title": "SAM'S TOWN LAS VEGAS $10 GAMING TOKEN .999 FINE SILVER OR £25 CASH",
+    "competition_url": "https://goldbankcomps.co.uk/admin/products/sams-town-las-vegas-10-gaming-token-999-fine-silver-or-ps25-cash",
+    "operator": {
+        "name": "JWE Competitions Limited",
+        "website": "https://www.goldbankcomps.co.uk",
+        "company_number": "16174576"
+    },
+    "drand_server_seed": "721dcf66a52555f241a0dddccde3c5c6193683674eeb01af2a39684b2b3dac27",
+    "drand_seed_hash": "a45ce63a97699ea8a3b33d67c5bd99516e9d148558018ff4d24773335ce99e9ac78cb7e5c9d2ed15e166b73f1f36eeca",
+    "client_seed": "1796514912609",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 49,
+    "max_tickets": 200,
+    "combined_hash": "d832890838f9c337e5e6bf5630d9c9191dc74d2d73a7cf94743c5744fbab78d6",
+    "result": "177",
+    "external_round_id": "34570518",
+    "processing_status": "completed",
+    "created_at": "2026-12-05T23:55:12.000000Z",
+    "revealed_at": "2026-12-05T23:55:18.000000Z"
+}
