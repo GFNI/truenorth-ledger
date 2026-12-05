@@ -1,0 +1,22 @@
+{
+    "round_id": "ee6c9880-f6c0-499c-8c59-19cf9208f98e",
+    "draw_title": "Jura 1993 Rare Vintage",
+    "competition_url": "https://thewhiskyconnection.com/admin/products/jura-1993-rare-vintage-2",
+    "operator": {
+        "name": "The Whisky Connection",
+        "website": "https://thewhiskyconnection.com",
+        "company_number": "SC866375"
+    },
+    "drand_server_seed": "0321e606f11cc734c9969dae5a922037974d1e05960fe12a0d3dd11f9b42b7f8",
+    "drand_seed_hash": "96dee7e947171fc955c5af503b2d6cb5974d129dc60e719c7a46422a895807efcafb5bb341d48283910265b122cac7ac",
+    "client_seed": "1796497431957",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 20,
+    "max_tickets": 20,
+    "combined_hash": "adfc4e11e05b083a9f0e71652875f68188e3134e68569ab1dc4f15d0416027be",
+    "result": "6",
+    "external_round_id": "34564692",
+    "processing_status": "completed",
+    "created_at": "2026-12-05T19:03:52.000000Z",
+    "revealed_at": "2026-12-05T19:04:00.000000Z"
+}
