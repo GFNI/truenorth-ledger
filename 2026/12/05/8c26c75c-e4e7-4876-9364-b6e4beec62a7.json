@@ -1,0 +1,22 @@
+{
+    "round_id": "8c26c75c-e4e7-4876-9364-b6e4beec62a7",
+    "draw_title": "2020 SOUTH AFRICA KRUGERRAND 1oz FINE SILVER COIN OR £40 CASH",
+    "competition_url": "https://goldbankcomps.co.uk/admin/products/2020-south-africa-krugerrand-1oz-fine-silver-coin-or-ps40-cash",
+    "operator": {
+        "name": "JWE Competitions Limited",
+        "website": "https://www.goldbankcomps.co.uk",
+        "company_number": "16174576"
+    },
+    "drand_server_seed": "7489dc9753aeb4e2173bfa17fc8937c9c1aa787009bb975abe5919c6e1779028",
+    "drand_seed_hash": "a7e0840ec30561b1c2fd30069f730082c8a416026ab5144b9c0a14c3b696708d2cec7c84ac784332b66592e15acdbb02",
+    "client_seed": "1796514906708",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 56,
+    "max_tickets": 100,
+    "combined_hash": "8fa68ae9d503b6b9ed6c87030774732f09ddd3ef04dfb3e16aa8fb5b4347886d",
+    "result": "36",
+    "external_round_id": "34570516",
+    "processing_status": "completed",
+    "created_at": "2026-12-05T23:55:06.000000Z",
+    "revealed_at": "2026-12-05T23:55:12.000000Z"
+}
