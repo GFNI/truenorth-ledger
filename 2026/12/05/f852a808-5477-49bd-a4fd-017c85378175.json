@@ -1,0 +1,22 @@
+{
+    "round_id": "f852a808-5477-49bd-a4fd-017c85378175",
+    "draw_title": "Festive Cash Frenzy",
+    "competition_url": "https://chaotic.co.uk/competition/festive-cash-frenzy-8996",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "3fafdf18d18c7b429a65f867541e0595ed27b527372ac307185fc6634a31e734",
+    "drand_seed_hash": "aabee4738c176c051f35ed7f2d841393b0b82168a8c8127cdf5d1a8b0e881d781fa7054342868f3d036e0786b68ebfef",
+    "client_seed": "1796503943705",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 15000,
+    "max_tickets": 15000,
+    "combined_hash": "7d58eb6df667a820a521938b7178693ccf92970d28cdc8e6ac7a7e4b0907a3e0",
+    "result": "10158",
+    "external_round_id": "34566862",
+    "processing_status": "completed",
+    "created_at": "2026-12-05T20:52:23.000000Z",
+    "revealed_at": "2026-12-05T20:52:30.000000Z"
+}
