@@ -1,0 +1,22 @@
+{
+    "round_id": "7e103176-f518-45c3-9c48-ed3991a8db66",
+    "draw_title": "Santa's Festive Spin",
+    "competition_url": "https://chaotic.co.uk/competition/santas-festive-spin-1693",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "2e4c04c5449d70c158e68d318b3b1a9839d80e8c7f8540bb01bc8cced47af1be",
+    "drand_seed_hash": "8d267db788920062fc3c5c56afef656e57b5d6d6f8a7e0462f8bcfb98044d49581d9e3a5f2ff0da2b6ae117357f36a37",
+    "client_seed": "1796504325127",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 5000,
+    "max_tickets": 5000,
+    "combined_hash": "79b768d3eb34abed88ee9756ad414b190255c21b1b10e43220ed0571407532c0",
+    "result": "290",
+    "external_round_id": "34566989",
+    "processing_status": "completed",
+    "created_at": "2026-12-05T20:58:45.000000Z",
+    "revealed_at": "2026-12-05T20:58:51.000000Z"
+}
