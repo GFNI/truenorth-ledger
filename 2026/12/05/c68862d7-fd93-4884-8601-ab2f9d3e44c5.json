@@ -1,0 +1,22 @@
+{
+    "round_id": "c68862d7-fd93-4884-8601-ab2f9d3e44c5",
+    "draw_title": "OMEN Max Gaming Laptop",
+    "competition_url": "https://chaotic.co.uk/competition/omex-max-gaming-laptop",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "0baacfced6fce5e83aa4c76132be9a9e4a1dfcc90cd6fa43ef6a94ab715e1818",
+    "drand_seed_hash": "a236c80fb4edba7710083bb7fb25a9b5d99bc99f9ec57babd2e81ea1417a66aaddd5885c1b4df1538f37635946c0dc93",
+    "client_seed": "1796505292259",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 2499,
+    "max_tickets": 2499,
+    "combined_hash": "03787e1b9e461ca785875bd804174b0f9470845ffd8df2175d57d8f90aabdd71",
+    "result": "175",
+    "external_round_id": "34567312",
+    "processing_status": "completed",
+    "created_at": "2026-12-05T21:14:52.000000Z",
+    "revealed_at": "2026-12-05T21:15:00.000000Z"
+}
