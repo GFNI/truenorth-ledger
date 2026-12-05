@@ -1,0 +1,22 @@
+{
+    "round_id": "6fa48791-a613-497f-8321-bcc5619a12c9",
+    "draw_title": "Kilted Site Credit Instant Wins",
+    "competition_url": "https://kiltedcompetitions.co.uk/admin/products/kilted-site-credit-instant-wins-12",
+    "operator": {
+        "name": "Kilted Competitions Limited",
+        "website": "https://kilted.rafflex.uk",
+        "company_number": "Kilted Competitions Limited"
+    },
+    "drand_server_seed": "766a0645423967e152bade58c7edf8413f476946468badb645a1766726971c82",
+    "drand_seed_hash": "84ea11912855770c1031f22825a06bf5e55fab5a0a3ecfbee2679e9959a6f8dcff764bbd393fc56713925e81e992a891",
+    "client_seed": "1796463870629",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1934,
+    "max_tickets": 5000,
+    "combined_hash": "0fb5be463bfac35cc3897571c32995ea1100614fbafdd7cb825c7d755fce2587",
+    "result": "3312",
+    "external_round_id": "34553504",
+    "processing_status": "completed",
+    "created_at": "2026-12-05T09:44:30.000000Z",
+    "revealed_at": "2026-12-05T09:44:36.000000Z"
+}
