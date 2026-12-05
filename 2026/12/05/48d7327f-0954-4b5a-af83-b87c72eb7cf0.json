@@ -1,0 +1,22 @@
+{
+    "round_id": "48d7327f-0954-4b5a-af83-b87c72eb7cf0",
+    "draw_title": "London stay + £500 — Free Draw",
+    "competition_url": "https://winraff.co.uk/admin/products/london-stay-500-free-draw",
+    "operator": {
+        "name": "Winraff Ltd",
+        "website": "https://winraff.co.uk",
+        "company_number": "16633512"
+    },
+    "drand_server_seed": "515c7b119d659947e923418ce7633786e82a48278537f012511157317209786d",
+    "drand_seed_hash": "a3ab63a3859645e37ed0f14fee4fdf0072cc9cc745d7a441961c270f94b47151a86a76157a0f4fb22e15d1f52a382c80",
+    "client_seed": "1796494219132",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 544,
+    "max_tickets": 2000,
+    "combined_hash": "91b5eeaeabd6acb7b4c8d46f147ac4c158b85624a1a5af3d4a0c747a57e79d36",
+    "result": "1634",
+    "external_round_id": "34563621",
+    "processing_status": "completed",
+    "created_at": "2026-12-05T18:10:19.000000Z",
+    "revealed_at": "2026-12-05T18:10:27.000000Z"
+}
