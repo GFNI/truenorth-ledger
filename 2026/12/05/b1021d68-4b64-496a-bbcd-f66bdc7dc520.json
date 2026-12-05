@@ -1,0 +1,22 @@
+{
+    "round_id": "b1021d68-4b64-496a-bbcd-f66bdc7dc520",
+    "draw_title": "Grinch Onesie 💚",
+    "competition_url": "https://paramountprizes.co.uk/admin/products/grinch-onesie",
+    "operator": {
+        "name": "Paramount Prizes",
+        "website": "https://paramountprizes.co.uk",
+        "company_number": "Paramount Prizes"
+    },
+    "drand_server_seed": "a0bb193c546fcd52be24fa4dc6e07f85409be469b13b01ba34f3d385f24b4b3f",
+    "drand_seed_hash": "af370266997b70e96086daf5c0a28338faa980467ee6ca1f1153565f9c38eda942776d0b0d43fef0950159be0f428b68",
+    "client_seed": "1796501448488",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 753,
+    "max_tickets": 1000,
+    "combined_hash": "64934f6fdd671b7e735bdd7e9947cf2e1d7d29806f710a7f116afcc8a7988a7c",
+    "result": "53",
+    "external_round_id": "34566030",
+    "processing_status": "completed",
+    "created_at": "2026-12-05T20:10:48.000000Z",
+    "revealed_at": "2026-12-05T20:10:54.000000Z"
+}
