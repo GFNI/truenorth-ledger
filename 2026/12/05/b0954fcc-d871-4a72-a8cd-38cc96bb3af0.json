@@ -1,0 +1,22 @@
+{
+    "round_id": "b0954fcc-d871-4a72-a8cd-38cc96bb3af0",
+    "draw_title": "2,000 Tickets into Plinko comp! 😍",
+    "competition_url": "https://paramountprizes.co.uk/admin/products/2000-tickets-into-plinko-comp-6",
+    "operator": {
+        "name": "Paramount Prizes",
+        "website": "https://paramountprizes.co.uk",
+        "company_number": "Paramount Prizes"
+    },
+    "drand_server_seed": "c7eed4b39e79441fd93b6429588881def8ae571465d5a44981d5d0b75ccc76e0",
+    "drand_seed_hash": "a2d61858173837c7e39b807ba02ffa1c06cab835a6504cc56018c20a98a36d4719429b86aa94a0d50151d032e6a27ca9",
+    "client_seed": "1796501436517",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 5228,
+    "max_tickets": 8000,
+    "combined_hash": "b7f700690e547abbd3780848bd80e34d18a000252c1edfb4c23f272780932662",
+    "result": "7096",
+    "external_round_id": "34566026",
+    "processing_status": "completed",
+    "created_at": "2026-12-05T20:10:36.000000Z",
+    "revealed_at": "2026-12-05T20:10:42.000000Z"
+}
