@@ -1,0 +1,22 @@
+{
+    "round_id": "1c7d8804-4e75-4e9a-a914-67f9805181d8",
+    "draw_title": "£2000 FOR 2P",
+    "competition_url": "https://epiccompetitions.co.uk/admin/products/ps2000-for-2p",
+    "operator": {
+        "name": "Epic Competitions",
+        "website": "https://epiccompetitions.co.uk",
+        "company_number": "Epic Competitions"
+    },
+    "drand_server_seed": "8a024f6740161325168b0bd54837bb005cd0d0e6d94da21787a23dd88ccd32b1",
+    "drand_seed_hash": "b268c9d9b221bb35271e070c5b028e1c4a38d2816ab8ed2c0ca356a134c2f83a868baa26bcf2bf1ba028d4d193523ff5",
+    "client_seed": "1796591224268",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 200000,
+    "max_tickets": 200000,
+    "combined_hash": "f67771dca94849485743e29b999b527b19b73c66fd53f991372c67333c4f057d",
+    "result": "23799",
+    "external_round_id": "34595956",
+    "processing_status": "completed",
+    "created_at": "2026-12-06T21:07:04.000000Z",
+    "revealed_at": "2026-12-06T21:07:12.000000Z"
+}
