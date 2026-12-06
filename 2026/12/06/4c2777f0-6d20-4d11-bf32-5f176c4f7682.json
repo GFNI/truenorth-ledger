@@ -1,0 +1,22 @@
+{
+    "round_id": "4c2777f0-6d20-4d11-bf32-5f176c4f7682",
+    "draw_title": "Stocking Stuffers - £150 Jellycat Bundle",
+    "competition_url": "https://bestoddsuk.co.uk/admin/products/stocking-stuffers-ps150-jellycat-bundle",
+    "operator": {
+        "name": "Best Odds Uk Ltd",
+        "website": "https://bestoddsuk.co.uk",
+        "company_number": "17500404"
+    },
+    "drand_server_seed": "803f4b9eb4e426871269047bc82a07021bf5b6c3a2b39e8d6773df6826e6fda9",
+    "drand_seed_hash": "b024710b68025878dbdc1070571bbbb092f0abca95cabbd9034062eb345c0c6dbef4989f96ff1a56cbcbed955aa3467f",
+    "client_seed": "1796589780253",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1773,
+    "max_tickets": 3000,
+    "combined_hash": "6b55f373452aae61cbd05726dc300b508abb99e2659dac6be48f2724b4780da0",
+    "result": "956",
+    "external_round_id": "34595474",
+    "processing_status": "completed",
+    "created_at": "2026-12-06T20:43:00.000000Z",
+    "revealed_at": "2026-12-06T20:43:06.000000Z"
+}
