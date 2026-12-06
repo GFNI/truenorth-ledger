@@ -1,0 +1,22 @@
+{
+    "round_id": "4fc6c167-bd4f-4b54-8aab-48afea86da7c",
+    "draw_title": "Stocking Stuffers - 1g Gold Bar",
+    "competition_url": "https://bestoddsuk.co.uk/admin/products/stocking-stuffers-1g-gold-bar",
+    "operator": {
+        "name": "Best Odds Uk Ltd",
+        "website": "https://bestoddsuk.co.uk",
+        "company_number": "17500404"
+    },
+    "drand_server_seed": "03234ba1f81bd22266755524b4695a302e401b42912d869f4fd80ed09067d35e",
+    "drand_seed_hash": "929eac850c5a64bc72a5d111f4824ba93790e1013cb8125058e246b53204794dce967d3ae9857083a075ffc360959af3",
+    "client_seed": "1796589829446",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 2557,
+    "max_tickets": 3000,
+    "combined_hash": "6d002d7fbf79f002871073e6cecb9881750dd84236ea71f25411c7dd2553fca2",
+    "result": "1662",
+    "external_round_id": "34595491",
+    "processing_status": "completed",
+    "created_at": "2026-12-06T20:43:49.000000Z",
+    "revealed_at": "2026-12-06T20:43:57.000000Z"
+}
