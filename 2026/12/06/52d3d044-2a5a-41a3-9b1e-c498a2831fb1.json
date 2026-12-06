@@ -1,0 +1,22 @@
+{
+    "round_id": "52d3d044-2a5a-41a3-9b1e-c498a2831fb1",
+    "draw_title": "Two Tickets to Fury Vs AJ plus £250 spends. Instant wins available",
+    "competition_url": "https://nuclearcompetitions.co.uk/admin/products/two-tickets-to-fury-vs-aj-plus-ps250-spends-instant-wins-available",
+    "operator": {
+        "name": "Nuclear competitions Ltd",
+        "website": "https://nuclearcompetitions.co.uk",
+        "company_number": "16220841"
+    },
+    "drand_server_seed": "bf7f5f80af5213763923aa7ba38b7120bbfdfb461bd359054181e977433412f5",
+    "drand_seed_hash": "8563322921dca2f9f8cd0f4988e4b605567154569008d6836c7e23c858726cb0f5bfea851734d4a4b1400f6f79d405cf",
+    "client_seed": "1796588007494",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1532,
+    "max_tickets": 5000,
+    "combined_hash": "dd06c752aa9e30d90bbfb431a3f07cd4a03d27758d2453bce2aa46fc4a4979f0",
+    "result": "134",
+    "external_round_id": "34594883",
+    "processing_status": "completed",
+    "created_at": "2026-12-06T20:13:27.000000Z",
+    "revealed_at": "2026-12-06T20:13:33.000000Z"
+}
