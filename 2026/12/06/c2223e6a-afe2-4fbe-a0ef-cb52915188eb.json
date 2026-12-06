@@ -1,0 +1,22 @@
+{
+    "round_id": "c2223e6a-afe2-4fbe-a0ef-cb52915188eb",
+    "draw_title": "£100 SUPERMARKET VOUCHER! 06/12",
+    "competition_url": "https://goatcompetitionsni.co.uk/admin/products/ps100-supermarket-voucher-0612-2",
+    "operator": {
+        "name": "GOAT COMPETITIONS NI",
+        "website": "https://goatcompetitionsni.co.uk",
+        "company_number": "NI696153"
+    },
+    "drand_server_seed": "1065829e7a31982299daf537868756b332a6708dfb0c5b10c890d204955114d7",
+    "drand_seed_hash": "8b22720bbc708fb8880c01dd5762b5a00b101eded0741abdc56f16a2733bec64e3b9b319d750eb2473e3aa3b0591692b",
+    "client_seed": "1796594835716",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 114,
+    "max_tickets": 250,
+    "combined_hash": "f3159afee5779b6789fec23b7ad6b3ba3416590dfe777776f5fd180e074207d4",
+    "result": "28",
+    "external_round_id": "34597159",
+    "processing_status": "completed",
+    "created_at": "2026-12-06T22:07:15.000000Z",
+    "revealed_at": "2026-12-06T22:07:21.000000Z"
+}
