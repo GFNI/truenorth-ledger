@@ -1,0 +1,22 @@
+{
+    "round_id": "48f51bf8-512f-45ff-bb26-91d63bebe03a",
+    "draw_title": "£100s & £1000s",
+    "competition_url": "https://spin2wincompetitions.co.uk/admin/products/ps100s-ps1000s",
+    "operator": {
+        "name": "Spin2wincompetitions",
+        "website": "https://spin2wincompetitions.co.uk",
+        "company_number": "16414401"
+    },
+    "drand_server_seed": "d8774fda15cb29cecebff09892b04238baa5c77e06c5d9ec5454036e9a6c0d39",
+    "drand_seed_hash": "a53e00b4efcd5e1a03f5bbcd98513d6cc4241328a4b677e6af76efbefcc5f64918f098eef29f458ee071459de17fe2c3",
+    "client_seed": "1796592488613",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 8679,
+    "max_tickets": 50000,
+    "combined_hash": "7c930708f8cacdddb67bbf3e50ade2f67f7609693cd96d01919a7bb8061395e8",
+    "result": "14237",
+    "external_round_id": "34596377",
+    "processing_status": "completed",
+    "created_at": "2026-12-06T21:28:08.000000Z",
+    "revealed_at": "2026-12-06T21:28:15.000000Z"
+}
