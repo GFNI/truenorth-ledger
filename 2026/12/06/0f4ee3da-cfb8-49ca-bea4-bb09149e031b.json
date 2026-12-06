@@ -1,0 +1,22 @@
+{
+    "round_id": "0f4ee3da-cfb8-49ca-bea4-bb09149e031b",
+    "draw_title": "TONIES BOX 2 ADVENTURE BUNDLE",
+    "competition_url": "https://epiccompetitions.co.uk/admin/products/tonies-box-2-adventure-bundle",
+    "operator": {
+        "name": "Epic Competitions",
+        "website": "https://epiccompetitions.co.uk",
+        "company_number": "Epic Competitions"
+    },
+    "drand_server_seed": "c3e8b66323622d4330c56c652a1e0c53398624c818cc40c61680330f9c46b363",
+    "drand_seed_hash": "86eb814d63e6f679258928da3d5f40354098ba4fb960b87ecfc9d4c892f8da1ab3ae7b70caabbe47b22a945fef83c160",
+    "client_seed": "1796591069233",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1570,
+    "max_tickets": 3000,
+    "combined_hash": "909e19ceaa22a638860d9ce0ef4063b86f32735841525dee2a72cc417c7a1887",
+    "result": "489",
+    "external_round_id": "34595904",
+    "processing_status": "completed",
+    "created_at": "2026-12-06T21:04:29.000000Z",
+    "revealed_at": "2026-12-06T21:04:36.000000Z"
+}
