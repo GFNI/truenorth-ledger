@@ -1,0 +1,22 @@
+{
+    "round_id": "6684fe7b-5acd-4e2a-8c26-1825a2d594d6",
+    "draw_title": "SLEIGH THE SLOTS",
+    "competition_url": "https://trinityclubcompetitions.co.uk/admin/products/sleigh-the-slots",
+    "operator": {
+        "name": "TRINITY CLUB COMPETITIONS",
+        "website": "https://trinityclub.rafflex.uk",
+        "company_number": "12594164"
+    },
+    "drand_server_seed": "107a42766166606c00e14a854eed008a217bdd3d13188dec14e518b89afdefe0",
+    "drand_seed_hash": "a8de6d5b71d0d997917b85186c347ba95aa32643d9087b5f338a746098d2a590fddcfe0bae0b7860e35e926fcb78e5d4",
+    "client_seed": "1796590097873",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 17839,
+    "max_tickets": 18000,
+    "combined_hash": "d55f988595d66188a325b8e7d42520699f08dfad7330ecd7dd0cfc73244309e8",
+    "result": "13734",
+    "external_round_id": "34595580",
+    "processing_status": "completed",
+    "created_at": "2026-12-06T20:48:17.000000Z",
+    "revealed_at": "2026-12-06T20:48:24.000000Z"
+}
