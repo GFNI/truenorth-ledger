@@ -1,0 +1,22 @@
+{
+    "round_id": "94b2db7a-2f4b-4a2f-a534-15d352664351",
+    "draw_title": "Jingle Bell Mystery Ticket Bundles & Cash",
+    "competition_url": "https://enhancedlifecompetitions.co.uk/admin/products/jinglebundles",
+    "operator": {
+        "name": "Enhanced Life Competitions",
+        "website": "https://enhancedlifecompetitions.co.uk",
+        "company_number": "15187903"
+    },
+    "drand_server_seed": "2f51ad7d86d51d2a6e7ab6ccd0df91db5ea2231e37225f671f5d2baaf5a1bc67",
+    "drand_seed_hash": "a5450b84a02d63f71d0b1d34d6381a6bc5c44e66eb30917732166bd297d3ea256a788beb8b8fb502ee6e6014f633b7e1",
+    "client_seed": "1796586028907",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 94523,
+    "max_tickets": 300000,
+    "combined_hash": "b9c0dc697fe9a03cd15a28d56d51b72b6e6a5ab05b567d5f5a5ca6eb1654184f",
+    "result": "74938",
+    "external_round_id": "34594224",
+    "processing_status": "completed",
+    "created_at": "2026-12-06T19:40:28.000000Z",
+    "revealed_at": "2026-12-06T19:40:36.000000Z"
+}
