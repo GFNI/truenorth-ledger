@@ -1,0 +1,22 @@
+{
+    "round_id": "be8b7cda-00c6-4ce7-97c3-77c231196860",
+    "draw_title": "£500 Tesco Gift Card",
+    "competition_url": "https://allstarprizes.co.uk/admin/products/ps500-tesco-gift-card-2",
+    "operator": {
+        "name": "All Star Prizes Limited",
+        "website": "https://allstar.rafflex.uk",
+        "company_number": "13128010"
+    },
+    "drand_server_seed": "60e764dd26ff7221419604dccea39e37e3627c3a7d9ba776f8d93e546db25fc9",
+    "drand_seed_hash": "95dcccca9e2968113fa161e8a1b9cf45c0a91b0c0e4f5ebc1132dafeb249670afbe4a1bf0833ee774f6eb68d902f1c2f",
+    "client_seed": "1796548030871",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 22000,
+    "max_tickets": 22000,
+    "combined_hash": "11be76e4054c37776cd955ef41c67ddeb1dcd1c23a39aac7289567bc9ee53ece",
+    "result": "15154",
+    "external_round_id": "34581557",
+    "processing_status": "completed",
+    "created_at": "2026-12-06T09:07:10.000000Z",
+    "revealed_at": "2026-12-06T09:07:15.000000Z"
+}
