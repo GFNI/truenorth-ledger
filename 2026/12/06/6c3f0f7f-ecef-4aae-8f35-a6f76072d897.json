@@ -1,0 +1,22 @@
+{
+    "round_id": "6c3f0f7f-ecef-4aae-8f35-a6f76072d897",
+    "draw_title": "Hidden £1,000 Vault Free To Enter",
+    "competition_url": "https://allstarprizes.co.uk/admin/products/hidden-ps1000-vault-free-to-enter",
+    "operator": {
+        "name": "All Star Prizes Limited",
+        "website": "https://allstar.rafflex.uk",
+        "company_number": "13128010"
+    },
+    "drand_server_seed": "e0150882af03c5addcd74e71539661b253557cf9d548a8ace70f2d7326e03992",
+    "drand_seed_hash": "a063d97c9d6b686336ee708a848a0c0f3ba8fb951f337ddb2d59c4eae0675af85a216e95a28715cbb3181bbef26a6ec4",
+    "client_seed": "1796591424567",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1124,
+    "max_tickets": 2000,
+    "combined_hash": "bf0703ad6fda2a0bd05385ae4910cd3fd7c309bd22e992c5ca561a05070e8ca5",
+    "result": "960",
+    "external_round_id": "34596022",
+    "processing_status": "completed",
+    "created_at": "2026-12-06T21:10:24.000000Z",
+    "revealed_at": "2026-12-06T21:10:30.000000Z"
+}
