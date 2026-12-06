@@ -1,0 +1,22 @@
+{
+    "round_id": "06e26bd9-d7d5-4a96-9105-5604c3edd6d5",
+    "draw_title": "FREE TO ENTER £250 CASH!!",
+    "competition_url": "https://onthepodiumprizes.com/admin/products/free-to-enter-ps250-cash",
+    "operator": {
+        "name": "On The Podium Prizes",
+        "website": "https://onthepodiumprizes.com",
+        "company_number": "NI699937"
+    },
+    "drand_server_seed": "eeff0cc9a833e175d0a9cd757b3c624e5fdf59694ed91e2e1981e603ebfa1a26",
+    "drand_seed_hash": "a644c1b3664cd0f6c5824f3e09e164ad5e5f96906cc96d4801eb076ad05b8c47d2fb9fbe00b60ff000fe7a95d0f6e745",
+    "client_seed": "1796590973054",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 84,
+    "max_tickets": 1000,
+    "combined_hash": "01a6fb9741ed578d525156799756c2827581b5d1515cdfe21bd1855f40bff245",
+    "result": "650",
+    "external_round_id": "34595872",
+    "processing_status": "completed",
+    "created_at": "2026-12-06T21:02:53.000000Z",
+    "revealed_at": "2026-12-06T21:03:00.000000Z"
+}
