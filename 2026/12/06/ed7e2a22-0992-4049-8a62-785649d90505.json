@@ -1,0 +1,22 @@
+{
+    "round_id": "ed7e2a22-0992-4049-8a62-785649d90505",
+    "draw_title": "Heads or Tails",
+    "competition_url": "https://ecnicompetitions.com/admin/products/heads-or-tails",
+    "operator": {
+        "name": "ecni competitions",
+        "website": "https://ecnicompetitions.com",
+        "company_number": "ni726050"
+    },
+    "drand_server_seed": "80c11eeff8e35cb7058a442651144cb2c184f546af8bd4a6947579e6fc3eb7c8",
+    "drand_seed_hash": "a08fdf252b3e88b8af19b67cfc7d6c3134b976a6ed451ecc1f6808d2ce3d267cdd9a443aec59bd3b7f8173148335156c",
+    "client_seed": "1796594997920",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 245,
+    "max_tickets": 35000,
+    "combined_hash": "d163d62cb23bbb788f506da0936c0f6edc7d89052f03719135f4a7af6826b321",
+    "result": "27762",
+    "external_round_id": "34597213",
+    "processing_status": "completed",
+    "created_at": "2026-12-06T22:09:57.000000Z",
+    "revealed_at": "2026-12-06T22:10:03.000000Z"
+}
