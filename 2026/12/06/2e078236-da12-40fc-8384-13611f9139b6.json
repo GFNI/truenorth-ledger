@@ -1,0 +1,22 @@
+{
+    "round_id": "2e078236-da12-40fc-8384-13611f9139b6",
+    "draw_title": "ACE CASH DECK TAKE 2 - £52,000 TO BE WON",
+    "competition_url": "https://acecompetitions.co.uk/admin/products/ace-cash-deck-take-2-ps52000-to-be-won",
+    "operator": {
+        "name": "ACE COMPS GROUP LTD",
+        "website": "https://acecompetitions.co.uk",
+        "company_number": "SC686957"
+    },
+    "drand_server_seed": "b1b42cdfe1a41437571f8a8164fdc91e2dbe08103e99be0f7f950e4a931d841f",
+    "drand_seed_hash": "8cff00d75ca684ba6f6bbac67c5e97771dc20967a30d5543fa54ce084b532c1ec2da5efb5982e4bfd2d29fd9cf122239",
+    "client_seed": "1796591815308",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 2439,
+    "max_tickets": 6900,
+    "combined_hash": "808bb1611be35d1aeeae48d536361344074fdb5bdc733ccfe11dd782e09f2f76",
+    "result": "6437",
+    "external_round_id": "34596152",
+    "processing_status": "completed",
+    "created_at": "2026-12-06T21:16:55.000000Z",
+    "revealed_at": "2026-12-06T21:17:00.000000Z"
+}
