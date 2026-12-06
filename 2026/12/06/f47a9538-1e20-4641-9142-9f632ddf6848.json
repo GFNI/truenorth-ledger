@@ -1,0 +1,22 @@
+{
+    "round_id": "f47a9538-1e20-4641-9142-9f632ddf6848",
+    "draw_title": "Mercedes 306D",
+    "competition_url": "https://retroshite.com/competition/mercedes-306d",
+    "operator": {
+        "name": "Unit Road Creative LTD",
+        "website": "https://retroshite.com/",
+        "company_number": "SC818301"
+    },
+    "drand_server_seed": "cfab2582ea82befa7f4ece83fff4746089e2168a59f3d031f955f222bf5fcca6",
+    "drand_seed_hash": "afe5af43c679d8555abaa927d95899a5cfccaefb23e7201d956ee69ed2e845b02da3077bea62239d92a078a341b04f7d",
+    "client_seed": "1796591625857",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1,
+    "max_tickets": 7883,
+    "combined_hash": "73c7092fb2f6e9fb313d93f4e8612bc1734b688677e2350090de72073ea47458",
+    "result": "2906",
+    "external_round_id": "34596089",
+    "processing_status": "completed",
+    "created_at": "2026-12-06T21:13:45.000000Z",
+    "revealed_at": "2026-12-06T21:13:55.000000Z"
+}
