@@ -1,0 +1,22 @@
+{
+    "round_id": "ef99004c-59e9-4d57-a6b4-442d55602772",
+    "draw_title": "Double Score with WHP",
+    "competition_url": "https://woldscompetitions.co.uk/admin/products/double-score-with-whp",
+    "operator": {
+        "name": "Wolds Competitions Ltd",
+        "website": "https://woldscompetitions.co.uk",
+        "company_number": "16194134"
+    },
+    "drand_server_seed": "200f4294d7e862ef154abdc01e574fb1e84df32dbe9b5e306827d28d6571acae",
+    "drand_seed_hash": "952cc5fd9192ffd5a96b3a0c541a5c20af5dc201e9c973a997f7e5136e99787342e3e0ec75191ecd96e053e92fb548da",
+    "client_seed": "1796588905783",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 219,
+    "max_tickets": 400,
+    "combined_hash": "11dda8b3dd989425208676aee23154b6ee2edbebcc666640d1cd82015f5ebe10",
+    "result": "306",
+    "external_round_id": "34595182",
+    "processing_status": "completed",
+    "created_at": "2026-12-06T20:28:25.000000Z",
+    "revealed_at": "2026-12-06T20:28:30.000000Z"
+}
