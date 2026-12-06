@@ -1,0 +1,22 @@
+{
+    "round_id": "acdb0924-7e12-4b61-9021-3c3097e3f6c3",
+    "draw_title": "£1000 Cash",
+    "competition_url": "https://spinsnwins.co.uk/admin/products/ps1000-cash-29",
+    "operator": {
+        "name": "Spins N Wins Ltd",
+        "website": "https://spinsnwins.co.uk",
+        "company_number": "NI690563"
+    },
+    "drand_server_seed": "886b5caf19e5385b08ce51141e98af5f9e0e861b130755728e46a9e842440d93",
+    "drand_seed_hash": "8dcd941de270638c4b3a624bf7a1a6c67df910eac0750c57342ead8b0ad4d982685cd2d7ded532693ee40b23757797de",
+    "client_seed": "1796591499822",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 982,
+    "max_tickets": 1895,
+    "combined_hash": "034670ae936b3536c45f51221f6f42fb487de548343dc2ed47e66bf1a37899b5",
+    "result": "1020",
+    "external_round_id": "34596047",
+    "processing_status": "completed",
+    "created_at": "2026-12-06T21:11:39.000000Z",
+    "revealed_at": "2026-12-06T21:11:45.000000Z"
+}
