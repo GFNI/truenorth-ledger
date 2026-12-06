@@ -1,0 +1,22 @@
+{
+    "round_id": "65e7100d-4522-49e2-b8fb-c3d495894c2d",
+    "draw_title": "WIN 2 x Amazon Kids HD8 Tablets",
+    "competition_url": "https://dreamtechcompetitions.co.uk/admin/products/win-2-x-amazon-kids-hd8-tablets",
+    "operator": {
+        "name": "DreamTech Competitions Ltd",
+        "website": "https://dreamtechcompetitions.co.uk",
+        "company_number": "11789110"
+    },
+    "drand_server_seed": "8cc281ada6d6d05fc8a3f1badb1f8dcbdeaa39461c78b394ccaf8fd605bbeed4",
+    "drand_seed_hash": "932d29d301b154210560683101ad83936869b644c3492e0ecbacf3f5d62ddad269b1c184ff85eb68fb8e30fb4d93f380",
+    "client_seed": "1796589716447",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 360,
+    "max_tickets": 725,
+    "combined_hash": "81f0f25450c5966fa69f16c0be9d976f82974217ec021af00163b6b04df5ba4d",
+    "result": "251",
+    "external_round_id": "34595453",
+    "processing_status": "completed",
+    "created_at": "2026-12-06T20:41:56.000000Z",
+    "revealed_at": "2026-12-06T20:42:03.000000Z"
+}
