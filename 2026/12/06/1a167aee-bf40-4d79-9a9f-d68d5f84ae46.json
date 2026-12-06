@@ -1,0 +1,22 @@
+{
+    "round_id": "1a167aee-bf40-4d79-9a9f-d68d5f84ae46",
+    "draw_title": "DELTA REIGN ETB",
+    "competition_url": "https://anotheroneraffles.co.uk/admin/products/delta-reign-etb",
+    "operator": {
+        "name": "anotherone ltd",
+        "website": "https://anotheroneraffles.co.uk",
+        "company_number": "15002488"
+    },
+    "drand_server_seed": "fc06ec75e6402056a2b4423892aaa3d662004b25d291ce7f0aae2f52fd682889",
+    "drand_seed_hash": "8aab91ed0742bfe7db0780b304e55ee520b35f3e7f5e0043c4a4ccd5941d95d0c9b72977f77f9cebe18df831919eeb59",
+    "client_seed": "1796591691754",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1481,
+    "max_tickets": 1999,
+    "combined_hash": "ab73f191d5d09829ea59cd8b04ef81ebe397a948f008b4454c90094e7f2f41aa",
+    "result": "980",
+    "external_round_id": "34596111",
+    "processing_status": "completed",
+    "created_at": "2026-12-06T21:14:51.000000Z",
+    "revealed_at": "2026-12-06T21:14:57.000000Z"
+}
