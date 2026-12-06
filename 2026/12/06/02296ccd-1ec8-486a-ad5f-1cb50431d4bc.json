@@ -1,0 +1,22 @@
+{
+    "round_id": "02296ccd-1ec8-486a-ad5f-1cb50431d4bc",
+    "draw_title": "PLINKO PANDEMONIUM | £500 Main Prize | Instants up to £2,000",
+    "competition_url": "https://goldcoastcomps.co.uk/admin/products/plinko-pandemonium-ps500-main-prize-instants-up-to-ps2000",
+    "operator": {
+        "name": "Gold Coast Comps",
+        "website": "https://goldcoastcomps.co.uk",
+        "company_number": "NI734582"
+    },
+    "drand_server_seed": "9220d2d68c09d253a45b2bfcb75178314c9a5132989c3a0a62e6735bfdeb9e25",
+    "drand_seed_hash": "ac310c662a4e8697af945c689ab798c55f83407b2e7cecb464ad8c48e0e9f75c896f67b0de4eae0116d73af0d498eb46",
+    "client_seed": "1796593343058",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 51107,
+    "max_tickets": 410000,
+    "combined_hash": "56ccb2154dc0ac7dbd0f1e0cf63f2f3cc250c1a7423f3ff7bce7ca83d3c51133",
+    "result": "369255",
+    "external_round_id": "34596662",
+    "processing_status": "completed",
+    "created_at": "2026-12-06T21:42:23.000000Z",
+    "revealed_at": "2026-12-06T21:42:30.000000Z"
+}
