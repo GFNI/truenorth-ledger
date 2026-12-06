@@ -1,0 +1,22 @@
+{
+    "round_id": "c1d4bbf4-ac7a-4009-8532-185bb476d40e",
+    "draw_title": "Dashing Through The Snow - Daily Races",
+    "competition_url": "https://enhancedlifecompetitions.co.uk/admin/products/reindeerraces",
+    "operator": {
+        "name": "Enhanced Life Competitions",
+        "website": "https://enhancedlifecompetitions.co.uk",
+        "company_number": "15187903"
+    },
+    "drand_server_seed": "7b53d4b44d6544140f76e2c8448b4b6d01037b4abe51470ff04322bda6eabba8",
+    "drand_seed_hash": "b7bb536933065c0960419a862d6d0d7a323b5a87cf490973e3bd9604c7c03e9957ca522b7349c3d1c9bbcebd81c64008",
+    "client_seed": "1796589593359",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 139641,
+    "max_tickets": 200000,
+    "combined_hash": "e87ad25d855152c700c654d9c4c23e35737e34e46f6e8ad3992ecda8d2f6c47a",
+    "result": "75113",
+    "external_round_id": "34595412",
+    "processing_status": "completed",
+    "created_at": "2026-12-06T20:39:53.000000Z",
+    "revealed_at": "2026-12-06T20:40:00.000000Z"
+}
