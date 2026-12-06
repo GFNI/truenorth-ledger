@@ -1,0 +1,22 @@
+{
+    "round_id": "cdcdbd72-d1af-4be1-b8ee-63351d5c8adf",
+    "draw_title": "1 GRAM GOLD BAR",
+    "competition_url": "https://spin2wincompetitions.co.uk/admin/products/1-gram-gold-bar",
+    "operator": {
+        "name": "Spin2wincompetitions",
+        "website": "https://spin2wincompetitions.co.uk",
+        "company_number": "16414401"
+    },
+    "drand_server_seed": "80e00fa6e993cd21709860fd3eeaf43c1e0d7b40d18808e0b15f271cc85b2be0",
+    "drand_seed_hash": "91bc0a06db94d27462f1c0387632cc0be7be8f83c151996f7b1276544d53570f27aa1392388672867cb7ca799addd956",
+    "client_seed": "1796592544095",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 199,
+    "max_tickets": 350,
+    "combined_hash": "63c0912102656a570b4cfe603f4f6d4075bfba8ceb0a6a039f67559f998f80df",
+    "result": "50",
+    "external_round_id": "34596395",
+    "processing_status": "completed",
+    "created_at": "2026-12-06T21:29:04.000000Z",
+    "revealed_at": "2026-12-06T21:29:09.000000Z"
+}
