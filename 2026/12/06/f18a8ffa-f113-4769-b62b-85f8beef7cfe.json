@@ -1,0 +1,22 @@
+{
+    "round_id": "f18a8ffa-f113-4769-b62b-85f8beef7cfe",
+    "draw_title": "Ray-Ban Meta Gen 3 Wayfarer",
+    "competition_url": "https://allstarprizes.co.uk/admin/products/ray-ban-meta-gen-3-wayfarer",
+    "operator": {
+        "name": "All Star Prizes Limited",
+        "website": "https://allstar.rafflex.uk",
+        "company_number": "13128010"
+    },
+    "drand_server_seed": "a40e9e71ed83df717a48c1d48d46ad74c4ed31c0d7b97979555e50eb854c1da9",
+    "drand_seed_hash": "9519ed2868d2d4881c4835cbe31c7c6c051753212bd8ee0419fe0f6b80c19ea9753c7b8a46879780e2842edcb8ae5055",
+    "client_seed": "1796591412692",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 8935,
+    "max_tickets": 19632,
+    "combined_hash": "33c970047e4c17281cc091c81c8bd5e97cd49f8a31a6470910f1e559416c0072",
+    "result": "16596",
+    "external_round_id": "34596018",
+    "processing_status": "completed",
+    "created_at": "2026-12-06T21:10:12.000000Z",
+    "revealed_at": "2026-12-06T21:10:18.000000Z"
+}
