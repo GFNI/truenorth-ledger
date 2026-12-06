@@ -1,0 +1,22 @@
+{
+    "round_id": "5d42c42e-60d5-4968-b95a-ffce9e86b88e",
+    "draw_title": "DISNEYLAND DREAMS OR £2,500 CASH",
+    "competition_url": "https://daydreamdraws.co.uk/admin/products/disneyland-dreams-or-ps2500-cash",
+    "operator": {
+        "name": "Daydream Draws Ltd",
+        "website": "https://daydream.rafflex.uk",
+        "company_number": "SC800000"
+    },
+    "drand_server_seed": "80b7563432a10b7a2783d1f7762a08cb72c7b40525d8c5bfb12682ad33fff892",
+    "drand_seed_hash": "b6fcda8387f02f05342aa116dd1e9c94ab7036f909136d1649e37c1ccf6c8047b2af368bdf92a17e3807bb5d08d5d650",
+    "client_seed": "1796591617587",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 5454,
+    "max_tickets": 9999,
+    "combined_hash": "20d54de72438f1a1ff8cc9698455d7ec7de5a68ea5a4cd760c2b9ef8d1e05998",
+    "result": "5831",
+    "external_round_id": "34596086",
+    "processing_status": "completed",
+    "created_at": "2026-12-06T21:13:37.000000Z",
+    "revealed_at": "2026-12-06T21:13:42.000000Z"
+}
