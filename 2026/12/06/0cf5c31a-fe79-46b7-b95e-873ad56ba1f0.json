@@ -1,0 +1,22 @@
+{
+    "round_id": "0cf5c31a-fe79-46b7-b95e-873ad56ba1f0",
+    "draw_title": "£1,000 Cash Jackpot Plus 50 x £100 Instant wins to find",
+    "competition_url": "https://kiltedcompetitions.co.uk/admin/products/ps1000-cash-jackpot-plus-50-x-ps50-instant-wins-to-find-6",
+    "operator": {
+        "name": "Kilted Competitions Limited",
+        "website": "https://kilted.rafflex.uk",
+        "company_number": "Kilted Competitions Limited"
+    },
+    "drand_server_seed": "8e77e726bc86354ac3eb65527f8e3f688c9a875e3f2fc77c4f5ddce0d1cf878a",
+    "drand_seed_hash": "afed971513f578344722504d5e56440a61d47ccdefd70edc910b82e57928067cba8f39e87ec0e5b8337d4ee50fe90dab",
+    "client_seed": "1796591811362",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1522,
+    "max_tickets": 2850,
+    "combined_hash": "2aed6c838c3dc2558812e0aab18781f3c647e7b46df4c4c95fcf126a994e5218",
+    "result": "99",
+    "external_round_id": "34596151",
+    "processing_status": "completed",
+    "created_at": "2026-12-06T21:16:51.000000Z",
+    "revealed_at": "2026-12-06T21:16:57.000000Z"
+}
