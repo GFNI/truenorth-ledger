@@ -1,0 +1,22 @@
+{
+    "round_id": "65fcdb7a-9f16-4a6a-9297-15f31b7b34b4",
+    "draw_title": "Rose Gold Rush - £2500 End Prize",
+    "competition_url": "https://speedcompetitions.co.uk/competition/rose-gold-rush-ps2500-end-prize",
+    "operator": {
+        "name": "Speed Competitions Ltd",
+        "website": "https://speedcompetitions.co.uk/",
+        "company_number": "14433938"
+    },
+    "drand_server_seed": "87e479f1128c85dca51b9142a854bb411316787d9a85882e7f2eb1c797e6595a",
+    "drand_seed_hash": "a7297f250fb42b327c7574475bcc702f266fee973b1261b6f8c616a2c2f18b828fdce8d2ad61fb428a4fec362f0c5825",
+    "client_seed": "1796589595690",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 399999,
+    "max_tickets": 399999,
+    "combined_hash": "46144ba7db90206e3bb09a85f8ab8e9eb3097f95aac53a852f8f920ac10a7bec",
+    "result": "322479",
+    "external_round_id": "34595413",
+    "processing_status": "completed",
+    "created_at": "2026-12-06T20:39:55.000000Z",
+    "revealed_at": "2026-12-06T20:40:03.000000Z"
+}
