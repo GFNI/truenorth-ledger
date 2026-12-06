@@ -1,0 +1,22 @@
+{
+    "round_id": "d0a2d9d4-38f6-4f88-92f2-eb65e63ac5b8",
+    "draw_title": "Day 6 Advent",
+    "competition_url": "https://enhancedlifecompetitions.co.uk/admin/products/day-6-advent",
+    "operator": {
+        "name": "Enhanced Life Competitions",
+        "website": "https://enhancedlifecompetitions.co.uk",
+        "company_number": "15187903"
+    },
+    "drand_server_seed": "69271e6f4efd5e194ae7d189abb1415977b8631bef2dd4a96b25a91e263fd608",
+    "drand_seed_hash": "a6c011cab1531fe659b70f04990ce8bd01034f8afb305a4b90d9ce9f92c2e1ab6bc2780da6a28da1e2b6527f5e4f7e38",
+    "client_seed": "1796589546058",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 99,
+    "max_tickets": 250,
+    "combined_hash": "616f863587d71e4e943ab21151b9ae5a07d57c0607dcbd501dc66b25d737bd82",
+    "result": "36",
+    "external_round_id": "34595396",
+    "processing_status": "completed",
+    "created_at": "2026-12-06T20:39:06.000000Z",
+    "revealed_at": "2026-12-06T20:39:12.000000Z"
+}
