@@ -1,0 +1,22 @@
+{
+    "round_id": "8452c481-880c-4307-a6a5-8102220c4869",
+    "draw_title": "🥚 DAY SIX - EGG ON A PEG! 🥚",
+    "competition_url": "https://sweepstarz.co.uk/admin/products/day-six-egg-on-a-peg",
+    "operator": {
+        "name": "sweepstarz LTD",
+        "website": "https://sweepstarz.co.uk",
+        "company_number": "15392271"
+    },
+    "drand_server_seed": "bc6d10a80259e8c12bf882d740fd5bcae74de11a1dfc00d81c8cf4dd0758ef90",
+    "drand_seed_hash": "b3565c270271e4e31124e6014869129ce47e3857f7da114b6bc9ebaa23768892c37382b820cd97759ef954133c521362",
+    "client_seed": "1796587834340",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 21,
+    "max_tickets": 30,
+    "combined_hash": "21f1ecb2516d48ee7d4faa13bcc78b05e45ff0efd10006c66b48f3f9c7a9913a",
+    "result": "14",
+    "external_round_id": "34594826",
+    "processing_status": "completed",
+    "created_at": "2026-12-06T20:10:34.000000Z",
+    "revealed_at": "2026-12-06T20:10:42.000000Z"
+}
