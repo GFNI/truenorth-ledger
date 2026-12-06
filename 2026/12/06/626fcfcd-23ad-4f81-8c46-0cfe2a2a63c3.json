@@ -1,0 +1,22 @@
+{
+    "round_id": "626fcfcd-23ad-4f81-8c46-0cfe2a2a63c3",
+    "draw_title": "Raceway Riches 🏎️",
+    "competition_url": "https://spin2wincompetitions.co.uk/admin/products/raceway-riches",
+    "operator": {
+        "name": "Spin2wincompetitions",
+        "website": "https://spin2wincompetitions.co.uk",
+        "company_number": "16414401"
+    },
+    "drand_server_seed": "118e7a566e3e9bdfcc48b222642c07480bb016a8f20fca198e2225c151f5caac",
+    "drand_seed_hash": "8f2db951a04b515740aef24b8540678c772b9fc390c83b4f015c128d22835aa3ba4c63a1a98738cf2edff59a87fde016",
+    "client_seed": "1796592366151",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 595,
+    "max_tickets": 1440,
+    "combined_hash": "4246a2561fd75f01e725debcfdcb66543d8ebcccaa24a1bad9ad4bcacc8c89e3",
+    "result": "1315",
+    "external_round_id": "34596336",
+    "processing_status": "completed",
+    "created_at": "2026-12-06T21:26:06.000000Z",
+    "revealed_at": "2026-12-06T21:26:12.000000Z"
+}
