@@ -1,0 +1,22 @@
+{
+    "round_id": "c5c7c194-c89f-4ab3-8348-a092a330ddc0",
+    "draw_title": "DOMINO CASH DASH",
+    "competition_url": "https://easybigwins.co.uk/admin/products/domino-cash",
+    "operator": {
+        "name": "Easy Big Wins Ltd",
+        "website": "https://easybigwins.co.uk",
+        "company_number": "15448425"
+    },
+    "drand_server_seed": "cfd588feb7338b5273607f8b650515efadad4e69fefa409e9185f69130393fb5",
+    "drand_seed_hash": "922bea2463eced8f5be9737a04e0c8257919cb4236cfae8573070f8a7b76bab158baf578d1e97db7c39dfb08c4786a33",
+    "client_seed": "1796594519783",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 101980,
+    "max_tickets": 124000,
+    "combined_hash": "cc13f493263b99d7f0530d3dabd0ae7baafeccbba04808ab660448a7c77025be",
+    "result": "14605",
+    "external_round_id": "34597054",
+    "processing_status": "completed",
+    "created_at": "2026-12-06T22:01:59.000000Z",
+    "revealed_at": "2026-12-06T22:02:06.000000Z"
+}
