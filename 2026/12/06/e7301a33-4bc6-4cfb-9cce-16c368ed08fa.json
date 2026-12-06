@@ -1,0 +1,22 @@
+{
+    "round_id": "e7301a33-4bc6-4cfb-9cce-16c368ed08fa",
+    "draw_title": "Bambu Labs P2S",
+    "competition_url": "https://lakedistrictgiveaways.co.uk/competition/bambu-lab-p2s-combo-3d-printer-or-400-cash",
+    "operator": {
+        "name": "Lake District Giveaways",
+        "website": "https://lakedistrictgiveaways.co.uk",
+        "company_number": "14769141"
+    },
+    "drand_server_seed": "e7d4e8010c540abe045bd043846882edc4b4934a544de644f13a528b56e292a2",
+    "drand_seed_hash": "96b327cb11b10612dbd39efca75cf6d2228d6fb71dd5594db0a0a3d4ed5dbcb2dfc6047fc12c25b0c536372b6bd12612",
+    "client_seed": "1796588302500",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1,
+    "max_tickets": 999,
+    "combined_hash": "5b5835ddded027947270d408b1194a2a7fcd41cff592a04657e037c24e2370af",
+    "result": "739",
+    "external_round_id": "34594982",
+    "processing_status": "completed",
+    "created_at": "2026-12-06T20:18:22.000000Z",
+    "revealed_at": "2026-12-06T20:18:32.000000Z"
+}
