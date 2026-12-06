@@ -1,0 +1,22 @@
+{
+    "round_id": "f7f43718-05a5-481d-b292-f1118bcf068f",
+    "draw_title": "Topps Palatial Argentina Box",
+    "competition_url": "https://collectiblecompetitions.co.uk/admin/products/topps-palatial-argentina-box",
+    "operator": {
+        "name": "Collectible Competitions LTD",
+        "website": "https://collectiblecompetitions.co.uk",
+        "company_number": "15470913"
+    },
+    "drand_server_seed": "3ed4885de0c49a464ad61317eb9107c85ace73f6adf5e229d5c1fdc9dbd458cd",
+    "drand_seed_hash": "b85c2014c603e6a66c0d80ce3274c196a76c124ff2b70613d0d6618934166cff47a34d112c7532a9eee331513b7f9206",
+    "client_seed": "1796589392758",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 11947,
+    "max_tickets": 50000,
+    "combined_hash": "045b59c9670ec13b6df37f8ed19c48cb9705e339c7097e86b292c3f895337dc3",
+    "result": "26421",
+    "external_round_id": "34595345",
+    "processing_status": "completed",
+    "created_at": "2026-12-06T20:36:32.000000Z",
+    "revealed_at": "2026-12-06T20:36:39.000000Z"
+}
