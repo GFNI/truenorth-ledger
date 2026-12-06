@@ -1,0 +1,22 @@
+{
+    "round_id": "1b743eec-0cff-4b9a-8de8-ac561afb0d18",
+    "draw_title": "£50 SITE CREDIT NON PROFIT",
+    "competition_url": "https://trinityclubcompetitions.co.uk/admin/products/ps50-site-credit-non-profit-2",
+    "operator": {
+        "name": "TRINITY CLUB COMPETITIONS",
+        "website": "https://trinityclub.rafflex.uk",
+        "company_number": "12594164"
+    },
+    "drand_server_seed": "7c38dac1dc980d68a8ed97f1848918afd4525503cac0f834f00b26321b9eea2d",
+    "drand_seed_hash": "a96f3965164311427a4980909dde2599d9d2c9c203cbe0fb312a4785138e548fcac0e0b7315eda150bc6d5d6ddb9ff40",
+    "client_seed": "1796589899512",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 314,
+    "max_tickets": 500,
+    "combined_hash": "83d14b8a4920e4fe0fbc4fbe2e9fea3f950820df9cfd87c66cf17f3cfc4d1f80",
+    "result": "144",
+    "external_round_id": "34595514",
+    "processing_status": "completed",
+    "created_at": "2026-12-06T20:44:59.000000Z",
+    "revealed_at": "2026-12-06T20:45:06.000000Z"
+}
