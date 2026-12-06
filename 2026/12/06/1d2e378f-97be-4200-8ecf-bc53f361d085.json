@@ -1,0 +1,22 @@
+{
+    "round_id": "1d2e378f-97be-4200-8ecf-bc53f361d085",
+    "draw_title": "WIN YOUR CHRISTMAS FOOD SHOP",
+    "competition_url": "https://acecompetitions.co.uk/admin/products/win-your-christmas-food-shop",
+    "operator": {
+        "name": "ACE COMPS GROUP LTD",
+        "website": "https://acecompetitions.co.uk",
+        "company_number": "SC686957"
+    },
+    "drand_server_seed": "2441aad12c802ed49fdc22ed9619e23cd4795ca3df33bdf02bc26c52ada8bf7f",
+    "drand_seed_hash": "aaaf87fc97e4f35a788ae0ffbb1f322d606018db30839bde9a54f217f765d68b1e9a0a4fdf89fe51f59833adb29517d7",
+    "client_seed": "1796591688656",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 341,
+    "max_tickets": 500,
+    "combined_hash": "bc488509ee19f8445c8ce6fd72c2395cfa02fd2e165636a0b063aad469363543",
+    "result": "353",
+    "external_round_id": "34596110",
+    "processing_status": "completed",
+    "created_at": "2026-12-06T21:14:48.000000Z",
+    "revealed_at": "2026-12-06T21:14:54.000000Z"
+}
