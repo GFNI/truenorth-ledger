@@ -1,0 +1,22 @@
+{
+    "round_id": "dbf102d5-59ad-46ea-b641-4e4c963df75a",
+    "draw_title": "£150 Gym King Gift Card",
+    "competition_url": "https://dreamtechcompetitions.co.uk/admin/products/ps150-gym-king-gift-card",
+    "operator": {
+        "name": "DreamTech Competitions Ltd",
+        "website": "https://dreamtechcompetitions.co.uk",
+        "company_number": "11789110"
+    },
+    "drand_server_seed": "950e014514ed05275127c06447db8561fa07dfcad57aa86373a35c2aafc8a274",
+    "drand_seed_hash": "b6b529f88373770fdccee063ac03ec93d6386dc3fb39467af636cbb67e2b161d852b5c0de4a2c0c6fd1275054bfe9cbb",
+    "client_seed": "1796589668269",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 111,
+    "max_tickets": 280,
+    "combined_hash": "4dde6da2f481a254dcdda84425fbe2a0d670b86f220c5ed12a0146172c38866f",
+    "result": "86",
+    "external_round_id": "34595437",
+    "processing_status": "completed",
+    "created_at": "2026-12-06T20:41:08.000000Z",
+    "revealed_at": "2026-12-06T20:41:15.000000Z"
+}
