@@ -1,0 +1,22 @@
+{
+    "round_id": "ef55ab30-bf49-4d1f-84d6-5d36442f3fa8",
+    "draw_title": "The ALL NEW Apple Air Pods 5",
+    "competition_url": "https://dreamtechcompetitions.co.uk/admin/products/the-all-new-apple-air-pods-5",
+    "operator": {
+        "name": "DreamTech Competitions Ltd",
+        "website": "https://dreamtechcompetitions.co.uk",
+        "company_number": "11789110"
+    },
+    "drand_server_seed": "5d1a139066680387cfa6f28415ab39dc9f886d2a1612c1c03a6dabcd356a4636",
+    "drand_seed_hash": "a1fec6b8c7a09859aa4c6fb8f6e40c1fc24fab2a93c570a14876cdb507403fd55996efc693594223497df777104ad5a2",
+    "client_seed": "1796589868201",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 414,
+    "max_tickets": 880,
+    "combined_hash": "e957ea7fe44dcb12b4338d33a01714994c9bc9c80cd3891b2708b997679d58e2",
+    "result": "442",
+    "external_round_id": "34595504",
+    "processing_status": "completed",
+    "created_at": "2026-12-06T20:44:28.000000Z",
+    "revealed_at": "2026-12-06T20:44:36.000000Z"
+}
