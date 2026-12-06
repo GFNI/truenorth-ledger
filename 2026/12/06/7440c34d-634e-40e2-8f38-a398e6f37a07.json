@@ -1,0 +1,22 @@
+{
+    "round_id": "7440c34d-634e-40e2-8f38-a398e6f37a07",
+    "draw_title": "PLAYSTATION 5",
+    "competition_url": "https://anotheroneraffles.co.uk/admin/products/playstation-5",
+    "operator": {
+        "name": "anotherone ltd",
+        "website": "https://anotheroneraffles.co.uk",
+        "company_number": "15002488"
+    },
+    "drand_server_seed": "0103958c12a15bd033f711097957a893bd1387d17ac464a5c7e3473311a0aa50",
+    "drand_seed_hash": "b8b759e2125d985468e57c7c061da98d8ec300ab97a18937f7e96a9a0c750af2d100af27214e297681ff04c84dd05dfd",
+    "client_seed": "1796591893189",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1348,
+    "max_tickets": 1999,
+    "combined_hash": "88e548b2b2dab3caf770e8fee7851ceef5db872e0ec97ea0132bef5bfa43ec85",
+    "result": "110",
+    "external_round_id": "34596179",
+    "processing_status": "completed",
+    "created_at": "2026-12-06T21:18:13.000000Z",
+    "revealed_at": "2026-12-06T21:18:21.000000Z"
+}
