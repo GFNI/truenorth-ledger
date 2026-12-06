@@ -1,0 +1,22 @@
+{
+    "round_id": "5f31c1cb-0d8e-491f-a24d-f98967155c0c",
+    "draw_title": "2024 THE LION & THE EAGLE 1oz GOLD COIN – PCGS MS68 + 10 SILVER INSTANT WINS",
+    "competition_url": "https://goldbankcomps.co.uk/admin/products/2024-the-lion-the-eagle-1oz-gold-coin-pcgs-ms67-10-silver-instant-wins",
+    "operator": {
+        "name": "JWE Competitions Limited",
+        "website": "https://www.goldbankcomps.co.uk",
+        "company_number": "16174576"
+    },
+    "drand_server_seed": "f46eb7f406e27b7fc939853705309fd88ad8781cb519fbff315b543eb24e071e",
+    "drand_seed_hash": "a12f1a5685b6b54e9efa5e9262a860bcd79ca14867c527bf21d9ac6da9480a7ac7668083b305e453a93cb7616e6e6565",
+    "client_seed": "1796591222305",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 4062,
+    "max_tickets": 7000,
+    "combined_hash": "ff631f16e10749294c93168a8b11656db2f04c74007d083650d53afa0961f642",
+    "result": "1968",
+    "external_round_id": "34595955",
+    "processing_status": "completed",
+    "created_at": "2026-12-06T21:07:02.000000Z",
+    "revealed_at": "2026-12-06T21:07:09.000000Z"
+}
