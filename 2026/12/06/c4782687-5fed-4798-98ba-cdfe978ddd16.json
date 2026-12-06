@@ -1,0 +1,22 @@
+{
+    "round_id": "c4782687-5fed-4798-98ba-cdfe978ddd16",
+    "draw_title": "Everything's a Hundred or a Few",
+    "competition_url": "https://giveawaycompetition.com/admin/products/everythings-a-hundred-or-a-few",
+    "operator": {
+        "name": "Giveaway Competitons",
+        "website": "https://giveawaycompetition.rafflex.uk",
+        "company_number": "NI670455"
+    },
+    "drand_server_seed": "271fa367f33eaec63ffa9fcdc93e4f8bd76045908e19212ef438bc761749a40d",
+    "drand_seed_hash": "b7aad38e8760333c8106052cebee76fe45602b8bc73a5284b0c222e940b9c27e022317a86810ffadc4aa7a3e6900788f",
+    "client_seed": "1796593330741",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 23063,
+    "max_tickets": 75000,
+    "combined_hash": "7a5aee5acc92b2ac708b3416efac94cec5a77e5a64f86d0051e05d30ea13882e",
+    "result": "70171",
+    "external_round_id": "34596658",
+    "processing_status": "completed",
+    "created_at": "2026-12-06T21:42:10.000000Z",
+    "revealed_at": "2026-12-06T21:42:18.000000Z"
+}
