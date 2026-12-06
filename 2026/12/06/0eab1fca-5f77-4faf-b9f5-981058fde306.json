@@ -1,0 +1,22 @@
+{
+    "round_id": "0eab1fca-5f77-4faf-b9f5-981058fde306",
+    "draw_title": "AVAPOW Professional Jump Starter",
+    "competition_url": "https://woldscompetitions.co.uk/admin/products/avapow-professional-jump-starter",
+    "operator": {
+        "name": "Wolds Competitions Ltd",
+        "website": "https://woldscompetitions.co.uk",
+        "company_number": "16194134"
+    },
+    "drand_server_seed": "f28d0654e63429db3470aec07cce2f1fac2977b3f943dd7cad45869dc5a133e8",
+    "drand_seed_hash": "ad9459cd6374b06955a01f33448f5bfdc664abf8d7f6f2c8aa1d4889a01f40c8a96c582782e3eb57bcc4f3020b5beb1c",
+    "client_seed": "1796588525871",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 105,
+    "max_tickets": 200,
+    "combined_hash": "717e43f75426d46f8faef2db4f755ddb29a0b158d5de27c2d0035efd08ece3ba",
+    "result": "34",
+    "external_round_id": "34595056",
+    "processing_status": "completed",
+    "created_at": "2026-12-06T20:22:05.000000Z",
+    "revealed_at": "2026-12-06T20:22:12.000000Z"
+}
