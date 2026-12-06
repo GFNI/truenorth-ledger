@@ -1,0 +1,22 @@
+{
+    "round_id": "58e4c725-d64e-4c25-ac08-91e7279e4ce1",
+    "draw_title": "Lego Santa ",
+    "competition_url": "https://lakedistrictgiveaways.co.uk/competition/lego-santas-holiday-countdown",
+    "operator": {
+        "name": "Lake District Giveaways",
+        "website": "https://lakedistrictgiveaways.co.uk",
+        "company_number": "14769141"
+    },
+    "drand_server_seed": "979a9f2eeff71f6943c2bc10059b1d31a40966fe9a2f90663f52a45684b6d85f",
+    "drand_seed_hash": "8f2670d3a62060e80d5a92a2576dd0dd33d42602f2079a6ae618a8a89389dc4a7ac78934b08a49ab0e88b7779fbef82b",
+    "client_seed": "1796587650357",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1,
+    "max_tickets": 889,
+    "combined_hash": "cb4e4230284f8526f4c3e0b6da62f4ab2d4ba1861d6d70957488948d977e2f87",
+    "result": "500",
+    "external_round_id": "34594764",
+    "processing_status": "completed",
+    "created_at": "2026-12-06T20:07:30.000000Z",
+    "revealed_at": "2026-12-06T20:07:40.000000Z"
+}
