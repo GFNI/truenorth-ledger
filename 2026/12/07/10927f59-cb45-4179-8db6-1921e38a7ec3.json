@@ -1,0 +1,22 @@
+{
+    "round_id": "10927f59-cb45-4179-8db6-1921e38a7ec3",
+    "draw_title": "Frosty's Fortune",
+    "competition_url": "https://chaotic.co.uk/competition/frostys-fortune-3944",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "3f7b7de53737b27b0edb20892b1361dee01607c57298110a48538e47b4dc78be",
+    "drand_seed_hash": "83eb35fc448d74524f2a885a35b6793b1cc5235c6e87b80a4afd756d7bfa3e10ea97a478e665effe68b8b7460ac30a79",
+    "client_seed": "1796676287550",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 10000,
+    "max_tickets": 10000,
+    "combined_hash": "279dcebb63ee99107d57922e75669a03a688fef6aa851fb2670d1c742a2ddbed",
+    "result": "40",
+    "external_round_id": "34624310",
+    "processing_status": "completed",
+    "created_at": "2026-12-07T20:44:47.000000Z",
+    "revealed_at": "2026-12-07T20:44:54.000000Z"
+}
