@@ -1,0 +1,22 @@
+{
+    "round_id": "83c60577-31e3-434b-ad92-aa91f7cc01c9",
+    "draw_title": "Star Wars Jada AT-AT RC Vehicle ⭐",
+    "competition_url": "https://paramountprizes.co.uk/admin/products/star-wars-jada-at-at-rc-vehicle",
+    "operator": {
+        "name": "Paramount Prizes",
+        "website": "https://paramountprizes.co.uk",
+        "company_number": "Paramount Prizes"
+    },
+    "drand_server_seed": "ca4f81ca636440d52b15ebf8a6be5bffe7186440e6ec442839eba8bf7e3c5b84",
+    "drand_seed_hash": "b8fb16dfedcba6e303ff67e3359a40afbe5bfdf1249f5a4802a0739fa7bd5db512cff85750d78e351c86886acdcabe41",
+    "client_seed": "1796674226720",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 183,
+    "max_tickets": 500,
+    "combined_hash": "51dcbfe99b21428e05c3c92a3e1aaab9f59e26b33c3958ff8e5a46d1c6b394b2",
+    "result": "106",
+    "external_round_id": "34623623",
+    "processing_status": "completed",
+    "created_at": "2026-12-07T20:10:26.000000Z",
+    "revealed_at": "2026-12-07T20:10:33.000000Z"
+}
