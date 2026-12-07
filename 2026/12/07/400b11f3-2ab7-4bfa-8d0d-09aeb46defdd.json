@@ -1,0 +1,22 @@
+{
+    "round_id": "400b11f3-2ab7-4bfa-8d0d-09aeb46defdd",
+    "draw_title": "Catch the Celebration",
+    "competition_url": "https://scdcomps.co.uk/admin/products/catch-the-celebration-2",
+    "operator": {
+        "name": "SCD",
+        "website": "https://scdcomps.co.uk",
+        "company_number": "17297585"
+    },
+    "drand_server_seed": "f4f439f3c8b22d2c67389aca94190e4796ecbd9de322b1fa01135668a1fa1bdc",
+    "drand_seed_hash": "85eab281060e4747ce3ccf2840a761fddc2b09340e90f148a9557740f948bda2f68a3604e665f6348f044421920a2709",
+    "client_seed": "1796670915398",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 6392,
+    "max_tickets": 9999,
+    "combined_hash": "7618722a4086c360bdcd7de903159944cb3e8241f4cda9c90fba3c1a9c6e826b",
+    "result": "1658",
+    "external_round_id": "34622519",
+    "processing_status": "completed",
+    "created_at": "2026-12-07T19:15:15.000000Z",
+    "revealed_at": "2026-12-07T19:15:21.000000Z"
+}
