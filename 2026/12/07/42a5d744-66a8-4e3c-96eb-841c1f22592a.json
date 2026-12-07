@@ -1,0 +1,22 @@
+{
+    "round_id": "42a5d744-66a8-4e3c-96eb-841c1f22592a",
+    "draw_title": "WIN A £200 SUPERMARKET VOUCHER OF YOUR CHOICE!! 07/12 (AUTODRAWN)",
+    "competition_url": "https://goatcompetitionsni.co.uk/admin/products/win-a-ps200-supermarket-voucher-of-your-choice-0712-autodrawn",
+    "operator": {
+        "name": "GOAT COMPETITIONS NI",
+        "website": "https://goatcompetitionsni.co.uk",
+        "company_number": "NI696153"
+    },
+    "drand_server_seed": "55b0bb5a8714daea9991072ea41975475278c0da6ff701c1dca6a7d3d3cfbf71",
+    "drand_seed_hash": "93ee58d064e541fa82c4657d6b8d21c3767f26adec7c38e1c722a472ddfaadf4a7c22e7449b3a3d28eb7d81803828fd2",
+    "client_seed": "1796686812788",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 78,
+    "max_tickets": 100,
+    "combined_hash": "63a0456c4cb6ae5c157dd625ed73803523a58fd341ac26a964ca663e315bcb67",
+    "result": "72",
+    "external_round_id": "34627818",
+    "processing_status": "completed",
+    "created_at": "2026-12-07T23:40:12.000000Z",
+    "revealed_at": "2026-12-07T23:40:18.000000Z"
+}
