@@ -1,0 +1,22 @@
+{
+    "round_id": "3779abcb-245a-4233-87ce-dd7bc561586c",
+    "draw_title": "2019 UNA AND THE LION 2oz FINE SILVER £5 COIN OR £80 CASH",
+    "competition_url": "https://goldbankcomps.co.uk/admin/products/2019-una-and-the-lion-2oz-fine-silver-ps5-coin-or-ps80-cash",
+    "operator": {
+        "name": "JWE Competitions Limited",
+        "website": "https://www.goldbankcomps.co.uk",
+        "company_number": "16174576"
+    },
+    "drand_server_seed": "746088f65a65f6f74b6d4140c6f054c4463fd8e22adc0c44876b520d40c8c955",
+    "drand_seed_hash": "b844470442bd013318f1d3eb6877bbaf45d32899059ed325a2bf43b243ed468c9613ca226fbbeacdec721aa2f9b623b0",
+    "client_seed": "1796687709637",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 75,
+    "max_tickets": 150,
+    "combined_hash": "3e96ec61f124bd821d79d7b961ed6992a3e9e582f2179551285ae7a07a4fdbb8",
+    "result": "111",
+    "external_round_id": "34628117",
+    "processing_status": "completed",
+    "created_at": "2026-12-07T23:55:09.000000Z",
+    "revealed_at": "2026-12-07T23:55:15.000000Z"
+}
