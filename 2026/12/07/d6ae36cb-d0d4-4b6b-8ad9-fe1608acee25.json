@@ -1,0 +1,22 @@
+{
+    "round_id": "d6ae36cb-d0d4-4b6b-8ad9-fe1608acee25",
+    "draw_title": "The Ultimate Box Rush + Instant Wins",
+    "competition_url": "https://scdcomps.co.uk/admin/products/the-ultimate-box-rush-instant-wins",
+    "operator": {
+        "name": "SCD",
+        "website": "https://scdcomps.co.uk",
+        "company_number": "17297585"
+    },
+    "drand_server_seed": "2eed2693e48a951fbca5d75cbd2a1486e95cd52eec77af99310c66b64e707231",
+    "drand_seed_hash": "b14df362c7cb5f065084ea216807c71b462dd6f322d5433c6d39c7f1935b72de09bdbce45eeb9e543353750ce655d11e",
+    "client_seed": "1796670743383",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 332,
+    "max_tickets": 999,
+    "combined_hash": "f15c01a361fd6914cc2abd5bd1caa93b5810fa084d495388e2556125098397f7",
+    "result": "51",
+    "external_round_id": "34622462",
+    "processing_status": "completed",
+    "created_at": "2026-12-07T19:12:23.000000Z",
+    "revealed_at": "2026-12-07T19:12:30.000000Z"
+}
