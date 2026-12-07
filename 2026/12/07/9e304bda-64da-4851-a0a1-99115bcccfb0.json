@@ -1,0 +1,22 @@
+{
+    "round_id": "9e304bda-64da-4851-a0a1-99115bcccfb0",
+    "draw_title": "The Bellingham Gem Hunt",
+    "competition_url": "https://scdcomps.co.uk/admin/products/the-bellingham-gem-hunt-2",
+    "operator": {
+        "name": "SCD",
+        "website": "https://scdcomps.co.uk",
+        "company_number": "17297585"
+    },
+    "drand_server_seed": "c7d9ff5f612481aa8d4e347021f9f2fbc5ca2510e5edd00ed8e8bdacfbb09f09",
+    "drand_seed_hash": "a2ef9cfb8e40b3b5c595ec123e0e8de11ae78efdf0e40cf57d73c5023760ccf44fb451f6aa344b7eb65644eb8ee4b037",
+    "client_seed": "1796671105151",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 3440,
+    "max_tickets": 7500,
+    "combined_hash": "ef10f12e8e363b57c26e4cbd43873a9827aa784813852f2f146a79a3acdca918",
+    "result": "5448",
+    "external_round_id": "34622582",
+    "processing_status": "completed",
+    "created_at": "2026-12-07T19:18:25.000000Z",
+    "revealed_at": "2026-12-07T19:18:30.000000Z"
+}
