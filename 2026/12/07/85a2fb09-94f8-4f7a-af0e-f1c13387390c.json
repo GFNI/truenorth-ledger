@@ -1,0 +1,22 @@
+{
+    "round_id": "85a2fb09-94f8-4f7a-af0e-f1c13387390c",
+    "draw_title": "Midnight Madness",
+    "competition_url": "https://chaotic.co.uk/competition/midnight-madness-2471",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "b39ab8d238f9b51265a82d5091fef662dd47ab4267d3c49a018c961d7adf6afd",
+    "drand_seed_hash": "99c2db3029a01b24af4e9556ccf6f417bbc399da69230d2ddf990c7b8802f5ce6e54932775ea5432468a0119c33e92d9",
+    "client_seed": "1796676636620",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 2000,
+    "max_tickets": 2000,
+    "combined_hash": "b64f909b334e0b92dc4ee015464c61b7824a9a83588d7ad055f5f0c4ffb54b74",
+    "result": "71",
+    "external_round_id": "34624426",
+    "processing_status": "completed",
+    "created_at": "2026-12-07T20:50:36.000000Z",
+    "revealed_at": "2026-12-07T20:50:42.000000Z"
+}
