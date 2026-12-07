@@ -1,0 +1,22 @@
+{
+    "round_id": "1ef4236a-3866-4305-93d4-508d87097949",
+    "draw_title": "Gold Rush",
+    "competition_url": "https://scdcomps.co.uk/admin/products/gold-rush",
+    "operator": {
+        "name": "SCD",
+        "website": "https://scdcomps.co.uk",
+        "company_number": "17297585"
+    },
+    "drand_server_seed": "d5c232816197741e117743133bd9677bc8b469bc44ba72d3ccf39bdc00e957c6",
+    "drand_seed_hash": "a745a55a69e7cd7ba06e1d4f68894e01cdd46bf743ac17d724c008426d3b882dbfb1e9f06ea71b1701ec96ea7c530d70",
+    "client_seed": "1796680688554",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 200,
+    "max_tickets": 200,
+    "combined_hash": "a3028b69f7d0002638c13687e64468de6be49354375dea01f09108d7d9f96b93",
+    "result": "60",
+    "external_round_id": "34625777",
+    "processing_status": "completed",
+    "created_at": "2026-12-07T21:58:08.000000Z",
+    "revealed_at": "2026-12-07T21:58:15.000000Z"
+}
