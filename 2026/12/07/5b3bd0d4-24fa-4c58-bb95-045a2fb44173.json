@@ -1,0 +1,22 @@
+{
+    "round_id": "5b3bd0d4-24fa-4c58-bb95-045a2fb44173",
+    "draw_title": "Chaotic Claus",
+    "competition_url": "https://chaotic.co.uk/competition/chaotic-claus-9401",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "cd939c397200162c20a80300010defdcab391c7c8eac36157e4eaa542e17bd3a",
+    "drand_seed_hash": "843de45f705bc3e381a30f92d4f06d9af05747e1b5198bb507b10f4685fee1511f2b3d2ab02c8f2abafdb1f972923172",
+    "client_seed": "1796678116544",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 500000,
+    "max_tickets": 500000,
+    "combined_hash": "ce62d6ddd312d5a5fcaa35b2db52bdcda80014f75ece058b0ac357b6ed16b2eb",
+    "result": "314735",
+    "external_round_id": "34624920",
+    "processing_status": "completed",
+    "created_at": "2026-12-07T21:15:16.000000Z",
+    "revealed_at": "2026-12-07T21:15:24.000000Z"
+}
