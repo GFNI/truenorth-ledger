@@ -1,0 +1,22 @@
+{
+    "round_id": "f2080773-9113-49ad-af66-85936993b2b8",
+    "draw_title": "The Grinch Pinch £100 Cash",
+    "competition_url": "https://ogcompetitions.co.uk/lists/the-grinch-pinch-ps100-cash",
+    "operator": {
+        "name": "OG Competitions",
+        "website": "https://ogcompetitions.co.uk",
+        "company_number": "OG Competitions"
+    },
+    "drand_server_seed": "895cec62c45d3047add0913cbaa41cd4cd0b79acc4237b79a4cd226b8c715347",
+    "drand_seed_hash": "8333b368d7cc58edbe4cafd180ebc8478df9193a927ffd6fe9e69c318926a409f98b8426316ff0d86e8b312b4c79ebe5",
+    "client_seed": "1796681576668",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1,
+    "max_tickets": 580000,
+    "combined_hash": "84b120dac4dfa6025036795d1e4d9201d7db9768400c95d6d0be8a4df12122ad",
+    "result": "355685",
+    "external_round_id": "34626073",
+    "processing_status": "completed",
+    "created_at": "2026-12-07T22:12:56.000000Z",
+    "revealed_at": "2026-12-07T22:13:06.000000Z"
+}
