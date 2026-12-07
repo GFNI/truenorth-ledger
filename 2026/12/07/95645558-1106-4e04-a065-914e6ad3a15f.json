@@ -1,0 +1,22 @@
+{
+    "round_id": "95645558-1106-4e04-a065-914e6ad3a15f",
+    "draw_title": "£300 Cash With 3 x £300s",
+    "competition_url": "https://ogcompetitions.co.uk/lists/ps300-cash-with-3-x-ps300s",
+    "operator": {
+        "name": "OG Competitions",
+        "website": "https://ogcompetitions.co.uk",
+        "company_number": "OG Competitions"
+    },
+    "drand_server_seed": "672aa05079a448638b4f184936b624d01a8e8df88ef9c51a6d30cb69290690d3",
+    "drand_seed_hash": "92dbb395911b4226397eba6143b7ceb0771c7a5e132483f2997b7386fade8ef2f294798c8792d5504356a1eb9ae4155d",
+    "client_seed": "1796681692823",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1,
+    "max_tickets": 7600,
+    "combined_hash": "46bde3eec69f0bca0fa234d8da42858707008d8106bbfbb886ecfe076fc44c68",
+    "result": "4535",
+    "external_round_id": "34626111",
+    "processing_status": "completed",
+    "created_at": "2026-12-07T22:14:52.000000Z",
+    "revealed_at": "2026-12-07T22:15:02.000000Z"
+}
