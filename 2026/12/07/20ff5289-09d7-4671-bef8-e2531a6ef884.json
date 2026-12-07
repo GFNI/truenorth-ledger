@@ -1,0 +1,22 @@
+{
+    "round_id": "20ff5289-09d7-4671-bef8-e2531a6ef884",
+    "draw_title": "Console Clash",
+    "competition_url": "https://spinsnwins.co.uk/admin/products/console-clash",
+    "operator": {
+        "name": "Spins N Wins Ltd",
+        "website": "https://spinsnwins.co.uk",
+        "company_number": "NI690563"
+    },
+    "drand_server_seed": "2656a3374ffb57186f37587a68db2bab1c1c2979c0645f03b88c27f7aa0fab4d",
+    "drand_seed_hash": "85b3469d0f0fb4d002eaf05c5bee3243bca8d8fee9488563068175036eaf228c7e25a280409792f40167d4c4e6cec77c",
+    "client_seed": "1796677864616",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 7911,
+    "max_tickets": 26500,
+    "combined_hash": "f28d5748c0d00daa964a6a3c410bda230036df5af6b68267d121b41b0a6a160e",
+    "result": "24023",
+    "external_round_id": "34624835",
+    "processing_status": "completed",
+    "created_at": "2026-12-07T21:11:04.000000Z",
+    "revealed_at": "2026-12-07T21:11:09.000000Z"
+}
