@@ -1,0 +1,22 @@
+{
+    "round_id": "7b914694-68d3-4fe6-935f-df5042151663",
+    "draw_title": "🎅🏼THE GOLDEN GIFT DROP🎁",
+    "competition_url": "https://goldenticketcompetitions.com/admin/products/the-golden-gift-drop",
+    "operator": {
+        "name": "Golden Ticket Competitions Ltd",
+        "website": "https://goldenticketcompetitions.com",
+        "company_number": "15809779"
+    },
+    "drand_server_seed": "74d2a6517988a345818bac784e42c4f27184aa474c492c064ea7afa952470570",
+    "drand_seed_hash": "93fba91c93885204dde2f48a469c8c55ff347a1a76b1ec62895df9d1e07dd0a0e2cf0a6ec97cd4a7369882f7fe4f76d5",
+    "client_seed": "1796679363467",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 33723,
+    "max_tickets": 125000,
+    "combined_hash": "934ea9f0fd9164ca85f8a99c2731953cf25df402635b721fbdae8434df3229e4",
+    "result": "2540",
+    "external_round_id": "34625335",
+    "processing_status": "completed",
+    "created_at": "2026-12-07T21:36:03.000000Z",
+    "revealed_at": "2026-12-07T21:36:09.000000Z"
+}
