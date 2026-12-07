@@ -1,0 +1,22 @@
+{
+    "round_id": "63e50902-cb16-43d5-933e-83d3d42fb7d1",
+    "draw_title": "Ellie Live Draw Test",
+    "competition_url": "https://scdcomps.co.uk/admin/products/livedrawtest",
+    "operator": {
+        "name": "SCD",
+        "website": "https://scdcomps.co.uk",
+        "company_number": "17297585"
+    },
+    "drand_server_seed": "83bd01a70571705d2401f3eb1635da13d0bcf64f0a62374e1a9b29aaeb5f1c0c",
+    "drand_seed_hash": "949a4f3d48e43ec5a4c5168f00419334d77ce4a1ffe745ffff81b1d175ed44636204478cce865ee046c09fdeb737d945",
+    "client_seed": "1796656394293",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 10,
+    "max_tickets": 10,
+    "combined_hash": "2b9833e37d14630571b45b138ee800d9f54dfa3e4a1658fa06e247ddb6e1f0db",
+    "result": "4",
+    "external_round_id": "34617679",
+    "processing_status": "completed",
+    "created_at": "2026-12-07T15:13:14.000000Z",
+    "revealed_at": "2026-12-07T15:13:21.000000Z"
+}
