@@ -1,0 +1,22 @@
+{
+    "round_id": "afca7832-2e2e-40f1-98cc-e9cc46c7dbae",
+    "draw_title": "Win Tickets for Eve-10p Instant Win!",
+    "competition_url": "https://vanlifecompetitions.co.uk/admin/products/win-tickets-for-eve-10p-instant-win",
+    "operator": {
+        "name": "Van Life Competitions Ltd",
+        "website": "https://vanlifecompetitions.co.uk",
+        "company_number": "14464473"
+    },
+    "drand_server_seed": "2634a98cc6238ed0c5d37af66c3a6eef0bf8d56145f6e3328dc62ddf969877cb",
+    "drand_seed_hash": "8dd14d3c485258cc7cf597158cc777145fed980613c38405bc6220156975d66103bea90261963eed9d8724fb367839e7",
+    "client_seed": "1796677876236",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 23027,
+    "max_tickets": 99999,
+    "combined_hash": "e73955e66ea32541569e85c90187b88346230bafa1935e9185722a677cbf3f54",
+    "result": "83707",
+    "external_round_id": "34624839",
+    "processing_status": "completed",
+    "created_at": "2026-12-07T21:11:16.000000Z",
+    "revealed_at": "2026-12-07T21:11:21.000000Z"
+}
