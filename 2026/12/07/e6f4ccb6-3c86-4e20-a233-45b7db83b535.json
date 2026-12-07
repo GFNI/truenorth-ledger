@@ -1,0 +1,22 @@
+{
+    "round_id": "e6f4ccb6-3c86-4e20-a233-45b7db83b535",
+    "draw_title": "Hisense Washer & Dryer Set",
+    "competition_url": "https://chaotic.co.uk/competition/hisense-washer-dryer-set",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "b44fff3e78d9dc16f6fe0ee453c8546d426be2b7238d48b6c4fa1893af7a15f3",
+    "drand_seed_hash": "8b05dcf41a9d27fdef6fddf9c5f2ad8e1c6e8a6099f0ec14a0822032644358f2bd789c0af74c3353f7716af21208f08f",
+    "client_seed": "1796678026386",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 22499,
+    "max_tickets": 22499,
+    "combined_hash": "b2ba9f763f873e8613afdcaab5795f147da3a4c5dce120ea07a4043c1b578366",
+    "result": "7963",
+    "external_round_id": "34624890",
+    "processing_status": "completed",
+    "created_at": "2026-12-07T21:13:46.000000Z",
+    "revealed_at": "2026-12-07T21:13:54.000000Z"
+}
