@@ -1,0 +1,22 @@
+{
+    "round_id": "304fc663-c740-4495-afa3-a5e64aae63f1",
+    "draw_title": "**CHRISTMAS SPECIAL** - DEAL OR NO DEAL LIVE!! 08/12",
+    "competition_url": "https://goatcompetitionsni.co.uk/admin/products/deal-or-no-deal-live-0812-2",
+    "operator": {
+        "name": "GOAT COMPETITIONS NI",
+        "website": "https://goatcompetitionsni.co.uk",
+        "company_number": "NI696153"
+    },
+    "drand_server_seed": "ea5ef4f73fa25259049b984175e6e9792060033cdc4a307db4215110a3290654",
+    "drand_seed_hash": "885b41c32f1322621055fd955a6fc6cbd4203290258108d9720ef2247a36b6038fe34ae3a5be38a198a96de90dadee97",
+    "client_seed": "1796767660232",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 27,
+    "max_tickets": 500,
+    "combined_hash": "19c0ccf52ca41663a4ca424bc94b2abea9d456ff653056ef5b05523ae0c8bd81",
+    "result": "442",
+    "external_round_id": "34654768",
+    "processing_status": "completed",
+    "created_at": "2026-12-08T22:07:40.000000Z",
+    "revealed_at": "2026-12-08T22:07:48.000000Z"
+}
