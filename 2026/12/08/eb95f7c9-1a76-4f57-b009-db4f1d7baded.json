@@ -1,0 +1,22 @@
+{
+    "round_id": "eb95f7c9-1a76-4f57-b009-db4f1d7baded",
+    "draw_title": "THE PENNY PICKER",
+    "competition_url": "https://qualityprizesqp.com/admin/products/the-penny-picker",
+    "operator": {
+        "name": "Quality Prizes QP LTD",
+        "website": "https://qualityprizesqp.com",
+        "company_number": "13193494"
+    },
+    "drand_server_seed": "5fd92a4f6b8eeb7de2214191151525fdb82ff38c2905a1fea13e4ed27d54a1b0",
+    "drand_seed_hash": "969ba9e8e921ff235b93f7940970508853f26cf5f5f6b37ca8c4946857a0cfef172c37c0ee81dbcee1b708136c4f136b",
+    "client_seed": "1796753017720",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 894925,
+    "max_tickets": 1500000,
+    "combined_hash": "fdb4f6b96f600543f3b52a04935579b0d9805438687a00951e5375f812d884e2",
+    "result": "1453150",
+    "external_round_id": "34649887",
+    "processing_status": "completed",
+    "created_at": "2026-12-08T18:03:37.000000Z",
+    "revealed_at": "2026-12-08T18:03:45.000000Z"
+}
