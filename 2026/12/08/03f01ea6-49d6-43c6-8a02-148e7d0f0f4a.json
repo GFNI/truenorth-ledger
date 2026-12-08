@@ -1,0 +1,22 @@
+{
+    "round_id": "03f01ea6-49d6-43c6-8a02-148e7d0f0f4a",
+    "draw_title": "Lagavulin Jazz 2018",
+    "competition_url": "https://thewhiskyconnection.com/admin/products/lagavulin-jazz-2018",
+    "operator": {
+        "name": "The Whisky Connection",
+        "website": "https://thewhiskyconnection.com",
+        "company_number": "SC866375"
+    },
+    "drand_server_seed": "8851df4a259205f14f46afa8ed33268215b5408568d3f388e7ae4c87025c85e7",
+    "drand_seed_hash": "87858ef9f739f5fb5798ea2f6d805645ec334c72f5f7948c7ad5ed786b4663a464cc206d23670761767fc15a4240f2a9",
+    "client_seed": "1796765066366",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 80,
+    "max_tickets": 80,
+    "combined_hash": "20f1a6408e21be486085512cf37587467d1239dd60faf958fdb4e387429580cf",
+    "result": "49",
+    "external_round_id": "34653903",
+    "processing_status": "completed",
+    "created_at": "2026-12-08T21:24:26.000000Z",
+    "revealed_at": "2026-12-08T21:24:33.000000Z"
+}
