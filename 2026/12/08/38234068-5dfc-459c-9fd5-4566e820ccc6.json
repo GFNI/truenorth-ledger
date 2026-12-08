@@ -1,0 +1,22 @@
+{
+    "round_id": "38234068-5dfc-459c-9fd5-4566e820ccc6",
+    "draw_title": "Daily Giveaway - Grey Goose Vodka",
+    "competition_url": "https://allstarprizes.co.uk/admin/products/daily-giveaway-grey-goose-vodka",
+    "operator": {
+        "name": "All Star Prizes Limited",
+        "website": "https://allstar.rafflex.uk",
+        "company_number": "13128010"
+    },
+    "drand_server_seed": "45685569d18cae073b0ebe7ef8cd94d4cf7adbf5a5fd45641d910ef863b00b51",
+    "drand_seed_hash": "942e77fa71a80f1336d7b1db102ae65a3b24f3812c46727ccc5418a37fec5c005fce3b03323a6f1160823d98cbfb11e5",
+    "client_seed": "1796688549679",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 532,
+    "max_tickets": 2000,
+    "combined_hash": "634a9e6301f821cde284629a8d04f3689eadd11156d62fafe17a5dd717f2aae0",
+    "result": "116",
+    "external_round_id": "34628397",
+    "processing_status": "completed",
+    "created_at": "2026-12-08T00:09:09.000000Z",
+    "revealed_at": "2026-12-08T00:09:15.000000Z"
+}
