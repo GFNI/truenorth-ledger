@@ -1,0 +1,22 @@
+{
+    "round_id": "fff2c3a6-037f-4e4c-9aa6-826f011c4295",
+    "draw_title": "WIN THE JELLYCAT ULRICH WOLF OR £50 CASH",
+    "competition_url": "https://spookycompetitions.com/admin/products/jellycat-ulrich-wolf",
+    "operator": {
+        "name": "Spooky Competitions Ltd",
+        "website": "https://spookycompetitions.com",
+        "company_number": "16323850"
+    },
+    "drand_server_seed": "501c011249826f9319da4347838690d01bba2a970a74c6e5a8082b355e81f7da",
+    "drand_seed_hash": "8b3ae9e1438e81310478e7c05cadfbaa46a533669e4858edb0e4f59353715910a09b1097cc3cc92fd93123f80529d537",
+    "client_seed": "1796760293996",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 334,
+    "max_tickets": 700,
+    "combined_hash": "451a9ed15958c01e1e2f1754b836467dcbae0211c9f312a60c2ee95518f8e026",
+    "result": "258",
+    "external_round_id": "34652312",
+    "processing_status": "completed",
+    "created_at": "2026-12-08T20:04:54.000000Z",
+    "revealed_at": "2026-12-08T20:05:00.000000Z"
+}
