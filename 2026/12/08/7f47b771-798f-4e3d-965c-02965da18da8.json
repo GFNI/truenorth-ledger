@@ -1,0 +1,22 @@
+{
+    "round_id": "7f47b771-798f-4e3d-965c-02965da18da8",
+    "draw_title": "🪩FALALALA SMASH🪩",
+    "competition_url": "https://sweepstarz.co.uk/admin/products/falalala-smash",
+    "operator": {
+        "name": "sweepstarz LTD",
+        "website": "https://sweepstarz.co.uk",
+        "company_number": "15392271"
+    },
+    "drand_server_seed": "ff32defdc9e2e7d9f933ce5d5719295f7ce42c70955ff4fe2e254c3576a1ebca",
+    "drand_seed_hash": "abb1dd6f8350ee5fd26e31adbe46a6492902acc1bd01ec1dc160644fdec3f19d8b90bc5ca3e5d0e6a93606127b2ce14a",
+    "client_seed": "1796757561080",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 13717,
+    "max_tickets": 250000,
+    "combined_hash": "587c396af0f2b0e61b458e9bcc55eb26b035fc21a58660a185a17a5bb3866260",
+    "result": "152281",
+    "external_round_id": "34651401",
+    "processing_status": "completed",
+    "created_at": "2026-12-08T19:19:21.000000Z",
+    "revealed_at": "2026-12-08T19:19:27.000000Z"
+}
