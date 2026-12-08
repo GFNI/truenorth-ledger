@@ -1,0 +1,22 @@
+{
+    "round_id": "99640165-bf81-48e8-9e8c-42f487764125",
+    "draw_title": "BLACK FRIDAY - 📺 Go Big or Go Home! 📺 ",
+    "competition_url": "https://toptechcompetitions.co.uk/competition/black-friday-go-big-or-go-home",
+    "operator": {
+        "name": "TopTechCompetitions",
+        "website": "https://toptechcompetitions.co.uk",
+        "company_number": "17513642"
+    },
+    "drand_server_seed": "b9e0b311b0d370619474dcc3a9f9ebe24258bc0f1abc646b0f6500e790d2397f",
+    "drand_seed_hash": "965bdd213e0545b01ef61fb31a763542689dfbf97529352c33433cf1f681ca893616ed332034a33f36d2d9507f490e83",
+    "client_seed": "1796764901788",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 970,
+    "max_tickets": 1250,
+    "combined_hash": "6496a2955bde2e13e4566a18822c019c7fac0c7c094dda31e8255164713005b5",
+    "result": "517",
+    "external_round_id": "34653848",
+    "processing_status": "completed",
+    "created_at": "2026-12-08T21:21:41.000000Z",
+    "revealed_at": "2026-12-08T21:21:51.000000Z"
+}
