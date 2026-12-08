@@ -1,0 +1,22 @@
+{
+    "round_id": "d6ae0cb7-4fb4-40e1-8b1b-ea2d9cbd7464",
+    "draw_title": "£50 Winner, £50 County Borough",
+    "competition_url": "https://dreamcashgiveaways.co.uk/admin/products/ps50-winner-ps50-county-borough",
+    "operator": {
+        "name": "Dream Cash Giveaways",
+        "website": "https://dreamcashgiveaways.co.uk",
+        "company_number": "15880861"
+    },
+    "drand_server_seed": "f567f4415e4a8e92c35d9d49269d0b486831c106b5f813ad5af51cbab28fdf22",
+    "drand_seed_hash": "8076fa07a3b75bebf248dc275d4ac4721bb54f3a5221057303d37de3f12ad58deb556165f14f9d1c1057a9583fd8a187",
+    "client_seed": "1796764227643",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 24,
+    "max_tickets": 110,
+    "combined_hash": "feb699db82ea1119bb1fd09167b5a5ba491102a0aeed4bedd54b299572fb0134",
+    "result": "39",
+    "external_round_id": "34653623",
+    "processing_status": "completed",
+    "created_at": "2026-12-08T21:10:27.000000Z",
+    "revealed_at": "2026-12-08T21:10:33.000000Z"
+}
