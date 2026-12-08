@@ -1,0 +1,22 @@
+{
+    "round_id": "1122fbe8-0b0a-4c09-a8d0-780307f448c6",
+    "draw_title": "Liverpool v Bournemouth Hospitality Package",
+    "competition_url": "https://giveawaycompetition.com/admin/products/liverpool-v-bournemouth-hospitality-package",
+    "operator": {
+        "name": "Giveaway Competitons",
+        "website": "https://giveawaycompetition.rafflex.uk",
+        "company_number": "NI670455"
+    },
+    "drand_server_seed": "e6840c283299a6d8042c493da4df2a19dad1204127c47c97f73432b4aa5132be",
+    "drand_seed_hash": "a8344247d8ac476ca96ea70da1c68de957b847b9f43f53aef5bfb3d783e981db323e091d4946395e5fbca87b65206d16",
+    "client_seed": "1796767308098",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 89,
+    "max_tickets": 350,
+    "combined_hash": "5b73e2d83c2cccd3bd43d9a429af130a17e5cec01546cbc4715d5844dc2fae84",
+    "result": "324",
+    "external_round_id": "34654650",
+    "processing_status": "completed",
+    "created_at": "2026-12-08T22:01:48.000000Z",
+    "revealed_at": "2026-12-08T22:01:54.000000Z"
+}
