@@ -1,0 +1,22 @@
+{
+    "round_id": "8a473fb8-b779-482d-98a1-cfe883a08686",
+    "draw_title": "Toy Story Interactive Toys",
+    "competition_url": "https://thecashkings.co.uk/admin/products/toy-story-interactive-toys",
+    "operator": {
+        "name": "The Cash Kings",
+        "website": "https://thecashkings.rafflex.uk",
+        "company_number": "16150769"
+    },
+    "drand_server_seed": "22b0cb21ccc721131f66ef78a7fcb754677739407f08e6818460958a9923d68b",
+    "drand_seed_hash": "b3f06849580a5483238d25678a53f9c74018d10f5b0b5fea7663a0614978ad84684aaf192aa505ed07ee85829ec962ca",
+    "client_seed": "1796743147363",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 800,
+    "max_tickets": 800,
+    "combined_hash": "ee1ef55d2e5b5b816bf820ad7cda4fa095525567a953b7e4c6fde891efa2058b",
+    "result": "527",
+    "external_round_id": "34646597",
+    "processing_status": "completed",
+    "created_at": "2026-12-08T15:19:07.000000Z",
+    "revealed_at": "2026-12-08T15:19:15.000000Z"
+}
