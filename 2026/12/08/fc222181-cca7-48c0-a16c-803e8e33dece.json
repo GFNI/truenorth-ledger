@@ -1,0 +1,22 @@
+{
+    "round_id": "fc222181-cca7-48c0-a16c-803e8e33dece",
+    "draw_title": "Christmas Drinks Bundle",
+    "competition_url": "https://winandgrin.co.uk/admin/products/christmas-drinks-bundle",
+    "operator": {
+        "name": "WINANDGRIN LTD",
+        "website": "https://winandgrin.co.uk",
+        "company_number": "15970727"
+    },
+    "drand_server_seed": "993c8754f1b6d29b66ae25f36999f136aed70661049faa24eb990d8499a6e77f",
+    "drand_seed_hash": "b29d8cabfdb07c14f178a9ddfda190d61912393e56d364be2649825f90927334d3d03fd59faa9f90ace4c58235df605a",
+    "client_seed": "1796761211741",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 125,
+    "max_tickets": 125,
+    "combined_hash": "88a5fb254f66748e3203dbb1a728efad590c4341574774548406d99a356a638f",
+    "result": "30",
+    "external_round_id": "34652618",
+    "processing_status": "completed",
+    "created_at": "2026-12-08T20:20:11.000000Z",
+    "revealed_at": "2026-12-08T20:20:18.000000Z"
+}
