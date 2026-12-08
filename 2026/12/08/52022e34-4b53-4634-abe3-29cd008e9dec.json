@@ -1,0 +1,22 @@
+{
+    "round_id": "52022e34-4b53-4634-abe3-29cd008e9dec",
+    "draw_title": "Man United V Chelsea Package",
+    "competition_url": "https://giveawaycompetition.com/admin/products/man-united-v-chelsea-package",
+    "operator": {
+        "name": "Giveaway Competitons",
+        "website": "https://giveawaycompetition.rafflex.uk",
+        "company_number": "NI670455"
+    },
+    "drand_server_seed": "f3032ed3856e14e9ab638abd7d7717c55eb9550abf9f427c26991c442c3266e2",
+    "drand_seed_hash": "8e3ed08f562c7659ad1de6cd808699c43fd2a0b080fbd167758aab95c4166acea61daf7ec0c959911a0f6cd00447a748",
+    "client_seed": "1796767372157",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 151,
+    "max_tickets": 350,
+    "combined_hash": "20fd45bd5d8ccdf4a086cd9a4c23a07dca880d7eaf49d5c780ef745df05c6980",
+    "result": "259",
+    "external_round_id": "34654672",
+    "processing_status": "completed",
+    "created_at": "2026-12-08T22:02:52.000000Z",
+    "revealed_at": "2026-12-08T22:03:00.000000Z"
+}
