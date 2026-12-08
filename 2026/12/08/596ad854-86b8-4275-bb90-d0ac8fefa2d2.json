@@ -1,0 +1,22 @@
+{
+    "round_id": "596ad854-86b8-4275-bb90-d0ac8fefa2d2",
+    "draw_title": "PAUL REVERE'S RIDE 1/2oz .999 FINE SILVER ROUND OR £20 CASH",
+    "competition_url": "https://goldbankcomps.co.uk/admin/products/paul-reveres-ride-12oz-999-fine-silver-round-or-ps20-cash",
+    "operator": {
+        "name": "JWE Competitions Limited",
+        "website": "https://www.goldbankcomps.co.uk",
+        "company_number": "16174576"
+    },
+    "drand_server_seed": "2a3fbee80c6ff3b706870f4b24b7a9fa8e1c48509318b4f8747903a629fc6faf",
+    "drand_seed_hash": "a9773b681beb95b0cbdae8baf1d80cc968261c5c386fc92b4eeafa8b7f1ef90b749b4a215395ce879c633eeba04666b8",
+    "client_seed": "1796774103581",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 53,
+    "max_tickets": 100,
+    "combined_hash": "72d766bc69b9600f5f53ade1d5ae15f5c51b2cb7d0b79e3e1bfc0bcf5d4e262e",
+    "result": "35",
+    "external_round_id": "34656915",
+    "processing_status": "completed",
+    "created_at": "2026-12-08T23:55:03.000000Z",
+    "revealed_at": "2026-12-08T23:55:09.000000Z"
+}
