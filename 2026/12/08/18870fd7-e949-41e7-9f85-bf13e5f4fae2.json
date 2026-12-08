@@ -1,0 +1,22 @@
+{
+    "round_id": "18870fd7-e949-41e7-9f85-bf13e5f4fae2",
+    "draw_title": "🎄🎅 HOLLY JOLLY BINGO!! 🎅🎄",
+    "competition_url": "https://sweepstarz.co.uk/admin/products/holly-jolly-bingo",
+    "operator": {
+        "name": "sweepstarz LTD",
+        "website": "https://sweepstarz.co.uk",
+        "company_number": "15392271"
+    },
+    "drand_server_seed": "57f51750f8776f15016148d504f9470b4eb1f8aecc77e2d91594cc38aac619b5",
+    "drand_seed_hash": "97a5b603f7f7271eb4a1951b200f948ff53e5ba9dd992151550f84b94f0d29959d72b0430701c031a513252108a22a0c",
+    "client_seed": "1796757493780",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 13002,
+    "max_tickets": 79000,
+    "combined_hash": "a657eefc4ea8018d701adc253f59ce5a0cd82c9cf6f24e899c14f9fe2b611311",
+    "result": "72439",
+    "external_round_id": "34651379",
+    "processing_status": "completed",
+    "created_at": "2026-12-08T19:18:13.000000Z",
+    "revealed_at": "2026-12-08T19:18:21.000000Z"
+}
