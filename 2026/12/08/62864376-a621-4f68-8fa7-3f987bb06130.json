@@ -1,0 +1,22 @@
+{
+    "round_id": "62864376-a621-4f68-8fa7-3f987bb06130",
+    "draw_title": "🥬 SPROUTY CLAUS! 🥬",
+    "competition_url": "https://sweepstarz.co.uk/admin/products/sprouty-clauss",
+    "operator": {
+        "name": "sweepstarz LTD",
+        "website": "https://sweepstarz.co.uk",
+        "company_number": "15392271"
+    },
+    "drand_server_seed": "00a9ce2030ca5030a33d5a7e689868c6ad1d2549efb9ab333f642751362a13ce",
+    "drand_seed_hash": "a53f989a81bbbc74881e371b8f126f3be8168d0d30a5b700e3d958daf4c52d4279fda8eb693c2cf9af6667f1adfa4ce6",
+    "client_seed": "1796757640741",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 11840,
+    "max_tickets": 149000,
+    "combined_hash": "34b49f25c66142a5f39749bb6c589638961d2e9b848e7f5eb04d36c1d55686e4",
+    "result": "59349",
+    "external_round_id": "34651428",
+    "processing_status": "completed",
+    "created_at": "2026-12-08T19:20:40.000000Z",
+    "revealed_at": "2026-12-08T19:20:48.000000Z"
+}
