@@ -1,0 +1,22 @@
+{
+    "round_id": "1d68fb82-aece-4fd5-bec5-95ee0efdcecd",
+    "draw_title": "🎄⚽THE GOONER GALA!..Christmas edition! ⚽🎄",
+    "competition_url": "https://sweepstarz.co.uk/admin/products/the-gooner-gala-christmas-edition",
+    "operator": {
+        "name": "sweepstarz LTD",
+        "website": "https://sweepstarz.co.uk",
+        "company_number": "15392271"
+    },
+    "drand_server_seed": "c584d55973eeef08d0076075560b49dfc9dc1e0d0976b34e09ae54645cc05428",
+    "drand_seed_hash": "80121e0a7f261eb32e031ea713e280a31ee5f49d5b09f4f45c31014e6b733d7ce333af1ed381df897483ed0acb244596",
+    "client_seed": "1796757285249",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 6171,
+    "max_tickets": 50000,
+    "combined_hash": "d078f8df940977c9e77497a829e536e53476325227d1f2e413f48c515a1bd48e",
+    "result": "3025",
+    "external_round_id": "34651309",
+    "processing_status": "completed",
+    "created_at": "2026-12-08T19:14:45.000000Z",
+    "revealed_at": "2026-12-08T19:14:51.000000Z"
+}
