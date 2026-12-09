@@ -1,0 +1,22 @@
+{
+    "round_id": "dd7782bc-f5b6-4383-8cf8-7d40c34eb456",
+    "draw_title": "Free £100 Cash Draw – 9 December",
+    "competition_url": "https://winraff.co.uk/admin/products/free-100-cash-draw-9-december",
+    "operator": {
+        "name": "Winraff Ltd",
+        "website": "https://winraff.co.uk",
+        "company_number": "16633512"
+    },
+    "drand_server_seed": "64edea99a4fb7e299aa748bd9a11175ea9086e8706279f84955ec6276b8f01f1",
+    "drand_seed_hash": "b984013171ef20a0c50374303bcbee1b9645cc8c94ff9381c23f36c3e7976bea2d449cf34f02e9d886b799ba08dd7b12",
+    "client_seed": "1796843413156",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 258,
+    "max_tickets": 1000,
+    "combined_hash": "f6196e1ac7ebfc3d2c096063da390737ff3f3c9e2a13e24230e45c40c792b428",
+    "result": "223",
+    "external_round_id": "34680019",
+    "processing_status": "completed",
+    "created_at": "2026-12-09T19:10:13.000000Z",
+    "revealed_at": "2026-12-09T19:10:21.000000Z"
+}
