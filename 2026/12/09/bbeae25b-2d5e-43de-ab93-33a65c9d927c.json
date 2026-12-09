@@ -1,0 +1,22 @@
+{
+    "round_id": "bbeae25b-2d5e-43de-ab93-33a65c9d927c",
+    "draw_title": "£50 DRAW FROM EVERYONE WINS (DRAW 9TH DECEMBER)",
+    "competition_url": "https://itsworthapunt.co.uk/admin/products/ps50-draw-from-everyone-wins-draw-9th-december",
+    "operator": {
+        "name": "Its Worth a Punt LTD",
+        "website": "https://itsworthapunt.co.uk",
+        "company_number": "NI695995"
+    },
+    "drand_server_seed": "be1b99e50ef3edbf0025ab7ec4a8cf28f6c51e710f5e6fc6d61449928550346f",
+    "drand_seed_hash": "aa8429dc20bc5c4a5171b9494e09e89336a68bd3299347f47c5eea351fa01aa60d5f87db3c1125870d1edeca02872885",
+    "client_seed": "1796848350049",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 20591,
+    "max_tickets": 96000,
+    "combined_hash": "9352f9dc6ac400d98b34777e1cf5bfd881f0257302b43e7dcf2918b50d84333d",
+    "result": "95124",
+    "external_round_id": "34681664",
+    "processing_status": "completed",
+    "created_at": "2026-12-09T20:32:30.000000Z",
+    "revealed_at": "2026-12-09T20:32:36.000000Z"
+}
