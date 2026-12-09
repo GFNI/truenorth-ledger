@@ -1,0 +1,22 @@
+{
+    "round_id": "973688e4-8b9a-45c9-a8ae-72996e83fb39",
+    "draw_title": "USB Charger Alarm Clock",
+    "competition_url": "https://woldscompetitions.co.uk/admin/products/usb-charger-alarm-clock-2",
+    "operator": {
+        "name": "Wolds Competitions Ltd",
+        "website": "https://woldscompetitions.co.uk",
+        "company_number": "16194134"
+    },
+    "drand_server_seed": "c5fd3ff1a4bb22c9348292b2fc62f12d23a4ade1cb33286ff7aa0c8f7fb43ee4",
+    "drand_seed_hash": "9907edd5332b7eec0b7585437aad20891cbcc838b892befc2419bcb2888934c8ed8efe88944f049983c3fb98b1e9c54e",
+    "client_seed": "1796847507105",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 43,
+    "max_tickets": 220,
+    "combined_hash": "882ce02cfd7e0dbd8f9c37ce012f65babe5ba09906f8e51642178f3c46960c5d",
+    "result": "129",
+    "external_round_id": "34681383",
+    "processing_status": "completed",
+    "created_at": "2026-12-09T20:18:27.000000Z",
+    "revealed_at": "2026-12-09T20:18:33.000000Z"
+}
