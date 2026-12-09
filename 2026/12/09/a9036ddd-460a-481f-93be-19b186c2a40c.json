@@ -1,0 +1,22 @@
+{
+    "round_id": "a9036ddd-460a-481f-93be-19b186c2a40c",
+    "draw_title": "2p Instant Winner",
+    "competition_url": "https://spinsnwins.co.uk/admin/products/2p-instant-winner",
+    "operator": {
+        "name": "Spins N Wins Ltd",
+        "website": "https://spinsnwins.co.uk",
+        "company_number": "NI690563"
+    },
+    "drand_server_seed": "2a78c95e50b14a5030934d59cbf5f488e876366eca4080affcfc182d255923ad",
+    "drand_seed_hash": "b2d603df342b354820275ccb26975680980415970fb366fda717e37f204f21af6eb50d8c4cee3c6cdabd0acd1d6a9af1",
+    "client_seed": "1796850642574",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 141460,
+    "max_tickets": 875000,
+    "combined_hash": "04c70d6f15ca04e7266ec0f009aa21eec17c7f12ee4e170dc3921dde7d1d80a6",
+    "result": "298893",
+    "external_round_id": "34682428",
+    "processing_status": "completed",
+    "created_at": "2026-12-09T21:10:42.000000Z",
+    "revealed_at": "2026-12-09T21:10:48.000000Z"
+}
