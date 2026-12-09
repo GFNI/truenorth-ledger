@@ -1,0 +1,22 @@
+{
+    "round_id": "41e38ad6-0943-4075-9d5f-eae92637fd13",
+    "draw_title": "What the Elf?",
+    "competition_url": "https://chaotic.co.uk/competition/what-the-elf",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "bacda8c3528c6dcdd467401ff665ee78f74f4fe685fb67b25c7144a81fda85ab",
+    "drand_seed_hash": "b8aa5fb6deeb7034a854cd6fd5f2b25fb6c17cfadf66867a0dafdefdcbd89183c9af6e7337123f9b3a7c230fc8dadd31",
+    "client_seed": "1796850627907",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 5000,
+    "max_tickets": 5000,
+    "combined_hash": "3017103e1aed4aecf8407cce9bf6727e69e3846f517c03054145b9261357d445",
+    "result": "1905",
+    "external_round_id": "34682423",
+    "processing_status": "completed",
+    "created_at": "2026-12-09T21:10:27.000000Z",
+    "revealed_at": "2026-12-09T21:10:33.000000Z"
+}
