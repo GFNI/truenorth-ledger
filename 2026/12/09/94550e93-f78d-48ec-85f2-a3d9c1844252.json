@@ -1,0 +1,22 @@
+{
+    "round_id": "94550e93-f78d-48ec-85f2-a3d9c1844252",
+    "draw_title": "NON PROFIT ODDS BOOSTER INSTANT WINS",
+    "competition_url": "https://kiltedcompetitions.co.uk/admin/products/non-profit-odds-booster-instant-wins-11",
+    "operator": {
+        "name": "Kilted Competitions Limited",
+        "website": "https://kilted.rafflex.uk",
+        "company_number": "Kilted Competitions Limited"
+    },
+    "drand_server_seed": "44ed5c307018107ebe46e9a0cace048ae2a893cb7784e13482390601f8865f9b",
+    "drand_seed_hash": "aef1d8fca4cb9d0f97b2f2c40f3a6fb0184e14065c0c1c7f1d5707c656f56706f6d5bb8a1ec237b2610079a9e3e07cf0",
+    "client_seed": "1796850331590",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1734,
+    "max_tickets": 5000,
+    "combined_hash": "0fc82c0baa4576b42b1cd0fa69dd81af64a6980c36d002b0559406e7d9853eb8",
+    "result": "4176",
+    "external_round_id": "34682325",
+    "processing_status": "completed",
+    "created_at": "2026-12-09T21:05:31.000000Z",
+    "revealed_at": "2026-12-09T21:05:39.000000Z"
+}
