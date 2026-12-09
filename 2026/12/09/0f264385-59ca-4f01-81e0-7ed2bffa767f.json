@@ -1,0 +1,22 @@
+{
+    "round_id": "0f264385-59ca-4f01-81e0-7ed2bffa767f",
+    "draw_title": "The £10k Heist £500 Cash",
+    "competition_url": "https://ogcompetitions.co.uk/lists/the-ps10k-heist-ps500-cash",
+    "operator": {
+        "name": "OG Competitions",
+        "website": "https://ogcompetitions.co.uk",
+        "company_number": "OG Competitions"
+    },
+    "drand_server_seed": "057bbe6df31392e2d729d18069a84d8b3331eb1422890c47f0913ca6a90a53ce",
+    "drand_seed_hash": "b19255d5504a1b1264d97d4d51dad0dd2a5dc114192e14470764a20beb944f849fa2ac48074fd4264433ce0fbe0b77c0",
+    "client_seed": "1796854988611",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1,
+    "max_tickets": 95000,
+    "combined_hash": "7ce62baa2d7c7bde6cbbf1fc713ad8d98d90e137115fe7eda9064ec3dce3b090",
+    "result": "63773",
+    "external_round_id": "34683877",
+    "processing_status": "completed",
+    "created_at": "2026-12-09T22:23:08.000000Z",
+    "revealed_at": "2026-12-09T22:23:18.000000Z"
+}
