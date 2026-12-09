@@ -1,0 +1,22 @@
+{
+    "round_id": "51ad7558-90fa-4794-b1f2-b237ff3eb1ee",
+    "draw_title": "Full Box of Crunchies!",
+    "competition_url": "https://woldscompetitions.co.uk/admin/products/full-box-of-crunchies-2",
+    "operator": {
+        "name": "Wolds Competitions Ltd",
+        "website": "https://woldscompetitions.co.uk",
+        "company_number": "16194134"
+    },
+    "drand_server_seed": "9f6a86b88d6cb617bb88e1b05a6993ed72a76448946a6b445509af9e80ff16a4",
+    "drand_seed_hash": "b35077b5981feb8c38257171cfed171512d5fee5a2332261f0e9c36a4dbc24803a32f7f64021c81f8ec4a12d2f21d04c",
+    "client_seed": "1796847711848",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 73,
+    "max_tickets": 220,
+    "combined_hash": "2270a7ef5717277285375f45bdfe05065eabe4bdf1b5902c53e14e09937aa0d4",
+    "result": "143",
+    "external_round_id": "34681451",
+    "processing_status": "completed",
+    "created_at": "2026-12-09T20:21:51.000000Z",
+    "revealed_at": "2026-12-09T20:21:57.000000Z"
+}
