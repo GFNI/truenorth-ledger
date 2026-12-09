@@ -1,0 +1,22 @@
+{
+    "round_id": "7b991a09-15da-465f-b0c2-ec6b2f9f5a7c",
+    "draw_title": "Winner Wednesday (Child Draw)",
+    "competition_url": "https://ogcompetitions.co.uk/lists/winner-wednesday-37",
+    "operator": {
+        "name": "OG Competitions",
+        "website": "https://ogcompetitions.co.uk",
+        "company_number": "OG Competitions"
+    },
+    "drand_server_seed": "4614ca8751c3ffc778a3086c96fdfdb1fb876f77c76512283e27b2cf173cb19e",
+    "drand_seed_hash": "ad36e12be9f49a74792577d219ff9f7499629f35c6e4dd09489d92d7737b9a447ac48a20eace4c6ad7c6f67a451a28d9",
+    "client_seed": "1796854516432",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1,
+    "max_tickets": 400,
+    "combined_hash": "5e4b4b1fcf4080e18be4701911a273e64ce5504f817b48fdcda485b0d4cd64c3",
+    "result": "191",
+    "external_round_id": "34683719",
+    "processing_status": "completed",
+    "created_at": "2026-12-09T22:15:16.000000Z",
+    "revealed_at": "2026-12-09T22:15:21.000000Z"
+}
