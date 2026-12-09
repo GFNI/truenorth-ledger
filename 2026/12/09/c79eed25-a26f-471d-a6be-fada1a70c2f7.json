@@ -1,0 +1,22 @@
+{
+    "round_id": "c79eed25-a26f-471d-a6be-fada1a70c2f7",
+    "draw_title": "🍫🍭 Wonka's Golden Mystery Ticket  🎩✨",
+    "competition_url": "https://gamechangercomps.co.uk/admin/products/wonkas-golden-mystery-ticket",
+    "operator": {
+        "name": "Game Changer Comps Ltd",
+        "website": "https://gamechangercomps.co.uk",
+        "company_number": "SC607610"
+    },
+    "drand_server_seed": "87ccc1b6b0517940cb1aab5d7475145a156ad199d0a9615ee8d11775eb914316",
+    "drand_seed_hash": "98d0ee4c0741b447fcdf924016a0bd569ff2c7e53fc0d85b99b43dd97aa61c9ec3082255f0889fe6f20329dc091b3b8e",
+    "client_seed": "1796848829542",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 104205,
+    "max_tickets": 400000,
+    "combined_hash": "8cb84f203592a75171bc485dc513b6df87eb673c13dd67ff692a4e580cce0178",
+    "result": "95501",
+    "external_round_id": "34681824",
+    "processing_status": "completed",
+    "created_at": "2026-12-09T20:40:29.000000Z",
+    "revealed_at": "2026-12-09T20:40:36.000000Z"
+}
