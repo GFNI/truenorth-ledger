@@ -1,0 +1,22 @@
+{
+    "round_id": "27bcbbeb-bc85-4fff-b7de-89e0c1fddc50",
+    "draw_title": "Cash Invaders",
+    "competition_url": "https://chaotic.co.uk/competition/cash-invaders-4773",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "898af7880619b9cc176ab97bc78efe61f7eb086e6e1f64eee4879fefc8fa0e31",
+    "drand_seed_hash": "b3db33bbb8396296a8d771988ed7fb88843d0ff50d448de7649d8263ebae941a21d58de330c9a442eae8a6ccf8697be1",
+    "client_seed": "1796850130281",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 600000,
+    "max_tickets": 600000,
+    "combined_hash": "5a358ccb7a551fccf8ec4e0668afea79fe9eb931209296e206831fd0055af2b1",
+    "result": "363547",
+    "external_round_id": "34682257",
+    "processing_status": "completed",
+    "created_at": "2026-12-09T21:02:10.000000Z",
+    "revealed_at": "2026-12-09T21:02:15.000000Z"
+}
