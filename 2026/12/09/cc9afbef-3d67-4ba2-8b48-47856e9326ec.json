@@ -1,0 +1,22 @@
+{
+    "round_id": "cc9afbef-3d67-4ba2-8b48-47856e9326ec",
+    "draw_title": "Gone Bananas",
+    "competition_url": "https://chaotic.co.uk/competition/gone-bananas-1562",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "0bdbc5d0cd6340b646e5631ac6cfc3effaeef98cbb2b92e45cdc7cc2a5767c01",
+    "drand_seed_hash": "8c6697b753c0a9cdd7e5b638adf921771240edf64871cbd4d49dd593f0723a3ff5775192c1bdab9fb09e6b5a204be5d6",
+    "client_seed": "1796850170107",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 999999,
+    "max_tickets": 999999,
+    "combined_hash": "489c6da3ac71b53f840ff641969170fbe8643a8114c30f7bc6837fc05931fcaa",
+    "result": "872382",
+    "external_round_id": "34682271",
+    "processing_status": "completed",
+    "created_at": "2026-12-09T21:02:50.000000Z",
+    "revealed_at": "2026-12-09T21:02:57.000000Z"
+}
