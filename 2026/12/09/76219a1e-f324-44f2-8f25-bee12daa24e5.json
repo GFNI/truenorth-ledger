@@ -1,0 +1,22 @@
+{
+    "round_id": "76219a1e-f324-44f2-8f25-bee12daa24e5",
+    "draw_title": "Udder Chaos",
+    "competition_url": "https://chaotic.co.uk/competition/udder-chaos",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "e73d4b17feba1b4cc526c8ab552b45bd8a49e74af61d649b176d593d6ab2ef6e",
+    "drand_seed_hash": "97aea6fbb4109cdea9148f19f78bdc5aa05d16babedd72472160095ba67d5d9e4afda7a86a8c4d54458ce767c11071a8",
+    "client_seed": "1796849819167",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 6999,
+    "max_tickets": 6999,
+    "combined_hash": "9cded197141d8d1391ea74107dc3c80602d022e7c543be39f1ef2e97f0f7545b",
+    "result": "2554",
+    "external_round_id": "34682154",
+    "processing_status": "completed",
+    "created_at": "2026-12-09T20:56:59.000000Z",
+    "revealed_at": "2026-12-09T20:57:06.000000Z"
+}
