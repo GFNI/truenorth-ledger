@@ -1,0 +1,22 @@
+{
+    "round_id": "a90629c5-cde4-4e06-aa61-112f173fb381",
+    "draw_title": "🎰🎄 CHRISTMAS SLOTS! 🎅 Win Up to £500 Instantly! 🎁",
+    "competition_url": "https://carleycomps.co.uk/admin/products/christmas-slots-win-up-to-ps500-instantly",
+    "operator": {
+        "name": "CarleyComps",
+        "website": "https://carleycomps.co.uk",
+        "company_number": "15848123"
+    },
+    "drand_server_seed": "3f98f8c93fbd84bca24a796066c3e05bb47802170ba598ce52261a12959c38b9",
+    "drand_seed_hash": "a5a65810f751cf0225edfe1ef182a2a28cf15d7aad06da4a74e493d178658fe5925c5a6da6498df25eca969c13cc8b6d",
+    "client_seed": "1796839821787",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 5842,
+    "max_tickets": 49999,
+    "combined_hash": "6e48c5396c23399793cd6c46ff836d260c83191c88d141b8fa2a15d823b9313d",
+    "result": "49831",
+    "external_round_id": "34678821",
+    "processing_status": "completed",
+    "created_at": "2026-12-09T18:10:21.000000Z",
+    "revealed_at": "2026-12-09T18:10:27.000000Z"
+}
