@@ -1,0 +1,22 @@
+{
+    "round_id": "1d33afa0-bab7-4e71-8d78-2978c696b10e",
+    "draw_title": "£600,000 TINSEL TOWN CASH",
+    "competition_url": "https://itsworthapunt.co.uk/admin/products/ps600000-tinsel-town-cash",
+    "operator": {
+        "name": "Its Worth a Punt LTD",
+        "website": "https://itsworthapunt.co.uk",
+        "company_number": "NI695995"
+    },
+    "drand_server_seed": "4deeb0bb430ca1cdab3b10c8b81329467ab96372a87981fc2ff0691ca29b6263",
+    "drand_seed_hash": "904fd4aed9d30e66edd9525267033e2d66af8cc0d757b4daa86e5039b50c21af7bbcae5eca03b3723f5745e33144709d",
+    "client_seed": "1796848679834",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 28994,
+    "max_tickets": 2500000,
+    "combined_hash": "70d55fd1f89a4022da2eba34dfdd2a61fb4c52944fc99409223d3982d35a5c15",
+    "result": "218705",
+    "external_round_id": "34681774",
+    "processing_status": "completed",
+    "created_at": "2026-12-09T20:37:59.000000Z",
+    "revealed_at": "2026-12-09T20:38:06.000000Z"
+}
