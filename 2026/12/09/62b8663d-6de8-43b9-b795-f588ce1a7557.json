@@ -1,0 +1,22 @@
+{
+    "round_id": "62b8663d-6de8-43b9-b795-f588ce1a7557",
+    "draw_title": "Ride on Mercedes G-wagon",
+    "competition_url": "https://chaotic.co.uk/competition/ride-on-mercedes-g-wagon",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "cacf600e7b579637632c1e42f2ae885be90282e039f8e1a21480f2f8ebaf84ec",
+    "drand_seed_hash": "aacb7e9336938501cf6c783e1cc758fa1ffc608274123c4fc0cb606d153ccbb326068989257fcb752a0f5559d4dd7af2",
+    "client_seed": "1796850483355",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 899,
+    "max_tickets": 899,
+    "combined_hash": "084b90470147e46f6e656033ced35edab9015ee18f18dc62377720c67eea6c1e",
+    "result": "855",
+    "external_round_id": "34682375",
+    "processing_status": "completed",
+    "created_at": "2026-12-09T21:08:03.000000Z",
+    "revealed_at": "2026-12-09T21:08:09.000000Z"
+}
