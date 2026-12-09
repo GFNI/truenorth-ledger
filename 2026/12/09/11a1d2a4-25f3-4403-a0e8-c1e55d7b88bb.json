@@ -1,0 +1,22 @@
+{
+    "round_id": "11a1d2a4-25f3-4403-a0e8-c1e55d7b88bb",
+    "draw_title": "Reindeer Riches | £14,000 in Prizes + £250 End Prize",
+    "competition_url": "https://dreamtechcompetitions.co.uk/admin/products/reindeer-riches-ps14000-in-prizes-ps250-end-prize",
+    "operator": {
+        "name": "DreamTech Competitions Ltd",
+        "website": "https://dreamtechcompetitions.co.uk",
+        "company_number": "11789110"
+    },
+    "drand_server_seed": "bb37bb935d82faeed7cb54a9f088bad904f3353a8ae7d6215821aa04552726eb",
+    "drand_seed_hash": "83dd14fb766bfc7165b1b5aa8dbd772109ba82eb0897f0df82379f3ec3073e9d47fe350452402f251c321326a3a9f705",
+    "client_seed": "1796848763432",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1566,
+    "max_tickets": 10000,
+    "combined_hash": "7ee06fd1cec70f29c5545a68cf5bac8e531118c1fe84d053d64d650452bf04ab",
+    "result": "111",
+    "external_round_id": "34681802",
+    "processing_status": "completed",
+    "created_at": "2026-12-09T20:39:23.000000Z",
+    "revealed_at": "2026-12-09T20:39:30.000000Z"
+}
