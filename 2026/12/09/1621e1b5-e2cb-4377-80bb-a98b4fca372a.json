@@ -1,0 +1,22 @@
+{
+    "round_id": "1621e1b5-e2cb-4377-80bb-a98b4fca372a",
+    "draw_title": "Lions Loot",
+    "competition_url": "https://chaotic.co.uk/competition/lions-loot-4185",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "fac5b68070ab2561d380a68fb5f62ac80755b1dda666cf7d2e2f0160faada524",
+    "drand_seed_hash": "ab80a4d7bfde396a6a98130569b89b3699623ab37ff10e41b1cc8a56646ecf843204ff1448e4443c50175387201c7cc1",
+    "client_seed": "1796848872599",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 10000,
+    "max_tickets": 10000,
+    "combined_hash": "95d3ad5485c6a6c70dc994e42961f25632df0a1db27584bbf1059e204417ef9a",
+    "result": "8038",
+    "external_round_id": "34681838",
+    "processing_status": "completed",
+    "created_at": "2026-12-09T20:41:12.000000Z",
+    "revealed_at": "2026-12-09T20:41:18.000000Z"
+}
