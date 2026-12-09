@@ -1,0 +1,22 @@
+{
+    "round_id": "f50a0038-e41b-4c59-8502-974ba86c6d97",
+    "draw_title": "9th Dec - 4.5kg Toblerone Bar",
+    "competition_url": "https://classycompetitions.co.uk/admin/products/9th-dec-45kg-toblerone-bar",
+    "operator": {
+        "name": "Classy Competitions Ltd",
+        "website": "https://classycompetitions.rafflex.uk",
+        "company_number": "17126704"
+    },
+    "drand_server_seed": "226db21a3c19513ffb34018fb6de1f1fddd5e84d4e45e2ddd220c955012e07c6",
+    "drand_seed_hash": "96cbdb34144c1d9669252eb0eaea44a4b59fc43c3b2daa5a2b184379600634e8fa0d87fc847d5a687e88c15df21849ef",
+    "client_seed": "1796850604478",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1417,
+    "max_tickets": 3000,
+    "combined_hash": "450f90dbad0f7570ddff063e9f261a75ab516fcd14b23e70b19afdce97ec9c70",
+    "result": "2398",
+    "external_round_id": "34682415",
+    "processing_status": "completed",
+    "created_at": "2026-12-09T21:10:04.000000Z",
+    "revealed_at": "2026-12-09T21:10:09.000000Z"
+}
