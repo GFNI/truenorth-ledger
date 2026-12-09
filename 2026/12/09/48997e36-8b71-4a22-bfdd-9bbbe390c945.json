@@ -1,0 +1,22 @@
+{
+    "round_id": "48997e36-8b71-4a22-bfdd-9bbbe390c945",
+    "draw_title": "🏋️ TICKET BOOTH ON STEROIDS 🏋️",
+    "competition_url": "https://spin2wincompetitions.co.uk/admin/products/ticket-booth-on-steroids-2-3",
+    "operator": {
+        "name": "Spin2wincompetitions",
+        "website": "https://spin2wincompetitions.co.uk",
+        "company_number": "16414401"
+    },
+    "drand_server_seed": "cb75c64bb0918abebb93b6279695bd2e66836a675038ff4a8d59d988b9866734",
+    "drand_seed_hash": "959b47272172e318682e7494737ad1d5730792cb76129d6f32aee33122f20f7dfca5e30aa07b1b69009de95dc75fd55a",
+    "client_seed": "1796850691368",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 86000,
+    "max_tickets": 86000,
+    "combined_hash": "7df91160573f54913d868261405c681dc53702b174b0f21639032f9c1bea0d0e",
+    "result": "64718",
+    "external_round_id": "34682444",
+    "processing_status": "completed",
+    "created_at": "2026-12-09T21:11:31.000000Z",
+    "revealed_at": "2026-12-09T21:11:36.000000Z"
+}
