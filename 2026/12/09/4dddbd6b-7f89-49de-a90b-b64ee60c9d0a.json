@@ -1,0 +1,22 @@
+{
+    "round_id": "4dddbd6b-7f89-49de-a90b-b64ee60c9d0a",
+    "draw_title": "The Traitors Board Game 🏰",
+    "competition_url": "https://paramountprizes.co.uk/admin/products/the-traitors-board-game",
+    "operator": {
+        "name": "Paramount Prizes",
+        "website": "https://paramountprizes.co.uk",
+        "company_number": "Paramount Prizes"
+    },
+    "drand_server_seed": "24943fc4f9a9a198b1cab8d47b119ea84c29afdeb169593674ea3f51f192f067",
+    "drand_seed_hash": "a3fd55d01aa03ce5764a57302b4cd191eebe68fcc49902d99798c37c17d39f0a1247fd5671711eace12d48cb9a7b6b4b",
+    "client_seed": "1796847030651",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1648,
+    "max_tickets": 2000,
+    "combined_hash": "32bbd91bceb4cb969d0ba3d22fb7aa9864961070f2d6d2d2adebf3d4a04609d7",
+    "result": "67",
+    "external_round_id": "34681224",
+    "processing_status": "completed",
+    "created_at": "2026-12-09T20:10:30.000000Z",
+    "revealed_at": "2026-12-09T20:10:36.000000Z"
+}
