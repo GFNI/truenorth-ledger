@@ -1,0 +1,22 @@
+{
+    "round_id": "6a73d5ef-68dc-4c31-9e3b-1bd3ed46f15b",
+    "draw_title": "WIN 10 TICKETS INTO £5000 CASH WORTH £200 #5",
+    "competition_url": "https://magmacomps.co.uk/admin/products/win-10-tickets-into-ps5000-cash-worth-ps200-5",
+    "operator": {
+        "name": "Magma Competitions Ltd",
+        "website": "https://magmacomps.rafflex.uk",
+        "company_number": "16657592"
+    },
+    "drand_server_seed": "3a69fd48211defda90a1c920482a31fd80b215ad7bf3683659aa009baa721e36",
+    "drand_seed_hash": "a81c9e2f4785ae657530f1d7fc838fb539eb8ff84cd2f7d30cc18a347241df641c3cee0ec33ef0a3cbfd1dcaae859437",
+    "client_seed": "1796849724727",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 290,
+    "max_tickets": 300,
+    "combined_hash": "06e590cbb56004215784d03453efe24eb60ca3a04620820b69da4bb04e67ec4e",
+    "result": "163",
+    "external_round_id": "34682122",
+    "processing_status": "completed",
+    "created_at": "2026-12-09T20:55:24.000000Z",
+    "revealed_at": "2026-12-09T20:55:30.000000Z"
+}
