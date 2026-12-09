@@ -1,0 +1,22 @@
+{
+    "round_id": "c62a5128-55bf-4b67-9904-2d0ab617ab6f",
+    "draw_title": "£2,500 TUI Gift Card",
+    "competition_url": "https://allstarprizes.co.uk/admin/products/ps2500-tui-gift-card",
+    "operator": {
+        "name": "All Star Prizes Limited",
+        "website": "https://allstar.rafflex.uk",
+        "company_number": "13128010"
+    },
+    "drand_server_seed": "e89add7162f140fff2ec85f2682df5abefe44c9d7828d07559f77bd006736d4a",
+    "drand_seed_hash": "b76574abceebfe0f25949b7a537f51eef463603f074cc266446e06eca1e234687f786e6d8030a65ff0f54e58da0025df",
+    "client_seed": "1796848642296",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 36786,
+    "max_tickets": 55000,
+    "combined_hash": "c547967ce8795d00fef6c5acac9206c20a52a563f1e5188f2c1d1250906573f7",
+    "result": "3558",
+    "external_round_id": "34681761",
+    "processing_status": "completed",
+    "created_at": "2026-12-09T20:37:22.000000Z",
+    "revealed_at": "2026-12-09T20:37:27.000000Z"
+}
