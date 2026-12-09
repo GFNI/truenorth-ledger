@@ -1,0 +1,22 @@
+{
+    "round_id": "3dac5a5f-6aea-4a80-b138-ae0d163618f8",
+    "draw_title": "Fortune Frenzy #2",
+    "competition_url": "https://northern-competitions.co.uk/admin/products/fortune-frenzy-2",
+    "operator": {
+        "name": "Northern Competitions",
+        "website": "https://northern-competitions.co.uk",
+        "company_number": "NO COMPANY"
+    },
+    "drand_server_seed": "70b31ebae82f78166b3352ba6f55a08985e0cfd1e389811512c6b0685c8d1df1",
+    "drand_seed_hash": "ad39383759d12a14edec7d48dc5f86151757b311954f24fdf2917104c9b30f4373b92ac26ef7b22ae0f5dee588e9c5c7",
+    "client_seed": "1796848595123",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 525878,
+    "max_tickets": 599999,
+    "combined_hash": "bd5da92790d1f1eb92aae500a5ce6e463bcc7e7cc734485221b4e728429217f9",
+    "result": "12115",
+    "external_round_id": "34681746",
+    "processing_status": "completed",
+    "created_at": "2026-12-09T20:36:35.000000Z",
+    "revealed_at": "2026-12-09T20:36:42.000000Z"
+}
