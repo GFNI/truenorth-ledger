@@ -1,0 +1,22 @@
+{
+    "round_id": "370fdd5c-9b5b-48c3-a153-247c4fc6f07f",
+    "draw_title": "WIN £2,000 CASH + 10 INSTANT WINS!! 09/12",
+    "competition_url": "https://goatcompetitionsni.co.uk/admin/products/win-ps2000-cash-10-instant-wins-0912",
+    "operator": {
+        "name": "GOAT COMPETITIONS NI",
+        "website": "https://goatcompetitionsni.co.uk",
+        "company_number": "NI696153"
+    },
+    "drand_server_seed": "aad1c27cf19f96712adb96ef63ec83f45c253639d8a6f763f17a12956faad54f",
+    "drand_seed_hash": "80728090e35d3c10673c693e301e321823346c8a91a9220f17f817204a2cb4a3009cd92a563f370d1c98a0a51a8c49a6",
+    "client_seed": "1796854103496",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 101370,
+    "max_tickets": 175000,
+    "combined_hash": "d3faa3f32bc9bce857bd10fee8509af2bda94ebf4e6f1b0bb2e393ef348e28dc",
+    "result": "135068",
+    "external_round_id": "34683582",
+    "processing_status": "completed",
+    "created_at": "2026-12-09T22:08:23.000000Z",
+    "revealed_at": "2026-12-09T22:08:30.000000Z"
+}
