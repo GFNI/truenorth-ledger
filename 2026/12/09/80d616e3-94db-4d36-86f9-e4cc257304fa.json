@@ -1,0 +1,22 @@
+{
+    "round_id": "80d616e3-94db-4d36-86f9-e4cc257304fa",
+    "draw_title": "Port Charlotte Single Cask",
+    "competition_url": "https://thewhiskyconnection.com/admin/products/port-charlotte-single-cask",
+    "operator": {
+        "name": "The Whisky Connection",
+        "website": "https://thewhiskyconnection.com",
+        "company_number": "SC866375"
+    },
+    "drand_server_seed": "023c9f2ff48c2b5fb27457485eec6bb22ad3674cc1f1d8d662f9a6f8be116aad",
+    "drand_seed_hash": "9013eddd9ae253e3e4a89a2d66940b45c49d8c38cf75bf7e3ea855768b30f9af8df3e12f0d9eccf5f1f3d95ab2c5e3e2",
+    "client_seed": "1796844663642",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 20,
+    "max_tickets": 20,
+    "combined_hash": "554c96d45bcd1a829399a8c6401304160c0f9b33b345aa8dc067b9537024e4d8",
+    "result": "14",
+    "external_round_id": "34680435",
+    "processing_status": "completed",
+    "created_at": "2026-12-09T19:31:03.000000Z",
+    "revealed_at": "2026-12-09T19:31:09.000000Z"
+}
