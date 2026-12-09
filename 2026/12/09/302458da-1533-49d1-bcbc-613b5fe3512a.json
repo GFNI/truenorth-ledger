@@ -1,0 +1,22 @@
+{
+    "round_id": "302458da-1533-49d1-bcbc-613b5fe3512a",
+    "draw_title": "🎅🎄 CHRISTMAS GOODIE SHOP! 🎄🎅",
+    "competition_url": "https://hiphipprizehub.com/admin/products/christmas-goodie-shop",
+    "operator": {
+        "name": "Hip hip prize hub LTD",
+        "website": "https://hiphipprizehub.com",
+        "company_number": "15429137"
+    },
+    "drand_server_seed": "fcc9f102d96b3b4a578667090e9585b19e486db4ad26518a45e8098d77948212",
+    "drand_seed_hash": "b37f0a543d267879d5b9a3c64cb804b1fb029b82a5933513accb66f42cacee99717225085b029cda3b20ea3adcd4e62a",
+    "client_seed": "1796852455883",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1000,
+    "max_tickets": 1000,
+    "combined_hash": "8966dc92777528d1ed9982e75ab66d673b19bb2148ed272475c3c1b065c6fb26",
+    "result": "706",
+    "external_round_id": "34683032",
+    "processing_status": "completed",
+    "created_at": "2026-12-09T21:40:55.000000Z",
+    "revealed_at": "2026-12-09T21:41:00.000000Z"
+}
