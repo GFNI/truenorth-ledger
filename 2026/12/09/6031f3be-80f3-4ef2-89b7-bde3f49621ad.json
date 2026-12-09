@@ -1,0 +1,22 @@
+{
+    "round_id": "6031f3be-80f3-4ef2-89b7-bde3f49621ad",
+    "draw_title": "PUNTERS WINNER WALL - EVERY TICKET WINS!",
+    "competition_url": "https://itsworthapunt.co.uk/admin/products/punters-winner-wall-every-ticket-wins",
+    "operator": {
+        "name": "Its Worth a Punt LTD",
+        "website": "https://itsworthapunt.co.uk",
+        "company_number": "NI695995"
+    },
+    "drand_server_seed": "a0c92e16a583223b8816178c72a25381c688da4acbf46f981bdd8b549a97f707",
+    "drand_seed_hash": "954464b3f8540ead04603950786fd38497dee41b5a4ef580dd660f2ce0ab9cfaf832a4baa690ae1eb15c7400544a9b7c",
+    "client_seed": "1796848610118",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 85589,
+    "max_tickets": 400000,
+    "combined_hash": "892409d8a3b89e08952522b186311cbc786884c2746c4978a2bc1e1386b9c6bb",
+    "result": "77834",
+    "external_round_id": "34681751",
+    "processing_status": "completed",
+    "created_at": "2026-12-09T20:36:50.000000Z",
+    "revealed_at": "2026-12-09T20:36:57.000000Z"
+}
