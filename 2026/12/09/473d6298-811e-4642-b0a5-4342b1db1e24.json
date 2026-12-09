@@ -1,0 +1,22 @@
+{
+    "round_id": "473d6298-811e-4642-b0a5-4342b1db1e24",
+    "draw_title": "TICKET BUNDLE BONANZA - NON PROFIT",
+    "competition_url": "https://easybigwins.co.uk/admin/products/ticket-bundle-bonanza-non-profit-5",
+    "operator": {
+        "name": "Easy Big Wins Ltd",
+        "website": "https://easybigwins.co.uk",
+        "company_number": "15448425"
+    },
+    "drand_server_seed": "437551a104fca773dbf108a3f7c680568ea7f770d554b754992aecb56d0b4a7b",
+    "drand_seed_hash": "aeae1cdd3d24b15e319a3307c5acd3fdd9c855ca85eb872cc014fe3b1e05b058fbd3139d67fc05087ad435b5b35f5120",
+    "client_seed": "1796852709262",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 7989,
+    "max_tickets": 16500,
+    "combined_hash": "b92a2727ce42d9fef6004406ce2dad42ec3c1b87e6918aa8e7bbea225a6ec585",
+    "result": "13266",
+    "external_round_id": "34683117",
+    "processing_status": "completed",
+    "created_at": "2026-12-09T21:45:09.000000Z",
+    "revealed_at": "2026-12-09T21:45:15.000000Z"
+}
