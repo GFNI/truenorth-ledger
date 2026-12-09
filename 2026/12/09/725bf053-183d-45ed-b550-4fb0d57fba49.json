@@ -1,0 +1,22 @@
+{
+    "round_id": "725bf053-183d-45ed-b550-4fb0d57fba49",
+    "draw_title": "🧱🎉 LEGO LOOT MANIA! 🎉🧱",
+    "competition_url": "https://hiphipprizehub.com/admin/products/lego-loot-mania",
+    "operator": {
+        "name": "Hip hip prize hub LTD",
+        "website": "https://hiphipprizehub.com",
+        "company_number": "15429137"
+    },
+    "drand_server_seed": "c2fd4387228d8a79193db7fa40a036d47cf7e8bbf39c1956c8e3d31cba920115",
+    "drand_seed_hash": "a92cc8d8611ff88061eef46b220a8aa93e6d773fff08d61b1404e85a87f08a176945d9741a8eff6bb8bd95436cffb20b",
+    "client_seed": "1796854997511",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1500,
+    "max_tickets": 1500,
+    "combined_hash": "10f00ebb74a7645d9d27aed938d89a253721d69592fb42674537f50457eff730",
+    "result": "353",
+    "external_round_id": "34683880",
+    "processing_status": "completed",
+    "created_at": "2026-12-09T22:23:17.000000Z",
+    "revealed_at": "2026-12-09T22:23:24.000000Z"
+}
