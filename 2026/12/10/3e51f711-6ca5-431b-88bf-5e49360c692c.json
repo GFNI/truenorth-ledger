@@ -1,0 +1,22 @@
+{
+    "round_id": "3e51f711-6ca5-431b-88bf-5e49360c692c",
+    "draw_title": "LOW ODDS £1k",
+    "competition_url": "https://daydreamdraws.co.uk/admin/products/low-odds-ps1k",
+    "operator": {
+        "name": "Daydream Draws Ltd",
+        "website": "https://daydream.rafflex.uk",
+        "company_number": "SC800000"
+    },
+    "drand_server_seed": "b5dc25a6d59f1952bdcdab470f10a9b6fc86b81e3414f303da556df388ae42e7",
+    "drand_seed_hash": "806927956fd79fef0fcd4cad8359ed90b590499f7a79ffc60b49d8ac0c6eea31a5beb3fe958151ac9be5b2a31f85e3ec",
+    "client_seed": "1796937030666",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 147,
+    "max_tickets": 150,
+    "combined_hash": "733ea5b630d634f0850a0cfecc41a166671dbbfef08f22cbe881f6b34692ccd1",
+    "result": "90",
+    "external_round_id": "34711224",
+    "processing_status": "completed",
+    "created_at": "2026-12-10T21:10:30.000000Z",
+    "revealed_at": "2026-12-10T21:10:36.000000Z"
+}
