@@ -1,0 +1,22 @@
+{
+    "round_id": "23c9bf30-d23b-4e05-9029-c782dd1f34be",
+    "draw_title": "Win a set of RAPTOR titanium pegs - the best in the world!",
+    "competition_url": "https://sparkcompetitions.com/admin/products/win-a-set-of-raptor-titanium-pegs-the-best-in-the-world",
+    "operator": {
+        "name": "Spark Competitions Ltd",
+        "website": "https://sparkcompetitions.com",
+        "company_number": "14887831"
+    },
+    "drand_server_seed": "1baa80371bceb511e89fc01bef767f22a792ae1a37ec455c733867605476b201",
+    "drand_seed_hash": "896239dce5835d7542d80311ccbb79647d8ecd2307a251a87e3abbb07c06ab633b28ea9b341e3a41a0bc8f03814c0f6a",
+    "client_seed": "1796937012140",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 98,
+    "max_tickets": 199,
+    "combined_hash": "80acc3d5ae4f0e2bdd6fd59fb3cc4276361ef00ca8b0aa742999f2f5706782f8",
+    "result": "52",
+    "external_round_id": "34711218",
+    "processing_status": "completed",
+    "created_at": "2026-12-10T21:10:12.000000Z",
+    "revealed_at": "2026-12-10T21:10:18.000000Z"
+}
