@@ -1,0 +1,22 @@
+{
+    "round_id": "1fde3d1b-5aa8-4c8e-a626-259d86949b7f",
+    "draw_title": "£5K SANTA'S WORKSHOP - 1 IN 6 CHANCE OF HITTING AN INSTANT WIN",
+    "competition_url": "https://geardowncompetitions.com/admin/products/ps5k-santas-workshop-1-in-6-chance-of-hitting-an-instant-win",
+    "operator": {
+        "name": "Gear Down Competitions",
+        "website": "https://geardowncompetitions.com",
+        "company_number": "12753994"
+    },
+    "drand_server_seed": "84f91a22b03c5be1c86e39aa4dbcc07b169af961cb70aadc6d0ecde23d3a5f6f",
+    "drand_seed_hash": "ada98a6097b59b51e7d1ead61b1246305c93f8e2089c79409b97dd66f3f01a50648e6dc89f0c915a6a4f660fb45f07f3",
+    "client_seed": "1796937979265",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 38927,
+    "max_tickets": 84999,
+    "combined_hash": "4f66a66402f474aaef87d75d4ccdbaee390461763642be0b981c893c69e17999",
+    "result": "36634",
+    "external_round_id": "34711541",
+    "processing_status": "completed",
+    "created_at": "2026-12-10T21:26:19.000000Z",
+    "revealed_at": "2026-12-10T21:26:27.000000Z"
+}
