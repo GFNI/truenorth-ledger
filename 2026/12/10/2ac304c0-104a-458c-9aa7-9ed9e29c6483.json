@@ -1,0 +1,22 @@
+{
+    "round_id": "2ac304c0-104a-458c-9aa7-9ed9e29c6483",
+    "draw_title": "From Pennies to Pounds 💰",
+    "competition_url": "https://toyboxcompetitions.co.uk/admin/products/pennies-to-pounds",
+    "operator": {
+        "name": "Toybox Competitions",
+        "website": "https://toyboxcompetitions.co.uk",
+        "company_number": "15943815"
+    },
+    "drand_server_seed": "f80dda68e1346a4d3447da9cd24d5404fe54b58c904511a97830dfa7699a170d",
+    "drand_seed_hash": "94e9434a94b0f232328b59113427972542ab17550e45c5bdb4b8ebcae7e29298e9c1e294f35f0fb5048c34073c8d7e25",
+    "client_seed": "1796944207842",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 6601,
+    "max_tickets": 20000,
+    "combined_hash": "138eb6c6216030b78cf7d83e8cafb2b019a84f8c866709b260ac045fda1163ea",
+    "result": "12692",
+    "external_round_id": "34713616",
+    "processing_status": "completed",
+    "created_at": "2026-12-10T23:10:07.000000Z",
+    "revealed_at": "2026-12-10T23:10:12.000000Z"
+}
