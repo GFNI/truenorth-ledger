@@ -1,0 +1,22 @@
+{
+    "round_id": "91cd386d-4063-4113-b0c9-6ed4b02d17cd",
+    "draw_title": "2026 1oz FINE GOLD BRITANNIA + 10 SILVER INSTANT WINS",
+    "competition_url": "https://goldbankcomps.co.uk/admin/products/2026-1oz-fine-gold-britannia-10-silver-instant-wins",
+    "operator": {
+        "name": "JWE Competitions Limited",
+        "website": "https://www.goldbankcomps.co.uk",
+        "company_number": "16174576"
+    },
+    "drand_server_seed": "3ae7220cb47f5f86f757f577855c0286254d1732d00fa54dd122d47d2d86f319",
+    "drand_seed_hash": "889ec9c60615e68e50e363e53f592bf510dcab3f19831a7fd41cc9414d009feacf645578a0adc456b988cff614b14cf3",
+    "client_seed": "1796937022038",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 6606,
+    "max_tickets": 12000,
+    "combined_hash": "b8837ce5520919af7b5d3267291cd70fdcd66d4f8151c9c91e72d7b47af129b6",
+    "result": "2649",
+    "external_round_id": "34711222",
+    "processing_status": "completed",
+    "created_at": "2026-12-10T21:10:22.000000Z",
+    "revealed_at": "2026-12-10T21:10:30.000000Z"
+}
