@@ -1,0 +1,22 @@
+{
+    "round_id": "1f84e5eb-7a70-4535-97bd-337d22f3c353",
+    "draw_title": "Daily Giveaway - Smyths £50 Gift Card",
+    "competition_url": "https://allstarprizes.co.uk/admin/products/daily-giveaway-smyths-ps50-gift-card-3",
+    "operator": {
+        "name": "All Star Prizes Limited",
+        "website": "https://allstar.rafflex.uk",
+        "company_number": "13128010"
+    },
+    "drand_server_seed": "14619521522d133a0013de1d38d70eb6eb170f42228a99ce1328a10e0305651d",
+    "drand_seed_hash": "82b118445b60d606e413e9663caee198ed01d50c3bbb0c89a2273fdd3d015d5ccf5469d8dec5133b0f0b1deff7fdb6d8",
+    "client_seed": "1796861382584",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1658,
+    "max_tickets": 2000,
+    "combined_hash": "78b058bfa242143e3046867cb34bdf89c4bba1b00456c88ccc749310eca0e787",
+    "result": "601",
+    "external_round_id": "34686008",
+    "processing_status": "completed",
+    "created_at": "2026-12-10T00:09:42.000000Z",
+    "revealed_at": "2026-12-10T00:09:48.000000Z"
+}
