@@ -1,0 +1,22 @@
+{
+    "round_id": "5b1d3315-0f1f-4fb4-b2cf-82d3808bf3af",
+    "draw_title": "Grand Theft Lotto 3 🚓",
+    "competition_url": "https://punterprizes.com/admin/products/grand-theft-lotto-3",
+    "operator": {
+        "name": "Punter Prizes",
+        "website": "https://punterprizes.com",
+        "company_number": "16092650"
+    },
+    "drand_server_seed": "08a02b24cf9f1c7d2aa22c76e5c8798db5c92d43e5b9d8d9af98f1aa583daae5",
+    "drand_seed_hash": "ab9cda687e537196bf65fc671dfa07e68c99f7a9adb1e8e0902187b5b3dc688dc3b4bd2927d45019dde08e17ad3bde91",
+    "client_seed": "1796935996483",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 12500,
+    "max_tickets": 12500,
+    "combined_hash": "1d6d81b32d10a768a5c0fb8e27a09736806fdb2a2b4ee83dfd33c8f8bd76df64",
+    "result": "3742",
+    "external_round_id": "34710880",
+    "processing_status": "completed",
+    "created_at": "2026-12-10T20:53:16.000000Z",
+    "revealed_at": "2026-12-10T20:53:24.000000Z"
+}
