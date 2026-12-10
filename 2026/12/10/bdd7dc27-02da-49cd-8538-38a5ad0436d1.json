@@ -1,0 +1,22 @@
+{
+    "round_id": "bdd7dc27-02da-49cd-8538-38a5ad0436d1",
+    "draw_title": "🎁 GIFTMAS - DAY 10 🎁",
+    "competition_url": "https://goldenticketcompetitions.com/admin/products/giftmas-day-10",
+    "operator": {
+        "name": "Golden Ticket Competitions Ltd",
+        "website": "https://goldenticketcompetitions.com",
+        "company_number": "15809779"
+    },
+    "drand_server_seed": "b257ef12a72e00f637e7b25752eba4cb6f46f97d868e93cf9871558576681240",
+    "drand_seed_hash": "828a5ada7236d7c28dde63618db36ebf11d3230f0524b47d74762c4e9ade0bd6b34d63f93390a7ca998a92945b548afa",
+    "client_seed": "1796932814391",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 500,
+    "max_tickets": 500,
+    "combined_hash": "f9187823f578b6c7fa7600a81590def0e11214c07ca9d28e1d0f423be005990c",
+    "result": "274",
+    "external_round_id": "34709819",
+    "processing_status": "completed",
+    "created_at": "2026-12-10T20:00:14.000000Z",
+    "revealed_at": "2026-12-10T20:00:21.000000Z"
+}
