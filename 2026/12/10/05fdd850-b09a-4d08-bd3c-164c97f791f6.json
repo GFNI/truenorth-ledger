@@ -1,0 +1,22 @@
+{
+    "round_id": "05fdd850-b09a-4d08-bd3c-164c97f791f6",
+    "draw_title": "Traitors Vault",
+    "competition_url": "https://Skylinecomps.co.uk/admin/products/traitors-vault",
+    "operator": {
+        "name": "Skyline Competitions ltd",
+        "website": "https://Skylinecomps.co.uk",
+        "company_number": "16072553"
+    },
+    "drand_server_seed": "1a0028acab086334e0223e8137778089e8dc243ecc1a7e0844b5d5bac837fe99",
+    "drand_seed_hash": "a42c6b9b7b3399d2350ed31e4c1659c2b046e4d0cb4b030881deaa4d4aba6a412897e7c7e68151b3e5bbf7393d4ffc77",
+    "client_seed": "1796930369561",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 202470,
+    "max_tickets": 375000,
+    "combined_hash": "602210d4562842e0bebe01bc47946d8004d04842550270b6c2eaa5fe14960fec",
+    "result": "202169",
+    "external_round_id": "34709004",
+    "processing_status": "completed",
+    "created_at": "2026-12-10T19:19:29.000000Z",
+    "revealed_at": "2026-12-10T19:19:36.000000Z"
+}
