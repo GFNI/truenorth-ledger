@@ -1,0 +1,22 @@
+{
+    "round_id": "cba5384b-9834-480c-ae04-26d25374aeca",
+    "draw_title": "I'm An Emoji, Get Me Out Of Here! 😍",
+    "competition_url": "https://punterprizes.com/admin/products/im-an-emoji-get-me-out-of-here",
+    "operator": {
+        "name": "Punter Prizes",
+        "website": "https://punterprizes.com",
+        "company_number": "16092650"
+    },
+    "drand_server_seed": "34d881a81e8e00445380bea5416a64c502b85c651f62a83d2800c50198c66f88",
+    "drand_seed_hash": "987457d44e83323bb3698026b13b1772bb1fc7d9bea45d0f903a05c4c01ae5b99426916ee88c5bc67068bebb0644fcfc",
+    "client_seed": "1796936055584",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 148032,
+    "max_tickets": 500000,
+    "combined_hash": "b330b9c177ae7502a1e2f059034c67337b46efa64d46d43bad42c1003ccc1627",
+    "result": "139316",
+    "external_round_id": "34710899",
+    "processing_status": "completed",
+    "created_at": "2026-12-10T20:54:15.000000Z",
+    "revealed_at": "2026-12-10T20:54:21.000000Z"
+}
