@@ -1,0 +1,22 @@
+{
+    "round_id": "8483afa7-10a6-44c3-81f3-2c2d707f505a",
+    "draw_title": "The Legend G10 SP",
+    "competition_url": "https://dartgearcompetitions.co.uk/admin/products/the-legend-g10-sp",
+    "operator": {
+        "name": "Dart Gear ltd",
+        "website": "https://dartgear.rafflex.uk",
+        "company_number": "16239672"
+    },
+    "drand_server_seed": "e7c2173a4475cbbfb50199775a9bd3fd9741ea3612f7d8a122275ab5132f0364",
+    "drand_seed_hash": "8b8141f2c98a2f21698f2ec2c630e7a793d4b530ac733424256e63434a3d85e0d02b1a16f9b61a0f7f078b78bbeb0b31",
+    "client_seed": "1796935260189",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 49,
+    "max_tickets": 110,
+    "combined_hash": "6de7aaeb3d0e3780cacdb0d3593c1b74506eaef0e0b1d9d4265130b3a29c8cd3",
+    "result": "76",
+    "external_round_id": "34710634",
+    "processing_status": "completed",
+    "created_at": "2026-12-10T20:41:00.000000Z",
+    "revealed_at": "2026-12-10T20:41:06.000000Z"
+}
