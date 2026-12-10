@@ -1,0 +1,22 @@
+{
+    "round_id": "4c881747-7988-48c9-acfb-3ac98a43a632",
+    "draw_title": "Win an OMC Plasma Lighter + Instant Wins - 1p",
+    "competition_url": "https://ultimatecarpcompetitions.co.uk/admin/products/win-an-omc-plasma-lighter-instant-wins-1p",
+    "operator": {
+        "name": "Ultimate Carp Competitions Ltd",
+        "website": "https://ultimatecarpcompetitions.co.uk",
+        "company_number": "16986862"
+    },
+    "drand_server_seed": "3af1f6f8ea1c20324cbd11b80e0be470c5cbdd543c9da124a6c4b3e5310c8a97",
+    "drand_seed_hash": "965998168717fd5864e540fcdaa8f815416973889a166afd6586a350459ec109855e5689017f2f33836bc00fb518516e",
+    "client_seed": "1796922588647",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 3566,
+    "max_tickets": 27500,
+    "combined_hash": "86af2590980d63089b55f3199ac0183b6254180cfb85468abb244b92230e5db3",
+    "result": "11371",
+    "external_round_id": "34706410",
+    "processing_status": "completed",
+    "created_at": "2026-12-10T17:09:48.000000Z",
+    "revealed_at": "2026-12-10T17:09:54.000000Z"
+}
