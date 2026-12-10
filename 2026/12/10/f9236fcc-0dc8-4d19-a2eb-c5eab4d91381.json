@@ -1,0 +1,22 @@
+{
+    "round_id": "f9236fcc-0dc8-4d19-a2eb-c5eab4d91381",
+    "draw_title": "P.Louise Advent Calendar",
+    "competition_url": "https://luckypupprizes.co.uk/admin/products/plouise-advent-calendar",
+    "operator": {
+        "name": "Lucky Pup Prizes Limited",
+        "website": "https://luckypupprizes.co.uk",
+        "company_number": "16808618"
+    },
+    "drand_server_seed": "26ab0997a556e000f003a2ad8ff3706a9a88820a8d7a67c2b65fdbdbef7ecded",
+    "drand_seed_hash": "aee44feab5a00dadab316113e4ad0d69ded67ea6e421c756da6f402a3fefb0f6238f772dbfa8cf6e5f3152bff3222901",
+    "client_seed": "1796937806460",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 9999,
+    "max_tickets": 9999,
+    "combined_hash": "4c51f2c187fcaa85d08280027164b889010b472a5a4f7a69c70cab31f3fbf26d",
+    "result": "8633",
+    "external_round_id": "34711483",
+    "processing_status": "completed",
+    "created_at": "2026-12-10T21:23:26.000000Z",
+    "revealed_at": "2026-12-10T21:23:33.000000Z"
+}
