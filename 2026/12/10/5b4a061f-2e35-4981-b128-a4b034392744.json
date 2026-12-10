@@ -1,0 +1,22 @@
+{
+    "round_id": "5b4a061f-2e35-4981-b128-a4b034392744",
+    "draw_title": "£1K ENTER FOR 30P",
+    "competition_url": "https://bountycompetitions.co.uk/admin/products/ps1k-enter-for-30p-3",
+    "operator": {
+        "name": "Bounty Competitions",
+        "website": "https://bountycompetitions.co.uk",
+        "company_number": "SC659814"
+    },
+    "drand_server_seed": "47738ca851889520fd8a85d6717484bfb8eccceff4e6960933b534368efaa7f5",
+    "drand_seed_hash": "8a8f1db17a193d672c15d0ecd38a602f071e71a9faba90fd64019cef6f908235347f48c0b191d4650709545d00f1298e",
+    "client_seed": "1796933510850",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 5340,
+    "max_tickets": 5340,
+    "combined_hash": "b102dba4522288368293be86450ead11d65763a0bb0af389536c1160d19d1c68",
+    "result": "878",
+    "external_round_id": "34710051",
+    "processing_status": "completed",
+    "created_at": "2026-12-10T20:11:50.000000Z",
+    "revealed_at": "2026-12-10T20:11:57.000000Z"
+}
