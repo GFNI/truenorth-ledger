@@ -1,0 +1,22 @@
+{
+    "round_id": "c4eb9e15-1125-46f0-8dbf-aaa98bbc2036",
+    "draw_title": "Dinners on Us!",
+    "competition_url": "https://obriensluckydraws.co.uk/admin/products/dinners-on-us",
+    "operator": {
+        "name": "The Lux Competitions Club Limited",
+        "website": "https://obriensluckydraws.co.uk",
+        "company_number": "14876482"
+    },
+    "drand_server_seed": "c7accfd38b4386f11fa71757241db357c6b67cdd9fb6be65c178f68065f9af12",
+    "drand_seed_hash": "abcad8f4214685d67e0a7b3a3fc1f43334ab7ba23523a34cefc335a81ecef2fd65643cbaba93aefe77bffa0b0129c1d9",
+    "client_seed": "1796937052208",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 370,
+    "max_tickets": 699,
+    "combined_hash": "500f8c06f18a05f19151a1e330852d1aa6f1e593c74b9a089241810e9678bf3f",
+    "result": "698",
+    "external_round_id": "34711232",
+    "processing_status": "completed",
+    "created_at": "2026-12-10T21:10:52.000000Z",
+    "revealed_at": "2026-12-10T21:11:00.000000Z"
+}
