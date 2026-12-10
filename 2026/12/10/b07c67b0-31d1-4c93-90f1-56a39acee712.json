@@ -1,0 +1,22 @@
+{
+    "round_id": "b07c67b0-31d1-4c93-90f1-56a39acee712",
+    "draw_title": "1oz HAND-POURED SKULL AND CROSSBONES .999 FINE SILVER BAR OR £40 CASH",
+    "competition_url": "https://goldbankcomps.co.uk/admin/products/1oz-hand-poured-skull-and-crossbones-999-fine-silver-bar-or-ps40-cash",
+    "operator": {
+        "name": "JWE Competitions Limited",
+        "website": "https://www.goldbankcomps.co.uk",
+        "company_number": "16174576"
+    },
+    "drand_server_seed": "c4ebf91b36eee41dbc50ed9d20f2176128db46b12f5b2c3aeff3c597cc9a803a",
+    "drand_seed_hash": "b65a1f36cefecd8924d7b64b111e0a1e7ba051b1d52dd7ca0b25d33703ebcacb6d2a4b0e53a22390b4725916bbfb9cdb",
+    "client_seed": "1796946904444",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 75,
+    "max_tickets": 100,
+    "combined_hash": "8b1b8276aab50c2ae7007cda2c742877a391a890b47180a1ab417170d589c447",
+    "result": "20",
+    "external_round_id": "34714516",
+    "processing_status": "completed",
+    "created_at": "2026-12-10T23:55:04.000000Z",
+    "revealed_at": "2026-12-10T23:55:12.000000Z"
+}
