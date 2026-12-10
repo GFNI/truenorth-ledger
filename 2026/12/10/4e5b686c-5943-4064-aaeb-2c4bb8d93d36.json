@@ -1,0 +1,22 @@
+{
+    "round_id": "4e5b686c-5943-4064-aaeb-2c4bb8d93d36",
+    "draw_title": "£100 Christmas Voucher of Choice - Only 1600 Tickets - 15p",
+    "competition_url": "https://goldstargiveaways.co.uk/admin/products/ps100-christmas-voucher-of-choice-only-1600-tickets-15p",
+    "operator": {
+        "name": "Gold Star Giveaways",
+        "website": "https://goldstargiveaways.co.uk",
+        "company_number": "16199031"
+    },
+    "drand_server_seed": "78783239a1c6cb0383fd4f29af3c4cfb6e8aebf56defa7750f74a61ce6b729c0",
+    "drand_seed_hash": "b9b4eb7d4324d1e69b431a4d24095e869b3f08d189a03856d5605bbcbf3900d4d25ac75117840d0f1cecc15dc648118c",
+    "client_seed": "1796930232700",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 601,
+    "max_tickets": 1600,
+    "combined_hash": "3430a9dd6800259d9cb45c1bfee61b5574135fa2564b3d058fbead397861e290",
+    "result": "1461",
+    "external_round_id": "34708958",
+    "processing_status": "completed",
+    "created_at": "2026-12-10T19:17:12.000000Z",
+    "revealed_at": "2026-12-10T19:17:18.000000Z"
+}
