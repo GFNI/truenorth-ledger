@@ -1,0 +1,22 @@
+{
+    "round_id": "b3346139-7a91-4b4f-bacc-b01b837e83e6",
+    "draw_title": "Win £10,000 Christmas Cash",
+    "competition_url": "https://kiltedcompetitions.co.uk/admin/products/win-ps10000-christmas-cash-5",
+    "operator": {
+        "name": "Kilted Competitions Limited",
+        "website": "https://kilted.rafflex.uk",
+        "company_number": "Kilted Competitions Limited"
+    },
+    "drand_server_seed": "314593ac53c35d2e05e2b27c44a6b3ae5503e4604bfe3442c3c1a58fd663607d",
+    "drand_seed_hash": "90cc30732e63c83f5fa0e73f64a11d5f6abb1ee8eb3d3d6276dd3f22bb8c237c2702e8dacf512460070378d06b14fe93",
+    "client_seed": "1796937475194",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 7467,
+    "max_tickets": 7500,
+    "combined_hash": "44a43136f6908397a540d85c7ef5677415e5f14d3c89fe5417e792472a789c61",
+    "result": "5481",
+    "external_round_id": "34711373",
+    "processing_status": "completed",
+    "created_at": "2026-12-10T21:17:55.000000Z",
+    "revealed_at": "2026-12-10T21:18:03.000000Z"
+}
