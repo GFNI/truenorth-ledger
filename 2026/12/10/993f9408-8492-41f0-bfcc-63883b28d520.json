@@ -1,0 +1,22 @@
+{
+    "round_id": "993f9408-8492-41f0-bfcc-63883b28d520",
+    "draw_title": "DAILY FREE SPIN — EVERY TICKET WINS! #11",
+    "competition_url": "https://fullswingcomps.com/admin/products/daily-free-spin-every-ticket-wins-11-2",
+    "operator": {
+        "name": "Fullswingcomps",
+        "website": "https://fullswingcomps.com",
+        "company_number": "16266699"
+    },
+    "drand_server_seed": "abc087340ebd5efb525c8f64bfc5c18c9d786b1f2bbb30cfd96759a6a9d4fb1b",
+    "drand_seed_hash": "895110ab7567a17801b1d968c2abb4f1b804fa34322b2ad07b968df728645dad2905a2b7106e07cfe031f425714172bf",
+    "client_seed": "1796861402145",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 7,
+    "max_tickets": 300,
+    "combined_hash": "ca5fa80e74107b13c988236029212db6fdb33ce70a480686d459c63e8e996653",
+    "result": "195",
+    "external_round_id": "34686015",
+    "processing_status": "completed",
+    "created_at": "2026-12-10T00:10:02.000000Z",
+    "revealed_at": "2026-12-10T00:10:09.000000Z"
+}
