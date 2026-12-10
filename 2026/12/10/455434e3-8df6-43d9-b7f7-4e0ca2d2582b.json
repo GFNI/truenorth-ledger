@@ -1,0 +1,22 @@
+{
+    "round_id": "455434e3-8df6-43d9-b7f7-4e0ca2d2582b",
+    "draw_title": "Daily Giveaway - £99 Spa Day Voucher",
+    "competition_url": "https://allstarprizes.co.uk/admin/products/daily-giveaway-ps99-spa-day-voucher-4",
+    "operator": {
+        "name": "All Star Prizes Limited",
+        "website": "https://allstar.rafflex.uk",
+        "company_number": "13128010"
+    },
+    "drand_server_seed": "900a1027e3e389b5391aaf8349162277700be12c7cb22de93c4a797a91ea5701",
+    "drand_seed_hash": "8474d5b047674fd16ba1993b4c44733e890735f743c4b24870a0f22d5e6b11f085aff92fcf102056a97d589c08925d66",
+    "client_seed": "1796861394553",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1059,
+    "max_tickets": 2000,
+    "combined_hash": "964801f1eca83679b39867794aaad0339c2477e3c0fd30d9fe02074da9880142",
+    "result": "1175",
+    "external_round_id": "34686012",
+    "processing_status": "completed",
+    "created_at": "2026-12-10T00:09:54.000000Z",
+    "revealed_at": "2026-12-10T00:10:00.000000Z"
+}
