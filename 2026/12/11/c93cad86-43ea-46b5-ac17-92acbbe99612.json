@@ -1,0 +1,22 @@
+{
+    "round_id": "c93cad86-43ea-46b5-ac17-92acbbe99612",
+    "draw_title": "Xmas Food Shop - £300",
+    "competition_url": "https://a9competitions.co.uk/admin/products/xmas-food-shop-ps300",
+    "operator": {
+        "name": "A9 Competitions Ltd",
+        "website": "https://a9competitions.co.uk",
+        "company_number": "SC729793"
+    },
+    "drand_server_seed": "898ad575c5a38bf37e37bab44c046eb2987990f63e94cd98243229b6e3a2632a",
+    "drand_seed_hash": "925ced950740e51d11614ccca7bcbad4981f2a44a069f08d2a1fdc3d55dddc40f491dcc988dbc878e2e7ee5e433b5336",
+    "client_seed": "1797024777335",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 391,
+    "max_tickets": 575,
+    "combined_hash": "98015c97d98e9e299513c24526f5fd017ade4c715e8d25e434b9668161ce0d64",
+    "result": "162",
+    "external_round_id": "34740473",
+    "processing_status": "completed",
+    "created_at": "2026-12-11T21:32:57.000000Z",
+    "revealed_at": "2026-12-11T21:33:03.000000Z"
+}
