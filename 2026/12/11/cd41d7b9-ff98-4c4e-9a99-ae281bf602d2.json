@@ -1,0 +1,22 @@
+{
+    "round_id": "cd41d7b9-ff98-4c4e-9a99-ae281bf602d2",
+    "draw_title": "£40,000 Kilted Cash Cow",
+    "competition_url": "https://kiltedcompetitions.co.uk/admin/products/ps40000-kilted-cash-cow-2",
+    "operator": {
+        "name": "Kilted Competitions Limited",
+        "website": "https://kilted.rafflex.uk",
+        "company_number": "Kilted Competitions Limited"
+    },
+    "drand_server_seed": "4996fa4276004a95cc9285efddbbb2230b6b8200a40ab8607772e3806ce875d9",
+    "drand_seed_hash": "90c633a4753f997e7766d0371bca3067d2063f2f60efa9443faa573d7f3c0ba42b78248e3385599b05dbaebb5d7d8df7",
+    "client_seed": "1797023665114",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 267173,
+    "max_tickets": 800000,
+    "combined_hash": "47ccf85a46bf562d2bed16dae6f4ca77f47648a4842391380a808cf8877feb0c",
+    "result": "654664",
+    "external_round_id": "34740103",
+    "processing_status": "completed",
+    "created_at": "2026-12-11T21:14:25.000000Z",
+    "revealed_at": "2026-12-11T21:14:33.000000Z"
+}
