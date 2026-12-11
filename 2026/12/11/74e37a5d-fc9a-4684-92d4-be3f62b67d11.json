@@ -1,0 +1,22 @@
+{
+    "round_id": "74e37a5d-fc9a-4684-92d4-be3f62b67d11",
+    "draw_title": "WIN - FALCON TS-PRO WINMAU DARTS (AUTO DRAW)",
+    "competition_url": "https://checkoutcompetitions.co.uk/admin/products/win-falcon-ts-pro-winmau-darts-auto-draw",
+    "operator": {
+        "name": "BULLSEYE COMPETITIONS LTD",
+        "website": "https://checkoutcompetitions.co.uk",
+        "company_number": "16496446"
+    },
+    "drand_server_seed": "e26145f153b73ae25b8fba7d3710de5d1ee31d1d5f16c58e887284602c6f937b",
+    "drand_seed_hash": "959efc8dc3e04aeb96f6544423053a61824cfa215e8632d1629a5dcce704fd7f5a88106e0ab6f747b1fe832e159c7319",
+    "client_seed": "1797028872830",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 91,
+    "max_tickets": 200,
+    "combined_hash": "8cca72a8b3a9bc021c5f335c351c437fc9e70ae02e64360ddfea9a3ac5738e20",
+    "result": "45",
+    "external_round_id": "34741838",
+    "processing_status": "completed",
+    "created_at": "2026-12-11T22:41:12.000000Z",
+    "revealed_at": "2026-12-11T22:41:18.000000Z"
+}
