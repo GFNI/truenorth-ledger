@@ -1,0 +1,22 @@
+{
+    "round_id": "b9ccec7c-2e68-4537-b9f0-bad3cb58e5d6",
+    "draw_title": "Win a £50 Smyths Toys Voucher",
+    "competition_url": "https://classic-competitions.com/admin/products/win-a-50-smyths-toys-voucher",
+    "operator": {
+        "name": "classic competitions ltd",
+        "website": "https://classic-competitions.com",
+        "company_number": "SC900008"
+    },
+    "drand_server_seed": "f667a119e01a9a2f09440acdd29877b8f657047eaa9c965c03ba31fea25bbd2d",
+    "drand_seed_hash": "ae6d76fc889d56dba83b7c96a29c2db42d2c89d3983dec53cce520cde3af3f0b24ae0cfeaf70a5f1d7b2ee8fbcf667f9",
+    "client_seed": "1797023428735",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 44,
+    "max_tickets": 1000,
+    "combined_hash": "bdedc0bb78bddc4eba5afa544fd0574014853e9cd32add7323a665da0bcd2034",
+    "result": "166",
+    "external_round_id": "34740024",
+    "processing_status": "completed",
+    "created_at": "2026-12-11T21:10:28.000000Z",
+    "revealed_at": "2026-12-11T21:10:36.000000Z"
+}
