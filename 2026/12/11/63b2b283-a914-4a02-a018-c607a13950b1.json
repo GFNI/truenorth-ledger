@@ -1,0 +1,22 @@
+{
+    "round_id": "63b2b283-a914-4a02-a018-c607a13950b1",
+    "draw_title": "Bowmore Devil's Cask 22 Year Old",
+    "competition_url": "https://thewhiskyconnection.com/admin/products/bowmore-devils-cask-22-year-old",
+    "operator": {
+        "name": "The Whisky Connection",
+        "website": "https://thewhiskyconnection.com",
+        "company_number": "SC866375"
+    },
+    "drand_server_seed": "950a3eef1a93187aa1f257d218e194d2aac7164051f8f6e9d5ee90b382414185",
+    "drand_seed_hash": "a48e79bb2b5858cde73b59273e716e56677daa4d15491043845bc9347e1b42ffa51d6a84da7319e0b2d2aee95aa26bca",
+    "client_seed": "1797023504685",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 494,
+    "max_tickets": 1149,
+    "combined_hash": "677e57e87e1a9e54e86dd37eee9c1bb934e8bd445987a28536657dc3da3486c3",
+    "result": "111",
+    "external_round_id": "34740049",
+    "processing_status": "completed",
+    "created_at": "2026-12-11T21:11:44.000000Z",
+    "revealed_at": "2026-12-11T21:11:51.000000Z"
+}
