@@ -1,0 +1,22 @@
+{
+    "round_id": "9dfd9c77-6ae0-4a47-9288-11d715f52c52",
+    "draw_title": "A Very Merry Night In - Munch & Cocktails!",
+    "competition_url": "https://paramountprizes.co.uk/admin/products/a-very-merry-night-in-munch-cocktails",
+    "operator": {
+        "name": "Paramount Prizes",
+        "website": "https://paramountprizes.co.uk",
+        "company_number": "Paramount Prizes"
+    },
+    "drand_server_seed": "9e2b46e1a74832f45024f3c72e970750823252a360b51dd30cc5d6feb4c04c5b",
+    "drand_seed_hash": "88fad5a0b8e4179aca27825a8b27921871902f3a87808ad4d50eaebef76a8797da95c305837baec8c1c29856d8708090",
+    "client_seed": "1797019848563",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 965,
+    "max_tickets": 1200,
+    "combined_hash": "16f0bc15d632dc43939aca522e5c76be2fb6d53a222ac177eba875dbb0a73dfc",
+    "result": "967",
+    "external_round_id": "34738830",
+    "processing_status": "completed",
+    "created_at": "2026-12-11T20:10:48.000000Z",
+    "revealed_at": "2026-12-11T20:10:54.000000Z"
+}
