@@ -1,0 +1,22 @@
+{
+    "round_id": "7b56bd55-d2c4-4f4f-b029-d150a6fe54cc",
+    "draw_title": "Friday",
+    "competition_url": "https://obriensluckydraws.co.uk/admin/products/friday",
+    "operator": {
+        "name": "The Lux Competitions Club Limited",
+        "website": "https://obriensluckydraws.co.uk",
+        "company_number": "14876482"
+    },
+    "drand_server_seed": "10313fd1d449da604c3f3cfcc9c830adb7303c9941af8d750108f417212818db",
+    "drand_seed_hash": "a82453364d14c71b1ab994cfd8f9672c4211f6fc7defd1c00cfabc7fe9a629b1f75262bebf82e1571fe2c8a463445c8e",
+    "client_seed": "1797023485161",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 12329,
+    "max_tickets": 40000,
+    "combined_hash": "a8277dd51b9d570d41dcf27b61c0474f60f5463926df062234251d1c5d8a2655",
+    "result": "29161",
+    "external_round_id": "34740043",
+    "processing_status": "completed",
+    "created_at": "2026-12-11T21:11:25.000000Z",
+    "revealed_at": "2026-12-11T21:11:33.000000Z"
+}
