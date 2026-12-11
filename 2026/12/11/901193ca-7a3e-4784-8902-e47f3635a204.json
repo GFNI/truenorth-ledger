@@ -1,0 +1,22 @@
+{
+    "round_id": "901193ca-7a3e-4784-8902-e47f3635a204",
+    "draw_title": "A9 Coin Flip",
+    "competition_url": "https://a9competitions.co.uk/admin/products/a9-coin-flip",
+    "operator": {
+        "name": "A9 Competitions Ltd",
+        "website": "https://a9competitions.co.uk",
+        "company_number": "SC729793"
+    },
+    "drand_server_seed": "412596cd68c0fbc7d7d84c8f0104d92eb90bbd600307ba9b0d90c4d85852e459",
+    "drand_seed_hash": "8830961dadb1092787691d6a547db2ba3db43e2fb0a4135d46f27ae0c14745633b835f128245b14628c33b1b4effd586",
+    "client_seed": "1797024866976",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1084,
+    "max_tickets": 4299,
+    "combined_hash": "99d8b350feb8d4c58a89d40107e3947adbb6c2586150d970cbe0213b2ca18925",
+    "result": "2222",
+    "external_round_id": "34740503",
+    "processing_status": "completed",
+    "created_at": "2026-12-11T21:34:27.000000Z",
+    "revealed_at": "2026-12-11T21:34:33.000000Z"
+}
