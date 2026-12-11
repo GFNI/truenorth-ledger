@@ -1,0 +1,22 @@
+{
+    "round_id": "6796978d-596d-4ab5-998f-e50d9f67e77a",
+    "draw_title": "£300 Cash - Just 150 Tickets!",
+    "competition_url": "https://paramountprizes.co.uk/admin/products/ps300-cash-just-150-tickets-2",
+    "operator": {
+        "name": "Paramount Prizes",
+        "website": "https://paramountprizes.co.uk",
+        "company_number": "Paramount Prizes"
+    },
+    "drand_server_seed": "b68f0944796985a151fd75daa71a04d759a599fadd813f7fae2ffd30a8e00e72",
+    "drand_seed_hash": "84cf9a2b386ed652cd87bd9e8738c78d2fa7709019c8669d7800b3f81df43384269b0c2f86357c7cda57760fbecefdee",
+    "client_seed": "1797019834109",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 116,
+    "max_tickets": 150,
+    "combined_hash": "83a6aca96475889f1830a527607903a4a108a8024d5bc9fb496132df5fafd9c9",
+    "result": "24",
+    "external_round_id": "34738826",
+    "processing_status": "completed",
+    "created_at": "2026-12-11T20:10:34.000000Z",
+    "revealed_at": "2026-12-11T20:10:42.000000Z"
+}
