@@ -1,0 +1,22 @@
+{
+    "round_id": "6b0b18da-f97c-4338-a506-190f2c2d0c2d",
+    "draw_title": "Instantly Win Mercedes C43 AMG Tickets For 10p!",
+    "competition_url": "https://feelgoodcompetitions.com/admin/products/instantly-win-mercedes-c43-amg-tickets-for-10p",
+    "operator": {
+        "name": "Inside Line Media Ltd",
+        "website": "https://feelgoodcompetitions.com",
+        "company_number": "15352149"
+    },
+    "drand_server_seed": "59d5ecd68c36bfe70b9626adfa74589c6e8bc725c1290dbe0d41383f9adf74f8",
+    "drand_seed_hash": "b1c2b5d1e1aa215eff610cee4fe401cf080d84c2fd7d055bee30bc7e90da98812683cd0201130deeee1da8a31df05446",
+    "client_seed": "1797023469723",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 24566,
+    "max_tickets": 75000,
+    "combined_hash": "6022a1f19d1b7663c78500b3bd7f711226ca33f59b02fc014c3af78abb23634e",
+    "result": "44153",
+    "external_round_id": "34740037",
+    "processing_status": "completed",
+    "created_at": "2026-12-11T21:11:09.000000Z",
+    "revealed_at": "2026-12-11T21:11:15.000000Z"
+}
