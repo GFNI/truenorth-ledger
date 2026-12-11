@@ -1,0 +1,22 @@
+{
+    "round_id": "ce837c32-45f9-4c4a-ad76-8b1d5f0512b8",
+    "draw_title": "25K SANTA SLOTS",
+    "competition_url": "https://epiccompetitions.co.uk/admin/products/25k-santa-slots",
+    "operator": {
+        "name": "Epic Competitions",
+        "website": "https://epiccompetitions.co.uk",
+        "company_number": "Epic Competitions"
+    },
+    "drand_server_seed": "f808532598f9ba6b839e9f48dc5dd64ae208ee5302ede38586d967e5b6206f06",
+    "drand_seed_hash": "b66bb1e816947532d97c1086d85b25c5972110ec54a4c4adf2bf79c3b8d5b927e5d59398e026495ce83d65698c554131",
+    "client_seed": "1797023554555",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 63784,
+    "max_tickets": 600000,
+    "combined_hash": "046f22a0e8ad950ff5bfe468e76d04f17aa6bef5ac1b3104eef8ce1db5f6585e",
+    "result": "411205",
+    "external_round_id": "34740066",
+    "processing_status": "completed",
+    "created_at": "2026-12-11T21:12:34.000000Z",
+    "revealed_at": "2026-12-11T21:12:42.000000Z"
+}
