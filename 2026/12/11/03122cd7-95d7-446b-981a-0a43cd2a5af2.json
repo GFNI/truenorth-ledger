@@ -1,0 +1,22 @@
+{
+    "round_id": "03122cd7-95d7-446b-981a-0a43cd2a5af2",
+    "draw_title": "WIN - TARGET OMNI AUTO SCORING SYSTEM - ONLY 75 TICKETS (AUTO DRAW)",
+    "competition_url": "https://checkoutcompetitions.co.uk/admin/products/win-target-omni-auto-scoring-system-only-75-tickets-auto-draw",
+    "operator": {
+        "name": "BULLSEYE COMPETITIONS LTD",
+        "website": "https://checkoutcompetitions.co.uk",
+        "company_number": "16496446"
+    },
+    "drand_server_seed": "ef6185abbbd270e39d5e7498c4a4744ffe25292f237cfab251fcf47db1439143",
+    "drand_seed_hash": "8a5b5f046ed0847521964bf52a625ec1d5d6da641a210af813b67aa8bee33ad3615f72be092fb45c9c38a9a116d81a39",
+    "client_seed": "1797024495325",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 75,
+    "max_tickets": 75,
+    "combined_hash": "897bc75b0aa1d97b6563f394740253de99f346c5227456b945a04b67b5022744",
+    "result": "71",
+    "external_round_id": "34740379",
+    "processing_status": "completed",
+    "created_at": "2026-12-11T21:28:15.000000Z",
+    "revealed_at": "2026-12-11T21:28:21.000000Z"
+}
