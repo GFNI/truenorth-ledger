@@ -1,0 +1,22 @@
+{
+    "round_id": "9b204309-d5cb-4a97-b2c8-dbbe233aa9da",
+    "draw_title": "Santa's Coin Flip!",
+    "competition_url": "https://luxuriousgiveaways.com/admin/products/santas-coin-flip",
+    "operator": {
+        "name": "Luxurious Giveaways Ltd",
+        "website": "https://luxuriousgiveaways.com",
+        "company_number": "12979755"
+    },
+    "drand_server_seed": "e1d2c5a0763469df0239ff69fdb08f90c2e4fbc0f1b530f00d5a9264d264706f",
+    "drand_seed_hash": "822f0fcbe8e5babcb3e2baa3bf22395dd94c0dc6e3ca9bfb9409146384ba161e7eed6a6b934a32fac401b1b57efc2432",
+    "client_seed": "1797027914468",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 127392,
+    "max_tickets": 180000,
+    "combined_hash": "2149afd04dc5c94d5e0e7e9510dea6ffedadf3235cfa3a0a84edd660350aa96d",
+    "result": "148450",
+    "external_round_id": "34741519",
+    "processing_status": "completed",
+    "created_at": "2026-12-11T22:25:14.000000Z",
+    "revealed_at": "2026-12-11T22:25:21.000000Z"
+}
