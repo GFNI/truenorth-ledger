@@ -1,0 +1,22 @@
+{
+    "round_id": "2558c5c0-6c2a-4680-a5d6-5555b47e16d6",
+    "draw_title": "WIN SHOT AI REPLICANT DARTS",
+    "competition_url": "https://dartgearcompetitions.co.uk/admin/products/win-shot-ai-replicant-darts",
+    "operator": {
+        "name": "Dart Gear ltd",
+        "website": "https://dartgear.rafflex.uk",
+        "company_number": "16239672"
+    },
+    "drand_server_seed": "72ff6cad10dc81355184afe2c04af446a6358139af1aa7a681ea58eec690a63e",
+    "drand_seed_hash": "a67aaf043edfab2c8841e514ffb6901e777836e27159ec828c7d18e20ccd488b93b4e1e831f5a2c6b98bd9b56802c97a",
+    "client_seed": "1797027069527",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 56,
+    "max_tickets": 125,
+    "combined_hash": "42551386f75b984e4c775dfad507b1a35528cfcee02b92b9a0ed2063faf79646",
+    "result": "80",
+    "external_round_id": "34741237",
+    "processing_status": "completed",
+    "created_at": "2026-12-11T22:11:09.000000Z",
+    "revealed_at": "2026-12-11T22:11:15.000000Z"
+}
