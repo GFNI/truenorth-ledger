@@ -1,0 +1,22 @@
+{
+    "round_id": "90c57abb-9ab6-421f-912d-971b33ad396c",
+    "draw_title": "win 100 tickets into the 20 x 1k competition #7",
+    "competition_url": "https://redhotraffles.co.uk/admin/products/win-100-tickets-into-the-20-x-1k-competition-7",
+    "operator": {
+        "name": "Red Hot Raffles Ltd",
+        "website": "https://redhotraffles.rafflex.uk",
+        "company_number": "13853424"
+    },
+    "drand_server_seed": "c3a3d4fa9505c7c27d26504adeff77b246f0c6045bbd12f813e6f3dd46712af9",
+    "drand_seed_hash": "845bb52a8c138876bb62c607bee2bab96178ead00c902957d19742d0778cad48406addd6be748cb9b341b876841cc22d",
+    "client_seed": "1797015586070",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 15000,
+    "max_tickets": 15000,
+    "combined_hash": "743f8a96c8e8922628588d52227624287d1dcf3a4bcec940f9050af8a1ea6d8f",
+    "result": "2613",
+    "external_round_id": "34737410",
+    "processing_status": "completed",
+    "created_at": "2026-12-11T18:59:46.000000Z",
+    "revealed_at": "2026-12-11T18:59:54.000000Z"
+}
