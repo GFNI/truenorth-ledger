@@ -1,0 +1,22 @@
+{
+    "round_id": "d7239b0e-f57a-490e-b6f3-d3b8d20c7dc1",
+    "draw_title": "🏆Volkswagen Tiguan Match🏆",
+    "competition_url": "https://bountycompetitions.co.uk/admin/products/volkswagen-tiguan-match",
+    "operator": {
+        "name": "Bounty Competitions",
+        "website": "https://bountycompetitions.co.uk",
+        "company_number": "SC659814"
+    },
+    "drand_server_seed": "014cbf97be8981cbf76413023aa0addb8e13db290e51fa0e0097a9fff9efd826",
+    "drand_seed_hash": "b255e44adf1c3711756b072e4defa4817db6cf90429a98bb82728ab424d40bd3804560e0b966aeb4de931480d1506e05",
+    "client_seed": "1797023703626",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 18995,
+    "max_tickets": 19000,
+    "combined_hash": "e876d4cfacd7ddf6819ed883f631f728609f69ab6ab53388dcb08ae7e2f5dc9c",
+    "result": "3785",
+    "external_round_id": "34740115",
+    "processing_status": "completed",
+    "created_at": "2026-12-11T21:15:03.000000Z",
+    "revealed_at": "2026-12-11T21:15:09.000000Z"
+}
