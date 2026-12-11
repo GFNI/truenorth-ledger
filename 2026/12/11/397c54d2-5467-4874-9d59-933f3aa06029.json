@@ -1,0 +1,22 @@
+{
+    "round_id": "397c54d2-5467-4874-9d59-933f3aa06029",
+    "draw_title": "Little Blue Bag 💙",
+    "competition_url": "https://ps-comps.co.uk/admin/products/little-blue-bag",
+    "operator": {
+        "name": "PS Competitions Ltd",
+        "website": "https://ps-comps.co.uk",
+        "company_number": "17096433"
+    },
+    "drand_server_seed": "20a60c441eb1074ceee7eb864d55943380863c16bc5e29174ce69c13715449bb",
+    "drand_seed_hash": "91caefd9fb5ab7b36e5dad01dbf16072994e35c64708d69965f44d9d071f60d38654307bf75cfb472be8e6649c347bda",
+    "client_seed": "1797019866598",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 76,
+    "max_tickets": 200,
+    "combined_hash": "c0984af29e9239807c182439bd87fb892c6cc5d7dc1b5476b6f6786d2a57a3b5",
+    "result": "41",
+    "external_round_id": "34738836",
+    "processing_status": "completed",
+    "created_at": "2026-12-11T20:11:06.000000Z",
+    "revealed_at": "2026-12-11T20:11:12.000000Z"
+}
