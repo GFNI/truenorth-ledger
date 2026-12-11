@@ -1,0 +1,22 @@
+{
+    "round_id": "65aa9e9b-9a49-43de-9e2b-cda3df9398eb",
+    "draw_title": "Win £1,000 Cash - Mega Low Odds",
+    "competition_url": "https://kiltedcompetitions.co.uk/admin/products/win-ps1000-cash-mega-low-odds-12",
+    "operator": {
+        "name": "Kilted Competitions Limited",
+        "website": "https://kilted.rafflex.uk",
+        "company_number": "Kilted Competitions Limited"
+    },
+    "drand_server_seed": "05eb2c1cfccdc1f9477133f84e068046d9dab513d9f57eaf09f44b75091657f8",
+    "drand_seed_hash": "97b550f51d28c37d8a185e1935305a035ef12346929b4e043a1b9ee7b1b8883bc0f77528c89f615f763da97b9feb7f7b",
+    "client_seed": "1797023530544",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 160,
+    "max_tickets": 160,
+    "combined_hash": "a7d62e640de5caeb280f930a7c7aa5f7c5597481d731b64abd71f5ce62ce4b23",
+    "result": "8",
+    "external_round_id": "34740058",
+    "processing_status": "completed",
+    "created_at": "2026-12-11T21:12:10.000000Z",
+    "revealed_at": "2026-12-11T21:12:18.000000Z"
+}
