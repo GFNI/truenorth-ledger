@@ -1,0 +1,22 @@
+{
+    "round_id": "6b77e61c-447d-4e8e-ac09-89b2c49d215e",
+    "draw_title": "£500 Currys Gift Card",
+    "competition_url": "https://allstarprizes.co.uk/admin/products/ps500-currys-gift-card-2",
+    "operator": {
+        "name": "All Star Prizes Limited",
+        "website": "https://allstar.rafflex.uk",
+        "company_number": "13128010"
+    },
+    "drand_server_seed": "ec4d2fce9f7e8a70c8b722ecd5fc2f359a5d96ad57655f2b6720335c0983bfbe",
+    "drand_seed_hash": "a5f3d6e673e930147da04b9d89f528f9e202dfb1857cc6e6aa07e3c0f3a90df1d51a82a38582b51c674e8f7751c20c08",
+    "client_seed": "1797025417470",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 18402,
+    "max_tickets": 22000,
+    "combined_hash": "7c6584328a5f5d38b0b23b48ff624c9079e70efd89a1f2d67c3724153b927ed6",
+    "result": "9533",
+    "external_round_id": "34740686",
+    "processing_status": "completed",
+    "created_at": "2026-12-11T21:43:37.000000Z",
+    "revealed_at": "2026-12-11T21:43:42.000000Z"
+}
