@@ -1,0 +1,22 @@
+{
+    "round_id": "910d2a14-fbc2-4855-813b-986528537b33",
+    "draw_title": "Door 11 – Silver Belcher Chain 30\"",
+    "competition_url": "https://goldbankcomps.co.uk/admin/products/advent-2026-door-11",
+    "operator": {
+        "name": "JWE Competitions Limited",
+        "website": "https://www.goldbankcomps.co.uk",
+        "company_number": "16174576"
+    },
+    "drand_server_seed": "08973ebcf8290e8ea0d4efb69dd58c1de307bd6377c7be5943a9bb269c64d311",
+    "drand_seed_hash": "93d311a5e7e84586da9cf9134e8288087193efb4621c413d6203d877e9b98c3f4f4da1bc86776d081cbaa77b08887a66",
+    "client_seed": "1796975705672",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1195,
+    "max_tickets": 2400,
+    "combined_hash": "484ff6a9494c20e11175116f2355ebf11ff7f808dbdba15d7c0ceb4698a4b131",
+    "result": "1257",
+    "external_round_id": "34724116",
+    "processing_status": "completed",
+    "created_at": "2026-12-11T07:55:05.000000Z",
+    "revealed_at": "2026-12-11T07:55:12.000000Z"
+}
