@@ -1,0 +1,22 @@
+{
+    "round_id": "f0c4103f-c2bd-4d97-a22f-a1ba4cd456ea",
+    "draw_title": "🪎 Bounty's Treasure Prize Instants 🪎",
+    "competition_url": "https://bountycompetitions.co.uk/admin/products/bountys-treasure-prize-instants",
+    "operator": {
+        "name": "Bounty Competitions",
+        "website": "https://bountycompetitions.co.uk",
+        "company_number": "SC659814"
+    },
+    "drand_server_seed": "42befb9f47b3bd77d5f99fd123ca3fd836e15225af8ffe7fc57faa3ae26d0f8c",
+    "drand_seed_hash": "b4865ab3d2516faf133dadbf6fe169cbecd369cf2bbd6e608ac837d32f11960a5b139ac8da31646972d5937d5baf33c9",
+    "client_seed": "1796979426184",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 110663,
+    "max_tickets": 1421400,
+    "combined_hash": "cc4887c0dfefe2e5fe364f8108afa2e512dd8c3534b3baed2fb2d4ec4d212d25",
+    "result": "670669",
+    "external_round_id": "34725356",
+    "processing_status": "completed",
+    "created_at": "2026-12-11T08:57:06.000000Z",
+    "revealed_at": "2026-12-11T08:57:12.000000Z"
+}
