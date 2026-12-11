@@ -1,0 +1,22 @@
+{
+    "round_id": "1a1d4a23-dfaf-49f3-856a-5dbef7dab1ed",
+    "draw_title": "11th Dec - 1oz Silver Coin",
+    "competition_url": "https://classycompetitions.co.uk/admin/products/11th-dec-1oz-silver-coin",
+    "operator": {
+        "name": "Classy Competitions Ltd",
+        "website": "https://classycompetitions.rafflex.uk",
+        "company_number": "17126704"
+    },
+    "drand_server_seed": "45bb0dde5a03515f5b9592f44bc04fa5e1635a32a919c5b0de07a1c13ecee6c4",
+    "drand_seed_hash": "a2805a7da6c5e410c5175640c7598b6aeb27287e5f92d533147ee53906e0bee57d12f08fdde2fb1d55a68d524ebbdc2b",
+    "client_seed": "1797023436580",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 185,
+    "max_tickets": 199,
+    "combined_hash": "170ac508248e82da760c43a10cd0e53a9b424497329aeeb5aa4c8cf4598ec980",
+    "result": "55",
+    "external_round_id": "34740026",
+    "processing_status": "completed",
+    "created_at": "2026-12-11T21:10:36.000000Z",
+    "revealed_at": "2026-12-11T21:10:42.000000Z"
+}
