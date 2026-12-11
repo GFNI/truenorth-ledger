@@ -1,0 +1,22 @@
+{
+    "round_id": "f1e9e497-7a6f-4938-a4a8-b371bc91812c",
+    "draw_title": "*BRAND NEW* TARGET CHARLIE MURPHY GEN 1 [SIGNED]",
+    "competition_url": "https://northwestdartcomps.co.uk/admin/products/brand-new-target-charlie-murphy-gen-1-signed",
+    "operator": {
+        "name": "THE NORTHERN DART GROUP LTD",
+        "website": "https://northwestdartcomps.co.uk",
+        "company_number": "16850312"
+    },
+    "drand_server_seed": "172a781fe25083cd3123b8cf8805dbd37aeaebe91a4b0faf4c52583a3fac944f",
+    "drand_seed_hash": "a326267c61ede422035e5630262fbdfb02f9cffb73b2523dcecef04a647de01484a26f7ee981d2b9a8a610a1369e294c",
+    "client_seed": "1797021729811",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 140,
+    "max_tickets": 200,
+    "combined_hash": "4d6f130f37018109315e937f700ec916915fa762feabebf0af2c59db1f8b5eab",
+    "result": "118",
+    "external_round_id": "34739457",
+    "processing_status": "completed",
+    "created_at": "2026-12-11T20:42:09.000000Z",
+    "revealed_at": "2026-12-11T20:42:15.000000Z"
+}
