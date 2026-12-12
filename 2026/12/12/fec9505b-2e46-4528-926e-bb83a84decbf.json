@@ -1,0 +1,22 @@
+{
+    "round_id": "fec9505b-2e46-4528-926e-bb83a84decbf",
+    "draw_title": "DAY TWELVE -SPUD IN THE MUD!",
+    "competition_url": "https://sweepstarz.co.uk/admin/products/day-twelve-spud-in-the-mud",
+    "operator": {
+        "name": "sweepstarz LTD",
+        "website": "https://sweepstarz.co.uk",
+        "company_number": "15392271"
+    },
+    "drand_server_seed": "17f0af176a90bc60ac8eedf7785451690c5fef2564f30b83452ef09ce287b0f4",
+    "drand_seed_hash": "a96deeb80c0acb08c3482f54fc790713b32f5e860ed7cc33ecccdb71738dedea015ec9ef2e8022cf1197c8f85e8ad9d9",
+    "client_seed": "1797106252340",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 11,
+    "max_tickets": 30,
+    "combined_hash": "e68c0024b8615003f8a99e23f78d2ad2860207a68f44fb2ed487358ee540141a",
+    "result": "17",
+    "external_round_id": "34767632",
+    "processing_status": "completed",
+    "created_at": "2026-12-12T20:10:52.000000Z",
+    "revealed_at": "2026-12-12T20:11:00.000000Z"
+}
