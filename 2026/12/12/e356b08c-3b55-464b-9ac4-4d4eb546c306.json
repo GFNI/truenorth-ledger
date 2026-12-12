@@ -1,0 +1,22 @@
+{
+    "round_id": "e356b08c-3b55-464b-9ac4-4d4eb546c306",
+    "draw_title": "Nutcrackers Wheel of Fortune",
+    "competition_url": "https://chaotic.co.uk/competition/nutcrackers-wheel-of-fortune",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "eef116267159cf62e6fe89e946598c04aed823bf228e39fd7fb5fa8fdd05d25d",
+    "drand_seed_hash": "832659746a7922cc136059a0c0e0eb1a9fdbbd297dc119ff024025000de317b15a0968ce57616a6d29e40910c5f0109a",
+    "client_seed": "1797108494052",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 15000,
+    "max_tickets": 15000,
+    "combined_hash": "8d337593f65f9945bf36d89fd990c343336f8a0f81cd21a3f88270ed34db6347",
+    "result": "11662",
+    "external_round_id": "34768379",
+    "processing_status": "completed",
+    "created_at": "2026-12-12T20:48:14.000000Z",
+    "revealed_at": "2026-12-12T20:48:21.000000Z"
+}
