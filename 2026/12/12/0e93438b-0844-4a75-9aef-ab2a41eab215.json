@@ -1,0 +1,22 @@
+{
+    "round_id": "0e93438b-0844-4a75-9aef-ab2a41eab215",
+    "draw_title": "40 Tickets into Christmas Stocking Comp! 🎁",
+    "competition_url": "https://paramountprizes.co.uk/admin/products/40-tickets-into-christmas-stocking-comp-7",
+    "operator": {
+        "name": "Paramount Prizes",
+        "website": "https://paramountprizes.co.uk",
+        "company_number": "Paramount Prizes"
+    },
+    "drand_server_seed": "fa6d55e6f85ad71c764cc95f18189046b72e71977501b9e6554a644dacf05176",
+    "drand_seed_hash": "828e9c3a7575f9daa468afb011c38f63c13a896af18a138341b7cf20043a9f713780db8a159ca185a0a14fe626d861bb",
+    "client_seed": "1797106233585",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 2590,
+    "max_tickets": 8000,
+    "combined_hash": "cc37ed937cc4fbbeb4beae019cff7b11a87056cf4bf6a655b1bf1ca42f4439ed",
+    "result": "5069",
+    "external_round_id": "34767625",
+    "processing_status": "completed",
+    "created_at": "2026-12-12T20:10:33.000000Z",
+    "revealed_at": "2026-12-12T20:10:39.000000Z"
+}
