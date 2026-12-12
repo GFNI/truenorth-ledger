@@ -1,0 +1,22 @@
+{
+    "round_id": "6065da53-e9f4-4876-b820-d3b59b1fe583",
+    "draw_title": "1000 TICKETS TO £25K COMPETITION",
+    "competition_url": "https://epiccompetitions.co.uk/admin/products/1000-tickets-to-ps25k-competition",
+    "operator": {
+        "name": "Epic Competitions",
+        "website": "https://epiccompetitions.co.uk",
+        "company_number": "Epic Competitions"
+    },
+    "drand_server_seed": "886fa6f75d722404b34de56d20b5c57635002cd061e302e17c322af458b5b3a6",
+    "drand_seed_hash": "b902bbeed6810c591563911aa2ce2b9d4edb28cb01042e1c12c5693cd59426b1a2c006d11aac7b2220ce7522004ed8bf",
+    "client_seed": "1797109932543",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 4060,
+    "max_tickets": 5000,
+    "combined_hash": "b3df65b78410d1acaf49d8bb392435f8b92dd47ec0f6b9a7e42ad9f6e6d3ef41",
+    "result": "1932",
+    "external_round_id": "34768858",
+    "processing_status": "completed",
+    "created_at": "2026-12-12T21:12:12.000000Z",
+    "revealed_at": "2026-12-12T21:12:18.000000Z"
+}
