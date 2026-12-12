@@ -1,0 +1,22 @@
+{
+    "round_id": "d0761f79-fc42-40a4-b869-b3aeec8bc41f",
+    "draw_title": "Lucky 7s",
+    "competition_url": "https://chaotic.co.uk/competition/lucky-7s-1597",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "65e34026f0ddf30e118538645cb73e48b0dab17f48f98d675270d1748d8f15dc",
+    "drand_seed_hash": "b40647f8fab841cfc50e965af5a7b92124103e74e76ebe390dc5a2ba2d266f0cf2a4c5f43e923ef64962120eea4dc45e",
+    "client_seed": "1797108417118",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 35000,
+    "max_tickets": 35000,
+    "combined_hash": "4e86542c0184c00f6461de0f29478919ebad09bff1ec21368260ee018fa295cb",
+    "result": "21911",
+    "external_round_id": "34768353",
+    "processing_status": "completed",
+    "created_at": "2026-12-12T20:46:57.000000Z",
+    "revealed_at": "2026-12-12T20:47:03.000000Z"
+}
