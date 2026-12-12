@@ -1,0 +1,22 @@
+{
+    "round_id": "ff5a8c86-d766-4da8-aa40-8f9e19201ca8",
+    "draw_title": "Galaxy SmartTag2 x 4",
+    "competition_url": "https://paramountprizes.co.uk/admin/products/galaxy-smarttag2-x-4",
+    "operator": {
+        "name": "Paramount Prizes",
+        "website": "https://paramountprizes.co.uk",
+        "company_number": "Paramount Prizes"
+    },
+    "drand_server_seed": "1d442f69ddd16b1b3ccf0b4c3c0e9ab1d181f8d849268f5b963a057edf399f7b",
+    "drand_seed_hash": "b4631fced44d9aac7ba95d474a3ecb16158049d059dcabd399dd97112932c550dc78542227ca3f9bd9eb80747ed06be3",
+    "client_seed": "1797106239534",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 119,
+    "max_tickets": 250,
+    "combined_hash": "c6ce4b06f71ac0c7f8e71e73a54b4b753091547c97995ac43b9f6c074971f9d4",
+    "result": "181",
+    "external_round_id": "34767627",
+    "processing_status": "completed",
+    "created_at": "2026-12-12T20:10:39.000000Z",
+    "revealed_at": "2026-12-12T20:10:45.000000Z"
+}
