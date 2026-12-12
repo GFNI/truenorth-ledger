@@ -1,0 +1,22 @@
+{
+    "round_id": "f958fd60-be98-4f21-8d93-23d0800c74c7",
+    "draw_title": "Gold Rush",
+    "competition_url": "https://chaotic.co.uk/competition/gold-rush-3119",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "61b4bd6e9443bcdcc83a1f8a6b5b93c4f5ba2d3d16e3ce2b7b324bfd20134165",
+    "drand_seed_hash": "a8e568483884e6f323ad38942dae9d99a098d3b740dfeaa31264c53c067aae968fd4f006f0ba83bf08be987b25e5280f",
+    "client_seed": "1797107844989",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 6000,
+    "max_tickets": 6000,
+    "combined_hash": "bef75a2e565f4dc7978e16e03016477386abb346f8ef1a7b786ecbc736fd14dc",
+    "result": "5599",
+    "external_round_id": "34768163",
+    "processing_status": "completed",
+    "created_at": "2026-12-12T20:37:25.000000Z",
+    "revealed_at": "2026-12-12T20:37:33.000000Z"
+}
