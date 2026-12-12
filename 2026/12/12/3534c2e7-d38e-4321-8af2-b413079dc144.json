@@ -1,0 +1,22 @@
+{
+    "round_id": "3534c2e7-d38e-4321-8af2-b413079dc144",
+    "draw_title": "The Mr G's Advent Calendar (Day 12)",
+    "competition_url": "https://mrgiveaways.co.uk/admin/products/the-mr-gs-advent-calendar-day-12",
+    "operator": {
+        "name": "Mr giveaways ltd",
+        "website": "https://mrgiveaways.co.uk",
+        "company_number": "16553185"
+    },
+    "drand_server_seed": "12926f516acc256fa697e89b976efa115fd7940e2aa445456697304327eb4ba4",
+    "drand_seed_hash": "90b236a56c66abf88e710efda5f35da1b81e0c74f894acfce71be157dd0d86023c82b17a8b42b67146309c332a25178a",
+    "client_seed": "1797106276819",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 542,
+    "max_tickets": 750,
+    "combined_hash": "58d289348efbef74eea1dbc131a5ceef3a6788d078d50ef382903fb057f681aa",
+    "result": "263",
+    "external_round_id": "34767640",
+    "processing_status": "completed",
+    "created_at": "2026-12-12T20:11:16.000000Z",
+    "revealed_at": "2026-12-12T20:11:24.000000Z"
+}
