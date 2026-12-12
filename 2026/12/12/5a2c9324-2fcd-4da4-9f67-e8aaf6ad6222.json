@@ -1,0 +1,22 @@
+{
+    "round_id": "5a2c9324-2fcd-4da4-9f67-e8aaf6ad6222",
+    "draw_title": "Blue De Chanel",
+    "competition_url": "https://thecashkings.co.uk/admin/products/blue-de-chanel",
+    "operator": {
+        "name": "The Cash Kings",
+        "website": "https://thecashkings.rafflex.uk",
+        "company_number": "16150769"
+    },
+    "drand_server_seed": "0d202ebf4660da88f2488924d79a57ee38d8e6980260158d44b5e3144ac95715",
+    "drand_seed_hash": "a47396da40fcee495bf6d3b7afe84cafa042f389bb0b28eed498beb6186ddc38f677e604b9b8e0c51307bad815691f03",
+    "client_seed": "1797078975552",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1000,
+    "max_tickets": 1000,
+    "combined_hash": "c3b716d771889d83fb42297973ff6a0a7248d3484cb0d5ba0ce473df0558fac1",
+    "result": "276",
+    "external_round_id": "34758539",
+    "processing_status": "completed",
+    "created_at": "2026-12-12T12:36:15.000000Z",
+    "revealed_at": "2026-12-12T12:36:21.000000Z"
+}
