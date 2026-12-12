@@ -1,0 +1,22 @@
+{
+    "round_id": "33e3e013-025d-45eb-a8a1-0d5c2480fb18",
+    "draw_title": "EVERY TICKET IS A WINNER - x5 £100 MAIN PRIZE WINNERS (SLOTS EDITION) 12/12",
+    "competition_url": "https://goatcompetitionsni.co.uk/admin/products/every-ticket-is-a-winner-x5-ps100-main-prize-winners-slots-edition-1212",
+    "operator": {
+        "name": "GOAT COMPETITIONS NI",
+        "website": "https://goatcompetitionsni.co.uk",
+        "company_number": "NI696153"
+    },
+    "drand_server_seed": "c15cc21d5ff7f9386ef61de865a2fd33019725b4f4937c2b722d56c474569370",
+    "drand_seed_hash": "a6e33e500f303fc8ad26f8157545d555d7748a8df7a5237e2213018c667ff53f775e8793a9bda7d4c6aae8ebab375adb",
+    "client_seed": "1797118818677",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1235,
+    "max_tickets": 10000,
+    "combined_hash": "470405b07b362ec0b9b6ffce8abe7a635ea60253f490351c0405bcb54573c70b",
+    "result": "8792",
+    "external_round_id": "34771820",
+    "processing_status": "completed",
+    "created_at": "2026-12-12T23:40:18.000000Z",
+    "revealed_at": "2026-12-12T23:40:24.000000Z"
+}
