@@ -1,0 +1,22 @@
+{
+    "round_id": "10bfe2cb-75fa-4b38-a116-9450a2413e04",
+    "draw_title": "Chaotic Arcade",
+    "competition_url": "https://chaotic.co.uk/competition/chaotic-arcade-5938",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "e7479636ce93390f8d58bf9008c8d08219c162ee506b4970497be0cfa4988182",
+    "drand_seed_hash": "b3a32096be51f9df4cd179c4237b43c46911104991dabaafe1c589587741230d09917d3175dd93575bf0a595c5e0f758",
+    "client_seed": "1797108351539",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 300000,
+    "max_tickets": 300000,
+    "combined_hash": "4c22c5ce8840783af3e3ed4b9e5e2bac0379ca5d83203a83c694bbd2eaf00227",
+    "result": "125869",
+    "external_round_id": "34768331",
+    "processing_status": "completed",
+    "created_at": "2026-12-12T20:45:51.000000Z",
+    "revealed_at": "2026-12-12T20:45:57.000000Z"
+}
