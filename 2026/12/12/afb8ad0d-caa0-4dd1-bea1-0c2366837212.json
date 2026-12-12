@@ -1,0 +1,22 @@
+{
+    "round_id": "afb8ad0d-caa0-4dd1-bea1-0c2366837212",
+    "draw_title": "£500 Daily Autodraw",
+    "competition_url": "https://kiltedcompetitions.co.uk/admin/products/club-daily-1-20261212",
+    "operator": {
+        "name": "Kilted Competitions Limited",
+        "website": "https://kilted.rafflex.uk",
+        "company_number": "Kilted Competitions Limited"
+    },
+    "drand_server_seed": "b0d6bbf08a65a882b0590c0a178bda16da97d9f4f3685a7844ef9e62fa7c69f8",
+    "drand_seed_hash": "99af1293baa07489cc11b40f988172bc4b13bbf17b8c07752319143fa59ab271a3a1caf3041452b2285428b752622fa9",
+    "client_seed": "1797109860623",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 14226,
+    "max_tickets": 17698,
+    "combined_hash": "7521fc6f2900383a5609216ad2bda8998c4b7d9170ed0298e60194bf5b940756",
+    "result": "10330",
+    "external_round_id": "34768834",
+    "processing_status": "completed",
+    "created_at": "2026-12-12T21:11:00.000000Z",
+    "revealed_at": "2026-12-12T21:11:06.000000Z"
+}
