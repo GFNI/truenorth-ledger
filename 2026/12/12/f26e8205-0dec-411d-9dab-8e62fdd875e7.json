@@ -1,0 +1,22 @@
+{
+    "round_id": "f26e8205-0dec-411d-9dab-8e62fdd875e7",
+    "draw_title": "Garth Brooks - Boucher Playing Fields",
+    "competition_url": "https://giveawaycompetition.com/admin/products/garth-brooks-boucher-playing-fields",
+    "operator": {
+        "name": "Giveaway Competitons",
+        "website": "https://giveawaycompetition.rafflex.uk",
+        "company_number": "NI670455"
+    },
+    "drand_server_seed": "66b917b31b0c90890a919058f42003d1b33718dc327f2dda0d73724e134dabc1",
+    "drand_seed_hash": "8f9a80edeaa7a7a5602e4d7bae0cbe5675f21831ddf318f735df5b64833338e7183afec50e7e67455117d260903fe78a",
+    "client_seed": "1797112514185",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 62,
+    "max_tickets": 400,
+    "combined_hash": "dd92cbe7e6d83f8d4d2d6dbeefeee234cf46dee4956c4c32c7fe7d22c89b0680",
+    "result": "302",
+    "external_round_id": "34769719",
+    "processing_status": "completed",
+    "created_at": "2026-12-12T21:55:14.000000Z",
+    "revealed_at": "2026-12-12T21:55:21.000000Z"
+}
