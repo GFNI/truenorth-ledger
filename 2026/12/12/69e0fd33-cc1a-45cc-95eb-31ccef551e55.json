@@ -1,0 +1,22 @@
+{
+    "round_id": "69e0fd33-cc1a-45cc-95eb-31ccef551e55",
+    "draw_title": "The Ancient Box of Ra",
+    "competition_url": "https://chaotic.co.uk/competition/the-ancient-box-of-ra",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "1cc149c469cd57bfb7e065892a68a8e6dec1709338c16aec5080c859316998ed",
+    "drand_seed_hash": "b58b51a4bbd90dfa4b42d9284ee0147b2382b6c66d891d47073fd34da866d4af84c3aacd3373f8d3017b1d79f56018fd",
+    "client_seed": "1797108571228",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 4000,
+    "max_tickets": 4000,
+    "combined_hash": "11808a2079c39739e6f82fd7222c270906528e9eeb1d3ee90bb842209ff52a0d",
+    "result": "3666",
+    "external_round_id": "34768405",
+    "processing_status": "completed",
+    "created_at": "2026-12-12T20:49:31.000000Z",
+    "revealed_at": "2026-12-12T20:49:39.000000Z"
+}
