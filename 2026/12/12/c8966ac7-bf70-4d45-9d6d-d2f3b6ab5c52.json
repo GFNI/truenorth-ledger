@@ -1,0 +1,22 @@
+{
+    "round_id": "c8966ac7-bf70-4d45-9d6d-d2f3b6ab5c52",
+    "draw_title": "Daily Giveaway - Amazon Fire TV Stick",
+    "competition_url": "https://allstarprizes.co.uk/admin/products/daily-giveaway-amazon-fire-tv-stick-5",
+    "operator": {
+        "name": "All Star Prizes Limited",
+        "website": "https://allstar.rafflex.uk",
+        "company_number": "13128010"
+    },
+    "drand_server_seed": "74c27e6c08d9bb9bf052e6a368b8ad64c117b556d84031dfeaaaea7be2a07e44",
+    "drand_seed_hash": "ad7d9633a2f51c43afaa07aba1ea5e1263e44d357d4e7ddc6e40e3f7f56b60efc995c92058e9275d2b7637814a99f9d1",
+    "client_seed": "1797034149513",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1334,
+    "max_tickets": 2000,
+    "combined_hash": "b057269be52c6ec353eed79376ec4b4317e7115c7ce17d466bef92afbe324e0b",
+    "result": "1297",
+    "external_round_id": "34743597",
+    "processing_status": "completed",
+    "created_at": "2026-12-12T00:09:09.000000Z",
+    "revealed_at": "2026-12-12T00:09:15.000000Z"
+}
