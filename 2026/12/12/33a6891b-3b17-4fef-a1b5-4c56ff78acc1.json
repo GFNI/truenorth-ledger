@@ -1,0 +1,22 @@
+{
+    "round_id": "33a6891b-3b17-4fef-a1b5-4c56ff78acc1",
+    "draw_title": "GHD Bundle or Cash",
+    "competition_url": "https://chaotic.co.uk/competition/ghd-bundle-or-cash-9853",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "f06a926a9b96a1b2fe5cb1339a2a1b21c3f5deb7e6b49acfe33f11f6577832fd",
+    "drand_seed_hash": "b93c1183a5b105a61b44b4bc72d9b1545b9b3651ee48b5655839944ba0b87053595f21d3401b1eaabb5777f68772c13d",
+    "client_seed": "1797108978798",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 6500,
+    "max_tickets": 6500,
+    "combined_hash": "2ef0e34cff963f4b203127a9918395e3627c847993fcd665190b70bc489b8ff8",
+    "result": "3575",
+    "external_round_id": "34768540",
+    "processing_status": "completed",
+    "created_at": "2026-12-12T20:56:18.000000Z",
+    "revealed_at": "2026-12-12T20:56:24.000000Z"
+}
