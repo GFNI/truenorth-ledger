@@ -1,0 +1,22 @@
+{
+    "round_id": "297e35e0-d760-4650-9019-b6d67d14da4a",
+    "draw_title": "Mini GT",
+    "competition_url": "https://retroshite.com/competition/mini-gt",
+    "operator": {
+        "name": "Unit Road Creative LTD",
+        "website": "https://retroshite.com/",
+        "company_number": "SC818301"
+    },
+    "drand_server_seed": "75259f8d80952444d099f2a64181a6d59b7d394593d6e49e40a1c8194d309c0d",
+    "drand_seed_hash": "b3722b13a59da73d7e610fadc20db2ba88601085ab7fcfcbe527dff94da7d48ee0fb43236de844b2093248c88740da7c",
+    "client_seed": "1797196576323",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1,
+    "max_tickets": 6319,
+    "combined_hash": "142f40627e270f4ae1a8b443b21093b6b45cdcaa62d5555c6532e42b7cb2dca1",
+    "result": "5504",
+    "external_round_id": "34797739",
+    "processing_status": "completed",
+    "created_at": "2026-12-13T21:16:16.000000Z",
+    "revealed_at": "2026-12-13T21:16:25.000000Z"
+}
