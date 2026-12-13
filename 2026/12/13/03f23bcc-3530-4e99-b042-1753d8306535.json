@@ -1,0 +1,22 @@
+{
+    "round_id": "03f23bcc-3530-4e99-b042-1753d8306535",
+    "draw_title": "Quid's Up!",
+    "competition_url": "https://woldscompetitions.co.uk/admin/products/quids-up",
+    "operator": {
+        "name": "Wolds Competitions Ltd",
+        "website": "https://woldscompetitions.co.uk",
+        "company_number": "16194134"
+    },
+    "drand_server_seed": "9a90198d2ddfa94a42ca159868fa1120f8bb7c172135ebd0588a500a793cb375",
+    "drand_seed_hash": "91f4b01d9fc451eb1be5d46fb9fa33eae5d03aa8fc37deb15280f5601d4d6e8e00680f5366a84a98d3f20b6051b08276",
+    "client_seed": "1797192687993",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 127,
+    "max_tickets": 2750,
+    "combined_hash": "f216f748f6ee0177bd3e2284d90b3b347a4966016f79f8799b81cad96654cebf",
+    "result": "1319",
+    "external_round_id": "34796443",
+    "processing_status": "completed",
+    "created_at": "2026-12-13T20:11:27.000000Z",
+    "revealed_at": "2026-12-13T20:11:33.000000Z"
+}
