@@ -1,0 +1,22 @@
+{
+    "round_id": "754f77fe-acee-45b4-8d24-50992017ed29",
+    "draw_title": "Booze Bundle!",
+    "competition_url": "https://woldscompetitions.co.uk/admin/products/booze-bundle-3",
+    "operator": {
+        "name": "Wolds Competitions Ltd",
+        "website": "https://woldscompetitions.co.uk",
+        "company_number": "16194134"
+    },
+    "drand_server_seed": "e0e0829daba3c385a014cc51e673baf91a3b5d4e05c06f9cc7ec803d2bb45c03",
+    "drand_seed_hash": "9543b610d669ec142c1bb3bbbaeb4646c0cbf5c14a2ef8bea250fadfb344f3cf9dde0a477c59101bf6df90546ea229d7",
+    "client_seed": "1797193557583",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 121,
+    "max_tickets": 350,
+    "combined_hash": "0da8b5360cdfffad54ac4eab0654d553ffa8834571701105e0b6dbdc8176e712",
+    "result": "52",
+    "external_round_id": "34796733",
+    "processing_status": "completed",
+    "created_at": "2026-12-13T20:25:57.000000Z",
+    "revealed_at": "2026-12-13T20:26:03.000000Z"
+}
