@@ -1,0 +1,22 @@
+{
+    "round_id": "026023cb-68b9-49ac-8ed1-0d0ec672baa7",
+    "draw_title": "Pot Luck (DRAW 12/12/2026)",
+    "competition_url": "https://fireprizes.co.uk/admin/products/pot-luck-draw-12122026",
+    "operator": {
+        "name": "Fire Prizes Ltd",
+        "website": "https://fireprizes.co.uk",
+        "company_number": "12693046"
+    },
+    "drand_server_seed": "9f54eb7c746af58d069d7d4e44c3a39eb5deb2594ca3f0d897182994b356a968",
+    "drand_seed_hash": "a5cd8fd1c0f68d2dec986157c5d74852cc7ebca575efd23e02e37ffd30a21c9f83a48a6494c5d89ae2b7432ba502885f",
+    "client_seed": "1797120612460",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 162,
+    "max_tickets": 555,
+    "combined_hash": "8e57645b7038a9af8a0745559cd567911acda5de711ac61cb3db06148887f097",
+    "result": "286",
+    "external_round_id": "34772418",
+    "processing_status": "completed",
+    "created_at": "2026-12-13T00:10:12.000000Z",
+    "revealed_at": "2026-12-13T00:10:18.000000Z"
+}
