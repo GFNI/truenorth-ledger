@@ -1,0 +1,22 @@
+{
+    "round_id": "f8f181d4-a9d7-4800-a261-96bebe3cbf5a",
+    "draw_title": "Shereen’s Shop 🛒",
+    "competition_url": "https://redlemonx.co.uk/admin/products/shereens-shop",
+    "operator": {
+        "name": "Ruby Reds Competitions Limited TA Red Lemon X",
+        "website": "https://redlemonx.co.uk",
+        "company_number": "16212159"
+    },
+    "drand_server_seed": "1cae36e3679daaa4809a47b912e70ebcc54c8b7c29a492a3ff23525685c83749",
+    "drand_seed_hash": "8d9eef0417bbd54b6b7c44351b7629b88ea5600a3301090138c21a884e42f0666b1130a3364028a4b440b0c547acdc05",
+    "client_seed": "1797149232979",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 75,
+    "max_tickets": 75,
+    "combined_hash": "3b698ca9e0b9b902b8956559db65d88ba8ca30ffdad4601ad463341a58075e7a",
+    "result": "9",
+    "external_round_id": "34781959",
+    "processing_status": "completed",
+    "created_at": "2026-12-13T08:07:13.000000Z",
+    "revealed_at": "2026-12-13T08:07:21.000000Z"
+}
