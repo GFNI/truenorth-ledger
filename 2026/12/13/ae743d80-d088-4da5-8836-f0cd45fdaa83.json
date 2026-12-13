@@ -1,0 +1,22 @@
+{
+    "round_id": "ae743d80-d088-4da5-8836-f0cd45fdaa83",
+    "draw_title": "Logans Fund",
+    "competition_url": "https://bruceybonuscompetitions.co.uk/admin/products/logans-fund",
+    "operator": {
+        "name": "Brucey Bonus Competitions Ltd",
+        "website": "https://bruceybonuscompetitions.co.uk",
+        "company_number": "SC892851"
+    },
+    "drand_server_seed": "2e4178d68dfbab22e0e58af19ed5dbafca8bc45fb0610f7c3e6e7b301e8b7c58",
+    "drand_seed_hash": "8ae2e3904da5b231c9ee5210bf1d234c025b3a7967e3b01c9044cb61dc2e1932d1501e5183ccf0c85cf11661cb6ef316",
+    "client_seed": "1797192237554",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1000,
+    "max_tickets": 1000,
+    "combined_hash": "c7532eb3c77d86e3a7f4436c2fc7e02beecc2e65b51617256f6ff8b4a7a7b3c9",
+    "result": "768",
+    "external_round_id": "34796293",
+    "processing_status": "completed",
+    "created_at": "2026-12-13T20:03:57.000000Z",
+    "revealed_at": "2026-12-13T20:04:03.000000Z"
+}
