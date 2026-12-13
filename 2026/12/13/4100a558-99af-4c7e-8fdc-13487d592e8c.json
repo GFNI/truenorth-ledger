@@ -1,0 +1,22 @@
+{
+    "round_id": "4100a558-99af-4c7e-8fdc-13487d592e8c",
+    "draw_title": "Christmas Cash Climb",
+    "competition_url": "https://winandgrin.co.uk/admin/products/christmas-cash-climb",
+    "operator": {
+        "name": "WINANDGRIN LTD",
+        "website": "https://winandgrin.co.uk",
+        "company_number": "15970727"
+    },
+    "drand_server_seed": "523b163a2736b6ca4418204863c16a34d4408354baa0f6d1d553d2753328f2c3",
+    "drand_seed_hash": "96a57d696c401a96d281ac1202eaa8de9da06b42e876179e0e1055828eeff67695fad85c56648f3dc39e58cf9bb0db65",
+    "client_seed": "1797194135912",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 483313,
+    "max_tickets": 550000,
+    "combined_hash": "542cb697fe64997de1bd154351d1285ab4bf11b81f18695de16bba8e8496c03f",
+    "result": "448517",
+    "external_round_id": "34796926",
+    "processing_status": "completed",
+    "created_at": "2026-12-13T20:35:35.000000Z",
+    "revealed_at": "2026-12-13T20:35:42.000000Z"
+}
