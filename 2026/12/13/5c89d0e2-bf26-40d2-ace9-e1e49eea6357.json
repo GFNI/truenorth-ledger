@@ -1,0 +1,22 @@
+{
+    "round_id": "5c89d0e2-bf26-40d2-ace9-e1e49eea6357",
+    "draw_title": "Win £100 Towards Christmas Dinner",
+    "competition_url": "https://theprizevault.co.uk/admin/products/win-ps100-towards-christmas-dinner",
+    "operator": {
+        "name": "Etharla Entertainments Ltd",
+        "website": "https://theprizevault.co.uk",
+        "company_number": "NI730514"
+    },
+    "drand_server_seed": "fc2868f24d91623393c791a2357f0ae58886c0eb3f34f5e6f162bc8f331283d4",
+    "drand_seed_hash": "a60dcfc366b2250da46641aedfc12d25d42a72167c630052b7fcc79343ea2a11c1a9564c816bd854884d7c6493c751d1",
+    "client_seed": "1797192671224",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 463,
+    "max_tickets": 600,
+    "combined_hash": "67d0b987ac4cc32d205123096d373fe1562ce3e7fad9dcd7c7c8b0866c293522",
+    "result": "272",
+    "external_round_id": "34796438",
+    "processing_status": "completed",
+    "created_at": "2026-12-13T20:11:11.000000Z",
+    "revealed_at": "2026-12-13T20:11:18.000000Z"
+}
