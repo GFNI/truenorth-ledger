@@ -1,0 +1,22 @@
+{
+    "round_id": "8660d84e-409d-4900-aa22-38c919b0cbd7",
+    "draw_title": "Plinko Cash Frenzy ⚡️",
+    "competition_url": "https://spin2wincompetitions.co.uk/admin/products/plink-cash-frenzy",
+    "operator": {
+        "name": "Spin2wincompetitions",
+        "website": "https://spin2wincompetitions.co.uk",
+        "company_number": "16414401"
+    },
+    "drand_server_seed": "f5f168f5ca87106248264eb6d7ea590b8def96d30c4389c822031207d0a77b2c",
+    "drand_seed_hash": "a586608121311a6c82f04ab290d30ce9e73c89008dfb836342876d2b40939abc9e59d970689c7e71d0e1f44b2c211798",
+    "client_seed": "1797195992370",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 478281,
+    "max_tickets": 600000,
+    "combined_hash": "8f15b886aa34c2edb12ea3824c6fc2568cde88261022d5e57f5d5cabebdbe829",
+    "result": "11088",
+    "external_round_id": "34797545",
+    "processing_status": "completed",
+    "created_at": "2026-12-13T21:06:32.000000Z",
+    "revealed_at": "2026-12-13T21:06:39.000000Z"
+}
