@@ -1,0 +1,22 @@
+{
+    "round_id": "11696bcf-1935-45ad-86c8-4173d486ce8c",
+    "draw_title": "PERFECTDRAFT BEER MACHINE",
+    "competition_url": "https://trinityclubcompetitions.co.uk/admin/products/perfectdraft-beer-machine",
+    "operator": {
+        "name": "TRINITY CLUB COMPETITIONS",
+        "website": "https://trinityclub.rafflex.uk",
+        "company_number": "12594164"
+    },
+    "drand_server_seed": "564549133f06055e82e2d128799c7a1c09522e52e512b31b0d25e05438b189e0",
+    "drand_seed_hash": "86835d71022b3de6bf5d7abeed7cd0a2980b44bfd7f051c286fb80ab5b78e00f29b9b80d025e1cf13c500d2232d17573",
+    "client_seed": "1797194603454",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 574,
+    "max_tickets": 1400,
+    "combined_hash": "6b087d8b78647e912409e2a378092b8b9fb32931b55d531a5b110db3923db088",
+    "result": "1180",
+    "external_round_id": "34797082",
+    "processing_status": "completed",
+    "created_at": "2026-12-13T20:43:23.000000Z",
+    "revealed_at": "2026-12-13T20:43:30.000000Z"
+}
