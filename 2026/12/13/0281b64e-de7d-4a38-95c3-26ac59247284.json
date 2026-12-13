@@ -1,0 +1,22 @@
+{
+    "round_id": "0281b64e-de7d-4a38-95c3-26ac59247284",
+    "draw_title": "£100 SMYTHS VOUCHER",
+    "competition_url": "https://onthepodiumprizes.com/admin/products/ps100-smyths-voucher",
+    "operator": {
+        "name": "On The Podium Prizes",
+        "website": "https://onthepodiumprizes.com",
+        "company_number": "NI699937"
+    },
+    "drand_server_seed": "e0fb57db76c4fe64e442e8972e69cf21bd95d71feafa62b7bd8381c26618e7c7",
+    "drand_seed_hash": "989ac8965eff54e596912473644287ec631a61223f90781d863dc5a15b0bc6d5ea02ac2c9754ba8f6b2a2672a1d74615",
+    "client_seed": "1797194397262",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 229,
+    "max_tickets": 800,
+    "combined_hash": "d4ec9bf0113168270adb19046338ef8ba290ba4b0d2b49bcde98b97a6c166601",
+    "result": "149",
+    "external_round_id": "34797013",
+    "processing_status": "completed",
+    "created_at": "2026-12-13T20:39:57.000000Z",
+    "revealed_at": "2026-12-13T20:40:03.000000Z"
+}
