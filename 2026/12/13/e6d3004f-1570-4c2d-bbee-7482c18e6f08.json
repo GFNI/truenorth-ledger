@@ -1,0 +1,22 @@
+{
+    "round_id": "e6d3004f-1570-4c2d-bbee-7482c18e6f08",
+    "draw_title": "EPIC Hot Wheels Bundle",
+    "competition_url": "https://epiccompetitions.co.uk/admin/products/epic-hot-wheels-bundle-2",
+    "operator": {
+        "name": "Epic Competitions",
+        "website": "https://epiccompetitions.co.uk",
+        "company_number": "Epic Competitions"
+    },
+    "drand_server_seed": "0cf02d3cee633add34292a3af084f3539d3d062f03ad47183008af1bf9f0084b",
+    "drand_seed_hash": "95e4e1d68342371d3279022a14f3b9bd582b4d940e3990dfb3dbadb58ab04268171557b0025d163517f608643e9a4d6b",
+    "client_seed": "1797195750612",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 966,
+    "max_tickets": 1000,
+    "combined_hash": "e2b1a7c2a56b6c53f7ac08534471b776fc2e1fe44d03f97aaffa77a963a9f435",
+    "result": "955",
+    "external_round_id": "34797464",
+    "processing_status": "completed",
+    "created_at": "2026-12-13T21:02:30.000000Z",
+    "revealed_at": "2026-12-13T21:02:36.000000Z"
+}
