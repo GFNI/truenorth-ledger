@@ -1,0 +1,22 @@
+{
+    "round_id": "b863ae7d-5bbb-4d47-ad18-81abc8b2efa8",
+    "draw_title": "Free to enter £100 cash!",
+    "competition_url": "https://vanlifecompetitions.co.uk/admin/products/free-to-enter-ps100-cash",
+    "operator": {
+        "name": "Van Life Competitions Ltd",
+        "website": "https://vanlifecompetitions.co.uk",
+        "company_number": "14464473"
+    },
+    "drand_server_seed": "e0db0cf0cc85d1bc10283091cab240c98e0e04d6a47c3721ff8733e1d4dc829c",
+    "drand_seed_hash": "a96cfdf624db957e0befeaa4768a1ef30aa38fd982e5f227ddbd17cedacd7ac87ef0874321b4f4567727811bb4e50870",
+    "client_seed": "1797196300745",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 876,
+    "max_tickets": 1999,
+    "combined_hash": "adad994cb45bb7754993499ccb5b6c0ae1c929ac7aa0f08d1096d0ce74f1894f",
+    "result": "777",
+    "external_round_id": "34797648",
+    "processing_status": "completed",
+    "created_at": "2026-12-13T21:11:40.000000Z",
+    "revealed_at": "2026-12-13T21:11:48.000000Z"
+}
