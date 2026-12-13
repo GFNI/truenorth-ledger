@@ -1,0 +1,22 @@
+{
+    "round_id": "3954afdd-1a25-474e-8aff-fbba71d5284c",
+    "draw_title": "NIFTY £100 FLASH CASH #2 - 1P A TICKET!",
+    "competition_url": "https://onthepodiumprizes.com/admin/products/nifty-ps100-flash-cash-2-1p-a-ticket",
+    "operator": {
+        "name": "On The Podium Prizes",
+        "website": "https://onthepodiumprizes.com",
+        "company_number": "NI699937"
+    },
+    "drand_server_seed": "3dcf54ae60b229e57693c3fd1e93c085d7c82d0ef5bf9d4ba99d4d1a8d0ed587",
+    "drand_seed_hash": "b09148106d9743003a39cde102f6547aab5df18650022a39d48d7dcd3ddac60b50ff804c014badf2c3327be6daa7f01e",
+    "client_seed": "1797194488535",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 8745,
+    "max_tickets": 20000,
+    "combined_hash": "da39484482c63e8ffcefe7d9965f98db1bfd66883fa1ed80e553b5b4365c7c75",
+    "result": "4091",
+    "external_round_id": "34797044",
+    "processing_status": "completed",
+    "created_at": "2026-12-13T20:41:28.000000Z",
+    "revealed_at": "2026-12-13T20:41:36.000000Z"
+}
