@@ -1,0 +1,22 @@
+{
+    "round_id": "7819a886-897c-4f07-a517-106609b8c0dd",
+    "draw_title": "MASSIVE TECH INSTANT WINS FOR JUST £1",
+    "competition_url": "https://magmacomps.co.uk/admin/products/massive-tech-instant-wins-for-just-ps1",
+    "operator": {
+        "name": "Magma Competitions Ltd",
+        "website": "https://magmacomps.rafflex.uk",
+        "company_number": "16657592"
+    },
+    "drand_server_seed": "e2d9d220084343ba02e52d53dde1d38e86ea1c4f8c281800a43fe0ad41b26aa5",
+    "drand_seed_hash": "b994c7c75565a55e9ec5918bf7534b02ba3fe8e3eae3fbf793b45ac977977d52ef581a961e5e3b8a1357bb00c4732a28",
+    "client_seed": "1797196269113",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 3743,
+    "max_tickets": 199999,
+    "combined_hash": "c2a2331ed5871398d31617121419d7b7906a6f3484d78490d9911718fdb98714",
+    "result": "103016",
+    "external_round_id": "34797637",
+    "processing_status": "completed",
+    "created_at": "2026-12-13T21:11:09.000000Z",
+    "revealed_at": "2026-12-13T21:11:15.000000Z"
+}
