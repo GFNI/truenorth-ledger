@@ -1,0 +1,22 @@
+{
+    "round_id": "c08e56eb-9153-4cf5-8ef3-26c74098c469",
+    "draw_title": "15.6\" ACER Aspire Lite AL15-37P Laptop",
+    "competition_url": "https://dreamtechcompetitions.co.uk/admin/products/156-acer-aspire-lite-al15-37p-laptop",
+    "operator": {
+        "name": "DreamTech Competitions Ltd",
+        "website": "https://dreamtechcompetitions.co.uk",
+        "company_number": "11789110"
+    },
+    "drand_server_seed": "e2980d0fbbe4f9ac39a7519d6bd2c14abbfe4d7e4b465e1483e36f448a125523",
+    "drand_seed_hash": "84368a2cad19b1b57deb9f1eb9f4d73134c880830da55ea43acbc660c4be3216358b5057710c1fbedc2d50e65a22c7bd",
+    "client_seed": "1797194120572",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1977,
+    "max_tickets": 4000,
+    "combined_hash": "d58356b92f1b017f63b223970cbb771de5ba7507204136aff3689092d3d67611",
+    "result": "2806",
+    "external_round_id": "34796921",
+    "processing_status": "completed",
+    "created_at": "2026-12-13T20:35:20.000000Z",
+    "revealed_at": "2026-12-13T20:35:27.000000Z"
+}
