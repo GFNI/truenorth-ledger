@@ -1,0 +1,22 @@
+{
+    "round_id": "2e274e9f-d1d4-4661-bd9b-d390b86793f0",
+    "draw_title": "£25 SITE CREDIT",
+    "competition_url": "https://spin2wincompetitions.co.uk/admin/products/ps25-site-credit",
+    "operator": {
+        "name": "Spin2wincompetitions",
+        "website": "https://spin2wincompetitions.co.uk",
+        "company_number": "16414401"
+    },
+    "drand_server_seed": "bfdbfa97a92d01f4cad8c67468bc639f2f6bb1db826a927c652caec6b314b9c8",
+    "drand_seed_hash": "90d8e4f8c5bae00fd91ad58c55eca078f0455cb8cdb44f86c031f0bac438b05496a5320c625f6133db9add7da595cbc0",
+    "client_seed": "1797195731203",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 250,
+    "max_tickets": 250,
+    "combined_hash": "b756ec63da64ece2f8c6586abbd32b777b7fa7a74c7579df181076a957bdcc0c",
+    "result": "80",
+    "external_round_id": "34797457",
+    "processing_status": "completed",
+    "created_at": "2026-12-13T21:02:11.000000Z",
+    "revealed_at": "2026-12-13T21:02:15.000000Z"
+}
