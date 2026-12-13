@@ -1,0 +1,22 @@
+{
+    "round_id": "3f8e3a13-676a-49d1-90ef-c65f8a380099",
+    "draw_title": "NINTENDO SWITCH 2",
+    "competition_url": "https://expcomps.com/admin/products/nintendo-switch-2",
+    "operator": {
+        "name": "EXP COMETITIONS LIMITED",
+        "website": "https://expcomps.com",
+        "company_number": "16756912"
+    },
+    "drand_server_seed": "ff6819b43648680500685fb2f99db0850073c8ac761cf35196d6b26e3d7c26c1",
+    "drand_seed_hash": "b9257ea5e2d402335177c2dad9a7afebbab3fe54114a796b42675e97bfb5ebf27d01d036209ac895813df4010976fbc0",
+    "client_seed": "1797195722748",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 6990,
+    "max_tickets": 6990,
+    "combined_hash": "ef61ed1c0cb3dce54c3be7547d03590091b1b6e7cb9b4c62171d031ff3a80b5d",
+    "result": "3452",
+    "external_round_id": "34797455",
+    "processing_status": "completed",
+    "created_at": "2026-12-13T21:02:02.000000Z",
+    "revealed_at": "2026-12-13T21:02:09.000000Z"
+}
