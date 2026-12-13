@@ -1,0 +1,22 @@
+{
+    "round_id": "58c49ba4-9994-4da5-a443-92cdc58451db",
+    "draw_title": "Talbot Alpine",
+    "competition_url": "https://retroshite.com/competition/talbot-alpine",
+    "operator": {
+        "name": "Unit Road Creative LTD",
+        "website": "https://retroshite.com/",
+        "company_number": "SC818301"
+    },
+    "drand_server_seed": "a05179769b369dbb7ecbf052247a8b2f3215eba5e63ff45b6308aa46de9a7f98",
+    "drand_seed_hash": "ae7b9f9d4f583ec54610c99832c1b70eebdefe402b2d6a83b9946a25ed33aa5a7c9a296048bf4f568c95e2c8484147ce",
+    "client_seed": "1797196443308",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1,
+    "max_tickets": 2072,
+    "combined_hash": "b2345049cf88e2ed77035fdf60739a742c21dc3f22a873b2139c3e29bbfdf12a",
+    "result": "67",
+    "external_round_id": "34797695",
+    "processing_status": "completed",
+    "created_at": "2026-12-13T21:14:03.000000Z",
+    "revealed_at": "2026-12-13T21:14:13.000000Z"
+}
