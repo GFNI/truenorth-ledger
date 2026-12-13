@@ -1,0 +1,22 @@
+{
+    "round_id": "ea5cb1aa-3db4-4c31-a481-749f41890329",
+    "draw_title": "Land Rover 90",
+    "competition_url": "https://retroshite.com/competition/land-rover-90",
+    "operator": {
+        "name": "Unit Road Creative LTD",
+        "website": "https://retroshite.com/",
+        "company_number": "SC818301"
+    },
+    "drand_server_seed": "7bd89c6ae8dd7e09baed4cf7cc4396eae580d9772ff844163190df1d2946ed0e",
+    "drand_seed_hash": "a5ec85fdf65f7fcffd188154b074d9c1598f03d28d7eacf51790efa93154d8f52c6c376bfb44ef52d06170e48089435b",
+    "client_seed": "1797196708704",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1,
+    "max_tickets": 11190,
+    "combined_hash": "cc46344de6183f8facca7e33e62e768117049ca0cd64d75c6eaf1c300de3875f",
+    "result": "6749",
+    "external_round_id": "34797784",
+    "processing_status": "completed",
+    "created_at": "2026-12-13T21:18:28.000000Z",
+    "revealed_at": "2026-12-13T21:18:38.000000Z"
+}
