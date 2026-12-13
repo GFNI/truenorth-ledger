@@ -1,0 +1,22 @@
+{
+    "round_id": "b22e87dd-9ed5-4bf3-a6e3-792354871a95",
+    "draw_title": "Pokémon 30th Anniversary Mega Draw",
+    "competition_url": "https://whiskyclubuk.com/admin/products/pokemon-30th-anniversary-mega-draw",
+    "operator": {
+        "name": "Club Comps LTD",
+        "website": "https://whiskyclubuk.com",
+        "company_number": "SC691153"
+    },
+    "drand_server_seed": "dd18a89037f236d3c3f0a515754318f1468817d40f94531c5d12273073a5766d",
+    "drand_seed_hash": "b31b768e2bd588e55364ccae13af18c2c2e1c6d99db43584e3bea4db927fc77033d265ddd76fe627091ab0999460c21a",
+    "client_seed": "1797199857878",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 58635,
+    "max_tickets": 60000,
+    "combined_hash": "5db4bdba90cbebd435d7f374bd02632118de40fc3f1634079d44e9d1d4948584",
+    "result": "34654",
+    "external_round_id": "34798833",
+    "processing_status": "completed",
+    "created_at": "2026-12-13T22:10:57.000000Z",
+    "revealed_at": "2026-12-13T22:11:03.000000Z"
+}
