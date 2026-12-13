@@ -1,0 +1,22 @@
+{
+    "round_id": "e03ab891-79ee-42a4-9323-767d1a32c046",
+    "draw_title": "🐱🐻Jellycat Instant Win🐰🦁",
+    "competition_url": "https://bruceybonuscompetitions.co.uk/admin/products/jellycat-instant-win-3",
+    "operator": {
+        "name": "Brucey Bonus Competitions Ltd",
+        "website": "https://bruceybonuscompetitions.co.uk",
+        "company_number": "SC892851"
+    },
+    "drand_server_seed": "b4b13fb329f2006ff64b11877ff8eb88235001d7dd0742d9c7b4c5821d206e58",
+    "drand_seed_hash": "b13474ee5d1faf69f12e9dae43074b350128698dcd8cf2421a7f4aea43aa4aabd81d4683f87ffbb3227789e197709fb3",
+    "client_seed": "1797192162718",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 6210,
+    "max_tickets": 40000,
+    "combined_hash": "5ead23ca5b9247e102e55d54219943e01a5f09c9b018c81b44b3324947371f2f",
+    "result": "15775",
+    "external_round_id": "34796268",
+    "processing_status": "completed",
+    "created_at": "2026-12-13T20:02:42.000000Z",
+    "revealed_at": "2026-12-13T20:02:48.000000Z"
+}
