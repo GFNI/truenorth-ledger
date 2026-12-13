@@ -1,0 +1,22 @@
+{
+    "round_id": "e7eb4dc2-3cd3-4485-a30b-2a7b15401d65",
+    "draw_title": "5000 tickets into out Mega Pokémon Bundle!",
+    "competition_url": "https://collectiblecompetitions.co.uk/admin/products/5000-tickets-into-out-mega-pokemon-bundle",
+    "operator": {
+        "name": "Collectible Competitions LTD",
+        "website": "https://collectiblecompetitions.co.uk",
+        "company_number": "15470913"
+    },
+    "drand_server_seed": "9b221ff0888ad83b2b0ebbdd98a00ec844e0bd7a67826db36170a07e399bb607",
+    "drand_seed_hash": "ad32b9e06c6ead15a85404f3e5c4525f8e1b0ca4f39d5930fa86cf3ee53e79aad57e7a19c6cddfc13519a20ef1139ae8",
+    "client_seed": "1797194241579",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 30359,
+    "max_tickets": 40000,
+    "combined_hash": "c5ec1df6c19a93c8636324355036f00013c1c2bcbd67f7d9aebe0c56f21e39b7",
+    "result": "36294",
+    "external_round_id": "34796961",
+    "processing_status": "completed",
+    "created_at": "2026-12-13T20:37:21.000000Z",
+    "revealed_at": "2026-12-13T20:37:27.000000Z"
+}
