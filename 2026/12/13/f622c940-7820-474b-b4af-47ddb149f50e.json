@@ -1,0 +1,22 @@
+{
+    "round_id": "f622c940-7820-474b-b4af-47ddb149f50e",
+    "draw_title": "Manticore Mini Draw #2",
+    "competition_url": "https://woldscompetitions.co.uk/admin/products/manticore-mini-draw-2",
+    "operator": {
+        "name": "Wolds Competitions Ltd",
+        "website": "https://woldscompetitions.co.uk",
+        "company_number": "16194134"
+    },
+    "drand_server_seed": "5b6d1e32b1e0c5f81cd480460c81fca746b683addee074e106efd2851881d7fa",
+    "drand_seed_hash": "8dc8535cd60d268d87ccdc4bb9636e7e74f9245cd6a7405fde5abb20353cf007c3679046f119f4f874fd7c397d1cc64f",
+    "client_seed": "1797193295216",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 25,
+    "max_tickets": 25,
+    "combined_hash": "9b30c3363dd1e1f8b41f06ced1c820d52517f209b69924454036bb22aabce845",
+    "result": "3",
+    "external_round_id": "34796646",
+    "processing_status": "completed",
+    "created_at": "2026-12-13T20:21:35.000000Z",
+    "revealed_at": "2026-12-13T20:21:42.000000Z"
+}
