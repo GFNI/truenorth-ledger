@@ -1,0 +1,22 @@
+{
+    "round_id": "14839000-58d5-4f77-8892-f1251dfa877a",
+    "draw_title": "Santas Secret Stash Mystery Ticket Bundles & Cash",
+    "competition_url": "https://enhancedlifecompetitions.co.uk/admin/products/santassecretstash",
+    "operator": {
+        "name": "Enhanced Life Competitions",
+        "website": "https://enhancedlifecompetitions.co.uk",
+        "company_number": "15187903"
+    },
+    "drand_server_seed": "45e2832c2ba437b1682c3192eac7675a45e7653f326cea081bd838120f01e8cb",
+    "drand_seed_hash": "8dcfed0ceea8e3bb3250a124027d4c080cf4bea323b44bf54984ff56905c7dc638ba58c745e6cd2a1fb638e2357f7abb",
+    "client_seed": "1797190826668",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 64296,
+    "max_tickets": 300000,
+    "combined_hash": "76d9d0c454363ca0a13fac91a737e1a54e67c6c06e1d97c6520679e320be10aa",
+    "result": "221495",
+    "external_round_id": "34795823",
+    "processing_status": "completed",
+    "created_at": "2026-12-13T19:40:26.000000Z",
+    "revealed_at": "2026-12-13T19:40:33.000000Z"
+}
