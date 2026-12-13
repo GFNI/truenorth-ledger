@@ -1,0 +1,22 @@
+{
+    "round_id": "bfd921cd-aff3-496a-8811-96577e12338a",
+    "draw_title": "Six Destined Rivals ETBs!",
+    "competition_url": "https://collectiblecompetitions.co.uk/admin/products/six-destined-rivals-etbs",
+    "operator": {
+        "name": "Collectible Competitions LTD",
+        "website": "https://collectiblecompetitions.co.uk",
+        "company_number": "15470913"
+    },
+    "drand_server_seed": "bf7f06c36f8c6240c7e98ca7bdb07eb17a20b3db5d9b250c841698b53b0822e4",
+    "drand_seed_hash": "a0e9ce18ce133a7a57c1c46c739b5ee3c3f4ea6676f7d2da384eddca362dc32ebc0ab5516ee1d52926a635101f89f5c9",
+    "client_seed": "1797194452002",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 46874,
+    "max_tickets": 60000,
+    "combined_hash": "5cfdf05b23b4325b72c987dc4c97e7fd7002d0fd67237aa7e4f1ebe673466fd8",
+    "result": "40157",
+    "external_round_id": "34797032",
+    "processing_status": "completed",
+    "created_at": "2026-12-13T20:40:52.000000Z",
+    "revealed_at": "2026-12-13T20:41:00.000000Z"
+}
