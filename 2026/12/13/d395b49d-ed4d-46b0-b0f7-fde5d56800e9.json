@@ -1,0 +1,22 @@
+{
+    "round_id": "d395b49d-ed4d-46b0-b0f7-fde5d56800e9",
+    "draw_title": "Win the LEGO Donkey Kong Arcade Set 72051",
+    "competition_url": "https://retrocompetitions.co.uk/admin/products/win-the-lego-donkey-kong-arcade-set-72051",
+    "operator": {
+        "name": "Retro Competitions",
+        "website": "https://retrocompetitions.co.uk",
+        "company_number": "15787178"
+    },
+    "drand_server_seed": "89b0bc11315491cfef532e55ad83611458de91e33e0d26edaa8b2dbf6b3928ce",
+    "drand_seed_hash": "b9de6e5ebfbb8694ba18676cd2e35fea144f0691a1c20aabe21cffb94c4d12a0bb70cb35cd9ed43244f4f62d83c8270b",
+    "client_seed": "1797190812775",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 483,
+    "max_tickets": 999,
+    "combined_hash": "a12f6c036ad06b5e242bfd6d8a4801a7dadd933a71f268f8d02e69cd87749de0",
+    "result": "209",
+    "external_round_id": "34795818",
+    "processing_status": "completed",
+    "created_at": "2026-12-13T19:40:12.000000Z",
+    "revealed_at": "2026-12-13T19:40:18.000000Z"
+}
