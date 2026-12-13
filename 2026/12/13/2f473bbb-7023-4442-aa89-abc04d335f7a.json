@@ -1,0 +1,22 @@
+{
+    "round_id": "2f473bbb-7023-4442-aa89-abc04d335f7a",
+    "draw_title": "ONE POUND PLINKO! WIN A £250 CHRISTMAS BOOST!",
+    "competition_url": "https://thecollectorsclubcompetitions.com/admin/products/one-pound-plinko-win-a-ps250-christmas-boost",
+    "operator": {
+        "name": "The Collectors Club Competitions LTD",
+        "website": "https://thecollectorsclubcompetitions.com",
+        "company_number": "SC751692"
+    },
+    "drand_server_seed": "6d711229ac4ce778a478fb457fa52d4c3af1cb66341b2aafaa5119c37066de29",
+    "drand_seed_hash": "93982e3bf793631f773dc009f87179e4ef1d9db1c7763c725c4915aba8563ac9129f9755a98e252993144b85f9918f52",
+    "client_seed": "1797199826291",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1106,
+    "max_tickets": 9999,
+    "combined_hash": "5ae5330c5205b50d5ab9bfebf2708ad1ccf00053984b5a7f0f7b96bb6cbf6635",
+    "result": "8117",
+    "external_round_id": "34798823",
+    "processing_status": "completed",
+    "created_at": "2026-12-13T22:10:26.000000Z",
+    "revealed_at": "2026-12-13T22:10:33.000000Z"
+}
