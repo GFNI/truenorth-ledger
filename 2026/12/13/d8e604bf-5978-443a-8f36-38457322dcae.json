@@ -1,0 +1,22 @@
+{
+    "round_id": "d8e604bf-5978-443a-8f36-38457322dcae",
+    "draw_title": "SAMSUNG 55\" TV",
+    "competition_url": "https://trinityclubcompetitions.co.uk/admin/products/samsung-55-tv",
+    "operator": {
+        "name": "TRINITY CLUB COMPETITIONS",
+        "website": "https://trinityclub.rafflex.uk",
+        "company_number": "12594164"
+    },
+    "drand_server_seed": "ddd11cb18e1759d12d8f4663f6f378956266fa4e4c4f6bee781863fc693fb2e2",
+    "drand_seed_hash": "a8946e2e2d57a31fd52283b7dc07b36fde07300dadf2010037488f092c1a8b24f69ce3a1c0d7ffedcf74b007e17eedd2",
+    "client_seed": "1797194729535",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1494,
+    "max_tickets": 3000,
+    "combined_hash": "3585be8598cabb261e339a971492d9b74cf65c96421022f985dde7d65a0fa21f",
+    "result": "2670",
+    "external_round_id": "34797124",
+    "processing_status": "completed",
+    "created_at": "2026-12-13T20:45:29.000000Z",
+    "revealed_at": "2026-12-13T20:45:36.000000Z"
+}
