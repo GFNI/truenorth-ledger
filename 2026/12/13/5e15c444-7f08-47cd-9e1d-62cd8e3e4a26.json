@@ -1,0 +1,22 @@
+{
+    "round_id": "5e15c444-7f08-47cd-9e1d-62cd8e3e4a26",
+    "draw_title": "HUNT THE HUNDREDS!",
+    "competition_url": "https://ecnicompetitions.com/admin/products/hunt-the-hundreds",
+    "operator": {
+        "name": "ecni competitions",
+        "website": "https://ecnicompetitions.com",
+        "company_number": "ni726050"
+    },
+    "drand_server_seed": "3c571221022ffcd8541b12192d41a01599835c142c51ca8aa89a270bee12fbf6",
+    "drand_seed_hash": "b01f94662829bef7cfaf60b9a8863d593c636d95dc619226fc007c633ff4b7689fc0b8f34c6280f7abf75ee6c747a2bf",
+    "client_seed": "1797199728504",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 17228,
+    "max_tickets": 150000,
+    "combined_hash": "130762dd58c12a43515da484b7dff7dcc6563a84a0ca4b1d39b8f3dba07defac",
+    "result": "39076",
+    "external_round_id": "34798790",
+    "processing_status": "completed",
+    "created_at": "2026-12-13T22:08:48.000000Z",
+    "revealed_at": "2026-12-13T22:08:54.000000Z"
+}
