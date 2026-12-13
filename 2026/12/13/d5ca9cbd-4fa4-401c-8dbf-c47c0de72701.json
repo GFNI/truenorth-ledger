@@ -1,0 +1,22 @@
+{
+    "round_id": "d5ca9cbd-4fa4-401c-8dbf-c47c0de72701",
+    "draw_title": "Ghost Busters",
+    "competition_url": "https://enhancedlifecompetitions.co.uk/admin/products/ghost-busters",
+    "operator": {
+        "name": "Enhanced Life Competitions",
+        "website": "https://enhancedlifecompetitions.co.uk",
+        "company_number": "15187903"
+    },
+    "drand_server_seed": "c3fbaf9669452551cd10944fb12c92204b294201f859419ed18c016768a8adf9",
+    "drand_seed_hash": "a4c2492c85eb252ac6665b44d1c57753a4b8a8e1b1cd31774f09854d40d2bde46662a38be19d06995247a07e1d41d6b7",
+    "client_seed": "1797194718339",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 143247,
+    "max_tickets": 250000,
+    "combined_hash": "45db076f0c1b53b12f3edb0480e674b82643b384b78fc9512a387b41bd9b48f2",
+    "result": "35862",
+    "external_round_id": "34797120",
+    "processing_status": "completed",
+    "created_at": "2026-12-13T20:45:18.000000Z",
+    "revealed_at": "2026-12-13T20:45:24.000000Z"
+}
