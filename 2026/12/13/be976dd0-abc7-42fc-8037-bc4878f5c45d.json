@@ -1,0 +1,22 @@
+{
+    "round_id": "be976dd0-abc7-42fc-8037-bc4878f5c45d",
+    "draw_title": "🎅SANTA'S 100% WINS + £15K IN PRIZES",
+    "competition_url": "https://optimisedodds.com/admin/products/santas-100-wins-ps15k-in-prizes",
+    "operator": {
+        "name": "Optimised Odds LTD",
+        "website": "https://optimisedodds.com",
+        "company_number": "16029183"
+    },
+    "drand_server_seed": "a8bf8439dc96de6b13487cc2c34401cac9e6279634a7be23073e49d6fdfc8afa",
+    "drand_seed_hash": "a4b9baca57ce3579d3aacffe6351d43b1b3acbc17297774b9517a07e41ce41501fe72e32a574037b4156b6e165a5c3b1",
+    "client_seed": "1797203413280",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 752,
+    "max_tickets": 30000,
+    "combined_hash": "bb8cfb3458d52b9cf97232dd5cc02042e728dabad0375d92f38718f5b70fe032",
+    "result": "796",
+    "external_round_id": "34800019",
+    "processing_status": "completed",
+    "created_at": "2026-12-13T23:10:13.000000Z",
+    "revealed_at": "2026-12-13T23:10:21.000000Z"
+}
