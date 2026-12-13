@@ -1,0 +1,22 @@
+{
+    "round_id": "c6fa5b9f-acb0-4796-be50-5ac628ad1df1",
+    "draw_title": "€100",
+    "competition_url": "https://primecompetitions.com/admin/products/eur100-5",
+    "operator": {
+        "name": "Prime Competitionz Limited",
+        "website": "https://primecompetitions.eu",
+        "company_number": "14920535"
+    },
+    "drand_server_seed": "620b146cc9d0b80dcf4889b6734f7957d14d7986be4e391feed3c613f6321ed0",
+    "drand_seed_hash": "87a75ddb2ec2973a699b296b003cb7360d2f37700ef2041ca84685ec51ccbbb2517d5846b759c405b551b108cb647977",
+    "client_seed": "1797196276197",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 3170,
+    "max_tickets": 5000,
+    "combined_hash": "e9a4bd6841f6598a8f3dabfe6a4cc6fe92bc7c8083a10c76d3f3da2ccebd7b2e",
+    "result": "3986",
+    "external_round_id": "34797640",
+    "processing_status": "completed",
+    "created_at": "2026-12-13T21:11:16.000000Z",
+    "revealed_at": "2026-12-13T21:11:24.000000Z"
+}
