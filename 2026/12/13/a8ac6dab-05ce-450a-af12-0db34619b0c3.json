@@ -1,0 +1,22 @@
+{
+    "round_id": "a8ac6dab-05ce-450a-af12-0db34619b0c3",
+    "draw_title": "Cook like a Ninja! 🥷",
+    "competition_url": "https://ecnicompetitions.com/admin/products/cook-like-a-ninja",
+    "operator": {
+        "name": "ecni competitions",
+        "website": "https://ecnicompetitions.com",
+        "company_number": "ni726050"
+    },
+    "drand_server_seed": "16f61c00855fe47b46a22ab3a38967072544f60a82fa0162b2f5f11a2ae18185",
+    "drand_seed_hash": "b64fdb99be479458497c3232c2cdb83f626412dcf9a3bd45565b1f1e8fa98349ff4ce2b4f58ee13d1ff543f94eaa91f8",
+    "client_seed": "1797199867536",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 2455,
+    "max_tickets": 5000,
+    "combined_hash": "ce26b35975f117989f8a92d42f6ba87d7be1c746b8617cd2cc9389aa12ad2d6e",
+    "result": "3103",
+    "external_round_id": "34798837",
+    "processing_status": "completed",
+    "created_at": "2026-12-13T22:11:07.000000Z",
+    "revealed_at": "2026-12-13T22:11:15.000000Z"
+}
