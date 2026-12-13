@@ -1,0 +1,22 @@
+{
+    "round_id": "983b6f6e-27c2-4b48-af8e-2ec57ff8ef52",
+    "draw_title": "PLINKO LIGHTS",
+    "competition_url": "https://anotheroneraffles.co.uk/admin/products/plinko-lights",
+    "operator": {
+        "name": "anotherone ltd",
+        "website": "https://anotheroneraffles.co.uk",
+        "company_number": "15002488"
+    },
+    "drand_server_seed": "5f693b0b52ebdd0b5e5543e7751f8820779a04e6bdb851de469a722f892b7eea",
+    "drand_seed_hash": "a5d85a2ed798d7a3748a644d6278a28b370b3abd72f21f0875359baa41cba8dc0c4fa7f0a0d0ba0d3b973877a94e7f7e",
+    "client_seed": "1797196656706",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 56614,
+    "max_tickets": 249999,
+    "combined_hash": "20be76d6dc09f9e0ab59f4258f4261f3ac99ed898ec1a8b0db1b2cc7d53acfde",
+    "result": "120537",
+    "external_round_id": "34797766",
+    "processing_status": "completed",
+    "created_at": "2026-12-13T21:17:36.000000Z",
+    "revealed_at": "2026-12-13T21:17:42.000000Z"
+}
