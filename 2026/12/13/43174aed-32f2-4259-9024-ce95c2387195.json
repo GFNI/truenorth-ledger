@@ -1,0 +1,22 @@
+{
+    "round_id": "43174aed-32f2-4259-9024-ce95c2387195",
+    "draw_title": "Tonies 2 Starter Set",
+    "competition_url": "https://spin2wincompetitions.co.uk/admin/products/tonies-2-starter-set",
+    "operator": {
+        "name": "Spin2wincompetitions",
+        "website": "https://spin2wincompetitions.co.uk",
+        "company_number": "16414401"
+    },
+    "drand_server_seed": "c800f071ac86b8e169598fc2c4222f36b6131c632effae3549c1d6dfdf07d2f4",
+    "drand_seed_hash": "ade56ca9f086b8a246a3804193d0e7e05783bdc1a076f21e91e1e8928cceda0cd6f521253cf6dadbaa1eddce7160f9aa",
+    "client_seed": "1797195785052",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 356,
+    "max_tickets": 800,
+    "combined_hash": "c206d9c578e45ad5393c2975ece1c15d286d4a1fd3c4dbacaf6936d3dfd66c65",
+    "result": "195",
+    "external_round_id": "34797476",
+    "processing_status": "completed",
+    "created_at": "2026-12-13T21:03:05.000000Z",
+    "revealed_at": "2026-12-13T21:03:12.000000Z"
+}
