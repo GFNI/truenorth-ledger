@@ -1,0 +1,22 @@
+{
+    "round_id": "cc9ebae7-a41f-41b3-9444-de698371380f",
+    "draw_title": "#13 WIN A DRIVER OF YOUR CHOICE!",
+    "competition_url": "https://fullswingcomps.com/admin/products/13-win-a-driver-of-your-choice",
+    "operator": {
+        "name": "Fullswingcomps",
+        "website": "https://fullswingcomps.com",
+        "company_number": "16266699"
+    },
+    "drand_server_seed": "fad9c692bee58718575778e41ba958f1d5da148293e6ca4df26ea21d484d0783",
+    "drand_seed_hash": "8ddf3f81eb4e3adada9363b339007ecdb3316ee44f46f7fc867fcf941db6aa11613a3938acf5cab882893a8e5185f4e0",
+    "client_seed": "1797193822905",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 780,
+    "max_tickets": 3341,
+    "combined_hash": "a9681126c240862caaf71b934e1af53a11a6182b5e4f99d46aa86b99175288eb",
+    "result": "2872",
+    "external_round_id": "34796821",
+    "processing_status": "completed",
+    "created_at": "2026-12-13T20:30:22.000000Z",
+    "revealed_at": "2026-12-13T20:30:27.000000Z"
+}
