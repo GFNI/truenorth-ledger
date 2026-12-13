@@ -1,0 +1,22 @@
+{
+    "round_id": "4597b2bb-15af-4645-867c-58d9fd1f0605",
+    "draw_title": "CHRISTMAS CHAOS - WIN UPTO £1,000 INSTANTLY FOR 15P",
+    "competition_url": "https://acecompetitions.co.uk/admin/products/christmas-chaos",
+    "operator": {
+        "name": "ACE COMPS GROUP LTD",
+        "website": "https://acecompetitions.co.uk",
+        "company_number": "SC686957"
+    },
+    "drand_server_seed": "2bed261b6664c74a9c21759f4f3db67c7bb84006087b73c7a67f2e298a658793",
+    "drand_seed_hash": "8cfe3eb41c757a848fb02d0a99981b7e227a09979f2ed0488b3c0201cccd4beb4c439a17107cf0a8d36b38ff188dcb1b",
+    "client_seed": "1797196218890",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 24707,
+    "max_tickets": 100000,
+    "combined_hash": "12893ed1d746b051f6320d62e532389075a7f9bdb652fb9218cffa7d28997b95",
+    "result": "36467",
+    "external_round_id": "34797620",
+    "processing_status": "completed",
+    "created_at": "2026-12-13T21:10:18.000000Z",
+    "revealed_at": "2026-12-13T21:10:24.000000Z"
+}
