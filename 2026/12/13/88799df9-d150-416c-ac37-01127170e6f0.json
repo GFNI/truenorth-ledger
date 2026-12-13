@@ -1,0 +1,22 @@
+{
+    "round_id": "88799df9-d150-416c-ac37-01127170e6f0",
+    "draw_title": "❄️ THE SPINNING SNOWFLAKE ❄️",
+    "competition_url": "https://qualityprizesqp.com/admin/products/the-spinning-snowflake",
+    "operator": {
+        "name": "Quality Prizes QP LTD",
+        "website": "https://qualityprizesqp.com",
+        "company_number": "13193494"
+    },
+    "drand_server_seed": "69138304539dbd9a38eca5adf4dd47a454adf473c38610add5fe606af946716b",
+    "drand_seed_hash": "9052b800a32c4b799f5f4513e407c5af8e68d63b69f30ed6a99da7528b43a6867fc5f28ff5b928c6a19243f7fa84658d",
+    "client_seed": "1797185840889",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 567107,
+    "max_tickets": 890000,
+    "combined_hash": "77eb3f5a2d84ac1c4b1ffe2ce338f1ba37533d5b28b3cb564f9d5b3aaabc1718",
+    "result": "248488",
+    "external_round_id": "34794161",
+    "processing_status": "completed",
+    "created_at": "2026-12-13T18:17:20.000000Z",
+    "revealed_at": "2026-12-13T18:17:27.000000Z"
+}
