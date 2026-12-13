@@ -1,0 +1,22 @@
+{
+    "round_id": "bcf200f3-384e-4cab-81d0-c7a73638a071",
+    "draw_title": "PS5 Pro 2TB + GTA VI",
+    "competition_url": "https://dreammakerscompetitions.co.uk/admin/products/ps5-pro-2tb-gta-vi",
+    "operator": {
+        "name": "Dream Maker Competitions",
+        "website": "https://dreammakerscompetitions.co.uk",
+        "company_number": "NI699917"
+    },
+    "drand_server_seed": "5d53334ac456c5e1e39123a48e500691d94bc6c737a7a0c31dd410d908f2640f",
+    "drand_seed_hash": "b8ed55d3b0c81c58dde40ead0036b5027d75356410ab3c82dc1438f28a5d2c2a8655d97f343a823c1703e1a0aacadae0",
+    "client_seed": "1797196010824",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1290,
+    "max_tickets": 5000,
+    "combined_hash": "43d3c1de4a0a5faf4d01edbe7bb28e10bba4762a47a65d0fa5a62022cae18218",
+    "result": "4484",
+    "external_round_id": "34797551",
+    "processing_status": "completed",
+    "created_at": "2026-12-13T21:06:50.000000Z",
+    "revealed_at": "2026-12-13T21:06:57.000000Z"
+}
