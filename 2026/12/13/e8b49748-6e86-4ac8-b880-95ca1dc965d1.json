@@ -1,0 +1,22 @@
+{
+    "round_id": "e8b49748-6e86-4ac8-b880-95ca1dc965d1",
+    "draw_title": "Quick £100 CASH",
+    "competition_url": "https://ps-comps.co.uk/admin/products/quick-ps100-cash",
+    "operator": {
+        "name": "PS Competitions Ltd",
+        "website": "https://ps-comps.co.uk",
+        "company_number": "17096433"
+    },
+    "drand_server_seed": "bfd93a968f1e62b1192194be893344f8c33f5afb43a57059d6eb08d3fdcc659f",
+    "drand_seed_hash": "a548fe81fcbab25cfca7841437cb4f7aab2ddd14c31d91f03dcf8653f0079071fab541dc0195e52024165ce914f6b294",
+    "client_seed": "1797201196474",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 2000,
+    "max_tickets": 2000,
+    "combined_hash": "b8af6e02c60f0460c9d12a3fba0b7f452a9294b85c31f1b3aafef0cea588363a",
+    "result": "377",
+    "external_round_id": "34799280",
+    "processing_status": "completed",
+    "created_at": "2026-12-13T22:33:16.000000Z",
+    "revealed_at": "2026-12-13T22:33:24.000000Z"
+}
