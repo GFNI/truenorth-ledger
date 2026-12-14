@@ -1,0 +1,22 @@
+{
+    "round_id": "456facc8-e9f9-4483-a6ae-08ae5beb70bc",
+    "draw_title": "500 Tickets into Christmas Cracker",
+    "competition_url": "https://paramountprizes.co.uk/admin/products/500-tickets-into-christmas-cracker-10",
+    "operator": {
+        "name": "Paramount Prizes",
+        "website": "https://paramountprizes.co.uk",
+        "company_number": "Paramount Prizes"
+    },
+    "drand_server_seed": "4860e3a210426451251d4b20a210760fe7a9e38d8d938ec9614e8bf54e4d1484",
+    "drand_seed_hash": "8db726fe7dea8ec673f9c312062bcbe26da64ae85b6c8204f3cf321cf9621eb281a460140e91675dcbeca89c4a06dc24",
+    "client_seed": "1797279051660",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 232,
+    "max_tickets": 600,
+    "combined_hash": "d93aea61eed6e61c1e2cf8511c727619c47ee41ba71867ecdff64b7a90dc9c98",
+    "result": "442",
+    "external_round_id": "34825231",
+    "processing_status": "completed",
+    "created_at": "2026-12-14T20:10:51.000000Z",
+    "revealed_at": "2026-12-14T20:10:57.000000Z"
+}
