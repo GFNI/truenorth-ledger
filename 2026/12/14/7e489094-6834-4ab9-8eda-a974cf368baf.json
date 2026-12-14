@@ -1,0 +1,22 @@
+{
+    "round_id": "7e489094-6834-4ab9-8eda-a974cf368baf",
+    "draw_title": "Bauble Burst ❄️",
+    "competition_url": "https://redlemonx.co.uk/admin/products/bauble-burst",
+    "operator": {
+        "name": "Ruby Reds Competitions Limited TA Red Lemon X",
+        "website": "https://redlemonx.co.uk",
+        "company_number": "16212159"
+    },
+    "drand_server_seed": "6e9671e2372b434072e40f6b0b305e995893a2639b02225d4d76d05905f3ca46",
+    "drand_seed_hash": "8c03384402b3bc11fea2dd7531bdfe7bbd30e7d8137b88145348f1337b311306d6ebda3a4a873bd7f5e540b6f79ff723",
+    "client_seed": "1797279243448",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 3544,
+    "max_tickets": 18000,
+    "combined_hash": "69b734b4e71a4dc1b092539ea20daa76f0707c7cca8ba40997750ebfc044ed2e",
+    "result": "1706",
+    "external_round_id": "34825295",
+    "processing_status": "completed",
+    "created_at": "2026-12-14T20:14:03.000000Z",
+    "revealed_at": "2026-12-14T20:14:09.000000Z"
+}
