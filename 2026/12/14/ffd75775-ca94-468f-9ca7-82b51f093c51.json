@@ -1,0 +1,22 @@
+{
+    "round_id": "ffd75775-ca94-468f-9ca7-82b51f093c51",
+    "draw_title": "Santas 50/50 Flip",
+    "competition_url": "https://chaotic.co.uk/competition/santas-50-50-flip",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "e1bcebe4afd8e6df85b582358f64366c387929bc3b70396683047ca75982ac1b",
+    "drand_seed_hash": "affc345f43cb1ac685ed4213f74f179c96954907070230f9075a6fa5ffd03f513884d043114d43b28aef9939b72d5b3f",
+    "client_seed": "1797282213383",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 10000,
+    "max_tickets": 10000,
+    "combined_hash": "4686824272c4a1be19633b4a22776079790c480d72e3eaa785cba68957dff2fb",
+    "result": "311",
+    "external_round_id": "34826285",
+    "processing_status": "completed",
+    "created_at": "2026-12-14T21:03:33.000000Z",
+    "revealed_at": "2026-12-14T21:03:39.000000Z"
+}
