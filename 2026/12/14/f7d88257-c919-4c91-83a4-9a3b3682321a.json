@@ -1,0 +1,22 @@
+{
+    "round_id": "f7d88257-c919-4c91-83a4-9a3b3682321a",
+    "draw_title": "Terapagos ex",
+    "competition_url": "https://chasecompetitions.com/admin/products/terapagos-ex",
+    "operator": {
+        "name": "Chase Competitions",
+        "website": "https://chasecompetitions.com",
+        "company_number": "17635333"
+    },
+    "drand_server_seed": "6abf097940f2da274a5d92b13932a4d467cf065fc9b26565c1a63ba8a5a9b442",
+    "drand_seed_hash": "9458aa4d735cec084a71cd7f3301e0bd25bdfa7d41415a3525e545af6277ba3dbe83b68bd09a9477aa4f12b395322357",
+    "client_seed": "1797273973726",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 50,
+    "max_tickets": 270,
+    "combined_hash": "a1ea75af5ceb857fad8fc2b8897f82f5350bfd279063b8a321a1e5ba4d56f439",
+    "result": "238",
+    "external_round_id": "34823539",
+    "processing_status": "completed",
+    "created_at": "2026-12-14T18:46:13.000000Z",
+    "revealed_at": "2026-12-14T18:46:21.000000Z"
+}
