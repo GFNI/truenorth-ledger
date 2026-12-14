@@ -1,0 +1,22 @@
+{
+    "round_id": "51e1e45d-ca14-4fda-ac54-f41d7f0076a1",
+    "draw_title": "10K TICKETS TEST",
+    "competition_url": "https://salexmo.co.uk/competition/win-10000-tickets-into-the-2025-renault-car-comp-101226",
+    "operator": {
+        "name": "Salexmo competitions ltd",
+        "website": "https://salexmo.co.uk/",
+        "company_number": "14812812"
+    },
+    "drand_server_seed": "4ccdf1b23d6e26253f27f8058be49537c8794ea07efe646b75830ac34b76eb5a",
+    "drand_seed_hash": "80c6c033a7ef7d5e42c2e29f6de56819c9fb18011de198d39361fec8f6380b64b207fe2881ee8b831716c872bbfc8db8",
+    "client_seed": "1797257684871",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1,
+    "max_tickets": 200,
+    "combined_hash": "85ebc57fb2ad4b53a90f2b14ad5d1d273e4cac49445cbbafd114a33a6c0f3474",
+    "result": "118",
+    "external_round_id": "34818109",
+    "processing_status": "completed",
+    "created_at": "2026-12-14T14:14:44.000000Z",
+    "revealed_at": "2026-12-14T14:14:54.000000Z"
+}
