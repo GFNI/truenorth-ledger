@@ -1,0 +1,22 @@
+{
+    "round_id": "8bb0edcf-226e-42b0-8f71-f3c25d5af63a",
+    "draw_title": "Door 14 – Pre-Loved 9ct Gold Anchor Chain 20\"",
+    "competition_url": "https://goldbankcomps.co.uk/admin/products/advent-2026-door-14",
+    "operator": {
+        "name": "JWE Competitions Limited",
+        "website": "https://www.goldbankcomps.co.uk",
+        "company_number": "16174576"
+    },
+    "drand_server_seed": "cb28b194db682f53746f439cd97d5ad870a834c7d1cd63b1e89f6aaa2f161efa",
+    "drand_seed_hash": "aa9dfc94c0fe39f15fdd1265c9ae181b5fa70631b20473686374764517f9e7b7848ee6687040d63c1f87b2826a2adf5a",
+    "client_seed": "1797234910201",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 910,
+    "max_tickets": 3000,
+    "combined_hash": "a72fc8ddb1093ac35116861114151822215eb36b858e4aa4cc69f36d475f93fc",
+    "result": "2136",
+    "external_round_id": "34810518",
+    "processing_status": "completed",
+    "created_at": "2026-12-14T07:55:10.000000Z",
+    "revealed_at": "2026-12-14T07:55:18.000000Z"
+}
