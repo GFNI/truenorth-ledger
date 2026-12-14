@@ -1,0 +1,22 @@
+{
+    "round_id": "547a6e24-31b4-46d4-8e77-3ae5acbd7732",
+    "draw_title": "2009 JERSEY BATTLE OF AGINCOURT £5 SILVER COIN OR £35 CASH",
+    "competition_url": "https://goldbankcomps.co.uk/admin/products/2009-jersey-battle-of-agincourt-ps5-silver-coin-or-ps35-cash",
+    "operator": {
+        "name": "JWE Competitions Limited",
+        "website": "https://www.goldbankcomps.co.uk",
+        "company_number": "16174576"
+    },
+    "drand_server_seed": "cf8b58b4a7df07bd0dd9e7e8a572884442be0d1163f58256be89ec3ef7b936ac",
+    "drand_seed_hash": "8a5193cb8e497edaf2b54bfafdc3d6c9f93466e2c001f7b9e20edf36787191b12e7ed376633560f7dda63e09045701f5",
+    "client_seed": "1797292521637",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 44,
+    "max_tickets": 100,
+    "combined_hash": "4708977561de483e0fa8ccba800ad2d7a101f5c51b99b77cc4f14ddf699bab2e",
+    "result": "28",
+    "external_round_id": "34829721",
+    "processing_status": "completed",
+    "created_at": "2026-12-14T23:55:21.000000Z",
+    "revealed_at": "2026-12-14T23:55:27.000000Z"
+}
