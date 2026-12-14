@@ -1,0 +1,22 @@
+{
+    "round_id": "167293e4-c248-4810-8cf7-6a5fb477ef97",
+    "draw_title": "🎁READY, SET, UNWRAP!🎁",
+    "competition_url": "https://goldenticketcompetitions.com/admin/products/ready-set-unwrap",
+    "operator": {
+        "name": "Golden Ticket Competitions Ltd",
+        "website": "https://goldenticketcompetitions.com",
+        "company_number": "15809779"
+    },
+    "drand_server_seed": "c03da3d7bb549c34c0cc1b581ee8196f5fc91c6719f5391e837cf4bbabdfc15e",
+    "drand_seed_hash": "9901373fe3fed36ceb3edea32f76779110f0b4d83c5186d341ea44741145184c27a6bbfadcf10a809dc1ae5516a4c013",
+    "client_seed": "1797282360890",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 49590,
+    "max_tickets": 50000,
+    "combined_hash": "cc91eaf9892f5cdaaf1fedf929421bff9bfadd0183b730ea8926951dc3e68544",
+    "result": "49533",
+    "external_round_id": "34826334",
+    "processing_status": "completed",
+    "created_at": "2026-12-14T21:06:00.000000Z",
+    "revealed_at": "2026-12-14T21:06:06.000000Z"
+}
