@@ -1,0 +1,22 @@
+{
+    "round_id": "088ca414-b64b-4161-9dce-a982e8c1b378",
+    "draw_title": "Manic Monday (Child Draw)",
+    "competition_url": "https://ogcompetitions.co.uk/lists/manic-monday-36",
+    "operator": {
+        "name": "OG Competitions",
+        "website": "https://ogcompetitions.co.uk",
+        "company_number": "OG Competitions"
+    },
+    "drand_server_seed": "73800c07cdb615708f2270c571486e0f69ecbd0b1823eae900538e3c47d473fd",
+    "drand_seed_hash": "93f94534941e8c464c3bf1763b326c737fff5c51745c97e88208bd7a281fe1411e70bbc93589be93bd254a89d2e96f4e",
+    "client_seed": "1797286697707",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1,
+    "max_tickets": 400,
+    "combined_hash": "10bc7734c10db5eb50759759cd899af992beab6e4960371d2798cac3cbdce923",
+    "result": "161",
+    "external_round_id": "34827780",
+    "processing_status": "completed",
+    "created_at": "2026-12-14T22:18:17.000000Z",
+    "revealed_at": "2026-12-14T22:18:24.000000Z"
+}
