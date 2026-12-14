@@ -1,0 +1,22 @@
+{
+    "round_id": "182f224f-f2e9-4006-adda-4794dbd0ce93",
+    "draw_title": "Emoji Race",
+    "competition_url": "https://jetcomps.co.uk/admin/products/emoji-race",
+    "operator": {
+        "name": "Jet Comps",
+        "website": "https://jetcomps.co.uk",
+        "company_number": "15305176"
+    },
+    "drand_server_seed": "a1269fac5cdda725c4c28b737bc3281681a222bbe1c82a837d520af51594751f",
+    "drand_seed_hash": "aa7072c617d92c9e24cb8ba7c60f9b1055b1c6f0b07b936b65df177ec10d3017d18b713091d5988a079dfd8deed7597c",
+    "client_seed": "1797280121237",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 313170,
+    "max_tickets": 480000,
+    "combined_hash": "9f7c5cc58f66f6e7b566d1d35fb3017bc234bb6e3cda9055c2979eddb858cf4e",
+    "result": "132768",
+    "external_round_id": "34825588",
+    "processing_status": "completed",
+    "created_at": "2026-12-14T20:28:41.000000Z",
+    "revealed_at": "2026-12-14T20:28:48.000000Z"
+}
