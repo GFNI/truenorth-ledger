@@ -1,0 +1,22 @@
+{
+    "round_id": "7de84285-9115-4868-9426-d7a722e53517",
+    "draw_title": "Christmas Picky Bits 🎄",
+    "competition_url": "https://redlemonx.co.uk/admin/products/christmas-picky-bits",
+    "operator": {
+        "name": "Ruby Reds Competitions Limited TA Red Lemon X",
+        "website": "https://redlemonx.co.uk",
+        "company_number": "16212159"
+    },
+    "drand_server_seed": "981cfc35f917e5d9fa4a70f49f4390c00482555ffe94a11d8be80a775ba9dbb5",
+    "drand_seed_hash": "8c5183bad333450c21a1c998099604a4e0c26209ed308475dbbc45cc28e8ef04b929a7f003f9cec3b4506c6d6fd60f2a",
+    "client_seed": "1797279154084",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 10344,
+    "max_tickets": 20000,
+    "combined_hash": "68a9ad21fd09ca5652be573be3daca852424e304ca14a3ca35a53bcc5398a213",
+    "result": "9225",
+    "external_round_id": "34825266",
+    "processing_status": "completed",
+    "created_at": "2026-12-14T20:12:34.000000Z",
+    "revealed_at": "2026-12-14T20:12:42.000000Z"
+}
