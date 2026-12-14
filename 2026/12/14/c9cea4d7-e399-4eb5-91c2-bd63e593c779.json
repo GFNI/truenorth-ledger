@@ -1,0 +1,22 @@
+{
+    "round_id": "c9cea4d7-e399-4eb5-91c2-bd63e593c779",
+    "draw_title": "Range Rover L322",
+    "competition_url": "https://thegentsdraw.com/admin/products/range-rover-l322",
+    "operator": {
+        "name": "The Gentleman's Draw",
+        "website": "https://thegentsdraw.com",
+        "company_number": "17012993"
+    },
+    "drand_server_seed": "b8b3411d0806cf185d406f9cd1441fd0de2007727a5d68e31497e6ffdf69caee",
+    "drand_seed_hash": "b4276f2f7af3a09add99e53482cb1ad049361b887823c4d6504ca7c90bf7730a914a0a7b70e1eb1039e47b15acc5e89a",
+    "client_seed": "1797282383048",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1325,
+    "max_tickets": 1499,
+    "combined_hash": "b40199a67b8d8b6411df33dedaa3727c731e496ae22504fb24d09e46acd9ddeb",
+    "result": "907",
+    "external_round_id": "34826342",
+    "processing_status": "completed",
+    "created_at": "2026-12-14T21:06:23.000000Z",
+    "revealed_at": "2026-12-14T21:06:30.000000Z"
+}
