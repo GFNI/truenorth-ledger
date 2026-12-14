@@ -1,0 +1,22 @@
+{
+    "round_id": "3374221b-f2b3-42ad-bdba-de19013b8ab7",
+    "draw_title": "KERCHING LUCKY LOOT #16",
+    "competition_url": "https://kerchinggiveaways.co.uk/admin/products/kerching-lucky-loot-16",
+    "operator": {
+        "name": "Kerching Giveaways Limited",
+        "website": "https://kerching.rafflex.uk",
+        "company_number": "17244464"
+    },
+    "drand_server_seed": "e0a79ea57c16f797a36708684631e1a4054fa9f0ce17e36c7780450b02f5d924",
+    "drand_seed_hash": "97010ed4a6d21098fd8acd1c2d3134bd451cfc235e1b0387bd9d1efec3710744827a2528ac2957fee3ab630a8560a8c7",
+    "client_seed": "1797278891232",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 10,
+    "max_tickets": 25,
+    "combined_hash": "77791d589445bcc4f6ed784d06e3e560c73f43eb63ca56a7a648e560765e369c",
+    "result": "23",
+    "external_round_id": "34825178",
+    "processing_status": "completed",
+    "created_at": "2026-12-14T20:08:11.000000Z",
+    "revealed_at": "2026-12-14T20:08:18.000000Z"
+}
