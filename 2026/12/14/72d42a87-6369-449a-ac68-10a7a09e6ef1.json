@@ -1,0 +1,22 @@
+{
+    "round_id": "72d42a87-6369-449a-ac68-10a7a09e6ef1",
+    "draw_title": "2010 JERSEY BATTLE OF BRITAIN £2 STERLING SILVER COIN OR £15 CASH",
+    "competition_url": "https://goldbankcomps.co.uk/admin/products/2010-jersey-battle-of-britain-ps2-sterling-silver-coin-or-ps15-cash",
+    "operator": {
+        "name": "JWE Competitions Limited",
+        "website": "https://www.goldbankcomps.co.uk",
+        "company_number": "16174576"
+    },
+    "drand_server_seed": "7a4014070e7408588cf48f93f3c39956b6515c0898b3da3a2806086db09128d5",
+    "drand_seed_hash": "b095e8a21caba5b7bcd2d62c23d4df15b10732b0bbf9b9397533e172e509139ba6dfab03a8303809718089a224356bef",
+    "client_seed": "1797292515697",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 45,
+    "max_tickets": 80,
+    "combined_hash": "28edafbcdd2abeaba2df91070e3390c6196233e8ac41b1f47a24937f09acdc1d",
+    "result": "41",
+    "external_round_id": "34829719",
+    "processing_status": "completed",
+    "created_at": "2026-12-14T23:55:15.000000Z",
+    "revealed_at": "2026-12-14T23:55:21.000000Z"
+}
