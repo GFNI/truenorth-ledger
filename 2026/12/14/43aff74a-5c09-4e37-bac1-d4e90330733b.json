@@ -1,0 +1,22 @@
+{
+    "round_id": "43aff74a-5c09-4e37-bac1-d4e90330733b",
+    "draw_title": "Win GTA VI – Free Draw · Entries close 6pm UK, 14 December",
+    "competition_url": "https://winraff.co.uk/admin/products/win-gta-vi-free-draw",
+    "operator": {
+        "name": "Winraff Ltd",
+        "website": "https://winraff.co.uk",
+        "company_number": "16633512"
+    },
+    "drand_server_seed": "d36d55715e83bc8dd5400482affdde78377a40446b320a29e5b5158b01bd69d7",
+    "drand_seed_hash": "b7f267cd2c8a2266f76e7b037e8d0c821e35c3bec5eaa0718ded452b0a19009d5b1730f20ea0c2f9876abaace8202980",
+    "client_seed": "1797275417649",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 252,
+    "max_tickets": 500,
+    "combined_hash": "f06d2e73c8154a7ce9792d489d1ac45468ef4028f516d042fd6a9507447d03a5",
+    "result": "141",
+    "external_round_id": "34824020",
+    "processing_status": "completed",
+    "created_at": "2026-12-14T19:10:17.000000Z",
+    "revealed_at": "2026-12-14T19:10:24.000000Z"
+}
