@@ -1,0 +1,22 @@
+{
+    "round_id": "dfa1e5d5-b2e9-437a-8cc9-c51f0a649d16",
+    "draw_title": "Pip’s 12 Days of Christmas – Day 8",
+    "competition_url": "https://winproperprizes.co.uk/admin/products/pips-12-days-of-christmas-day-8",
+    "operator": {
+        "name": "Proper Prizes Ltd",
+        "website": "https://winproperprizes.co.uk",
+        "company_number": "17505990"
+    },
+    "drand_server_seed": "e8572b98d803e7fb3ba77709067b6f11e918c3ed72c0286552f70509a27f353e",
+    "drand_seed_hash": "8dc4f346aac1aaa7cc2b40556a822bc936c05be17024f574f17a1ff30e78bc3710a974e78cc2ea5c6e8f93e208935fe2",
+    "client_seed": "1797279065954",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 14,
+    "max_tickets": 100,
+    "combined_hash": "ad68c0cb10d55f58641bee16a8703a117fbbd93cb2b3298de217fec812bed608",
+    "result": "58",
+    "external_round_id": "34825236",
+    "processing_status": "completed",
+    "created_at": "2026-12-14T20:11:06.000000Z",
+    "revealed_at": "2026-12-14T20:11:12.000000Z"
+}
