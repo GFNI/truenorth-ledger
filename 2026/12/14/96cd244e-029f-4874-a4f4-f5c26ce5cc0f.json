@@ -1,0 +1,22 @@
+{
+    "round_id": "96cd244e-029f-4874-a4f4-f5c26ce5cc0f",
+    "draw_title": "💥 The Cash Drop 🔥 £100 Edition!",
+    "competition_url": "https://carleycomps.co.uk/admin/products/the-cash-drop-ps100-edition",
+    "operator": {
+        "name": "CarleyComps",
+        "website": "https://carleycomps.co.uk",
+        "company_number": "15848123"
+    },
+    "drand_server_seed": "efe301c245cf6dccb0cfeafd2b806722524ed011a46f6e515783aa32c524319e",
+    "drand_seed_hash": "95647e9c167e94abea42fff54e266e78159c1477e693a1fd307fe1d484f1670946049c27c08ecbc6e29714d6217904b7",
+    "client_seed": "1797271316932",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 169355,
+    "max_tickets": 249999,
+    "combined_hash": "f0b8a78b20dd81c34bcc24f3107e94da0b14f400e9a9c1994bd26b468607a1fb",
+    "result": "34253",
+    "external_round_id": "34822653",
+    "processing_status": "completed",
+    "created_at": "2026-12-14T18:01:56.000000Z",
+    "revealed_at": "2026-12-14T18:02:03.000000Z"
+}
