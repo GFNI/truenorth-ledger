@@ -1,0 +1,22 @@
+{
+    "round_id": "46d049c8-1b3f-4750-9dcd-b64c3275ebeb",
+    "draw_title": "£750 CASH - Only 7p to enter",
+    "competition_url": "https://kiltedcompetitions.co.uk/admin/products/ps750-cash-only-7p-to-enter-6",
+    "operator": {
+        "name": "Kilted Competitions Limited",
+        "website": "https://kilted.rafflex.uk",
+        "company_number": "Kilted Competitions Limited"
+    },
+    "drand_server_seed": "27647dcd52bfca1a7f23ddc99db726190c8e80c478cc5be628f465223ef59d71",
+    "drand_seed_hash": "816f334fde43b1a3b1222270f40bc57d1fa0c8febc450cd56d21db3a31303145a7ac119985d221686d6f80a3d1b78d0d",
+    "client_seed": "1797282700494",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 14997,
+    "max_tickets": 20000,
+    "combined_hash": "d40c2c5591aaf3607fc14353dcd953fb1c8d8d131ec0f42565c201d81851312b",
+    "result": "10229",
+    "external_round_id": "34826448",
+    "processing_status": "completed",
+    "created_at": "2026-12-14T21:11:40.000000Z",
+    "revealed_at": "2026-12-14T21:11:48.000000Z"
+}
