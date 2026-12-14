@@ -1,0 +1,22 @@
+{
+    "round_id": "d7a627c9-f47c-4988-babb-eeb213bca7f7",
+    "draw_title": "Christmas Cash Splash",
+    "competition_url": "https://chaotic.co.uk/competition/christmas-cash-splash-8103",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "8fd957bbcec64a1ac1bfc5a592eca6cedce01a9b0141a78608bdda7e9f728735",
+    "drand_seed_hash": "a61bbb5f788474f6492c0cf6d0af48a10e053e1fb09947843867f7cf44aa30f7dccb6e55589c4755f1b94d335dbeb517",
+    "client_seed": "1797281064115",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 444444,
+    "max_tickets": 444444,
+    "combined_hash": "8f9f1b323d5807242fcbd217fc7f339c0c17d79ac48574957dd33cd05b65544c",
+    "result": "227516",
+    "external_round_id": "34825902",
+    "processing_status": "completed",
+    "created_at": "2026-12-14T20:44:24.000000Z",
+    "revealed_at": "2026-12-14T20:44:30.000000Z"
+}
