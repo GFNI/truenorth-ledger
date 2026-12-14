@@ -1,0 +1,22 @@
+{
+    "round_id": "27dac722-de69-48a3-af89-386bc5a58ea3",
+    "draw_title": "📱 PHONE FEEDER – 10 TICKETS FOR JUST 20P! 🔥",
+    "competition_url": "https://toyboxcompetitions.co.uk/admin/products/phone-feeder-10-tickets-for-just-20p-4",
+    "operator": {
+        "name": "Toybox Competitions",
+        "website": "https://toyboxcompetitions.co.uk",
+        "company_number": "15943815"
+    },
+    "drand_server_seed": "bbf6c8f2557f9bb09cad4d8817d42e67f1160146f1189e47ba92b0bd7926faae",
+    "drand_seed_hash": "803e74fa9e1b148e04d8783e081a9f985e58a5b8481366a5397caf1edeca22e532d8cdc8e2d2343ca08e951654d3c671",
+    "client_seed": "1797280280806",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1000,
+    "max_tickets": 1000,
+    "combined_hash": "8bc814a28ebe8e90c6ce12ece54b3b2da636d29d60a5399af21bfb1c7678d855",
+    "result": "52",
+    "external_round_id": "34825641",
+    "processing_status": "completed",
+    "created_at": "2026-12-14T20:31:20.000000Z",
+    "revealed_at": "2026-12-14T20:31:27.000000Z"
+}
