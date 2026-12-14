@@ -1,0 +1,22 @@
+{
+    "round_id": "98662500-b32b-4140-b9b7-e8b7a9896dd9",
+    "draw_title": "1,000 Tickets into Maldives comp! 😍",
+    "competition_url": "https://paramountprizes.co.uk/admin/products/1000-tickets-into-maldives-comp-9",
+    "operator": {
+        "name": "Paramount Prizes",
+        "website": "https://paramountprizes.co.uk",
+        "company_number": "Paramount Prizes"
+    },
+    "drand_server_seed": "c81efe81fe905cedd98c4e2710b4a281c5d0326d74fac170eb40c3a55c628593",
+    "drand_seed_hash": "aac60010bba0feb545de60d743edb56b253500725010faba141d45370db13d6b13160288dcea5ec2ee1defd908e27d62",
+    "client_seed": "1797279057598",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 379,
+    "max_tickets": 1000,
+    "combined_hash": "4c71a2c573ea31de49518cb308db1275d52fd06ab50312b13d7730c1372b1f69",
+    "result": "389",
+    "external_round_id": "34825233",
+    "processing_status": "completed",
+    "created_at": "2026-12-14T20:10:57.000000Z",
+    "revealed_at": "2026-12-14T20:11:03.000000Z"
+}
