@@ -1,0 +1,22 @@
+{
+    "round_id": "ee65d2e0-6144-47df-9319-2dcab148612a",
+    "draw_title": "14th Dec - Airpods 5",
+    "competition_url": "https://classycompetitions.co.uk/admin/products/14th-dec-airpods-5",
+    "operator": {
+        "name": "Classy Competitions Ltd",
+        "website": "https://classycompetitions.rafflex.uk",
+        "company_number": "17126704"
+    },
+    "drand_server_seed": "717c4e7d11a2f98945129b980a6da5b5908f6f49dbef1fa6274db5443a35860a",
+    "drand_seed_hash": "b7a75e583eba18be2f5d41708f78d1536b3c3d4341327ad0ea5002befa41c928ddb2f004da9bbdde33f29811f030f68a",
+    "client_seed": "1797282636874",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 302,
+    "max_tickets": 399,
+    "combined_hash": "705a7f53031b1d9d61d28ff037f2a024eb1f1d3d894b98c30d4501d8bf2e4e39",
+    "result": "68",
+    "external_round_id": "34826426",
+    "processing_status": "completed",
+    "created_at": "2026-12-14T21:10:36.000000Z",
+    "revealed_at": "2026-12-14T21:10:42.000000Z"
+}
