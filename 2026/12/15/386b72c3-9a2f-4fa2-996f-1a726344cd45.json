@@ -1,0 +1,22 @@
+{
+    "round_id": "386b72c3-9a2f-4fa2-996f-1a726344cd45",
+    "draw_title": "TUESDAY £1K",
+    "competition_url": "https://bountycompetitions.co.uk/admin/products/tuesday-ps1k",
+    "operator": {
+        "name": "Bounty Competitions",
+        "website": "https://bountycompetitions.co.uk",
+        "company_number": "SC659814"
+    },
+    "drand_server_seed": "6d7e7e7a284ca7e7286e52cadc1db8b7c29ff18143f676dfd4f1de95c4e51e4a",
+    "drand_seed_hash": "a196de3d887ab484e5522e6bba16873d2562f481c436a935356292b283ed6e1db1328fd75f7fc8a4a6c79b122e4c8e86",
+    "client_seed": "1797368994635",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 10000,
+    "max_tickets": 10000,
+    "combined_hash": "4da596176e72af0bfaffa845e028954d9fd1c1a2b537c98f210dc7854eade487",
+    "result": "8686",
+    "external_round_id": "34855212",
+    "processing_status": "completed",
+    "created_at": "2026-12-15T21:09:54.000000Z",
+    "revealed_at": "2026-12-15T21:10:00.000000Z"
+}
