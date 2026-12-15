@@ -1,0 +1,22 @@
+{
+    "round_id": "f1753b0a-84ee-4d6f-aed0-c9b4ef4d5eee",
+    "draw_title": "🎄🍪 GINGER WINNER! 🍪🎄",
+    "competition_url": "https://sweepstarz.co.uk/admin/products/ginger-winner",
+    "operator": {
+        "name": "sweepstarz LTD",
+        "website": "https://sweepstarz.co.uk",
+        "company_number": "15392271"
+    },
+    "drand_server_seed": "de9a34a05e9e381f5604aec7c035faafbc4f5f9df2a8b96be3dbf876be219ea4",
+    "drand_seed_hash": "a61e156a3843d890a33b21cbe7703c9112591aa58ef286e20a8a0a9a2292628679778035b9d731d37d0072f2455a572d",
+    "client_seed": "1797361876138",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1679,
+    "max_tickets": 15000,
+    "combined_hash": "b075d787d05969fc9dfd5cca120f12a3c962231ecf9d15bca27bfcfb6418835a",
+    "result": "4529",
+    "external_round_id": "34852840",
+    "processing_status": "completed",
+    "created_at": "2026-12-15T19:11:16.000000Z",
+    "revealed_at": "2026-12-15T19:11:24.000000Z"
+}
