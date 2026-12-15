@@ -1,0 +1,22 @@
+{
+    "round_id": "fb325635-f7b5-4729-a0dc-b5114550f718",
+    "draw_title": "🥧 Santa's Pies Every Time",
+    "competition_url": "https://easylivingcompetitions.co.uk/admin/products/santas-pies-every-time",
+    "operator": {
+        "name": "ELC Events Ltd",
+        "website": "https://easylivingcompetitions.co.uk",
+        "company_number": "14522361"
+    },
+    "drand_server_seed": "cdfe8aafc7e7aa3849a939f575d3e09c447671a2dab3ced4955cb7d7d3f98c7c",
+    "drand_seed_hash": "8b7d626846fb820481886388f761774ed76a4fd6009077e78d24f269bb266261e7372bc40025378ea1cd18d98fb93fa0",
+    "client_seed": "1797366106703",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 5249,
+    "max_tickets": 10000,
+    "combined_hash": "95276be5c236f5776fb16a59244b044289eab68b0ff524c6c6e73a2b03963f99",
+    "result": "4950",
+    "external_round_id": "34854250",
+    "processing_status": "completed",
+    "created_at": "2026-12-15T20:21:46.000000Z",
+    "revealed_at": "2026-12-15T20:21:54.000000Z"
+}
