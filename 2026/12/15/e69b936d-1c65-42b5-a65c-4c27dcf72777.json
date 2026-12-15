@@ -1,0 +1,22 @@
+{
+    "round_id": "e69b936d-1c65-42b5-a65c-4c27dcf72777",
+    "draw_title": "£30K DOMINO DOSH - £2K JACKPOT",
+    "competition_url": "https://geardowncompetitions.com/admin/products/ps30k-domino-dosh-ps2k-jackpot",
+    "operator": {
+        "name": "Gear Down Competitions",
+        "website": "https://geardowncompetitions.com",
+        "company_number": "12753994"
+    },
+    "drand_server_seed": "d6eaa03cc8beaef5ecae2ab2e85caa61ae92e544c90a48c71d6b28c776922e0e",
+    "drand_seed_hash": "b13086d7f10565ffb8de2eada0017121115cf5b77fad342c530ba94dc69dcd7b58c9f645ce87e1c05ebfe45c9327e766",
+    "client_seed": "1797370445286",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 44708,
+    "max_tickets": 149999,
+    "combined_hash": "7cdf27a3261471b8d81e061c13da08328eb637b876b0fbb12084090e39a33309",
+    "result": "117573",
+    "external_round_id": "34855696",
+    "processing_status": "completed",
+    "created_at": "2026-12-15T21:34:05.000000Z",
+    "revealed_at": "2026-12-15T21:34:12.000000Z"
+}
