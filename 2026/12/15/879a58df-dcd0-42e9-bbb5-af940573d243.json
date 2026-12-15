@@ -1,0 +1,22 @@
+{
+    "round_id": "879a58df-dcd0-42e9-bbb5-af940573d243",
+    "draw_title": "The Great Sleigh Robbery",
+    "competition_url": "https://pouncecompetitions.co.uk/admin/products/the-great-sleigh-robbery-2",
+    "operator": {
+        "name": "Pounce Ltd",
+        "website": "https://pouncecompetitions.co.uk",
+        "company_number": "17495392"
+    },
+    "drand_server_seed": "329dd0847c1a259814f04c2807861a8a07b2c81952b007d1fd7ef1aae982169b",
+    "drand_seed_hash": "9462487e1100889b84a74bf506f5d54ac08f3032164e2f58cb4936b0d20b141fc953355f34aad154983229b8944ce4c8",
+    "client_seed": "1797364869238",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 532,
+    "max_tickets": 2999,
+    "combined_hash": "6e86ed5cb54705acb9afdcad29436c8577ad14b12b5df0f31ce3684e0fe58998",
+    "result": "1182",
+    "external_round_id": "34853837",
+    "processing_status": "completed",
+    "created_at": "2026-12-15T20:01:09.000000Z",
+    "revealed_at": "2026-12-15T20:01:15.000000Z"
+}
