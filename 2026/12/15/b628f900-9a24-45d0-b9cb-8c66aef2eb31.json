@@ -1,0 +1,22 @@
+{
+    "round_id": "b628f900-9a24-45d0-b9cb-8c66aef2eb31",
+    "draw_title": "£500 for 5p",
+    "competition_url": "https://obriensluckydraws.co.uk/admin/products/ps500-for-5p",
+    "operator": {
+        "name": "The Lux Competitions Club Limited",
+        "website": "https://obriensluckydraws.co.uk",
+        "company_number": "14876482"
+    },
+    "drand_server_seed": "f5c3668ace27cb281f2be5f868c2a9ea9f06659f9c8d0594a1c0bbbfa05d1cb0",
+    "drand_seed_hash": "9984e4244e8d8bb7549eb5e23a036611a7595b809502e7fc7e2548398265efed43025dc283b8184d9d35355792bb36dd",
+    "client_seed": "1797369075940",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 16407,
+    "max_tickets": 40000,
+    "combined_hash": "85b84937da6f983cd559c7012c6a42191be19a6bf6f09887aa373e90e3738b1c",
+    "result": "18246",
+    "external_round_id": "34855239",
+    "processing_status": "completed",
+    "created_at": "2026-12-15T21:11:15.000000Z",
+    "revealed_at": "2026-12-15T21:11:21.000000Z"
+}
