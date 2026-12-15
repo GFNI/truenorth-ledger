@@ -1,0 +1,22 @@
+{
+    "round_id": "e975555a-d55e-4b9b-b81f-bf672e240f4a",
+    "draw_title": "£100 for £1 only 150 entries",
+    "competition_url": "https://giveawaycompetition.com/admin/products/ps100-for-ps1-only-150-entries",
+    "operator": {
+        "name": "Giveaway Competitons",
+        "website": "https://giveawaycompetition.rafflex.uk",
+        "company_number": "NI670455"
+    },
+    "drand_server_seed": "372c04441ad5cdde477f64254ee1a69ecbcc76fb8dd5b8bd3c873cddc2f22ff6",
+    "drand_seed_hash": "91e6d05dcce2425747a7ec62cdda2052b245c18f92623321933dd064bc4bf6f12b5ae2311330dfc7c7f30127a85e5f95",
+    "client_seed": "1797368692169",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 150,
+    "max_tickets": 150,
+    "combined_hash": "c1a5f3a9edfca96a5cbd98ffbdcc00bb33bdcb27b16d6bba66c1f454fa614d98",
+    "result": "36",
+    "external_round_id": "34855112",
+    "processing_status": "completed",
+    "created_at": "2026-12-15T21:04:52.000000Z",
+    "revealed_at": "2026-12-15T21:05:00.000000Z"
+}
