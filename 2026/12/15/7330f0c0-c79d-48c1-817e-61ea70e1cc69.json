@@ -1,0 +1,22 @@
+{
+    "round_id": "7330f0c0-c79d-48c1-817e-61ea70e1cc69",
+    "draw_title": "🦌 Penny Prancer",
+    "competition_url": "https://easylivingcompetitions.co.uk/admin/products/penny-prancer",
+    "operator": {
+        "name": "ELC Events Ltd",
+        "website": "https://easylivingcompetitions.co.uk",
+        "company_number": "14522361"
+    },
+    "drand_server_seed": "45f3b71dc492c33252b6788ab51482163e35790154895620618479146ac7d749",
+    "drand_seed_hash": "a22cf84ff34da83bff554c033020df7dc92490317c8e05e0e7db0e55c85993ee69f579ab54811629abe01c7a94fb80a2",
+    "client_seed": "1797365987330",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 866315,
+    "max_tickets": 1000000,
+    "combined_hash": "f86c18de2ea9e9cdc029845a4545e84be4520791cd22da32ee3c9e56e153cc92",
+    "result": "142713",
+    "external_round_id": "34854210",
+    "processing_status": "completed",
+    "created_at": "2026-12-15T20:19:47.000000Z",
+    "revealed_at": "2026-12-15T20:19:54.000000Z"
+}
