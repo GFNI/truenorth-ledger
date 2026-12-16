@@ -1,0 +1,22 @@
+{
+    "round_id": "5a0bef7a-d343-401a-a55a-86c9db7606e2",
+    "draw_title": "Door 16 – 9ct Gold Belcher Heart Bracelet",
+    "competition_url": "https://goldbankcomps.co.uk/admin/products/advent-2026-door-16",
+    "operator": {
+        "name": "JWE Competitions Limited",
+        "website": "https://www.goldbankcomps.co.uk",
+        "company_number": "16174576"
+    },
+    "drand_server_seed": "80ad9e606fe120bbb958147fed32435089ab90505ea52d3fb5ed5840bc79e3f7",
+    "drand_seed_hash": "b133c0830aa7fcd50b2471ad51d9e9eeb68252aff4a6063c8b79ba0900cfbdd9b171ca149d1413a2d81b4d42caeb3bf2",
+    "client_seed": "1797407712210",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1585,
+    "max_tickets": 3400,
+    "combined_hash": "e048243db97565cb2ff78af44df15e04725c95e35e1e745d87e5e0a721b5115e",
+    "result": "1329",
+    "external_round_id": "34868118",
+    "processing_status": "completed",
+    "created_at": "2026-12-16T07:55:12.000000Z",
+    "revealed_at": "2026-12-16T07:55:18.000000Z"
+}
