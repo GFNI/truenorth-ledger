@@ -1,0 +1,22 @@
+{
+    "round_id": "63c02da6-e6b1-4f24-a934-3a3d9536c3cd",
+    "draw_title": "Spin Into Christmas – Win Up to £1,000 Cash!",
+    "competition_url": "https://kiltedcompetitions.co.uk/admin/products/spin-into-christmas-win-up-to-ps1000-cash-9",
+    "operator": {
+        "name": "Kilted Competitions Limited",
+        "website": "https://kilted.rafflex.uk",
+        "company_number": "Kilted Competitions Limited"
+    },
+    "drand_server_seed": "c004521871f0fbd0b3940f04b5ff59e4e0ac1fdb86d88e0f8fc48ebeeb52cc2b",
+    "drand_seed_hash": "b37a4ada1726f374a147f1593bfcf083ca03219a4da6c4210e272b83db7f2e28734218c538f43ae0b189c3cd698feef7",
+    "client_seed": "1797455763425",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 15000,
+    "max_tickets": 15000,
+    "combined_hash": "7ae139998c11ad8b8606f41d5dcdff42cc6221313cff32b417a92ab052b16a23",
+    "result": "7323",
+    "external_round_id": "34884135",
+    "processing_status": "completed",
+    "created_at": "2026-12-16T21:16:03.000000Z",
+    "revealed_at": "2026-12-16T21:16:09.000000Z"
+}
