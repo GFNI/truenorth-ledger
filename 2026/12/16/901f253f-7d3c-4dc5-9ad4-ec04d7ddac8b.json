@@ -1,0 +1,22 @@
+{
+    "round_id": "901f253f-7d3c-4dc5-9ad4-ec04d7ddac8b",
+    "draw_title": "EmiteR Trowel & Sheath",
+    "competition_url": "https://woldscompetitions.co.uk/admin/products/emiter-trowel-sheath-3",
+    "operator": {
+        "name": "Wolds Competitions Ltd",
+        "website": "https://woldscompetitions.co.uk",
+        "company_number": "16194134"
+    },
+    "drand_server_seed": "1fded96e82f54e306a514ca20b27d597470846543d88dd4e5eaf90998a8cb0dc",
+    "drand_seed_hash": "abb85acb93ce687c3ff0b93cd42e2545a95885098e17aecdd1e5ec55e831bb354000b915bd7b171977868e5ac140d0c3",
+    "client_seed": "1797452704952",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 231,
+    "max_tickets": 350,
+    "combined_hash": "748146821775b76e172239bcf2ffffbd9219d1f0e1013874ce54e222ecf06ae3",
+    "result": "91",
+    "external_round_id": "34883116",
+    "processing_status": "completed",
+    "created_at": "2026-12-16T20:25:05.000000Z",
+    "revealed_at": "2026-12-16T20:25:12.000000Z"
+}
