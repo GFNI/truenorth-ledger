@@ -1,0 +1,22 @@
+{
+    "round_id": "ef0c18d5-72c7-4edb-a1f1-999d6904b101",
+    "draw_title": "Low Chance of Snow | Only 4,500 Tickets + £250 End Prize",
+    "competition_url": "https://dreamtechcompetitions.co.uk/admin/products/low-chance-of-snow-only-4500-tickets-ps250-end-prize",
+    "operator": {
+        "name": "DreamTech Competitions Ltd",
+        "website": "https://dreamtechcompetitions.co.uk",
+        "company_number": "11789110"
+    },
+    "drand_server_seed": "6508017ef95765113bcb6e85707518d2f04a2f5bc94af71771f23df1493e1a2e",
+    "drand_seed_hash": "a96fdeb005b22b281660f884d9e35e1ef2bb7908b8088a01844272e26aacc8ab5ab9576bd8e240c9925ddafb9c296ba3",
+    "client_seed": "1797453874534",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1527,
+    "max_tickets": 4500,
+    "combined_hash": "4a439e4f4fbe1b22301be33952e797185e03155143f565948c888120e0c489f2",
+    "result": "979",
+    "external_round_id": "34883506",
+    "processing_status": "completed",
+    "created_at": "2026-12-16T20:44:34.000000Z",
+    "revealed_at": "2026-12-16T20:44:42.000000Z"
+}
