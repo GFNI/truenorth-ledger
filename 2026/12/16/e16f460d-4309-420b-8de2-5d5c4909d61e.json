@@ -1,0 +1,22 @@
+{
+    "round_id": "e16f460d-4309-420b-8de2-5d5c4909d61e",
+    "draw_title": "Win A £250 Smyths Voucher",
+    "competition_url": "https://speedcompetitions.co.uk/competition/win-a-ps250-smyths-voucher",
+    "operator": {
+        "name": "Speed Competitions Ltd",
+        "website": "https://speedcompetitions.co.uk/",
+        "company_number": "14433938"
+    },
+    "drand_server_seed": "bf14960e4be4a2c94022a2201c9422629e19b503674ccced7b726508b953013a",
+    "drand_seed_hash": "b82010acc9839166990eaa6bcffe2a86dd19d1b6fc84cf974975b6de623e7117ddaf6fe5f579c53f8772ed714eaca6c5",
+    "client_seed": "1797453347940",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 2263,
+    "max_tickets": 5000,
+    "combined_hash": "da7a3265eead3096c14c7a27b6a496a9bff1ced90d4277d4ddff2c8f54d5de8d",
+    "result": "2067",
+    "external_round_id": "34883330",
+    "processing_status": "completed",
+    "created_at": "2026-12-16T20:35:48.000000Z",
+    "revealed_at": "2026-12-16T20:35:54.000000Z"
+}
