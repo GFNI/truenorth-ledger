@@ -1,0 +1,22 @@
+{
+    "round_id": "d9010867-f184-4a89-a97e-294b3d78324f",
+    "draw_title": "The Big Box!",
+    "competition_url": "https://woldscompetitions.co.uk/admin/products/the-big-box-3",
+    "operator": {
+        "name": "Wolds Competitions Ltd",
+        "website": "https://woldscompetitions.co.uk",
+        "company_number": "16194134"
+    },
+    "drand_server_seed": "41725e8cc7e2d0e2f0c639df328d55389cec7bb340647ce1094e7a975e124c0c",
+    "drand_seed_hash": "860568b23e19df29617485240f7e8ab89cf0b939498c1c780d690cc4d3b6a8bb3063e723f8d15010090ac4cae1c29a90",
+    "client_seed": "1797452780281",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 119,
+    "max_tickets": 300,
+    "combined_hash": "72794038f973826353704ca16ee91e0b5c468a50e9cc62c4d89039b9457cf755",
+    "result": "191",
+    "external_round_id": "34883141",
+    "processing_status": "completed",
+    "created_at": "2026-12-16T20:26:20.000000Z",
+    "revealed_at": "2026-12-16T20:26:27.000000Z"
+}
