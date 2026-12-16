@@ -1,0 +1,22 @@
+{
+    "round_id": "7dbce9bd-82b3-42d8-916c-edaae456e281",
+    "draw_title": "£20 Game Credit",
+    "competition_url": "https://woldscompetitions.co.uk/admin/products/ps20-game-credit-13",
+    "operator": {
+        "name": "Wolds Competitions Ltd",
+        "website": "https://woldscompetitions.co.uk",
+        "company_number": "16194134"
+    },
+    "drand_server_seed": "641d373a7359a00685156bae41c2ea5d1b72062ec88c4b95530830b0a97a69a7",
+    "drand_seed_hash": "86333f06703f7e49899ac0d53edb76b817d2dbe232a8e94fcdac50aac3c719da54a50d735cd08bc7a32124d45ab255aa",
+    "client_seed": "1797452576568",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 60,
+    "max_tickets": 60,
+    "combined_hash": "bd3eb5180d9786c684333d607dd6e7985116f2bf1167fdf3bb7ebb57fec0c061",
+    "result": "22",
+    "external_round_id": "34883073",
+    "processing_status": "completed",
+    "created_at": "2026-12-16T20:22:56.000000Z",
+    "revealed_at": "2026-12-16T20:23:03.000000Z"
+}
