@@ -1,0 +1,22 @@
+{
+    "round_id": "d62fbeee-b087-4bfa-b487-6d09229d3aa0",
+    "draw_title": "£5,000 for 1p (Draw 2)",
+    "competition_url": "https://allstarprizes.co.uk/admin/products/ps5000-for-1p-draw-2",
+    "operator": {
+        "name": "All Star Prizes Limited",
+        "website": "https://allstar.rafflex.uk",
+        "company_number": "13128010"
+    },
+    "drand_server_seed": "728657ca30eee3ddc49adf1cceb37aa3cb6cbffd86a478278ae22c2f20ff6291",
+    "drand_seed_hash": "97da6ffba8cd6c3e0d70b3765e29ce45739df044ca5ed9985509a1a2bfa023f565d79afe8e0da135041912c578f51f58",
+    "client_seed": "1797457122752",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 765293,
+    "max_tickets": 1000000,
+    "combined_hash": "7ba8d9324c164582db5f25e1001e5b8aa27c8f4d39bd718161c8b501bb54927c",
+    "result": "125244",
+    "external_round_id": "34884588",
+    "processing_status": "completed",
+    "created_at": "2026-12-16T21:38:42.000000Z",
+    "revealed_at": "2026-12-16T21:38:48.000000Z"
+}
