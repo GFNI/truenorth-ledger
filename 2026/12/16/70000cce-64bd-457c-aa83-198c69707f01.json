@@ -1,0 +1,22 @@
+{
+    "round_id": "70000cce-64bd-457c-aa83-198c69707f01",
+    "draw_title": "Pip’s 12 Days of Christmas – Day 10",
+    "competition_url": "https://winproperprizes.co.uk/admin/products/pips-12-days-of-christmas-day-10",
+    "operator": {
+        "name": "Proper Prizes Ltd",
+        "website": "https://winproperprizes.co.uk",
+        "company_number": "17505990"
+    },
+    "drand_server_seed": "f493e05035bdc530396cce5e2a1326ab31cfe1d333dc485267f381a12bc7f7f3",
+    "drand_seed_hash": "81a3110e66e951f63a2c60a23b43526e60257692878c49e9717afb5a128e3c7ccca2d6f11a5479f68c83598bdf7571de",
+    "client_seed": "1797451855609",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 31,
+    "max_tickets": 100,
+    "combined_hash": "6784358093856f2d06baa602d693886b713b0e8e573e6603a22cf8747334a086",
+    "result": "52",
+    "external_round_id": "34882833",
+    "processing_status": "completed",
+    "created_at": "2026-12-16T20:10:55.000000Z",
+    "revealed_at": "2026-12-16T20:11:03.000000Z"
+}
