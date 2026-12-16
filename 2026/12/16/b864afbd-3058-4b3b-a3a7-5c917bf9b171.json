@@ -1,0 +1,22 @@
+{
+    "round_id": "b864afbd-3058-4b3b-a3a7-5c917bf9b171",
+    "draw_title": "Sugar Rush - £1000 End Prize",
+    "competition_url": "https://speedcompetitions.co.uk/competition/sugar-rush-ps1000-end-prize",
+    "operator": {
+        "name": "Speed Competitions Ltd",
+        "website": "https://speedcompetitions.co.uk/",
+        "company_number": "14433938"
+    },
+    "drand_server_seed": "a48afba30a9f45c0af1d2c72494511b4561a00f4de0d7f420148b666185991bc",
+    "drand_seed_hash": "8d461a1d95806f50034290e8e0be0e8ab2d8f0c2656842ec3a79a1d019447fa850bdcb5dd4c5022f8338e5cac61b4d47",
+    "client_seed": "1797453394897",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1690000,
+    "max_tickets": 1690000,
+    "combined_hash": "1ac08c5f1f41d955874975d4f4d4395f1f3bbc0d0859889e3213c462566fc865",
+    "result": "939739",
+    "external_round_id": "34883346",
+    "processing_status": "completed",
+    "created_at": "2026-12-16T20:36:34.000000Z",
+    "revealed_at": "2026-12-16T20:36:42.000000Z"
+}
