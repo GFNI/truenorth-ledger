@@ -1,0 +1,22 @@
+{
+    "round_id": "0f2078ff-c127-46b0-8c5f-bccbe581e671",
+    "draw_title": "Win £2,000 Christmas Cash",
+    "competition_url": "https://kiltedcompetitions.co.uk/admin/products/win-ps2000-christmas-cash-3",
+    "operator": {
+        "name": "Kilted Competitions Limited",
+        "website": "https://kilted.rafflex.uk",
+        "company_number": "Kilted Competitions Limited"
+    },
+    "drand_server_seed": "0a1d8d9e78653d11a91631135b837eef714ee91c3f93e5ebb96a1df8e62294f9",
+    "drand_seed_hash": "8cc12d6b026e6e850171ddf28b83b20b0955964f56c57218f95d687480568b9b5aa1d3a909fa9d36a456d0ae58c5ade5",
+    "client_seed": "1797455958291",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1310,
+    "max_tickets": 2000,
+    "combined_hash": "f84769858bc980ba8ee8d9a51619f90aa94020eeea35dbb872c33aff9f3e74de",
+    "result": "1433",
+    "external_round_id": "34884200",
+    "processing_status": "completed",
+    "created_at": "2026-12-16T21:19:18.000000Z",
+    "revealed_at": "2026-12-16T21:19:24.000000Z"
+}
