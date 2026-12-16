@@ -1,0 +1,22 @@
+{
+    "round_id": "57baead6-92b6-4137-895b-23db81e5227d",
+    "draw_title": "Crack & Share",
+    "competition_url": "https://chaotic.co.uk/competition/crack-share",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "3298541ad689a3b8b8facafa4c0ed33727a2c7faeb86fc03f8a9c782831f736b",
+    "drand_seed_hash": "946aaefac5e0c69589716aa4a6b889eaa72ee1453b0a2cefa865b09c60f130cf195bd154a76d1f478ae32ad0afa9d417",
+    "client_seed": "1797453645275",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 6999,
+    "max_tickets": 6999,
+    "combined_hash": "585452911d5671b08b724aa6d090b551e67355b5299a032cdcbd8fddef5de96f",
+    "result": "4213",
+    "external_round_id": "34883429",
+    "processing_status": "completed",
+    "created_at": "2026-12-16T20:40:45.000000Z",
+    "revealed_at": "2026-12-16T20:40:51.000000Z"
+}
