@@ -1,0 +1,22 @@
+{
+    "round_id": "23b9db10-a3ce-4a61-8cfa-8c43512b28ff",
+    "draw_title": "DYSON Supersonic Hair Dryer",
+    "competition_url": "https://northern-competitions.co.uk/admin/products/dyson-supersonic-hair-dryer",
+    "operator": {
+        "name": "Northern Competitions",
+        "website": "https://northern-competitions.co.uk",
+        "company_number": "NO COMPANY"
+    },
+    "drand_server_seed": "91ed1155d0bbe2625fb24db1428a291b9b9501a2ca004a94b922be29d8fe9129",
+    "drand_seed_hash": "ad035be17685d56e4b85bbe0e015533659ce43ed9f22260baadda9a2f160087dfa110d773055a3890cc1c04565aeb494",
+    "client_seed": "1797454210371",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 799,
+    "max_tickets": 799,
+    "combined_hash": "0ad3bc66c4e50fd4586582f4bc3a958ab50b6b2ce27d206a28fab0e179ef66f8",
+    "result": "87",
+    "external_round_id": "34883618",
+    "processing_status": "completed",
+    "created_at": "2026-12-16T20:50:10.000000Z",
+    "revealed_at": "2026-12-16T20:50:18.000000Z"
+}
