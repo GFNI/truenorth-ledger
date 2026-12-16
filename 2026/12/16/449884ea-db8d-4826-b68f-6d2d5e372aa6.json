@@ -1,0 +1,22 @@
+{
+    "round_id": "449884ea-db8d-4826-b68f-6d2d5e372aa6",
+    "draw_title": "Samsung Galaxy S25",
+    "competition_url": "https://northern-competitions.co.uk/admin/products/samsung-galaxy-s25",
+    "operator": {
+        "name": "Northern Competitions",
+        "website": "https://northern-competitions.co.uk",
+        "company_number": "NO COMPANY"
+    },
+    "drand_server_seed": "00485abc60fed2585106ca55b2de8a70dc50b17edb2abb4f16aa2f69e0efe036",
+    "drand_seed_hash": "964136f90931fbe30abde1434867e46f0886d88ecff3f24c4c6483dfc00cf883bc2644a733b8dbdd83b7f4cc3ec2ea20",
+    "client_seed": "1797454404963",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 424,
+    "max_tickets": 549,
+    "combined_hash": "9d72183d7c014e8e4a79fc397cc4e674697a741c99fca599898b90d4d5ab36e9",
+    "result": "285",
+    "external_round_id": "34883683",
+    "processing_status": "completed",
+    "created_at": "2026-12-16T20:53:25.000000Z",
+    "revealed_at": "2026-12-16T20:53:33.000000Z"
+}
