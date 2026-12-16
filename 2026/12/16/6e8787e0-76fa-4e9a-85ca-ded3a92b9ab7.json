@@ -1,0 +1,22 @@
+{
+    "round_id": "6e8787e0-76fa-4e9a-85ca-ded3a92b9ab7",
+    "draw_title": "PINATA WHACKA! EVERY WHACK EARNS ENTRIES INTO JACKPOT COMPS!",
+    "competition_url": "https://thecollectorsclubcompetitions.com/admin/products/pinata-whacka-every-whack-earns-entries-into-jackpot-comps",
+    "operator": {
+        "name": "The Collectors Club Competitions LTD",
+        "website": "https://thecollectorsclubcompetitions.com",
+        "company_number": "SC751692"
+    },
+    "drand_server_seed": "bd80d1c331fa3a70ef409b84b6f45690c05f0b3362bed1fe4857d2e3e4935c17",
+    "drand_seed_hash": "b5c7614d56adbd48668c43b13ad8f1a1ae5670f107924a863cbef6672ea5f971b4ae6f346c799ed653f58b60af592fc7",
+    "client_seed": "1797419412608",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 500,
+    "max_tickets": 500,
+    "combined_hash": "b01d34bd792aeae30a0f17d73cdd6f287a5b8efba00cc6ad23f07adf2bcbcf37",
+    "result": "297",
+    "external_round_id": "34872018",
+    "processing_status": "completed",
+    "created_at": "2026-12-16T11:10:12.000000Z",
+    "revealed_at": "2026-12-16T11:10:18.000000Z"
+}
