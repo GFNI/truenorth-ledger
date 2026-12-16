@@ -1,0 +1,22 @@
+{
+    "round_id": "255c6bef-421d-4b77-a437-4a1af4d6ed22",
+    "draw_title": "2K Frenzy!",
+    "competition_url": "https://northern-competitions.co.uk/admin/products/2k-frenzy",
+    "operator": {
+        "name": "Northern Competitions",
+        "website": "https://northern-competitions.co.uk",
+        "company_number": "NO COMPANY"
+    },
+    "drand_server_seed": "a61c7599aad3e8ccc26506efb6dd6620a508b763677937f7e94d69819fce4976",
+    "drand_seed_hash": "ad8af727204f85537837542b5e7e7c31f186045f15b7cfc0ad9bcef78a5da03606d82e278f706f6aea034d9abcd13474",
+    "client_seed": "1797454368355",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1249999,
+    "max_tickets": 1249999,
+    "combined_hash": "fefd20f791d69780ec158c33fb677c9c7701bfb6b4f1fb87cd783bbf287f0b90",
+    "result": "1137843",
+    "external_round_id": "34883670",
+    "processing_status": "completed",
+    "created_at": "2026-12-16T20:52:48.000000Z",
+    "revealed_at": "2026-12-16T20:52:54.000000Z"
+}
