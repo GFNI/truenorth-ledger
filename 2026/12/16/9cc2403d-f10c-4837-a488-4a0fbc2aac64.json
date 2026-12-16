@@ -1,0 +1,22 @@
+{
+    "round_id": "9cc2403d-f10c-4837-a488-4a0fbc2aac64",
+    "draw_title": "Luxury Boom Speaker",
+    "competition_url": "https://woldscompetitions.co.uk/admin/products/luxury-boom-speaker-4",
+    "operator": {
+        "name": "Wolds Competitions Ltd",
+        "website": "https://woldscompetitions.co.uk",
+        "company_number": "16194134"
+    },
+    "drand_server_seed": "1e3d2d7363293997511896941d706f99f78bc5aa1f4450e45c8d49cf6c898930",
+    "drand_seed_hash": "aa1dbd97b97c1bd1bb4e9af7a9a9287f9c717fc5e361a5ed14a9727943f5e37c1c3dd47771a516b2f64a7c135a5e8061",
+    "client_seed": "1797452460416",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 36,
+    "max_tickets": 150,
+    "combined_hash": "2bfd5cec74cae342c0305cc99a999014cedc318794fcced8e601bc2f95d3e718",
+    "result": "100",
+    "external_round_id": "34883034",
+    "processing_status": "completed",
+    "created_at": "2026-12-16T20:21:00.000000Z",
+    "revealed_at": "2026-12-16T20:21:06.000000Z"
+}
