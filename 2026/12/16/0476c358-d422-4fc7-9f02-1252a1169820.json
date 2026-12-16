@@ -1,0 +1,22 @@
+{
+    "round_id": "0476c358-d422-4fc7-9f02-1252a1169820",
+    "draw_title": "Win The Balvenie PortWood 21 Year Old: only 75 tickets",
+    "competition_url": "https://drawdrop.co.uk/admin/products/balvenie-portwood-21",
+    "operator": {
+        "name": "Tyche Promotions",
+        "website": "https://drawdrop.co.uk",
+        "company_number": "SC845821"
+    },
+    "drand_server_seed": "d6ba6eafc25b660c1a89e271850aaa7ca8eef75f7b7605dced4efd87c2c964a9",
+    "drand_seed_hash": "961b7061b03b367713ec004585845d4494933a8ec55d15319daa9105c8aba466259c78b087ee513b4793017f6a989347",
+    "client_seed": "1797459018907",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 23,
+    "max_tickets": 75,
+    "combined_hash": "9c5a766777492c17f70e161c1b3aca2a2f97fc59504b294435ec6d0576288b06",
+    "result": "18",
+    "external_round_id": "34885220",
+    "processing_status": "completed",
+    "created_at": "2026-12-16T22:10:18.000000Z",
+    "revealed_at": "2026-12-16T22:10:24.000000Z"
+}
