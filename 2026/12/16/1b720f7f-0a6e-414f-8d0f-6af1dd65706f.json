@@ -1,0 +1,22 @@
+{
+    "round_id": "1b720f7f-0a6e-414f-8d0f-6af1dd65706f",
+    "draw_title": "WIN £300 Cash plus 30 Lucky Instant Wins To Find",
+    "competition_url": "https://kiltedcompetitions.co.uk/admin/products/win-ps300-cash-plus-30-lucky-instant-wins-to-find-13",
+    "operator": {
+        "name": "Kilted Competitions Limited",
+        "website": "https://kilted.rafflex.uk",
+        "company_number": "Kilted Competitions Limited"
+    },
+    "drand_server_seed": "4a272ba316eb8180a6b98c0aae477d790f1f7755e8aa3668810eb398be1dcab7",
+    "drand_seed_hash": "80e9d07ede2c2769b89b84e3e2ee614d0d55cbcef028c61f7144fab7fa258f3ba7874e180b8e214c0c3f5b11abf5419a",
+    "client_seed": "1797455497007",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 499,
+    "max_tickets": 499,
+    "combined_hash": "69962b81ceb246eda44a38d67c6ae1b0c99f62dc4f192838070df2cb6877b50d",
+    "result": "338",
+    "external_round_id": "34884047",
+    "processing_status": "completed",
+    "created_at": "2026-12-16T21:11:37.000000Z",
+    "revealed_at": "2026-12-16T21:11:45.000000Z"
+}
