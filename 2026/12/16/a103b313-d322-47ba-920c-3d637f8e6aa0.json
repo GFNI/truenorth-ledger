@@ -1,0 +1,22 @@
+{
+    "round_id": "a103b313-d322-47ba-920c-3d637f8e6aa0",
+    "draw_title": "CHRISTMAS WHISKY HAMPER!",
+    "competition_url": "https://whiskyclubuk.com/admin/products/christmas-whisky-hamper",
+    "operator": {
+        "name": "Club Comps LTD",
+        "website": "https://whiskyclubuk.com",
+        "company_number": "SC691153"
+    },
+    "drand_server_seed": "c35c2a0c73a680ddef0366a3ed79d59d04095463c5779ecc6832767073174123",
+    "drand_seed_hash": "950acd1fcff1cb02ac621e04df25c05336b0b5c734cec9b5d04140f1f35714c322f52539d83b96813674c1d2e3f5d9be",
+    "client_seed": "1797458531590",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 68,
+    "max_tickets": 800,
+    "combined_hash": "19c9d3c505fe83b2e781bebe46e5f6b293eaab767ad0988287f6fb43c2df6694",
+    "result": "730",
+    "external_round_id": "34885058",
+    "processing_status": "completed",
+    "created_at": "2026-12-16T22:02:11.000000Z",
+    "revealed_at": "2026-12-16T22:02:18.000000Z"
+}
