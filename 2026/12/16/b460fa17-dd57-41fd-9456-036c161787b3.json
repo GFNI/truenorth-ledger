@@ -1,0 +1,22 @@
+{
+    "round_id": "b460fa17-dd57-41fd-9456-036c161787b3",
+    "draw_title": "The Hidden Pearl",
+    "competition_url": "https://chaotic.co.uk/competition/the-hidden-pearl",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "5130a93758f023c395407b8466d12526270f3670acc45e782b780fa54a214dcd",
+    "drand_seed_hash": "a0831930cd466b727968b0f571a3be15897934beb1624b502e02d9945ed4a4addff2bd4cb06bda0d1a315899ad22aabd",
+    "client_seed": "1797453466826",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 9999,
+    "max_tickets": 9999,
+    "combined_hash": "f04d8068010c5268e028613f885c008150336479e28aef5fafc8d0e407038c3e",
+    "result": "4366",
+    "external_round_id": "34883370",
+    "processing_status": "completed",
+    "created_at": "2026-12-16T20:37:46.000000Z",
+    "revealed_at": "2026-12-16T20:37:54.000000Z"
+}
