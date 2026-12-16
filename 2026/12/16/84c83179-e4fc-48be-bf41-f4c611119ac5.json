@@ -1,0 +1,22 @@
+{
+    "round_id": "84c83179-e4fc-48be-bf41-f4c611119ac5",
+    "draw_title": "Santa’s Spin & Win 🎅",
+    "competition_url": "https://spin2wincompetitions.co.uk/admin/products/santas-spin-win",
+    "operator": {
+        "name": "Spin2wincompetitions",
+        "website": "https://spin2wincompetitions.co.uk",
+        "company_number": "16414401"
+    },
+    "drand_server_seed": "08a74fd4d316943a5ca601d9eb05badfa33230bb7660175429a455b38fec6c9a",
+    "drand_seed_hash": "99952d1440df9c2c226db093afb4b8ed518a3b6fd44cdb596e6afa834ca50fc4702dcf8c66afe3e38156b507aad0bb36",
+    "client_seed": "1797455200846",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 30662,
+    "max_tickets": 200000,
+    "combined_hash": "b493d14bc4c71f51dfaf662eec2420d39878d0c9f42afbf92f52715a91fd60ee",
+    "result": "26037",
+    "external_round_id": "34883948",
+    "processing_status": "completed",
+    "created_at": "2026-12-16T21:06:40.000000Z",
+    "revealed_at": "2026-12-16T21:06:48.000000Z"
+}
