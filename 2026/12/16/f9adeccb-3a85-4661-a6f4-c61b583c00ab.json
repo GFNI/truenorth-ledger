@@ -1,0 +1,22 @@
+{
+    "round_id": "f9adeccb-3a85-4661-a6f4-c61b583c00ab",
+    "draw_title": "NOVEMBER CASHQUAKE! 💥",
+    "competition_url": "https://qualityprizesqp.com/admin/products/november-cashquake",
+    "operator": {
+        "name": "Quality Prizes QP LTD",
+        "website": "https://qualityprizesqp.com",
+        "company_number": "13193494"
+    },
+    "drand_server_seed": "a86e6a3f7703e76c40f51b3ecb7b493c30000e29472e8b4b836bc5bd80038a6d",
+    "drand_seed_hash": "b7d7f9d2867bb1072a6e345ca53dd43a0c66660641ee3b1c3f945faf45c1ad8ad8f1ff2c41547730e00597f7a5f72c02",
+    "client_seed": "1797444826683",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 111582,
+    "max_tickets": 820000,
+    "combined_hash": "ed5d20327786ef306fbea022bc2ea0feb0729e9236529ec352afe9028e9bd20e",
+    "result": "481998",
+    "external_round_id": "34880490",
+    "processing_status": "completed",
+    "created_at": "2026-12-16T18:13:46.000000Z",
+    "revealed_at": "2026-12-16T18:13:54.000000Z"
+}
