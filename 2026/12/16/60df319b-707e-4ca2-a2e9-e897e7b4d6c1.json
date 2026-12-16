@@ -1,0 +1,22 @@
+{
+    "round_id": "60df319b-707e-4ca2-a2e9-e897e7b4d6c1",
+    "draw_title": "🎅CHRISTMAS CASH 💸",
+    "competition_url": "https://winbigcompetitions.co.uk/admin/products/christmas-cash",
+    "operator": {
+        "name": "Win Big Competitions Ltd",
+        "website": "https://winbigcompetitions.co.uk",
+        "company_number": "16085605"
+    },
+    "drand_server_seed": "47d9278be91807128ee25ef78367cf77cc45f019da1ce1a1036e6f8257c8a88b",
+    "drand_seed_hash": "a54bc9de6c2f981a9671b2fd645cdb5eeb236b634101387f50b70c0ee09ea3da92145d44fef73b58cc3675419c0ae312",
+    "client_seed": "1797455428829",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 257238,
+    "max_tickets": 350000,
+    "combined_hash": "020827c139c468e9612f8f89381c1e36a09472f8dafe8c7a1a42fb8540d39089",
+    "result": "260643",
+    "external_round_id": "34884024",
+    "processing_status": "completed",
+    "created_at": "2026-12-16T21:10:28.000000Z",
+    "revealed_at": "2026-12-16T21:10:36.000000Z"
+}
