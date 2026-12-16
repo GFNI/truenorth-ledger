@@ -1,0 +1,22 @@
+{
+    "round_id": "0fbea2ba-8cc0-477f-b4f6-834fb956382b",
+    "draw_title": "SPIN UP TO £1,000",
+    "competition_url": "https://epiccompetitions.co.uk/admin/products/spin-up-to-1000",
+    "operator": {
+        "name": "Epic Competitions",
+        "website": "https://epiccompetitions.co.uk",
+        "company_number": "Epic Competitions"
+    },
+    "drand_server_seed": "53f7f14c3f4f894d1f785d132e43597ff9ca7dc9121d405f4023a84e32ec9646",
+    "drand_seed_hash": "af7f434dccb882c3a9c9254a2184d067f124baac79345130ff4e53494ed7cab332f6b206397f3148146cf802839dac47",
+    "client_seed": "1797441010220",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 288,
+    "max_tickets": 100000,
+    "combined_hash": "eb1f807dfb865d5ecde2bc1c2caeec853faf2f4cea1705bb8160cf360d809031",
+    "result": "48780",
+    "external_round_id": "34879218",
+    "processing_status": "completed",
+    "created_at": "2026-12-16T17:10:10.000000Z",
+    "revealed_at": "2026-12-16T17:10:18.000000Z"
+}
