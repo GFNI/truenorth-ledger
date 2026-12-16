@@ -1,0 +1,22 @@
+{
+    "round_id": "a0abd820-489c-44ba-a467-698b951ed928",
+    "draw_title": "Jungle Cash",
+    "competition_url": "https://northern-competitions.co.uk/admin/products/jungle-cash",
+    "operator": {
+        "name": "Northern Competitions",
+        "website": "https://northern-competitions.co.uk",
+        "company_number": "NO COMPANY"
+    },
+    "drand_server_seed": "db06180bd458cebbc44a68f1396e7a2675cad999db767c3ff39e6e6e185c0dd3",
+    "drand_seed_hash": "995604ec865bbc8f414ddd80c84116cdd951b881fd33d445bce948ada20fab5d1d347c4955da536dcd6c1220e53f3286",
+    "client_seed": "1797454503165",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 872336,
+    "max_tickets": 874999,
+    "combined_hash": "323f750f60abe6790035d95c7232919486315c05f0d983bbae50e2c69e3573f6",
+    "result": "342427",
+    "external_round_id": "34883715",
+    "processing_status": "completed",
+    "created_at": "2026-12-16T20:55:03.000000Z",
+    "revealed_at": "2026-12-16T20:55:09.000000Z"
+}
