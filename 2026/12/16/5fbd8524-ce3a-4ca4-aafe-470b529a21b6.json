@@ -1,0 +1,22 @@
+{
+    "round_id": "5fbd8524-ce3a-4ca4-aafe-470b529a21b6",
+    "draw_title": "Santa's Secret £50K Vault - £10K End Prize",
+    "competition_url": "https://allstarprizes.co.uk/admin/products/santas-secret-ps50k-vault-ps10k-end-prize",
+    "operator": {
+        "name": "All Star Prizes Limited",
+        "website": "https://allstar.rafflex.uk",
+        "company_number": "13128010"
+    },
+    "drand_server_seed": "88f31515d128749c423e360b414b51f8494e598badc47f1731a122364ff3e059",
+    "drand_seed_hash": "aaf7d8d0f7547023de2493a2695d56446aa91f764d7c875f8fba536ad0823cdd08173f3a01afd01c19ef3a648f2679fb",
+    "client_seed": "1797457989927",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 553253,
+    "max_tickets": 700000,
+    "combined_hash": "0d3c43720e8681ab72ba1be7ebbc13e4ec982c13a644b4c34c6bc36b35d232f0",
+    "result": "408910",
+    "external_round_id": "34884877",
+    "processing_status": "completed",
+    "created_at": "2026-12-16T21:53:09.000000Z",
+    "revealed_at": "2026-12-16T21:53:15.000000Z"
+}
