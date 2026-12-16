@@ -1,0 +1,22 @@
+{
+    "round_id": "aaba9c35-4995-4e2e-a166-fda17061115e",
+    "draw_title": "ODP FREE CREDIT COMP 1",
+    "competition_url": "https://odpcompetitions.com/admin/products/odp-free-credit-comp-1",
+    "operator": {
+        "name": "ODP Competitions",
+        "website": "https://odpcompetitions.com",
+        "company_number": "16160056"
+    },
+    "drand_server_seed": "54cbecb7784b844e127c1f68273272cb55aec4fe99b517eadcda497a2eb4e448",
+    "drand_seed_hash": "8c209e3b2f2e63fb86c8a0a9811ca1831ea96a033ce4da6ad4557eae3b68e42cb13121e41cad45073e85be6b7c17c743",
+    "client_seed": "1797437291664",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 321,
+    "max_tickets": 500,
+    "combined_hash": "8bc12beee8d4d7bd6a62a66e7bc2a119e87ad9cc8e43ea348f77f9239bd76436",
+    "result": "4",
+    "external_round_id": "34877978",
+    "processing_status": "completed",
+    "created_at": "2026-12-16T16:08:11.000000Z",
+    "revealed_at": "2026-12-16T16:08:18.000000Z"
+}
