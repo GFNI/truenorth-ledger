@@ -1,0 +1,22 @@
+{
+    "round_id": "e36e57b0-e027-4878-ae3e-d841d5dc70a1",
+    "draw_title": "Domino Ho Ho - £250 End Prize",
+    "competition_url": "https://enhancedlifecompetitions.co.uk/admin/products/dominohoho",
+    "operator": {
+        "name": "Enhanced Life Competitions",
+        "website": "https://enhancedlifecompetitions.co.uk",
+        "company_number": "15187903"
+    },
+    "drand_server_seed": "34026a2bd66d2ee96de6a7ed8f9ca25bb1922a813ae5c10e829c11ae61059549",
+    "drand_seed_hash": "a5b56f15364f88cb6e91c83d7811d2351e1af77eb2289be136f5dd8a8e6c9ab44df29ee744885829fa5693a5c0cbc5db",
+    "client_seed": "1797453541527",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 8370,
+    "max_tickets": 27000,
+    "combined_hash": "a4ecf3ac7d1a777b29ec79d0c40cb31ef9d21bb868bc8348a6a9ced7ddb405ef",
+    "result": "3981",
+    "external_round_id": "34883395",
+    "processing_status": "completed",
+    "created_at": "2026-12-16T20:39:01.000000Z",
+    "revealed_at": "2026-12-16T20:39:09.000000Z"
+}
