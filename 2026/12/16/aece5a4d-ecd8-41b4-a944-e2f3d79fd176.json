@@ -1,0 +1,22 @@
+{
+    "round_id": "aece5a4d-ecd8-41b4-a944-e2f3d79fd176",
+    "draw_title": "THE PERFECT ROUND INSTANT WIN COMP",
+    "competition_url": "https://golfdailydraw.co.uk/admin/products/the-perfect-round-instant-win-comp",
+    "operator": {
+        "name": "Golf Daily Draw",
+        "website": "https://golfdailydraw.co.uk",
+        "company_number": "13112546"
+    },
+    "drand_server_seed": "58fc004ab42bc4ac15f89cfed0af9fb1f3b64da93c74c0d4511f3d0175344bc2",
+    "drand_seed_hash": "8803fc8a974ec66f092bd29621e4916fbf9c56ed1ad9bcbd403fa23380da8eea1250cab409fef2ae376f3d3126c8a638",
+    "client_seed": "1797458408403",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 4476,
+    "max_tickets": 29999,
+    "combined_hash": "37aeb43cc409e55a299363f5c4f64f5a4408e2c5176a673ba8a47671f87111a0",
+    "result": "7990",
+    "external_round_id": "34885017",
+    "processing_status": "completed",
+    "created_at": "2026-12-16T22:00:08.000000Z",
+    "revealed_at": "2026-12-16T22:00:15.000000Z"
+}
