@@ -1,0 +1,22 @@
+{
+    "round_id": "9ad5003c-5159-4a3f-9a11-5547815c77cc",
+    "draw_title": "2010 JERSEY VE DAY £2 STERLING SILVER COIN OR £15 CASH",
+    "competition_url": "https://goldbankcomps.co.uk/admin/products/2010-jersey-ve-day-ps2-sterling-silver-coin-or-ps15-cash",
+    "operator": {
+        "name": "JWE Competitions Limited",
+        "website": "https://www.goldbankcomps.co.uk",
+        "company_number": "16174576"
+    },
+    "drand_server_seed": "0bcc17a673057a501bbe481fa79c6f02185101978329548af50ee521e86f3905",
+    "drand_seed_hash": "b9cdbeff29b070b7fe446288c2616dd68cef03bc562435a97f7371c745543d23a595160b71a4a61b053d0be5a2e4ae45",
+    "client_seed": "1797551712615",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 40,
+    "max_tickets": 80,
+    "combined_hash": "aa53a8d07ac12d567c2c3bd271c502a69e32bcdd27a1e9462d7e4fdc840fcb4c",
+    "result": "75",
+    "external_round_id": "34916118",
+    "processing_status": "completed",
+    "created_at": "2026-12-17T23:55:12.000000Z",
+    "revealed_at": "2026-12-17T23:55:18.000000Z"
+}
