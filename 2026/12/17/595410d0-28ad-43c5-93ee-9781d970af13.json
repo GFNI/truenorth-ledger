@@ -1,0 +1,22 @@
+{
+    "round_id": "595410d0-28ad-43c5-93ee-9781d970af13",
+    "draw_title": "Tails Never Fails",
+    "competition_url": "https://Skylinecomps.co.uk/admin/products/tails-never-fails",
+    "operator": {
+        "name": "Skyline Competitions ltd",
+        "website": "https://Skylinecomps.co.uk",
+        "company_number": "16072553"
+    },
+    "drand_server_seed": "434be277a75ad986a1956f535a02bb3c72eb22c6c964a831ba8da05f620d2f6c",
+    "drand_seed_hash": "8dac5f7d53df7512f42bdde2da91d2245f72e32de49cad3afdc0a8a890f108f2a14f39bd2b0d621d86224af7294dd92d",
+    "client_seed": "1797526204436",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 3486,
+    "max_tickets": 12000,
+    "combined_hash": "2e4a69a7583a06ea1d060857c75adab633cb66f48bac873188526c8fe4c93e12",
+    "result": "11343",
+    "external_round_id": "34907616",
+    "processing_status": "completed",
+    "created_at": "2026-12-17T16:50:04.000000Z",
+    "revealed_at": "2026-12-17T16:50:12.000000Z"
+}
