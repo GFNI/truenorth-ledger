@@ -1,0 +1,22 @@
+{
+    "round_id": "3268dd83-c120-4de3-a029-44aa68600378",
+    "draw_title": "£15K ENTER FOR 80P",
+    "competition_url": "https://bountycompetitions.co.uk/admin/products/ps15k-enter-for-80p-2",
+    "operator": {
+        "name": "Bounty Competitions",
+        "website": "https://bountycompetitions.co.uk",
+        "company_number": "SC659814"
+    },
+    "drand_server_seed": "bffe9efdfafea30627407c5c1eac2a2d398c0df627e725d667d772ae373fe7ac",
+    "drand_seed_hash": "a08d6cd6e683a8a00fb487501f876557738f523dee68571710855cba405e9310af14e33669a65201a34ec5b1f7b08921",
+    "client_seed": "1797539551902",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 28125,
+    "max_tickets": 28125,
+    "combined_hash": "d0878c96564b32a502aa7f5f3a6db4b646e6830c149912b6816536a43100b1a8",
+    "result": "26584",
+    "external_round_id": "34912065",
+    "processing_status": "completed",
+    "created_at": "2026-12-17T20:32:31.000000Z",
+    "revealed_at": "2026-12-17T20:32:39.000000Z"
+}
