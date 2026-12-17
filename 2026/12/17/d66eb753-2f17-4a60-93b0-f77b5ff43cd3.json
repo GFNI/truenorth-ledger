@@ -1,0 +1,22 @@
+{
+    "round_id": "d66eb753-2f17-4a60-93b0-f77b5ff43cd3",
+    "draw_title": "£10K CASH FROST LEADERBOARD",
+    "competition_url": "https://geardowncompetitions.com/admin/products/ps10k-cash-frost-leaderboard",
+    "operator": {
+        "name": "Gear Down Competitions",
+        "website": "https://geardowncompetitions.com",
+        "company_number": "12753994"
+    },
+    "drand_server_seed": "7762a13eb499d96175ce8909148fdb30e9e24536c183b5bdd7a4cb4e7e05ac42",
+    "drand_seed_hash": "b5959845677abeb3cef8958ab9ad2394dea39726f1e2d7dee0a6eaf4d94db8abc9b37276b16aed5aefc6c79a4425d0ca",
+    "client_seed": "1797543779203",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 5506,
+    "max_tickets": 9999,
+    "combined_hash": "8bea471457a222add4de3e2528267a9d59400fecd470c88ede87cbd8af4a8c13",
+    "result": "1449",
+    "external_round_id": "34913474",
+    "processing_status": "completed",
+    "created_at": "2026-12-17T21:42:59.000000Z",
+    "revealed_at": "2026-12-17T21:43:06.000000Z"
+}
