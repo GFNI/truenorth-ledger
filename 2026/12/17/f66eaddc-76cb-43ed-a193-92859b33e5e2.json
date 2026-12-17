@@ -1,0 +1,22 @@
+{
+    "round_id": "f66eaddc-76cb-43ed-a193-92859b33e5e2",
+    "draw_title": "15,000X Tickets into \"Floorless Fortunes\"",
+    "competition_url": "https://ryscompetitions.com/admin/products/15000x-tickets-into-floorless-fortunes",
+    "operator": {
+        "name": "NW CAPITAL INVESTMENTS GROUP LTD",
+        "website": "https://ryscompetitions.rafflex.uk",
+        "company_number": "14838367"
+    },
+    "drand_server_seed": "c06fdb99754ef97ae5633fd467c58ef028c2dca63f2da64fe47d5ca09c1ac8b2",
+    "drand_seed_hash": "b0d05ba5772fa47e2290e67fb21479f4ea457e9fcbdde3d35d662bbb2a1447a06ee2a829d519f69f7b3820f22e62e239",
+    "client_seed": "1797538251614",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 2626,
+    "max_tickets": 10000,
+    "combined_hash": "3fdbb5aea15e3a0e21362fa0d1d03122ed78fb7750ffdc21e54453dcfcb922b1",
+    "result": "3728",
+    "external_round_id": "34911631",
+    "processing_status": "completed",
+    "created_at": "2026-12-17T20:10:51.000000Z",
+    "revealed_at": "2026-12-17T20:10:57.000000Z"
+}
