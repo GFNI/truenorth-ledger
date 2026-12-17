@@ -1,0 +1,22 @@
+{
+    "round_id": "2597a684-68b4-416a-86e6-64298ad1e0d3",
+    "draw_title": "THE CHRISTMAS PUD DROP",
+    "competition_url": "https://geardowncompetitions.com/admin/products/the-christmas-pud-drop",
+    "operator": {
+        "name": "Gear Down Competitions",
+        "website": "https://geardowncompetitions.com",
+        "company_number": "12753994"
+    },
+    "drand_server_seed": "7b58b9fb910518d5af893e5c5756eb42ba9366d1b9c8c886fb2cba2b5a61ae87",
+    "drand_seed_hash": "8c9d7bdafbce5a9d7ce94357dd08dca9dae4700eba157b1c0cf83ba5982c046059123b4e31458d0ba58c7122d9d28466",
+    "client_seed": "1797543252911",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 232052,
+    "max_tickets": 999999,
+    "combined_hash": "5afe766a9603aeb20e66a13493a3a74000f4dc0cc542dd81c9f12f882d743448",
+    "result": "185045",
+    "external_round_id": "34913298",
+    "processing_status": "completed",
+    "created_at": "2026-12-17T21:34:12.000000Z",
+    "revealed_at": "2026-12-17T21:34:18.000000Z"
+}
