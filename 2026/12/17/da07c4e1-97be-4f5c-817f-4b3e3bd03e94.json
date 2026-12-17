@@ -1,0 +1,22 @@
+{
+    "round_id": "da07c4e1-97be-4f5c-817f-4b3e3bd03e94",
+    "draw_title": "Win the gingerbread AT-AT",
+    "competition_url": "https://xpdraws.co.uk/admin/products/win-the-gingerbread-at-at",
+    "operator": {
+        "name": "XP DRAWS",
+        "website": "https://xpdraws.co.uk",
+        "company_number": "16686875"
+    },
+    "drand_server_seed": "2601a9ec199fabb667e88cd3c34eb3bec0085f3b64520ece4376eb9a83674882",
+    "drand_seed_hash": "b40a99c0525837056c7d98c610b1d83e3279d70b4b99e642c695ccd167dfcdae4b371e67ebbab6da2aaafbc2a2c09c0e",
+    "client_seed": "1797536664049",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 22,
+    "max_tickets": 45,
+    "combined_hash": "fa5acb788f6624ed4cd3e89afd3d7fa010adb20258f6b1a8a50491cbdd383efe",
+    "result": "19",
+    "external_round_id": "34911102",
+    "processing_status": "completed",
+    "created_at": "2026-12-17T19:44:24.000000Z",
+    "revealed_at": "2026-12-17T19:44:30.000000Z"
+}
