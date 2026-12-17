@@ -1,0 +1,22 @@
+{
+    "round_id": "4b28ce37-4f3e-41be-b72a-af56ddc98a73",
+    "draw_title": "Hotel Chocolat Velvetiser 🍫",
+    "competition_url": "https://punterprizes.com/admin/products/hotel-chocolat-velvetiser-3",
+    "operator": {
+        "name": "Punter Prizes",
+        "website": "https://punterprizes.com",
+        "company_number": "16092650"
+    },
+    "drand_server_seed": "e9da572db3668252e4c743697f19c7a39ab975860b6f4fed7be02373e6db516e",
+    "drand_seed_hash": "a8be70d7f7cd8495e9b1c7d347d6bcdc71ef9109608cbad7cb8e7734d755bc6be816826238a5f8fd72fabb66f6e09fe4",
+    "client_seed": "1797540585593",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 10000,
+    "max_tickets": 10000,
+    "combined_hash": "a6c108a01d1a8c829cf3c75a8d25efc8de9f440ff0dfba2b6a0d6bc24cb567ca",
+    "result": "8423",
+    "external_round_id": "34912409",
+    "processing_status": "completed",
+    "created_at": "2026-12-17T20:49:45.000000Z",
+    "revealed_at": "2026-12-17T20:49:51.000000Z"
+}
