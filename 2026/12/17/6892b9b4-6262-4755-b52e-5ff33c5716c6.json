@@ -1,0 +1,22 @@
+{
+    "round_id": "6892b9b4-6262-4755-b52e-5ff33c5716c6",
+    "draw_title": "Merry Madness",
+    "competition_url": "https://rushcompetitions.co.uk/admin/products/merrymadness",
+    "operator": {
+        "name": "Rush Competitions Ltd",
+        "website": "https://rushcompetitions.co.uk",
+        "company_number": "13689949"
+    },
+    "drand_server_seed": "3563be21a9c78fc4d2f9a77d8db3242c5ad732a4012e4780ee1738e9ec269fde",
+    "drand_seed_hash": "95619a367a77f17cf3a755cc0ddee1475aff8b6acfcc9d860198dd828c588146b0f2c4b7e4fd3a62c56aa1967e84e88f",
+    "client_seed": "1797541892043",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 117940,
+    "max_tickets": 130499,
+    "combined_hash": "1d8052e11e83bdce66c39957812acc4191a58c7a443fb30ccae63b0984b7865b",
+    "result": "115817",
+    "external_round_id": "34912845",
+    "processing_status": "completed",
+    "created_at": "2026-12-17T21:11:32.000000Z",
+    "revealed_at": "2026-12-17T21:11:39.000000Z"
+}
