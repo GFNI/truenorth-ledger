@@ -1,0 +1,22 @@
+{
+    "round_id": "a0e706d3-b572-4b5a-bfc2-e53997551887",
+    "draw_title": "ODP Fortune race #68",
+    "competition_url": "https://odpcompetitions.com/admin/products/odp-fortune-race-68",
+    "operator": {
+        "name": "ODP Competitions",
+        "website": "https://odpcompetitions.com",
+        "company_number": "16160056"
+    },
+    "drand_server_seed": "065f902d809b21c79e08e892ccc0e25293bf0c78b3cd945a5d7b3227be8605d9",
+    "drand_seed_hash": "8291c4e4fd3d6ba3321adc75f28876cbaaf53f0479fc8299269be0b588a395083a58398d4d9c203ce3ac8f85b4cbfa71",
+    "client_seed": "1797526512405",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 100,
+    "max_tickets": 100,
+    "combined_hash": "b512593f485f431f4f1b273bce305ea6e20d6328f672932f3f77eee013a3688a",
+    "result": "2",
+    "external_round_id": "34907718",
+    "processing_status": "completed",
+    "created_at": "2026-12-17T16:55:12.000000Z",
+    "revealed_at": "2026-12-17T16:55:18.000000Z"
+}
