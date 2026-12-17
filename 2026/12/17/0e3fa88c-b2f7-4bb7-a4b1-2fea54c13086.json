@@ -1,0 +1,22 @@
+{
+    "round_id": "0e3fa88c-b2f7-4bb7-a4b1-2fea54c13086",
+    "draw_title": "Freebie! £150 food shop",
+    "competition_url": "https://crazycowcompetitions.co.uk/admin/products/freebie-ps150-food-shop3",
+    "operator": {
+        "name": "Crazy Cow Competitions",
+        "website": "https://crazycowcompetitions.co.uk",
+        "company_number": "16254739"
+    },
+    "drand_server_seed": "ffea7559b19013f02a80da2cdd6d31b5aaf3982d8a1ef5ba80aa46437e351c85",
+    "drand_seed_hash": "855f674aba0940ec8cd6769b5746b1362ce3f13500e598718f34b94ec1b47e4c9a02a13812db9c6ef1cff30a93fa9ae2",
+    "client_seed": "1797545416156",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 338,
+    "max_tickets": 10000,
+    "combined_hash": "f4c65e0bd26ebf3db662b7ed1c8eb854e2bdce554ab87e98015c35904c5b4f3d",
+    "result": "693",
+    "external_round_id": "34914020",
+    "processing_status": "completed",
+    "created_at": "2026-12-17T22:10:16.000000Z",
+    "revealed_at": "2026-12-17T22:10:24.000000Z"
+}
