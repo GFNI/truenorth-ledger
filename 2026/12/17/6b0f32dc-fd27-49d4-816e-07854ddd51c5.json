@@ -1,0 +1,22 @@
+{
+    "round_id": "6b0f32dc-fd27-49d4-816e-07854ddd51c5",
+    "draw_title": "Nex Playground + 12 Months Play Pass",
+    "competition_url": "https://thecashkings.co.uk/admin/products/nex-playground-12-months-play-pass",
+    "operator": {
+        "name": "The Cash Kings",
+        "website": "https://thecashkings.rafflex.uk",
+        "company_number": "16150769"
+    },
+    "drand_server_seed": "e64b8b3fbf1f86da27cee70f3e5dad898d913cbbf69622275dc1eaa112ec3b86",
+    "drand_seed_hash": "8d36fb65396e0081785d14c2598964d38c524bbc8dc915829ae70928302197e6b563fee203c4f91789c1cf42227292b3",
+    "client_seed": "1797528913608",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1340,
+    "max_tickets": 1340,
+    "combined_hash": "150f33763bd87c79db5124a5458e73b3bd8dfa01c3e478bee0685bfa00283ad5",
+    "result": "1066",
+    "external_round_id": "34908519",
+    "processing_status": "completed",
+    "created_at": "2026-12-17T17:35:13.000000Z",
+    "revealed_at": "2026-12-17T17:35:21.000000Z"
+}
