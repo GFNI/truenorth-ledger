@@ -1,0 +1,22 @@
+{
+    "round_id": "5cc10f27-d6ee-4d01-ae64-5f3db52e53b9",
+    "draw_title": "Daily Giveaway - Echo Spot",
+    "competition_url": "https://allstarprizes.co.uk/admin/products/daily-giveaway-echo-spot",
+    "operator": {
+        "name": "All Star Prizes Limited",
+        "website": "https://allstar.rafflex.uk",
+        "company_number": "13128010"
+    },
+    "drand_server_seed": "3c8d8bbc6ee660d09fc53f403a6c72a12be0df393408a0303dce6c123e2c08a2",
+    "drand_seed_hash": "b93f1932483141afddce8b6070190bb8e31e07b3a82896b0300483eeaa42c1a26554fb9201c2a86db3b1c972da4cdc78",
+    "client_seed": "1797466144669",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1870,
+    "max_tickets": 2000,
+    "combined_hash": "f0ca4eae14335f98fe14260fd03c38c336c83a9196c73879240fd7fc13e92d0b",
+    "result": "1345",
+    "external_round_id": "34887596",
+    "processing_status": "completed",
+    "created_at": "2026-12-17T00:09:04.000000Z",
+    "revealed_at": "2026-12-17T00:09:12.000000Z"
+}
