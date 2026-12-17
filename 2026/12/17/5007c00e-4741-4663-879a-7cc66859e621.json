@@ -1,0 +1,22 @@
+{
+    "round_id": "5007c00e-4741-4663-879a-7cc66859e621",
+    "draw_title": "Floating Dragon",
+    "competition_url": "https://Skylinecomps.co.uk/admin/products/floating-dragon",
+    "operator": {
+        "name": "Skyline Competitions ltd",
+        "website": "https://Skylinecomps.co.uk",
+        "company_number": "16072553"
+    },
+    "drand_server_seed": "8c27dc880f1224ccf387a4f9515f8d70d75b3513d04cbd3bacefad34600bef0d",
+    "drand_seed_hash": "a74da5cb0b3f8c71e864fcf6b74ffb19b51e07821a6fdeea7bde9c12b2147cae6fa4b654e49ba1f5d4a09e25b3f4d77f",
+    "client_seed": "1797526353793",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 140435,
+    "max_tickets": 410000,
+    "combined_hash": "28288b2689ba20dcbe8054e2c4ddf371058fc8f637cdc19fcaa34c7a4c8592db",
+    "result": "83993",
+    "external_round_id": "34907665",
+    "processing_status": "completed",
+    "created_at": "2026-12-17T16:52:33.000000Z",
+    "revealed_at": "2026-12-17T16:52:39.000000Z"
+}
