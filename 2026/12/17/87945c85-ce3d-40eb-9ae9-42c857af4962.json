@@ -1,0 +1,22 @@
+{
+    "round_id": "87945c85-ce3d-40eb-9ae9-42c857af4962",
+    "draw_title": "METALOR 1kg 999 FINE SILVER BAR OR £1,100 CASH + 10 SILVER INSTANT WINS",
+    "competition_url": "https://goldbankcomps.co.uk/admin/products/metalor-1kg-999-fine-silver-bar-or-ps1100-cash-10-silver-instant-wins",
+    "operator": {
+        "name": "JWE Competitions Limited",
+        "website": "https://www.goldbankcomps.co.uk",
+        "company_number": "16174576"
+    },
+    "drand_server_seed": "e570ef23fb417c9cb7dee5c2f2563657497616b9d41bad652b5d4e65b585ea0b",
+    "drand_seed_hash": "a9c921a87a58da1b3992f72c490d93ccd3897904485651f7ea291f10a70dcea712ada9159593e87bceb1cc9dc200fc82",
+    "client_seed": "1797541865170",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 2182,
+    "max_tickets": 3000,
+    "combined_hash": "1e0acb9cca38a652f81a4f8f7efb9119efcf1aa3185dfaa026cf97c476136b7f",
+    "result": "2095",
+    "external_round_id": "34912836",
+    "processing_status": "completed",
+    "created_at": "2026-12-17T21:11:05.000000Z",
+    "revealed_at": "2026-12-17T21:11:12.000000Z"
+}
