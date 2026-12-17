@@ -1,0 +1,22 @@
+{
+    "round_id": "1f4b7b76-4058-42a0-9bd5-0dcbc7036244",
+    "draw_title": "Cash Lab",
+    "competition_url": "https://rushcompetitions.co.uk/admin/products/cash-lab",
+    "operator": {
+        "name": "Rush Competitions Ltd",
+        "website": "https://rushcompetitions.co.uk",
+        "company_number": "13689949"
+    },
+    "drand_server_seed": "d45856fee8792eb8f5fbd5299904c421f4faca17f3ec5798897baf7fe5f8d8f1",
+    "drand_seed_hash": "8ba964279a516398f0effe66ea76065f6026b44fba10bb62609661028c9272c3c223aa7bca00c5c83feed78899142ca6",
+    "client_seed": "1797542086396",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 54419,
+    "max_tickets": 115999,
+    "combined_hash": "88abe6609a224a473bef4e8fc7fbf57483eb973ceb4a5e9d0b99e6f75b8b6ddc",
+    "result": "3944",
+    "external_round_id": "34912909",
+    "processing_status": "completed",
+    "created_at": "2026-12-17T21:14:46.000000Z",
+    "revealed_at": "2026-12-17T21:14:51.000000Z"
+}
