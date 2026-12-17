@@ -1,0 +1,22 @@
+{
+    "round_id": "f211af7f-af5e-4680-9529-b54a4aefc39d",
+    "draw_title": "Festive Siege draw",
+    "competition_url": "https://siege.rafflex.io",
+    "operator": {
+        "name": "GFNI LTD",
+        "website": "https://getfoundni.co.uk",
+        "company_number": "181873737"
+    },
+    "drand_server_seed": "94ee248ccc871927d6bab7cfbf4ac94baf1fed8857bad739c701b3356f716406",
+    "drand_seed_hash": "b31c9230bf6cac81b47ad072c6b7877341d7f2f78736058a9f762812f09ee81c8ee414aedee3c563dfb3dc387513a0a3",
+    "client_seed": "1797510230544",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1000000,
+    "max_tickets": 1000000,
+    "combined_hash": "a238e408bbf88cb48da4b01fdc6da0312d41285675d3277e91a4cbf4f24392a0",
+    "result": "174435",
+    "external_round_id": "34902291",
+    "processing_status": "completed",
+    "created_at": "2026-12-17T12:23:50.000000Z",
+    "revealed_at": "2026-12-17T12:23:57.000000Z"
+}
