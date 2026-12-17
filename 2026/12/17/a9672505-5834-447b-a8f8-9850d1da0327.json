@@ -1,0 +1,22 @@
+{
+    "round_id": "a9672505-5834-447b-a8f8-9850d1da0327",
+    "draw_title": "THE ADVENT DRAM CALENDAR! 25 JACKPOT PRIZES + EVERY TICKET IS A WINNER! CASH ALTS AVAILABLE!",
+    "competition_url": "https://thecollectorsclubcompetitions.com/admin/products/the-advent-dram-calendar-25-jackpot-prizes-every-ticket-is-a-winner-cash",
+    "operator": {
+        "name": "The Collectors Club Competitions LTD",
+        "website": "https://thecollectorsclubcompetitions.com",
+        "company_number": "SC751692"
+    },
+    "drand_server_seed": "4eadfc45c2ef9ff97796723955e3ea00fee7d45b306ce5069624421b5ec2708a",
+    "drand_seed_hash": "b2a7df947f1625120433797b227cfe2b825f47d9888c740563a1edd4434c5142a0c031b8213e8f4d65c6971806dcf53e",
+    "client_seed": "1797543740619",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1709,
+    "max_tickets": 10999,
+    "combined_hash": "1f307ef94db099823966f13a9b5bb1f9e8d239145db73910705a23227b2b4884",
+    "result": "6201",
+    "external_round_id": "34913461",
+    "processing_status": "completed",
+    "created_at": "2026-12-17T21:42:20.000000Z",
+    "revealed_at": "2026-12-17T21:42:27.000000Z"
+}
