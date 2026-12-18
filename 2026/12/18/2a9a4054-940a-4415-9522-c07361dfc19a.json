@@ -1,0 +1,22 @@
+{
+    "round_id": "2a9a4054-940a-4415-9522-c07361dfc19a",
+    "draw_title": "25K REINDEER RICHES",
+    "competition_url": "https://epiccompetitions.co.uk/admin/products/25k-reindeer-riches",
+    "operator": {
+        "name": "Epic Competitions",
+        "website": "https://epiccompetitions.co.uk",
+        "company_number": "Epic Competitions"
+    },
+    "drand_server_seed": "e2393a7b2df4a9043c2a7bb56175ae5c6630ac7a13a89b09997e467cd0334829",
+    "drand_seed_hash": "b39a06ac6eabbb08a202083e3776d8e588ea5f53fcad8c7e9efd6dcc366620bcb997f3f950f1c77317f2edff8f3c2f99",
+    "client_seed": "1797628058327",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 16296,
+    "max_tickets": 280000,
+    "combined_hash": "bed9dfd9eb8055155320a72eb30ebf96862c996dea563231056149821a3b6bee",
+    "result": "206143",
+    "external_round_id": "34941567",
+    "processing_status": "completed",
+    "created_at": "2026-12-18T21:07:38.000000Z",
+    "revealed_at": "2026-12-18T21:07:45.000000Z"
+}
