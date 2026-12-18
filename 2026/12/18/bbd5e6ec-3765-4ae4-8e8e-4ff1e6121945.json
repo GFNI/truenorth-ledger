@@ -1,0 +1,22 @@
+{
+    "round_id": "bbd5e6ec-3765-4ae4-8e8e-4ff1e6121945",
+    "draw_title": "🎁 GIFTMAS - DAY 18 🎁",
+    "competition_url": "https://goldenticketcompetitions.com/admin/products/giftmas-day-18",
+    "operator": {
+        "name": "Golden Ticket Competitions Ltd",
+        "website": "https://goldenticketcompetitions.com",
+        "company_number": "15809779"
+    },
+    "drand_server_seed": "45e164a67504b027a78cbc02667f03bbb57d88a785877cb4e97f02e159032732",
+    "drand_seed_hash": "91644bf96fab278c75ae7209beb17e069b613365e4341954a2484f8a03e0afe8b9a8659f48b82fc2dc9c719ad44af3ff",
+    "client_seed": "1797624631410",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 746,
+    "max_tickets": 750,
+    "combined_hash": "7e892914a0517235e137a31a351d8486b6d7589bd99325a85c2f4da99e91dd8c",
+    "result": "745",
+    "external_round_id": "34940425",
+    "processing_status": "completed",
+    "created_at": "2026-12-18T20:10:31.000000Z",
+    "revealed_at": "2026-12-18T20:10:39.000000Z"
+}
