@@ -1,0 +1,22 @@
+{
+    "round_id": "f62c6091-441f-484e-9409-f2e571c71249",
+    "draw_title": "Deep Sea Fortune — £50 Cash + £1,000 Instant wins",
+    "competition_url": "https://winproperprizes.co.uk/admin/products/deep-sea-fortune-ps50-cash-ps1000-instant-wins",
+    "operator": {
+        "name": "Proper Prizes Ltd",
+        "website": "https://winproperprizes.co.uk",
+        "company_number": "17505990"
+    },
+    "drand_server_seed": "6f66eb83fff7076ecdc046ba3ee437e6d5098de76de220d0cf8d32b6a2595391",
+    "drand_seed_hash": "a4153c6510c7ad73b1cde84fcf33529590b599482ca067412b2413e1ca197e4f185ebe28b0f89f9f7a97ae408699116c",
+    "client_seed": "1797626442695",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 655,
+    "max_tickets": 5000,
+    "combined_hash": "5f177df69069a2635d1f90bd986a5b80809908dc28eef63861bbd69ab16a8aa7",
+    "result": "3120",
+    "external_round_id": "34941028",
+    "processing_status": "completed",
+    "created_at": "2026-12-18T20:40:42.000000Z",
+    "revealed_at": "2026-12-18T20:40:48.000000Z"
+}
