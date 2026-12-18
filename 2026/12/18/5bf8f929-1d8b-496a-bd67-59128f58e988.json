@@ -1,0 +1,22 @@
+{
+    "round_id": "5bf8f929-1d8b-496a-bd67-59128f58e988",
+    "draw_title": "Snowballin Instants £500 Cash",
+    "competition_url": "https://ogcompetitions.co.uk/lists/snowballin-instants-ps500-cash",
+    "operator": {
+        "name": "OG Competitions",
+        "website": "https://ogcompetitions.co.uk",
+        "company_number": "OG Competitions"
+    },
+    "drand_server_seed": "d3275c37401ca48cc4ebc8d2b3af864883bbdc0c7ad1691dadf9f813be31e924",
+    "drand_seed_hash": "99af632dfc8927a4b5bdd20cf5a1b23a8bf649bb49346258b004c369642d6a56f0e224fc03dfa5bdc4cbae55609305ae",
+    "client_seed": "1797632139500",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1,
+    "max_tickets": 160000,
+    "combined_hash": "5f11615ece51e44face629b7d23e2046ca7b71e964d502c96e1106580343b307",
+    "result": "59744",
+    "external_round_id": "34942927",
+    "processing_status": "completed",
+    "created_at": "2026-12-18T22:15:39.000000Z",
+    "revealed_at": "2026-12-18T22:15:49.000000Z"
+}
