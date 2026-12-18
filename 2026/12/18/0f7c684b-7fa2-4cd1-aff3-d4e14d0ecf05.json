@@ -1,0 +1,22 @@
+{
+    "round_id": "0f7c684b-7fa2-4cd1-aff3-d4e14d0ecf05",
+    "draw_title": "WIN THIS HARRIS WHISKY!",
+    "competition_url": "https://thecollectorsclubcompetitions.com/admin/products/win-this-harris-whisky",
+    "operator": {
+        "name": "The Collectors Club Competitions LTD",
+        "website": "https://thecollectorsclubcompetitions.com",
+        "company_number": "SC751692"
+    },
+    "drand_server_seed": "67f3afcc639fd86ca89ca0c387dca7de758362aedd89a25f4abb0c1c7697b348",
+    "drand_seed_hash": "b09e2a7f1eca661d2c927c3d4cd7b47664f3d6f70458405c2761ffa71edd20603dae8c4e566d3bb7939ed10a42c70a9c",
+    "client_seed": "1797626240608",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 100,
+    "max_tickets": 100,
+    "combined_hash": "1e7d315b9bf4cce4bc0180926ed3dc966d2a420bd04c1c1b34233e707a9855d1",
+    "result": "51",
+    "external_round_id": "34940961",
+    "processing_status": "completed",
+    "created_at": "2026-12-18T20:37:20.000000Z",
+    "revealed_at": "2026-12-18T20:37:27.000000Z"
+}
