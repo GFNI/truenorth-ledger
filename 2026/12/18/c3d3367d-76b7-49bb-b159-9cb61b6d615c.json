@@ -1,0 +1,22 @@
+{
+    "round_id": "c3d3367d-76b7-49bb-b159-9cb61b6d615c",
+    "draw_title": "Christmas Voucher Draw – Win a £200 One4all Voucher",
+    "competition_url": "https://winproperprizes.co.uk/admin/products/christmas-one4all-voucher-draw",
+    "operator": {
+        "name": "Proper Prizes Ltd",
+        "website": "https://winproperprizes.co.uk",
+        "company_number": "17505990"
+    },
+    "drand_server_seed": "6fe9ddf5a5066513b8ecd5d23dca5509198817ba57f859b01c31c1e73667ed2c",
+    "drand_seed_hash": "a53ca615b26ed7390ede722b16727b42587ce840de35bb49eeba504633c09c60928cc21c6d1f655ac2534f104696d719",
+    "client_seed": "1797626460731",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 480,
+    "max_tickets": 1500,
+    "combined_hash": "0cbf68cfb396d63116f2921b7e1a30d0b59ac4a19c2a3d71dc5bc2d674370041",
+    "result": "365",
+    "external_round_id": "34941034",
+    "processing_status": "completed",
+    "created_at": "2026-12-18T20:41:00.000000Z",
+    "revealed_at": "2026-12-18T20:41:06.000000Z"
+}
