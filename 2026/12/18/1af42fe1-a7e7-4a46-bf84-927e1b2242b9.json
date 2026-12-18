@@ -1,0 +1,22 @@
+{
+    "round_id": "1af42fe1-a7e7-4a46-bf84-927e1b2242b9",
+    "draw_title": "Hook A Duck",
+    "competition_url": "https://bestoddsuk.co.uk/admin/products/hook-a-duck-3",
+    "operator": {
+        "name": "Best Odds Uk Ltd",
+        "website": "https://bestoddsuk.co.uk",
+        "company_number": "17500404"
+    },
+    "drand_server_seed": "b606ae372b51ef29c67a3e5b39d8e3b04ed78b1e1bdbbe6cbfcedd67219a7311",
+    "drand_seed_hash": "84b22aae8401009e1277fb119da44c5b74b3aa1e096d0bde8b0ac7e4a1db041f6fcea81672858d45c05f558489377d1b",
+    "client_seed": "1797560824931",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 222222,
+    "max_tickets": 222222,
+    "combined_hash": "467b7e1bb68c45fdd6ea3ad7e21c89b2d866a31cdef0b8b3adb8331a07e6eda9",
+    "result": "163277",
+    "external_round_id": "34919156",
+    "processing_status": "completed",
+    "created_at": "2026-12-18T02:27:05.000000Z",
+    "revealed_at": "2026-12-18T02:27:12.000000Z"
+}
