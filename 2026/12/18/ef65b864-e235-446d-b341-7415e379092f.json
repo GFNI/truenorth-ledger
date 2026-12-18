@@ -1,0 +1,22 @@
+{
+    "round_id": "ef65b864-e235-446d-b341-7415e379092f",
+    "draw_title": "Phantasmal Flames ETB",
+    "competition_url": "https://collectiblecompetitions.co.uk/admin/products/phantasmal-flames-etb-9",
+    "operator": {
+        "name": "Collectible Competitions LTD",
+        "website": "https://collectiblecompetitions.co.uk",
+        "company_number": "15470913"
+    },
+    "drand_server_seed": "a0187a638839833411ea90700dd5490233ac7050ed7f03176b28252f202ae815",
+    "drand_seed_hash": "b0bef174c9f4695c650d4a5689949c5d755e5c31cf3d36647df324e04fe49bd5c68fd1b7e28eef5e0e78f31a180c58d0",
+    "client_seed": "1797631808013",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 127,
+    "max_tickets": 250,
+    "combined_hash": "0ddbd0912a5db7441003b3e8287c1b7f44b566cd796c36f297876319347b4874",
+    "result": "136",
+    "external_round_id": "34942817",
+    "processing_status": "completed",
+    "created_at": "2026-12-18T22:10:08.000000Z",
+    "revealed_at": "2026-12-18T22:10:15.000000Z"
+}
