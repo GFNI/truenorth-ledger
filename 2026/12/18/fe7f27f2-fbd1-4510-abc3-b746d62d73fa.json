@@ -1,0 +1,22 @@
+{
+    "round_id": "fe7f27f2-fbd1-4510-abc3-b746d62d73fa",
+    "draw_title": "Reindeer Riches!",
+    "competition_url": "https://competitionsne.co.uk/admin/products/reindeer-riches",
+    "operator": {
+        "name": "Competitions North East Limited",
+        "website": "https://competitionsne.co.uk",
+        "company_number": "15523698"
+    },
+    "drand_server_seed": "74a152a22ee482c4701743ade9ba4e3744fbdd27bae77ab093b43a53938e5ffd",
+    "drand_seed_hash": "8ee79377d7a75780b91696047567f13ad9a36d48f3e11bddeb6c7701c23935f7a27d74ed9513a6d66735a014016b75e6",
+    "client_seed": "1797624613612",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 28022,
+    "max_tickets": 160000,
+    "combined_hash": "1e30a63edb41b650cde79662b12d065ac77ea04a1001d495e0f980943ad59bbb",
+    "result": "38687",
+    "external_round_id": "34940419",
+    "processing_status": "completed",
+    "created_at": "2026-12-18T20:10:13.000000Z",
+    "revealed_at": "2026-12-18T20:10:21.000000Z"
+}
