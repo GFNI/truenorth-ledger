@@ -1,0 +1,22 @@
+{
+    "round_id": "6ea237a1-9238-4918-9e10-1cd801c9d724",
+    "draw_title": "Day 18 Advent",
+    "competition_url": "https://enhancedlifecompetitions.co.uk/admin/products/day18",
+    "operator": {
+        "name": "Enhanced Life Competitions",
+        "website": "https://enhancedlifecompetitions.co.uk",
+        "company_number": "15187903"
+    },
+    "drand_server_seed": "3b91778fb58ee6dba7e9dd22b0de1417cfc08ca93292007ce0f7d9ea6bae2048",
+    "drand_seed_hash": "87bae3442141ead3d2806ae65c67b68554f670421240accdb33ed4fe7a83fe73ab6af11ce67f71ddd61defa274639c0c",
+    "client_seed": "1797628258321",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 99,
+    "max_tickets": 250,
+    "combined_hash": "1a5684f5070d3b684bf02c11b510950ba87fb9400706c5740d1e23b308f355a0",
+    "result": "215",
+    "external_round_id": "34941634",
+    "processing_status": "completed",
+    "created_at": "2026-12-18T21:10:58.000000Z",
+    "revealed_at": "2026-12-18T21:11:06.000000Z"
+}
