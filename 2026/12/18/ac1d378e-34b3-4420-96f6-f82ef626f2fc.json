@@ -1,0 +1,22 @@
+{
+    "round_id": "ac1d378e-34b3-4420-96f6-f82ef626f2fc",
+    "draw_title": "*BRAND NEW* TARGET JAPAN ORPHIO",
+    "competition_url": "https://northwestdartcomps.co.uk/admin/products/brand-new-target-japan-orphio",
+    "operator": {
+        "name": "THE NORTHERN DART GROUP LTD",
+        "website": "https://northwestdartcomps.co.uk",
+        "company_number": "16850312"
+    },
+    "drand_server_seed": "1e7d72257e8bbc02c0166941776dc22ab626ef9a9db03f3b5715b5362cf81039",
+    "drand_seed_hash": "8e30df85f28cbe92874f4a53d703c502260e52ef27cccf68a5c2f0f8e5b4df423922fbbebf835b988cd0df25654a746d",
+    "client_seed": "1797628302639",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 102,
+    "max_tickets": 200,
+    "combined_hash": "f97064885cae93623c0bf7aaf8efa41e317a398d2e5b472d126178289d0bb756",
+    "result": "98",
+    "external_round_id": "34941648",
+    "processing_status": "completed",
+    "created_at": "2026-12-18T21:11:42.000000Z",
+    "revealed_at": "2026-12-18T21:11:48.000000Z"
+}
