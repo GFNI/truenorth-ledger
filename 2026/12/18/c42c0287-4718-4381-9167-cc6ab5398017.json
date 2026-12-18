@@ -1,0 +1,22 @@
+{
+    "round_id": "c42c0287-4718-4381-9167-cc6ab5398017",
+    "draw_title": "PANDORA Gift Card 💍",
+    "competition_url": "https://ps-comps.co.uk/admin/products/pandora-gift-card",
+    "operator": {
+        "name": "PS Competitions Ltd",
+        "website": "https://ps-comps.co.uk",
+        "company_number": "17096433"
+    },
+    "drand_server_seed": "30d18f4b5d164ad706289a97e79ee9aff6a0b71ec5c0282bf61bf8bf16e8934a",
+    "drand_seed_hash": "97f7ecbc8013f380048df3c1c34ab52e11f7f72cde33b678204e5a09e8f1afd337aeb002a82e0abfe695ceb380631784",
+    "client_seed": "1797630016402",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 7200,
+    "max_tickets": 15000,
+    "combined_hash": "484030b7b7d85621f72f2d0a75db033c8533426357a36b6a251c532d2db74125",
+    "result": "12713",
+    "external_round_id": "34942220",
+    "processing_status": "completed",
+    "created_at": "2026-12-18T21:40:16.000000Z",
+    "revealed_at": "2026-12-18T21:40:24.000000Z"
+}
