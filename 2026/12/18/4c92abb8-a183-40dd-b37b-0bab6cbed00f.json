@@ -1,0 +1,22 @@
+{
+    "round_id": "4c92abb8-a183-40dd-b37b-0bab6cbed00f",
+    "draw_title": "FIND RUDOLPH - WIN £1,000",
+    "competition_url": "https://acecompetitions.co.uk/admin/products/find-rudolph",
+    "operator": {
+        "name": "ACE COMPS GROUP LTD",
+        "website": "https://acecompetitions.co.uk",
+        "company_number": "SC686957"
+    },
+    "drand_server_seed": "8fdff0b3868b6f24288ecb400bb4de388659d94275a4b2ac4cd9f6e001ec3a39",
+    "drand_seed_hash": "8c63095633f1062bd114a80d91a4328226c32d07b7a3db2dca5ee84b1d9de7e7698a902e41dbbc766121fabfb3d432b9",
+    "client_seed": "1797628221704",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 10961,
+    "max_tickets": 50000,
+    "combined_hash": "3af325b84ab2e823692a53930103c86e718e8004d20c5101ffc0565a8fc832d0",
+    "result": "44843",
+    "external_round_id": "34941621",
+    "processing_status": "completed",
+    "created_at": "2026-12-18T21:10:21.000000Z",
+    "revealed_at": "2026-12-18T21:10:27.000000Z"
+}
