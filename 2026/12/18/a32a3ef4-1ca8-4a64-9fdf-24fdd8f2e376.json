@@ -1,0 +1,22 @@
+{
+    "round_id": "a32a3ef4-1ca8-4a64-9fdf-24fdd8f2e376",
+    "draw_title": "LOW ODDS - Win a £1,000 Golden Ticket Into VW Golf GTI Edition 50 or £40,000 CASH #5",
+    "competition_url": "https://kiltedcompetitions.co.uk/admin/products/low-odds-win-a-ps1000-golden-ticket-into-vw-golf-gti-edition-50-or-ps40000-5",
+    "operator": {
+        "name": "Kilted Competitions Limited",
+        "website": "https://kilted.rafflex.uk",
+        "company_number": "Kilted Competitions Limited"
+    },
+    "drand_server_seed": "9f77e4e672e9c08c86c15ded169216e585c1efb4f68e6e2cf3d71b10f62995ea",
+    "drand_seed_hash": "97dd6fcee5022260613f0a20bd280a5551f07350f2c8616943f76de46c37108937b01f30d6fae2fee6095f4be7acc265",
+    "client_seed": "1797628287604",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 97,
+    "max_tickets": 100,
+    "combined_hash": "dd501bbf74738b4ee45283d5c818984cc1c805a946355122d54a06c5b4bdf69b",
+    "result": "30",
+    "external_round_id": "34941643",
+    "processing_status": "completed",
+    "created_at": "2026-12-18T21:11:27.000000Z",
+    "revealed_at": "2026-12-18T21:11:33.000000Z"
+}
