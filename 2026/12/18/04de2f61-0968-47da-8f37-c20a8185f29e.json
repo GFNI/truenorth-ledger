@@ -1,0 +1,22 @@
+{
+    "round_id": "04de2f61-0968-47da-8f37-c20a8185f29e",
+    "draw_title": "CHRISTMAS INSTANT CRACKER",
+    "competition_url": "https://epiccompetitions.co.uk/admin/products/christmas-instant-cracker-2",
+    "operator": {
+        "name": "Epic Competitions",
+        "website": "https://epiccompetitions.co.uk",
+        "company_number": "Epic Competitions"
+    },
+    "drand_server_seed": "2dd8054012c7ddd8aa5cc1e7eb752e9d051ccc143de1a50ad268520218c09c2a",
+    "drand_seed_hash": "b84098d2f4892e731e54c053c4bf489d46c4f9b8917f3881a8ea1ac2ea3fe75093630e0ba78559f8b5a3424f0a96fcae",
+    "client_seed": "1797628370803",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 5633,
+    "max_tickets": 12000,
+    "combined_hash": "536da2a4831e70f26240c22e138b0efa95cd9d554f3e6ab28ca71597bf42e673",
+    "result": "8244",
+    "external_round_id": "34941671",
+    "processing_status": "completed",
+    "created_at": "2026-12-18T21:12:50.000000Z",
+    "revealed_at": "2026-12-18T21:12:57.000000Z"
+}
