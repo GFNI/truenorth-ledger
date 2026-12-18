@@ -1,0 +1,22 @@
+{
+    "round_id": "e6a33de1-a398-4d18-8568-9a208c3f4f76",
+    "draw_title": "Grand Cash Auto VI",
+    "competition_url": "https://competitionsne.co.uk/admin/products/grand-cash-auto-vi",
+    "operator": {
+        "name": "Competitions North East Limited",
+        "website": "https://competitionsne.co.uk",
+        "company_number": "15523698"
+    },
+    "drand_server_seed": "3e8bb8ab8174879400257e73733d50f5e50f7ed8a8cff853e336356a95c8dfc4",
+    "drand_seed_hash": "8f5fd016b5be4d7fc38c5629897392c97e619038b914a7f51d7cc0e203a850d87ac6d06e4330e30d4a75ec9563e87016",
+    "client_seed": "1797628251723",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 15042,
+    "max_tickets": 220000,
+    "combined_hash": "12a7274018bf26936154b98b615dd03a987062fa8bde22f1f14341cc0c2678d5",
+    "result": "100499",
+    "external_round_id": "34941631",
+    "processing_status": "completed",
+    "created_at": "2026-12-18T21:10:51.000000Z",
+    "revealed_at": "2026-12-18T21:10:57.000000Z"
+}
