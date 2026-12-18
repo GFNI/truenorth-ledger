@@ -1,0 +1,22 @@
+{
+    "round_id": "4381ef9d-6b88-47aa-92d9-5761bc709307",
+    "draw_title": "CHRISTMAS PIGGY POT - CURRENT POT £2425",
+    "competition_url": "https://epiccompetitions.co.uk/admin/products/christmas-piggy-pot-current-pot-ps2425",
+    "operator": {
+        "name": "Epic Competitions",
+        "website": "https://epiccompetitions.co.uk",
+        "company_number": "Epic Competitions"
+    },
+    "drand_server_seed": "026efdf47619a575fde0c5dbdf94349553326c65de9c67d3ff233beda693ece8",
+    "drand_seed_hash": "b90df3e5977ecdde67b7ab6e7ec06bdae08b82334f3924d284f5bd5095a739b48ebf99d6233397c5e85d811ffc8b24d9",
+    "client_seed": "1797628170568",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 6322,
+    "max_tickets": 120000,
+    "combined_hash": "f09610e58c1791e1a8f163f4a24c800f5045b1851cbb422aa0320b6af6a753de",
+    "result": "69681",
+    "external_round_id": "34941604",
+    "processing_status": "completed",
+    "created_at": "2026-12-18T21:09:30.000000Z",
+    "revealed_at": "2026-12-18T21:09:36.000000Z"
+}
