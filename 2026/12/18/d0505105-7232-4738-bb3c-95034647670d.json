@@ -1,0 +1,22 @@
+{
+    "round_id": "d0505105-7232-4738-bb3c-95034647670d",
+    "draw_title": "Daily Cash Draw 18 Dec 2026",
+    "competition_url": "https://primecompetitions.com/admin/products/club-daily-1-20261218",
+    "operator": {
+        "name": "Prime Competitionz Limited",
+        "website": "https://primecompetitions.eu",
+        "company_number": "14920535"
+    },
+    "drand_server_seed": "7e0ecaa693347692c4b158ca2bfd7c128cb10dcd2f49ad23a628494ab48f8332",
+    "drand_seed_hash": "8eaec44acff893c9554b148f350f3e19c0833d733a55ef950fa298f6aab1bdfe5af2f012c3e3d7cca7a393c6ba8bcd46",
+    "client_seed": "1797628326928",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 304,
+    "max_tickets": 500,
+    "combined_hash": "333bdbbd9c20a4d72b01600a12707a840e849780d9aad58fb9608b15537475fe",
+    "result": "364",
+    "external_round_id": "34941656",
+    "processing_status": "completed",
+    "created_at": "2026-12-18T21:12:07.000000Z",
+    "revealed_at": "2026-12-18T21:12:12.000000Z"
+}
