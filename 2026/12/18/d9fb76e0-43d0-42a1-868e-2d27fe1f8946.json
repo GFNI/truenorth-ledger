@@ -1,0 +1,22 @@
+{
+    "round_id": "d9fb76e0-43d0-42a1-868e-2d27fe1f8946",
+    "draw_title": "£500 Dunelm Gift Card",
+    "competition_url": "https://allstarprizes.co.uk/admin/products/ps500-dunelm-gift-card",
+    "operator": {
+        "name": "All Star Prizes Limited",
+        "website": "https://allstar.rafflex.uk",
+        "company_number": "13128010"
+    },
+    "drand_server_seed": "3b97b8412613ca76fc849021572ca42f78bbedc6b76f95cd27b3058f92e033b1",
+    "drand_seed_hash": "8b5a70417eab837e993d57ecc14c00b4fff89bbbdbb50e3099557a5da5d36b6b259f1fc85b60b17d7b4b8693d69b17fc",
+    "client_seed": "1797630694049",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 13683,
+    "max_tickets": 24000,
+    "combined_hash": "abd59b77943c0140a8b851c4ba9ef3c06fef6c699f4b1626679dc828522f82b0",
+    "result": "13484",
+    "external_round_id": "34942446",
+    "processing_status": "completed",
+    "created_at": "2026-12-18T21:51:34.000000Z",
+    "revealed_at": "2026-12-18T21:51:42.000000Z"
+}
