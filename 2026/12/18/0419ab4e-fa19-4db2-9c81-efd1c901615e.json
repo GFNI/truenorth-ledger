@@ -1,0 +1,22 @@
+{
+    "round_id": "0419ab4e-fa19-4db2-9c81-efd1c901615e",
+    "draw_title": "Segway Ninebot C2 Pro B Kids Electric Scooter",
+    "competition_url": "https://allstarprizes.co.uk/admin/products/segway-ninebot-c2-pro-b-kids-electric-scooter",
+    "operator": {
+        "name": "All Star Prizes Limited",
+        "website": "https://allstar.rafflex.uk",
+        "company_number": "13128010"
+    },
+    "drand_server_seed": "8f8a63315e8de611cb6ccaa693b03902d949ab4905098a5b0eb61547c16fec13",
+    "drand_seed_hash": "8402ab9fb64d7b553efe97b6d38bda156ad4089700a485c3c09a2e0e87090f0ba509d4bc03e46a5cfa5ace8220ad0877",
+    "client_seed": "1797631234047",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 6643,
+    "max_tickets": 12000,
+    "combined_hash": "481a1faaa189d4b987ae1413ab5957c3194fd0fabe8a5a8e7ca416bf28a0492e",
+    "result": "1065",
+    "external_round_id": "34942626",
+    "processing_status": "completed",
+    "created_at": "2026-12-18T22:00:34.000000Z",
+    "revealed_at": "2026-12-18T22:00:42.000000Z"
+}
