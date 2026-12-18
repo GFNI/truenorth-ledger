@@ -1,0 +1,22 @@
+{
+    "round_id": "f5deac6f-8282-4da2-b958-85da792742fb",
+    "draw_title": "15K BINGO BELLS",
+    "competition_url": "https://epiccompetitions.co.uk/admin/products/15k-bingo-bells-5",
+    "operator": {
+        "name": "Epic Competitions",
+        "website": "https://epiccompetitions.co.uk",
+        "company_number": "Epic Competitions"
+    },
+    "drand_server_seed": "1d3754d8ebdcd11d834030c3e49d849cff0bc7e5c122bfa7d1e620b5d0720d31",
+    "drand_seed_hash": "a3e8eb8b378b2b585a498fb2053c2e089284406a1de4eccca746dbfe1e3587f431f48d4496738667c8c0e5d085e04246",
+    "client_seed": "1797627922028",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 13573,
+    "max_tickets": 120000,
+    "combined_hash": "4c2e797785b81de072b63d23da6a006bc557c47628268468ee00b9a9949cda1f",
+    "result": "70413",
+    "external_round_id": "34941521",
+    "processing_status": "completed",
+    "created_at": "2026-12-18T21:05:22.000000Z",
+    "revealed_at": "2026-12-18T21:05:27.000000Z"
+}
