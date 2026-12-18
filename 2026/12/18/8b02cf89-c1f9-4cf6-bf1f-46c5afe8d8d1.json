@@ -1,0 +1,22 @@
+{
+    "round_id": "8b02cf89-c1f9-4cf6-bf1f-46c5afe8d8d1",
+    "draw_title": "£100 Christmas Shopping Freebie",
+    "competition_url": "https://winandgrin.co.uk/admin/products/ps100-christmas-shopping-freebie",
+    "operator": {
+        "name": "WINANDGRIN LTD",
+        "website": "https://winandgrin.co.uk",
+        "company_number": "15970727"
+    },
+    "drand_server_seed": "cfbb735a84bd72de4a357bac538ad7c0c26f715cf41b1c5e14def4e611e66ded",
+    "drand_seed_hash": "91bb4ab7b7cde3b15a789ddd3ced63ff8d8a6f8985af94863b39edbfef6c6a2132e214ea3010a0dc1f3590526592bbd5",
+    "client_seed": "1797628357534",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 267,
+    "max_tickets": 500,
+    "combined_hash": "564ee674b0beb5df1465b8f4b68b55b97603aa1c0e6d813bf99c7d193857a4eb",
+    "result": "391",
+    "external_round_id": "34941666",
+    "processing_status": "completed",
+    "created_at": "2026-12-18T21:12:37.000000Z",
+    "revealed_at": "2026-12-18T21:12:42.000000Z"
+}
