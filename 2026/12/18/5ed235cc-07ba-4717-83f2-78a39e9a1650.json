@@ -1,0 +1,22 @@
+{
+    "round_id": "5ed235cc-07ba-4717-83f2-78a39e9a1650",
+    "draw_title": "Win £1000 Cash!!",
+    "competition_url": "https://vanlifecompetitions.co.uk/admin/products/win-ps1000-cash-9930",
+    "operator": {
+        "name": "Van Life Competitions Ltd",
+        "website": "https://vanlifecompetitions.co.uk",
+        "company_number": "14464473"
+    },
+    "drand_server_seed": "7c62ad28a4fffe5c4ce696e31d2a2177886314cb587cf5b17f8a79181905a660",
+    "drand_seed_hash": "98cfe6d925bcfba8d66c1734b7221d11e724e51cbee3c75f996654043e7e74d99b8873c876622ab2497919b9dc48aeb2",
+    "client_seed": "1797629465971",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1609,
+    "max_tickets": 1999,
+    "combined_hash": "4409d1d5e750a0a8a9f26321c128016d5e8825cafd719f0a8378cc2a55e75086",
+    "result": "925",
+    "external_round_id": "34942036",
+    "processing_status": "completed",
+    "created_at": "2026-12-18T21:31:06.000000Z",
+    "revealed_at": "2026-12-18T21:31:12.000000Z"
+}
