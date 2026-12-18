@@ -1,0 +1,22 @@
+{
+    "round_id": "a943377b-c89b-4f86-8676-a1b1cb961ed9",
+    "draw_title": "2p Cash Frenzy",
+    "competition_url": "https://northern-competitions.co.uk/admin/products/2p-cash-frenzy",
+    "operator": {
+        "name": "Northern Competitions",
+        "website": "https://northern-competitions.co.uk",
+        "company_number": "NO COMPANY"
+    },
+    "drand_server_seed": "7eab3a371809675661f5a3abccd7ce123e94fd681a987eac9674ca98d9a50861",
+    "drand_seed_hash": "937a3aa78a8844c5d00c22e20377ccbf29cdd2db9e390dc72dfd265b5a924a4aa090ac6994237f5db5d252885fc79602",
+    "client_seed": "1797622220915",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 312499,
+    "max_tickets": 312499,
+    "combined_hash": "8d4cbbe23efaac1f74aa61635a9b77bf2790f28f979a25674240c57fac1bd846",
+    "result": "187818",
+    "external_round_id": "34939621",
+    "processing_status": "completed",
+    "created_at": "2026-12-18T19:30:20.000000Z",
+    "revealed_at": "2026-12-18T19:30:27.000000Z"
+}
