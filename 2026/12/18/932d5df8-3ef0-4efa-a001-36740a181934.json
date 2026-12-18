@@ -1,0 +1,22 @@
+{
+    "round_id": "932d5df8-3ef0-4efa-a001-36740a181934",
+    "draw_title": "David, Who Saved Christmas!",
+    "competition_url": "https://thecashkings.co.uk/admin/products/david-who-saved-christmas",
+    "operator": {
+        "name": "The Cash Kings",
+        "website": "https://thecashkings.rafflex.uk",
+        "company_number": "16150769"
+    },
+    "drand_server_seed": "09a60ef13b8e6d63f83ac5744ea61c4fb6bd4681d53c0b6de5e9a92970aca665",
+    "drand_seed_hash": "80c3a5b4a64c3d63b3e90f49f4b0ce175a3e62e350f2e5272c6f142e605408e7b32d1f8ffe2346923c8c6d7d9b7bda6b",
+    "client_seed": "1797619341044",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 210541,
+    "max_tickets": 273400,
+    "combined_hash": "dbb6ca763c8c399f6acf257aee7932bb98713a98d5b27170aa9ba96f55662e31",
+    "result": "183972",
+    "external_round_id": "34938661",
+    "processing_status": "completed",
+    "created_at": "2026-12-18T18:42:21.000000Z",
+    "revealed_at": "2026-12-18T18:42:27.000000Z"
+}
