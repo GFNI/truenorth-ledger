@@ -1,0 +1,22 @@
+{
+    "round_id": "f697cdf3-f84a-4e82-b77f-e237f5d4bd39",
+    "draw_title": "Facebook Comp - Bingo #88",
+    "competition_url": "https://odpcompetitions.com/admin/products/facebook-comp-bingo-88-5",
+    "operator": {
+        "name": "ODP Competitions",
+        "website": "https://odpcompetitions.com",
+        "company_number": "16160056"
+    },
+    "drand_server_seed": "cb84461ec3cff0cbeaa80953cc8ea6157b76edcec13cbd3c573771c3a9f3ebbb",
+    "drand_seed_hash": "a8b85da807bcad64a43903e88fbf5389e3216a3d519ba3a4ff31b3456e500becdd64b004f54df6de1e5b80d73e7ab876",
+    "client_seed": "1797637332656",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 90,
+    "max_tickets": 90,
+    "combined_hash": "45bcd7304de87cd3add1e5807c8e7a2aa3f22e72f519a6115c6ec43fe54aeaab",
+    "result": "26",
+    "external_round_id": "34944658",
+    "processing_status": "completed",
+    "created_at": "2026-12-18T23:42:12.000000Z",
+    "revealed_at": "2026-12-18T23:42:18.000000Z"
+}
