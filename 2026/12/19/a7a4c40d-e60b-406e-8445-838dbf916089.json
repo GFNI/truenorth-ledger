@@ -1,0 +1,22 @@
+{
+    "round_id": "a7a4c40d-e60b-406e-8445-838dbf916089",
+    "draw_title": "NEEDOH INSTANT WINS - THE FINAL SQUEEZE",
+    "competition_url": "https://daydreamdraws.co.uk/admin/products/needoh-instant-wins-the-final-squeeze",
+    "operator": {
+        "name": "Daydream Draws Ltd",
+        "website": "https://daydream.rafflex.uk",
+        "company_number": "SC800000"
+    },
+    "drand_server_seed": "2fef384a1bec9a45fbc9af81ac70d76969dbf0b3077a13670526d0714154904a",
+    "drand_seed_hash": "a138e59ad8b7f083b65617e0f5306865fc260e14dfd462578f9384e69e1d73178f1a165b8b3440bded5a67716f050b9c",
+    "client_seed": "1797709394429",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 100,
+    "max_tickets": 100,
+    "combined_hash": "b887d60f164096ee2d321d7da726b25a2ae207e1511b69451833ab0ea7c4af48",
+    "result": "89",
+    "external_round_id": "34968679",
+    "processing_status": "completed",
+    "created_at": "2026-12-19T19:43:14.000000Z",
+    "revealed_at": "2026-12-19T19:43:21.000000Z"
+}
