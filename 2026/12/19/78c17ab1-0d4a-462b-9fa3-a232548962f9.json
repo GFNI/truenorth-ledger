@@ -1,0 +1,22 @@
+{
+    "round_id": "78c17ab1-0d4a-462b-9fa3-a232548962f9",
+    "draw_title": "Daily Giveaway - DeWalt Set",
+    "competition_url": "https://allstarprizes.co.uk/admin/products/daily-giveaway-dewalt-set",
+    "operator": {
+        "name": "All Star Prizes Limited",
+        "website": "https://allstar.rafflex.uk",
+        "company_number": "13128010"
+    },
+    "drand_server_seed": "ba570f45fa19bd4b8375a47ce0140d9d59a7fc9a9ac4753ee0f2dbbf9f7981ac",
+    "drand_seed_hash": "883572d47d7044fd33a452718c2f9ec8cec5d86555c682360389f6ba0a71aca37cc94051857db83df58dcf6c4cafbb86",
+    "client_seed": "1797638950235",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1384,
+    "max_tickets": 2000,
+    "combined_hash": "919d92a707f69bb6e949058d9a7342ed8227d1d169ad3fd0fcfecd03958503fb",
+    "result": "1666",
+    "external_round_id": "34945198",
+    "processing_status": "completed",
+    "created_at": "2026-12-19T00:09:10.000000Z",
+    "revealed_at": "2026-12-19T00:09:18.000000Z"
+}
