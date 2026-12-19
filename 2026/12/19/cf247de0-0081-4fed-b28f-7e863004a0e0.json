@@ -1,0 +1,22 @@
+{
+    "round_id": "cf247de0-0081-4fed-b28f-7e863004a0e0",
+    "draw_title": "Moonlight Cash",
+    "competition_url": "https://chaotic.co.uk/competition/moonlight-cash-2057",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "8fccffcc8c8a1dc95f6c3d820fbd0845d112eeb0670573ce13d603fbaf3762c9",
+    "drand_seed_hash": "9086f16e33e11ae94d14b23b2dd254139a8a41ab7333e6c2da58e1b3c2c0cdb567461a54336402c01fc0eec4ee1622fa",
+    "client_seed": "1797712978567",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 2000,
+    "max_tickets": 2000,
+    "combined_hash": "58f5ad4a7026ec8a713df7401aa0e7595bb6f3430bc5aa16ca0eb90a6c8a646e",
+    "result": "521",
+    "external_round_id": "34969874",
+    "processing_status": "completed",
+    "created_at": "2026-12-19T20:42:58.000000Z",
+    "revealed_at": "2026-12-19T20:43:06.000000Z"
+}
