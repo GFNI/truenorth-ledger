@@ -1,0 +1,22 @@
+{
+    "round_id": "fcb987fa-226b-4c64-bcb5-0fa1d04bdec0",
+    "draw_title": "19th Dec - NINJA Luxe Café Premier Plus",
+    "competition_url": "https://classycompetitions.co.uk/admin/products/19th-dec-ninja-luxe-cafe-premier-plus",
+    "operator": {
+        "name": "Classy Competitions Ltd",
+        "website": "https://classycompetitions.rafflex.uk",
+        "company_number": "17126704"
+    },
+    "drand_server_seed": "b8f24109463fc074e823c899858aacfd15c9624526f5536cb9fdd2678b8ab4c5",
+    "drand_seed_hash": "8f3a84afc9c420472346498bdcad8c5a73d64e79ec9f53cb01cb6c61785a322cbc80fd7362f9e7468e70b0254d0aff1c",
+    "client_seed": "1797714622219",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 562,
+    "max_tickets": 699,
+    "combined_hash": "793c8936c2af9ef2bf8ea77b972ea438de457ce96ce4d89753f8a8b69cef94ab",
+    "result": "538",
+    "external_round_id": "34970422",
+    "processing_status": "completed",
+    "created_at": "2026-12-19T21:10:22.000000Z",
+    "revealed_at": "2026-12-19T21:10:30.000000Z"
+}
