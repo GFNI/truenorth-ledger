@@ -1,0 +1,22 @@
+{
+    "round_id": "723d06e5-2b89-4915-b25f-17b2ecbce47b",
+    "draw_title": "The Dalmore Christmas Vault - 29 bottles of The Dalmore to win instantly",
+    "competition_url": "https://drawdrop.co.uk/admin/products/dalmore-christmas-vault",
+    "operator": {
+        "name": "Tyche Promotions",
+        "website": "https://drawdrop.co.uk",
+        "company_number": "SC845821"
+    },
+    "drand_server_seed": "33db03bd2530d8bb8f965533f09fa423a6be03d0a35d2341355841099435230a",
+    "drand_seed_hash": "8c377c017a32b3806d2729bcefd385c6f788cfa31df4b05a001bea3f5e3e35b13da0996cedb40ce37cb0ccd93eb78169",
+    "client_seed": "1797720046016",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 260,
+    "max_tickets": 3499,
+    "combined_hash": "be18f67e87cc0fb24bbe151c5b19bfd18486cb156197f8d4b2c0de7ccc313690",
+    "result": "2668",
+    "external_round_id": "34972230",
+    "processing_status": "completed",
+    "created_at": "2026-12-19T22:40:46.000000Z",
+    "revealed_at": "2026-12-19T22:40:54.000000Z"
+}
