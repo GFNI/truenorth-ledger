@@ -1,0 +1,22 @@
+{
+    "round_id": "a7d2d7a3-5266-454e-bc90-35850b512a95",
+    "draw_title": "Venom Strike",
+    "competition_url": "https://chaotic.co.uk/competition/venom-strike",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "4fef93e94c7af63355c65c6f18a77f393ae3a90b3d6cdcfca35491d6bac92232",
+    "drand_seed_hash": "b6200b6d08e99a2d976fcfa7e881c5703709da68cbd803b96c79c2afe72bbdcd9d48d8b986dadc82b1b2c99f53473178",
+    "client_seed": "1797713765408",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 200000,
+    "max_tickets": 200000,
+    "combined_hash": "c17a2289a94e65d823c172eef346c89125ef00677ff67265281b178890e2f40f",
+    "result": "138242",
+    "external_round_id": "34970136",
+    "processing_status": "completed",
+    "created_at": "2026-12-19T20:56:05.000000Z",
+    "revealed_at": "2026-12-19T20:56:12.000000Z"
+}
