@@ -1,0 +1,22 @@
+{
+    "round_id": "d32e4b91-d37d-4b31-b5de-0119a4f4ba45",
+    "draw_title": "Giant Moon JellyCat",
+    "competition_url": "https://chaotic.co.uk/competition/giant-moon-jellycat",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "5d898e4dbe45ad51ca654e66041f83bde50f36a5f83da9c5fa096a203cc445d0",
+    "drand_seed_hash": "85a16eb789df576a38f8ba1417f3328ff79a632dc6930b55da2b505de5a8f6ecc3455bcc8b89eab024a40a2cc7ffb5a1",
+    "client_seed": "1797714021635",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 15999,
+    "max_tickets": 15999,
+    "combined_hash": "bbaaf387b06ef7a170f53b8f98c0a99b908d323dadc319e7943e1424a499a3c7",
+    "result": "11680",
+    "external_round_id": "34970221",
+    "processing_status": "completed",
+    "created_at": "2026-12-19T21:00:21.000000Z",
+    "revealed_at": "2026-12-19T21:00:27.000000Z"
+}
