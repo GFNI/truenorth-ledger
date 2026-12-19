@@ -1,0 +1,22 @@
+{
+    "round_id": "04b686ca-43a6-45dc-8b01-77d38283a77f",
+    "draw_title": "WIN Gerwyn Price RD-PRO Darts",
+    "competition_url": "https://dartgearcompetitions.co.uk/admin/products/win-gerwyn-price-rd-pro-darts-8",
+    "operator": {
+        "name": "Dart Gear ltd",
+        "website": "https://dartgear.rafflex.uk",
+        "company_number": "16239672"
+    },
+    "drand_server_seed": "88ecfb34840bd7f4ccf23caf21298a1c6455c206aef6e5782e395127559f353c",
+    "drand_seed_hash": "a237dab6e4aed6d9e0a64eefe36d185038e6287b080c61e6942a3ec9d21c043280ad20210004a1d3ca655ae2d617f243",
+    "client_seed": "1797718245656",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 60,
+    "max_tickets": 92,
+    "combined_hash": "32e8d56ce86b363294a9c553feebdddaad61153fc78a4454904711533f00f241",
+    "result": "83",
+    "external_round_id": "34971629",
+    "processing_status": "completed",
+    "created_at": "2026-12-19T22:10:45.000000Z",
+    "revealed_at": "2026-12-19T22:10:51.000000Z"
+}
