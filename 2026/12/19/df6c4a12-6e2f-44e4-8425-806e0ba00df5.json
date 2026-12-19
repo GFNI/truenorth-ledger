@@ -1,0 +1,22 @@
+{
+    "round_id": "df6c4a12-6e2f-44e4-8425-806e0ba00df5",
+    "draw_title": "Infinity Hoverboard",
+    "competition_url": "https://thecashkings.co.uk/admin/products/infinity-hoverboard",
+    "operator": {
+        "name": "The Cash Kings",
+        "website": "https://thecashkings.rafflex.uk",
+        "company_number": "16150769"
+    },
+    "drand_server_seed": "718bcd1690a2e663573f25ebfbe55b0c8746c60fe64cb9aa6b0f07f5a24bfc77",
+    "drand_seed_hash": "aef51f4ac7ab6de429c7c17161c537929562f848054b9cfb22eeeac362a803a8f5792e0a5702f576ea8903844b390b7e",
+    "client_seed": "1797669607989",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 900,
+    "max_tickets": 900,
+    "combined_hash": "fa518e185de6e2bed4042952a9ae5f712a0f837e6d092cb8b203d5316b1ea321",
+    "result": "783",
+    "external_round_id": "34955417",
+    "processing_status": "completed",
+    "created_at": "2026-12-19T08:40:08.000000Z",
+    "revealed_at": "2026-12-19T08:40:15.000000Z"
+}
