@@ -1,0 +1,22 @@
+{
+    "round_id": "31b5bb37-5583-4332-9d90-021a2fb2d545",
+    "draw_title": "Baccarat Rouge 540 200ml",
+    "competition_url": "https://chaotic.co.uk/competition/baccarat-rouge-540-200ml",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "2438e149a25539489531259fe5aaea285c424040f3211260e9842597c274be2c",
+    "drand_seed_hash": "a4bb3a2c8c1f27887f1ca7b5705e72272ce0f093c02eb25c6ddcca5e051418e87c3c9eee988abf886fe2770189e87cff",
+    "client_seed": "1797713457843",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 7999,
+    "max_tickets": 7999,
+    "combined_hash": "b943fa09638603eff138395d5ead7092b2ce43a0f7628fbef118ed4d76cbdc1b",
+    "result": "1209",
+    "external_round_id": "34970033",
+    "processing_status": "completed",
+    "created_at": "2026-12-19T20:50:57.000000Z",
+    "revealed_at": "2026-12-19T20:51:03.000000Z"
+}
