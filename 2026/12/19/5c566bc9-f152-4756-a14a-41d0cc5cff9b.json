@@ -1,0 +1,22 @@
+{
+    "round_id": "5c566bc9-f152-4756-a14a-41d0cc5cff9b",
+    "draw_title": "The Money Lab",
+    "competition_url": "https://chaotic.co.uk/competition/the-money-lab",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "4151fc75e2544b6fce69af41b82a8882a2adc4097fcc255eaee1aa9ce9f9cf9e",
+    "drand_seed_hash": "819f21dc091abf86fc9cd9ae1f2f6c908b3dfaa3b517a2d5093ced3b1f561f5dcaa21f898070cbb8f4a9cc6758f6ddb0",
+    "client_seed": "1797713516516",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 3999999,
+    "max_tickets": 3999999,
+    "combined_hash": "3694ac58b3c43e1e795cda1cc60c9e2e1b835e721a128af14edee9b8b1e1cb9a",
+    "result": "3705514",
+    "external_round_id": "34970053",
+    "processing_status": "completed",
+    "created_at": "2026-12-19T20:51:56.000000Z",
+    "revealed_at": "2026-12-19T20:52:03.000000Z"
+}
