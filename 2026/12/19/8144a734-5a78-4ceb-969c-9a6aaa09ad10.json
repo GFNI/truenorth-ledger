@@ -1,0 +1,22 @@
+{
+    "round_id": "8144a734-5a78-4ceb-969c-9a6aaa09ad10",
+    "draw_title": "2011 ROYAL MINT 1/2oz FINE SILVER BRITANNIA £1 COIN OR £20 CASH",
+    "competition_url": "https://goldbankcomps.co.uk/admin/products/2011-royal-mint-12oz-fine-silver-britannia-ps1-coin-or-ps20-cash",
+    "operator": {
+        "name": "JWE Competitions Limited",
+        "website": "https://www.goldbankcomps.co.uk",
+        "company_number": "16174576"
+    },
+    "drand_server_seed": "6dfa2b579235548bb3d933bacad6f9af2945fec63405950b14fb184bf512df67",
+    "drand_seed_hash": "88e8448b209fa13aedf061954f67fd3b07b37565cafd64e42c1a3975cbdeea9a350d90be2a8e01f04c8231e92c13b95f",
+    "client_seed": "1797724515680",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 67,
+    "max_tickets": 100,
+    "combined_hash": "a0fedaaa38aa0f7c09a8283164e5fe0d8eb794420afb78a55f7f87f837a490ed",
+    "result": "53",
+    "external_round_id": "34973719",
+    "processing_status": "completed",
+    "created_at": "2026-12-19T23:55:15.000000Z",
+    "revealed_at": "2026-12-19T23:55:21.000000Z"
+}
