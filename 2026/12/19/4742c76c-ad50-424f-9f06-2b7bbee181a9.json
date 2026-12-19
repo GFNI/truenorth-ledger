@@ -1,0 +1,22 @@
+{
+    "round_id": "4742c76c-ad50-424f-9f06-2b7bbee181a9",
+    "draw_title": "Bank it or Box it",
+    "competition_url": "https://chaotic.co.uk/competition/bank-it-or-box-it-6891",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "56e734ae34f1259285f18ac65bf46ccad6e00e7d69eb07f6c0874d70b2fa90bf",
+    "drand_seed_hash": "8c1eec59e61b410b31d9c66873081752f7e90213d0dddd032651f59263f76cd5e11c77d2f359a3678a76c487f42e6da9",
+    "client_seed": "1797713336341",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 4000,
+    "max_tickets": 4000,
+    "combined_hash": "25b291721b0c5bd931e75050665335b62ff4f731316063d3fbde80f662634c8a",
+    "result": "2950",
+    "external_round_id": "34969993",
+    "processing_status": "completed",
+    "created_at": "2026-12-19T20:48:56.000000Z",
+    "revealed_at": "2026-12-19T20:49:03.000000Z"
+}
