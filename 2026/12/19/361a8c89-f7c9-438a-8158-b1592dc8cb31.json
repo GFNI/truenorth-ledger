@@ -1,0 +1,22 @@
+{
+    "round_id": "361a8c89-f7c9-438a-8158-b1592dc8cb31",
+    "draw_title": "🎅🎄 SANTA’S GROTTO – THE £50,000 CHRISTMAS COMP! 🎄🎅",
+    "competition_url": "https://hiphipprizehub.com/admin/products/santas-grotto-the-ps50000-christmas-comp",
+    "operator": {
+        "name": "Hip hip prize hub LTD",
+        "website": "https://hiphipprizehub.com",
+        "company_number": "15429137"
+    },
+    "drand_server_seed": "cdfa13e0ba3e051061eff5b0ff9be032ba82df4817535eb7a1ac1b975cba8d28",
+    "drand_seed_hash": "b950f31aa99cedad3829e3c99261b668fae24789f8b66d6a5fbd20bf23bb34a9672428a04001c0daed48fc052a251b4e",
+    "client_seed": "1797715166176",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 49000,
+    "max_tickets": 134000,
+    "combined_hash": "5187f92f135c622c0eb4ada59ef38b9a3be1dd68bca4d63a3c25e6b1a870e967",
+    "result": "78258",
+    "external_round_id": "34970603",
+    "processing_status": "completed",
+    "created_at": "2026-12-19T21:19:26.000000Z",
+    "revealed_at": "2026-12-19T21:19:33.000000Z"
+}
