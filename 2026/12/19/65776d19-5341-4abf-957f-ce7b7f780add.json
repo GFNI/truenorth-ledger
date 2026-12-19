@@ -1,0 +1,22 @@
+{
+    "round_id": "65776d19-5341-4abf-957f-ce7b7f780add",
+    "draw_title": "SEND Parents / Carers Free Draw",
+    "competition_url": "https://chaotic.co.uk/competition/send-parents-carers-free-draw-3947",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "b84f1aa245a589187e33e30942a091b25de13e2957de68b3f980d0b4a9cc31f3",
+    "drand_seed_hash": "96cc4745fd2624b6cadd77fc536ca096aa82e0cde6016c05a0a4880b208135c6de4f10c8330372b3ca1affd769d1d2df",
+    "client_seed": "1797714154277",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1500,
+    "max_tickets": 1500,
+    "combined_hash": "f931c400752ff8bba559c71eebe87749c3cb4beb4453010606d94756cdc19a49",
+    "result": "1350",
+    "external_round_id": "34970266",
+    "processing_status": "completed",
+    "created_at": "2026-12-19T21:02:34.000000Z",
+    "revealed_at": "2026-12-19T21:02:42.000000Z"
+}
