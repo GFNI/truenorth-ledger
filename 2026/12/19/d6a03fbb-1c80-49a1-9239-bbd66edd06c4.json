@@ -1,0 +1,22 @@
+{
+    "round_id": "d6a03fbb-1c80-49a1-9239-bbd66edd06c4",
+    "draw_title": "Center Parcs – The Second Chance | £2,500 in Prizes",
+    "competition_url": "https://spicycompetitions.co.uk/admin/products/center-parcs-the-second-chance-ps2500-in-prizes",
+    "operator": {
+        "name": "Spicy Competitions",
+        "website": "https://spicycompetitions.rafflex.uk",
+        "company_number": "17495933"
+    },
+    "drand_server_seed": "11768036f9c376e555404ee21cc8db2ea9b5c1f25792f2eafcc5e5f0ec1ba048",
+    "drand_seed_hash": "86b3ba271f2854ea52b58c9c1863e75de9c6efb9be9514d129b5c597b8dcdf9ed8e59acbade3531f8614d610497eb18e",
+    "client_seed": "1797688101863",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1058,
+    "max_tickets": 10000,
+    "combined_hash": "f8a2955d8eab65ea894f55d45cf4afbf9d962d241e80e3d1cbc8c19374944600",
+    "result": "7673",
+    "external_round_id": "34961581",
+    "processing_status": "completed",
+    "created_at": "2026-12-19T13:48:21.000000Z",
+    "revealed_at": "2026-12-19T13:48:27.000000Z"
+}
