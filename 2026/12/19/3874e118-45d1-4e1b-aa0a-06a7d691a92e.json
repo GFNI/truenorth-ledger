@@ -1,0 +1,22 @@
+{
+    "round_id": "3874e118-45d1-4e1b-aa0a-06a7d691a92e",
+    "draw_title": "Merry Moolah",
+    "competition_url": "https://chaotic.co.uk/competition/merry-moolah",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "8193517209edc503c7e71633df6af18606e29e40eec2e98c4f422a1a9cd6bf4c",
+    "drand_seed_hash": "82a2c83e0ea09923c5740ecaf5916ff9d59bab156791acdc2e375b8814ec3c32ff7da4246e1e8e36952baacb28575d53",
+    "client_seed": "1797712819281",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1000,
+    "max_tickets": 1000,
+    "combined_hash": "4dc456fffa84448119fdbb28cc1f3dc72115a6b6b9a2f6545c4f77405e7df17b",
+    "result": "430",
+    "external_round_id": "34969821",
+    "processing_status": "completed",
+    "created_at": "2026-12-19T20:40:19.000000Z",
+    "revealed_at": "2026-12-19T20:40:27.000000Z"
+}
