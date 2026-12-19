@@ -1,0 +1,22 @@
+{
+    "round_id": "fbdc5c34-b2d2-4184-8faa-cda196147989",
+    "draw_title": "🎉🎟️ THE 1P PLINKO CHALLENGE! 🎟️🎉",
+    "competition_url": "https://hiphipprizehub.com/admin/products/the-1p-plinko-challenge",
+    "operator": {
+        "name": "Hip hip prize hub LTD",
+        "website": "https://hiphipprizehub.com",
+        "company_number": "15429137"
+    },
+    "drand_server_seed": "b3ef812cbab145fe72c9b0bc2db10224b42f65c8b8c543ca47184e6132f38da1",
+    "drand_seed_hash": "a0fa0b88c53de0f72ec228f1fd9c45f7072822a1a58979783c15092a74c187883db13a78b824511efc8bd1212d510415",
+    "client_seed": "1797714880167",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 125000,
+    "max_tickets": 125000,
+    "combined_hash": "a56b08ef61d6fc76f485951976f0de9c6e7c41ec81d92758f15cc8bf65993ddb",
+    "result": "56470",
+    "external_round_id": "34970508",
+    "processing_status": "completed",
+    "created_at": "2026-12-19T21:14:40.000000Z",
+    "revealed_at": "2026-12-19T21:14:48.000000Z"
+}
