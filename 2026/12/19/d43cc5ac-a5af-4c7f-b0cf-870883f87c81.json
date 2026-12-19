@@ -1,0 +1,22 @@
+{
+    "round_id": "d43cc5ac-a5af-4c7f-b0cf-870883f87c81",
+    "draw_title": "SATURDAY £600",
+    "competition_url": "https://bountycompetitions.co.uk/admin/products/saturday-ps600",
+    "operator": {
+        "name": "Bounty Competitions",
+        "website": "https://bountycompetitions.co.uk",
+        "company_number": "SC659814"
+    },
+    "drand_server_seed": "edf99ec6c4ae590fa78def03c46e502c5d74d5d5abb134d459f314a1bca0e7b4",
+    "drand_seed_hash": "93976b37e65a06d571cf74766e55e69b658fe5b8c24bc7b0813d7981c812dbad0f8edf64224cc5b910773ce60691943a",
+    "client_seed": "1797704383627",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 7000,
+    "max_tickets": 7000,
+    "combined_hash": "f717eaafe7f42eb077c6f5076f07f18990691f1192dd0b112013fc7349dc5bdc",
+    "result": "360",
+    "external_round_id": "34967009",
+    "processing_status": "completed",
+    "created_at": "2026-12-19T18:19:43.000000Z",
+    "revealed_at": "2026-12-19T18:19:51.000000Z"
+}
