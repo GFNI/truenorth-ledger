@@ -1,0 +1,22 @@
+{
+    "round_id": "42c0fd5e-6a59-4399-aa98-ca9f1b50d4bc",
+    "draw_title": "Santa’s Snack Attack Saturday",
+    "competition_url": "https://luckypupprizes.co.uk/admin/products/santas-snack-attack-saturday",
+    "operator": {
+        "name": "Lucky Pup Prizes Limited",
+        "website": "https://luckypupprizes.co.uk",
+        "company_number": "16808618"
+    },
+    "drand_server_seed": "1c211b0cd3e336c88b2ec0bb1871f3131d83b5551b4734b8e508b820349251ef",
+    "drand_seed_hash": "9748b8926859b97772907b70d534bd45170c0e1e83524b5302a01e3e2dee2624a3d5bf834ed4e0fc266c50fbb69a2c66",
+    "client_seed": "1797705615237",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 56,
+    "max_tickets": 100,
+    "combined_hash": "082ebdf2f4f7f8acd05d95522d0cb10c528cf66e7323158dffa71467e5658405",
+    "result": "61",
+    "external_round_id": "34967419",
+    "processing_status": "completed",
+    "created_at": "2026-12-19T18:40:15.000000Z",
+    "revealed_at": "2026-12-19T18:40:21.000000Z"
+}
