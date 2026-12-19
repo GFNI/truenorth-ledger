@@ -1,0 +1,22 @@
+{
+    "round_id": "ce6fe895-83aa-4689-87b7-85a478497abc",
+    "draw_title": "Follow The Rainbow",
+    "competition_url": "https://chaotic.co.uk/competition/follow-the-rainbow-5938",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "4faaf24fc1dec56353b44f4429f390e1565fc70edcd088d9b5e7eb88f3fb67bd",
+    "drand_seed_hash": "985983140a4b462b62f556186a2478bdc36d04ba2cc5eaa161006098e12b7df55f272974b0fbcdb4b70f664800bab478",
+    "client_seed": "1797712913006",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 2000,
+    "max_tickets": 2000,
+    "combined_hash": "3a18d5690b984b74ce0cbfcd11d364f50bf43af794c646e102a23025178ef7c6",
+    "result": "1051",
+    "external_round_id": "34969852",
+    "processing_status": "completed",
+    "created_at": "2026-12-19T20:41:53.000000Z",
+    "revealed_at": "2026-12-19T20:42:00.000000Z"
+}
