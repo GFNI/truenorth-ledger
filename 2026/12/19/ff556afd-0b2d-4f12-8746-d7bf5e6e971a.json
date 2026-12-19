@@ -1,0 +1,22 @@
+{
+    "round_id": "ff556afd-0b2d-4f12-8746-d7bf5e6e971a",
+    "draw_title": "WIN - FALCON W MAX WINMAU DARTS (AUTO DRAW)",
+    "competition_url": "https://checkoutcompetitions.co.uk/admin/products/win-falcon-w-max-winmau-darts-auto-draw-2",
+    "operator": {
+        "name": "BULLSEYE COMPETITIONS LTD",
+        "website": "https://checkoutcompetitions.co.uk",
+        "company_number": "16496446"
+    },
+    "drand_server_seed": "2bc245502bc8d1a0145492f5a86d2ffd60ec15e06b79040a12bd12e82cb643e6",
+    "drand_seed_hash": "86d3100ebd5b0eb7af2d3dbce7961c23762082d3b0c6ca162fc3b688b410c758598df98688e7c162034d34f3c5e4d83a",
+    "client_seed": "1797720033651",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 83,
+    "max_tickets": 100,
+    "combined_hash": "dc66a33f5b181660ba5043303e688d5d131fd9ce2573c22a633bfa38fb69842b",
+    "result": "9",
+    "external_round_id": "34972225",
+    "processing_status": "completed",
+    "created_at": "2026-12-19T22:40:33.000000Z",
+    "revealed_at": "2026-12-19T22:40:39.000000Z"
+}
