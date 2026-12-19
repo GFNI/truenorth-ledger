@@ -1,0 +1,22 @@
+{
+    "round_id": "32677bc0-7fd2-4941-a142-0881c176ffc2",
+    "draw_title": "🎰 100 For 100 Instant Wins",
+    "competition_url": "https://easylivingcompetitions.co.uk/admin/products/100-for-100-instant-wins-2",
+    "operator": {
+        "name": "ELC Events Ltd",
+        "website": "https://easylivingcompetitions.co.uk",
+        "company_number": "14522361"
+    },
+    "drand_server_seed": "2e95744bc165d28ba6228a9e2a48d65df9232a71fbe6fdac2939709369da8e02",
+    "drand_seed_hash": "b372ace57366c9829f74d2db691f4ff3eaa87628c2e6762a64a5ea9aac094ed9bbff2d05fdefd05e38111e91cca659fc",
+    "client_seed": "1797712096779",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 15999,
+    "max_tickets": 15999,
+    "combined_hash": "2f9e1f419ac3089cab6987bcd65e6ba5acbfb8a62b8d404610c8ad9129779a1c",
+    "result": "3443",
+    "external_round_id": "34969580",
+    "processing_status": "completed",
+    "created_at": "2026-12-19T20:28:16.000000Z",
+    "revealed_at": "2026-12-19T20:28:24.000000Z"
+}
