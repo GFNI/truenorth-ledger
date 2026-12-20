@@ -1,0 +1,22 @@
+{
+    "round_id": "bd5b9a75-5c18-4e5e-9486-26083b0868e5",
+    "draw_title": "ABERDEEN VS MOTHERWELL - MATCH DAY EXPERIENCE FOR 4",
+    "competition_url": "https://acecompetitions.co.uk/admin/products/aberdeen-vs-motherwell",
+    "operator": {
+        "name": "ACE COMPS GROUP LTD",
+        "website": "https://acecompetitions.co.uk",
+        "company_number": "SC686957"
+    },
+    "drand_server_seed": "275b37c844196843832ca8c1f7c920a3ceee1817983e4391df69340c2ad54075",
+    "drand_seed_hash": "ac931eed3f4347d46693d3b7f1160b1a5a72c544262b01aa706c03182b06a9653f9393170f06471bb46df2080f6e0fb3",
+    "client_seed": "1797801426402",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 103,
+    "max_tickets": 250,
+    "combined_hash": "a09744e18c3986e740b3c0ac95a5eb906c5959c7dfbfed17990d1687004b608f",
+    "result": "115",
+    "external_round_id": "34999356",
+    "processing_status": "completed",
+    "created_at": "2026-12-20T21:17:06.000000Z",
+    "revealed_at": "2026-12-20T21:17:12.000000Z"
+}
