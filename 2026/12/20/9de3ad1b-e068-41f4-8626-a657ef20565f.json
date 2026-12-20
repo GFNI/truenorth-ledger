@@ -1,0 +1,22 @@
+{
+    "round_id": "9de3ad1b-e068-41f4-8626-a657ef20565f",
+    "draw_title": "£250 Scratch Card Bundle + instant wins",
+    "competition_url": "https://epiccompetitions.co.uk/admin/products/ps250-scratch-card-bundle-instant-wins",
+    "operator": {
+        "name": "Epic Competitions",
+        "website": "https://epiccompetitions.co.uk",
+        "company_number": "Epic Competitions"
+    },
+    "drand_server_seed": "a422f76e31f91d0965155a7ffd531956791ec211357d69764f806b060dc70f99",
+    "drand_seed_hash": "8c07d6862bf5d5f7aebe50aecc69599dff7f139f35fc4178f7567eea8dfd532d1a2b8e1b912634548b8e36214afe92b8",
+    "client_seed": "1797800598634",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 12000,
+    "max_tickets": 12000,
+    "combined_hash": "38fe4071db634d3c7484905c1da3afcd2036531302bba1994d02360b0be91c43",
+    "result": "4793",
+    "external_round_id": "34999080",
+    "processing_status": "completed",
+    "created_at": "2026-12-20T21:03:18.000000Z",
+    "revealed_at": "2026-12-20T21:03:24.000000Z"
+}
