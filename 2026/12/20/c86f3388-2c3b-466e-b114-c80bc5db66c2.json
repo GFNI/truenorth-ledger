@@ -1,0 +1,22 @@
+{
+    "round_id": "c86f3388-2c3b-466e-b114-c80bc5db66c2",
+    "draw_title": "£200 TESCO VOUCHER",
+    "competition_url": "https://anotheroneraffles.co.uk/admin/products/ps200-tesco-voucher-2",
+    "operator": {
+        "name": "anotherone ltd",
+        "website": "https://anotheroneraffles.co.uk",
+        "company_number": "15002488"
+    },
+    "drand_server_seed": "3ae256d7fa4c50c41d3b6a1785f1a8f5616355122c3a4efdc35d55378010e901",
+    "drand_seed_hash": "8e3bdb04c6398d642d0b70bdc9459846bc905cabc17d59e115fd52458489a58cba3d149a18cfb6c61b016b352c01ec57",
+    "client_seed": "1797801866923",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1779,
+    "max_tickets": 2368,
+    "combined_hash": "a7c8ded84ecd67dd2862dc771e77c433479e5646d0879abd1c6d4e7a2fb0d285",
+    "result": "2024",
+    "external_round_id": "34999503",
+    "processing_status": "completed",
+    "created_at": "2026-12-20T21:24:26.000000Z",
+    "revealed_at": "2026-12-20T21:24:33.000000Z"
+}
