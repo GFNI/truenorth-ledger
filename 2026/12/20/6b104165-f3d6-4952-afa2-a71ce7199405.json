@@ -1,0 +1,22 @@
+{
+    "round_id": "6b104165-f3d6-4952-afa2-a71ce7199405",
+    "draw_title": "Kilted Lucky Dips - 10,000 Prizes to be won - Every Ticket Wins",
+    "competition_url": "https://kiltedcompetitions.co.uk/admin/products/kilted-lucky-dips-10000-prizes-to-be-won-every-ticket-wins-2",
+    "operator": {
+        "name": "Kilted Competitions Limited",
+        "website": "https://kilted.rafflex.uk",
+        "company_number": "Kilted Competitions Limited"
+    },
+    "drand_server_seed": "b5203566d2d077cd234b66a8142396c0e50c687b8388a3b07468e698ef3374e1",
+    "drand_seed_hash": "a24d0e880efa594c2f4b2b10d7da4a5fa2a9fea04779fe4012d08e0a4875a7229972efb76baac66b716414c0e6ec1957",
+    "client_seed": "1797801074450",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1190,
+    "max_tickets": 10000,
+    "combined_hash": "261c6fe6da9ea5a3ab443c9cab060510fd93078b760f5beca162f0ffb697f237",
+    "result": "1383",
+    "external_round_id": "34999239",
+    "processing_status": "completed",
+    "created_at": "2026-12-20T21:11:14.000000Z",
+    "revealed_at": "2026-12-20T21:11:21.000000Z"
+}
