@@ -1,0 +1,22 @@
+{
+    "round_id": "ae6c5eca-fa2a-43e8-a944-8b299058667e",
+    "draw_title": "LIVE GAMES ENTRY",
+    "competition_url": "https://spin2wincompetitions.co.uk/admin/products/live-games-entry-2",
+    "operator": {
+        "name": "Spin2wincompetitions",
+        "website": "https://spin2wincompetitions.co.uk",
+        "company_number": "16414401"
+    },
+    "drand_server_seed": "1c304bee8c0bbd65324df4074b1fcd5cae780a6ca2f984f3f0bac5cf8b0f4960",
+    "drand_seed_hash": "b270b198b92e42320e409146fb3eb2920d983b44465c69919a12539122dad733318c86018f3a79102ab137d6402797ca",
+    "client_seed": "1797790218425",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 49,
+    "max_tickets": 100,
+    "combined_hash": "dec893603a72ee93b8b6ba39cc7030737e00aedfddca5fe339baf7adaa211b81",
+    "result": "51",
+    "external_round_id": "34995620",
+    "processing_status": "completed",
+    "created_at": "2026-12-20T18:10:18.000000Z",
+    "revealed_at": "2026-12-20T18:10:24.000000Z"
+}
