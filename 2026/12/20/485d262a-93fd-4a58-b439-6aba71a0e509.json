@@ -1,0 +1,22 @@
+{
+    "round_id": "485d262a-93fd-4a58-b439-6aba71a0e509",
+    "draw_title": "Stocking Stuffers - Celebrations 30th ETB",
+    "competition_url": "https://bestoddsuk.co.uk/admin/products/stocking-stuffers-celebrations-30th-etb",
+    "operator": {
+        "name": "Best Odds Uk Ltd",
+        "website": "https://bestoddsuk.co.uk",
+        "company_number": "17500404"
+    },
+    "drand_server_seed": "e523ce0df2203fa2f44814b4ad0d84e85798da7182f381b7cccb2dcf13324c86",
+    "drand_seed_hash": "a99f111cb70849282431d98dfe963b97210e328f3c8d4e9c4855ba3394ca171b6469c41d8e30a6684de5eb51d8e50b6a",
+    "client_seed": "1797799709878",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 2000,
+    "max_tickets": 2000,
+    "combined_hash": "b0789f0d585f4cf7d746efc7d7b5b59cf9117eda96c4a923a207426dea62aaf3",
+    "result": "929",
+    "external_round_id": "34998784",
+    "processing_status": "completed",
+    "created_at": "2026-12-20T20:48:29.000000Z",
+    "revealed_at": "2026-12-20T20:48:36.000000Z"
+}
