@@ -1,0 +1,22 @@
+{
+    "round_id": "74a831e2-7659-4608-a807-d68f584c82d1",
+    "draw_title": "25K Bonkers Bingo",
+    "competition_url": "https://epiccompetitions.co.uk/admin/products/25k-bonkers-bingo-14",
+    "operator": {
+        "name": "Epic Competitions",
+        "website": "https://epiccompetitions.co.uk",
+        "company_number": "Epic Competitions"
+    },
+    "drand_server_seed": "0a0dd427cd123431c028d28cba27e8005c7cefd1890d535dce4cac1ea51c5f99",
+    "drand_seed_hash": "80ca0175ff26d5606c655438544d27d1943ba8ea505113e778a6287eccd29cf8dabcdaa708635b450f2505a456695918",
+    "client_seed": "1797801327832",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 25489,
+    "max_tickets": 208000,
+    "combined_hash": "f05934498692c4163ca1149ba77b6c293aa35cf0a3331f8c8678043ed075ecf9",
+    "result": "135665",
+    "external_round_id": "34999323",
+    "processing_status": "completed",
+    "created_at": "2026-12-20T21:15:27.000000Z",
+    "revealed_at": "2026-12-20T21:15:33.000000Z"
+}
