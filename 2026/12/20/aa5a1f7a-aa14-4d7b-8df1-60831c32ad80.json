@@ -1,0 +1,22 @@
+{
+    "round_id": "aa5a1f7a-aa14-4d7b-8df1-60831c32ad80",
+    "draw_title": "Cheeky Elves Christmas Stash",
+    "competition_url": "https://winandgrin.co.uk/admin/products/cheeky-elves-christmas-stash",
+    "operator": {
+        "name": "WINANDGRIN LTD",
+        "website": "https://winandgrin.co.uk",
+        "company_number": "15970727"
+    },
+    "drand_server_seed": "96472f2b6d6ce0367b1730def332bc87ea1edb552d80a0d427278109c55da328",
+    "drand_seed_hash": "b5e4e3567198cbee47978c75e7f8063fce9c9ab6cbb84a7b4d49cd6c552dc567474aa68d53d7649dd44768d84ca366a4",
+    "client_seed": "1797798878074",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 15907,
+    "max_tickets": 20000,
+    "combined_hash": "6e1f2aad9e420766c343e048f7c7ef5504b3a8309b9afa993c66c04477a88548",
+    "result": "18927",
+    "external_round_id": "34998507",
+    "processing_status": "completed",
+    "created_at": "2026-12-20T20:34:38.000000Z",
+    "revealed_at": "2026-12-20T20:34:45.000000Z"
+}
