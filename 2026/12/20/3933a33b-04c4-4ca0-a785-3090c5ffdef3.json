@@ -1,0 +1,22 @@
+{
+    "round_id": "3933a33b-04c4-4ca0-a785-3090c5ffdef3",
+    "draw_title": "Win a Luxury Getaway for Two at Beautiful Banchory Lodge",
+    "competition_url": "https://kiltedcompetitions.co.uk/admin/products/win-a-luxury-getaway-for-two-at-beautiful-banchory-lodge-4",
+    "operator": {
+        "name": "Kilted Competitions Limited",
+        "website": "https://kilted.rafflex.uk",
+        "company_number": "Kilted Competitions Limited"
+    },
+    "drand_server_seed": "8b92f60c49d848c176b36fd9689d84157fe94d0ec46e298cf831177a6db4edac",
+    "drand_seed_hash": "8ace9c30fe588af3aa23444020fd92c9ac643c76c2f7135622900425efe24db6147654a34c3f4d8c76191c58a4d85cef",
+    "client_seed": "1797800782379",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 300,
+    "max_tickets": 300,
+    "combined_hash": "331ff598dcd43f8754dc92b809f58362e598121816b26d5de19661a656c1de02",
+    "result": "240",
+    "external_round_id": "34999142",
+    "processing_status": "completed",
+    "created_at": "2026-12-20T21:06:22.000000Z",
+    "revealed_at": "2026-12-20T21:06:30.000000Z"
+}
