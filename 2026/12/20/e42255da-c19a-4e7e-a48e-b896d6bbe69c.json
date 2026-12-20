@@ -1,0 +1,22 @@
+{
+    "round_id": "e42255da-c19a-4e7e-a48e-b896d6bbe69c",
+    "draw_title": "Santa's Gonna Be Skint",
+    "competition_url": "https://bestoddsuk.co.uk/admin/products/santas-gonna-be-skint",
+    "operator": {
+        "name": "Best Odds Uk Ltd",
+        "website": "https://bestoddsuk.co.uk",
+        "company_number": "17500404"
+    },
+    "drand_server_seed": "d265140a865d98c660a6d805afb672d8cf48d3828ec647bff1a6111717bb5612",
+    "drand_seed_hash": "885a10169846179c89c1bd82d0cb135dc9638f42691a352d7b25596940885366afd481b8ed5b39af3a282a2b9def1b03",
+    "client_seed": "1797800062993",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 161188,
+    "max_tickets": 250000,
+    "combined_hash": "d9f6275aae58667f0016e27a08fd89e681782823a18a732cac7b7e1a32022e57",
+    "result": "68538",
+    "external_round_id": "34998902",
+    "processing_status": "completed",
+    "created_at": "2026-12-20T20:54:23.000000Z",
+    "revealed_at": "2026-12-20T20:54:30.000000Z"
+}
