@@ -1,0 +1,22 @@
+{
+    "round_id": "947100ae-1e2c-4f2c-a633-62d3a0059658",
+    "draw_title": "WIN 50 TICKETS INTO OUR £5,000 NEW YEAR'S EVE CASH COMPETITION! comp#2",
+    "competition_url": "https://redhotraffles.co.uk/admin/products/win-50-tickets-into-our-ps5000-new-years-eve-cash-competition-comp2",
+    "operator": {
+        "name": "Red Hot Raffles Ltd",
+        "website": "https://redhotraffles.rafflex.uk",
+        "company_number": "13853424"
+    },
+    "drand_server_seed": "29f5a48165167d3579a96b546440053bccd5c53b906e0f58625804ac08dbf769",
+    "drand_seed_hash": "a4cdfd1fb384ab0e86d6f28a7b6e9e0904d5d1241d53b9e3584f04d431c839c9ed88d20a406c56f3569e8aa24ce322f9",
+    "client_seed": "1797803794741",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 15000,
+    "max_tickets": 15000,
+    "combined_hash": "57354f0b6e31d41f1f70c9652ca39d89ff4b28274f027ab0e47370ee9a471a6a",
+    "result": "5376",
+    "external_round_id": "35000146",
+    "processing_status": "completed",
+    "created_at": "2026-12-20T21:56:34.000000Z",
+    "revealed_at": "2026-12-20T21:56:42.000000Z"
+}
