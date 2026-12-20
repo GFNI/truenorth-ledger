@@ -1,0 +1,22 @@
+{
+    "round_id": "bf684e13-3e70-4a9f-bff4-2b17c41d5968",
+    "draw_title": "2p Money Madness",
+    "competition_url": "https://ecnicompetitions.com/admin/products/2p-money-madness-3",
+    "operator": {
+        "name": "ecni competitions",
+        "website": "https://ecnicompetitions.com",
+        "company_number": "ni726050"
+    },
+    "drand_server_seed": "5f467dcba663be00b24970d12fe65024f9d7a96efe070aef579d30a9c7abaa98",
+    "drand_seed_hash": "95675b41c506e656b618f852cf09658316aec6bb954aed443ed413fed69c6eca22ea912085a2a563ec2b2b4a350c4aeb",
+    "client_seed": "1797804151668",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 63697,
+    "max_tickets": 649999,
+    "combined_hash": "bd83b111be1fd4d6bbe461e0041d88ef8733542135b60f498c1b3165b01fc1fc",
+    "result": "446726",
+    "external_round_id": "35000265",
+    "processing_status": "completed",
+    "created_at": "2026-12-20T22:02:31.000000Z",
+    "revealed_at": "2026-12-20T22:02:39.000000Z"
+}
