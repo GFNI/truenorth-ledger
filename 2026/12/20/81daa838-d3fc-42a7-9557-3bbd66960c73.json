@@ -1,0 +1,22 @@
+{
+    "round_id": "81daa838-d3fc-42a7-9557-3bbd66960c73",
+    "draw_title": "£500 Christmas Cash",
+    "competition_url": "https://expcomps.com/admin/products/ps500-christmas-cash",
+    "operator": {
+        "name": "EXP COMETITIONS LIMITED",
+        "website": "https://expcomps.com",
+        "company_number": "16756912"
+    },
+    "drand_server_seed": "2becd7e8d203a7192afd2b220478f2d7e9c758ccc85314a1b9d902239691e121",
+    "drand_seed_hash": "a118d5b0d8f6f5908f9ad496f7d8d3e39b18850112b1e215751a05e12fa4652b0b02d2a87010d97bbc81d3b4f88ccb5a",
+    "client_seed": "1797802685598",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1830,
+    "max_tickets": 4990,
+    "combined_hash": "eb9b507d3edecf485f865d96ec90f6928864ca14abeb81f88a891fb7db51d122",
+    "result": "3086",
+    "external_round_id": "34999776",
+    "processing_status": "completed",
+    "created_at": "2026-12-20T21:38:05.000000Z",
+    "revealed_at": "2026-12-20T21:38:12.000000Z"
+}
