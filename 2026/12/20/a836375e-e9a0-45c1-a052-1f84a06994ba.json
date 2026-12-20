@@ -1,0 +1,22 @@
+{
+    "round_id": "a836375e-e9a0-45c1-a052-1f84a06994ba",
+    "draw_title": "A9 Festive Slots",
+    "competition_url": "https://a9competitions.co.uk/admin/products/a9-festive-slots",
+    "operator": {
+        "name": "A9 Competitions Ltd",
+        "website": "https://a9competitions.co.uk",
+        "company_number": "SC729793"
+    },
+    "drand_server_seed": "12a32b9d31f68280cd9fb97d3991c2756a79437cabaf50d7639decf9a381d414",
+    "drand_seed_hash": "82018e78316d8b877123204d9e3f128c22de10b8372aa13a912549a59732127c743e5cd2675ba8195bd6d47822d44f07",
+    "client_seed": "1797802405553",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1705,
+    "max_tickets": 7499,
+    "combined_hash": "0cf6a372469637d1ba24a37860f161abd859f356e919d54a437d6d1118ab9a79",
+    "result": "4461",
+    "external_round_id": "34999683",
+    "processing_status": "completed",
+    "created_at": "2026-12-20T21:33:25.000000Z",
+    "revealed_at": "2026-12-20T21:33:33.000000Z"
+}
