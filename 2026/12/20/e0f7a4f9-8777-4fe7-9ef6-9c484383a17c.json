@@ -1,0 +1,22 @@
+{
+    "round_id": "e0f7a4f9-8777-4fe7-9ef6-9c484383a17c",
+    "draw_title": "1878 FULL GOLD SOVEREIGN OR £700 CASH + 10 SILVER INSTANT WINS",
+    "competition_url": "https://goldbankcomps.co.uk/admin/products/1878-full-gold-sovereign-or-ps700-cash-10-silver-instant-wins",
+    "operator": {
+        "name": "JWE Competitions Limited",
+        "website": "https://www.goldbankcomps.co.uk",
+        "company_number": "16174576"
+    },
+    "drand_server_seed": "5fbf5054679ba770ad837c84a5469f9eadfae49021f098a83b0dae7c48ebab8d",
+    "drand_seed_hash": "91f3292d4d39c072111d7e0b2f600d20142bd7371317f1cffdac5c149b3e0327e34b384cd785be46757dd24b15e7517a",
+    "client_seed": "1797800736157",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 601,
+    "max_tickets": 1000,
+    "combined_hash": "9a393e9e1991b0323802ea64ffe04c3405091933628ee63c28ff5019eb784164",
+    "result": "107",
+    "external_round_id": "34999126",
+    "processing_status": "completed",
+    "created_at": "2026-12-20T21:05:36.000000Z",
+    "revealed_at": "2026-12-20T21:05:42.000000Z"
+}
