@@ -1,0 +1,22 @@
+{
+    "round_id": "abca9d74-f28f-4f32-89d3-b4953da8e887",
+    "draw_title": "£1,000 XMAS VOUCHER BUNDLE",
+    "competition_url": "https://epiccompetitions.co.uk/admin/products/ps1000-xmas-voucher-bundle-3",
+    "operator": {
+        "name": "Epic Competitions",
+        "website": "https://epiccompetitions.co.uk",
+        "company_number": "Epic Competitions"
+    },
+    "drand_server_seed": "701df9212fc5803720a3e2c21454842e876be615f39a95e5ebfe856c97d97fc7",
+    "drand_seed_hash": "b25b016e377dc0f3db94d29830396d6e40f801a536fb6a0eb155d64ebf7605918f5add5c0fa1c7e4684e5bdffe1b59bd",
+    "client_seed": "1797801172126",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 9525,
+    "max_tickets": 10000,
+    "combined_hash": "e93912798d391c4d0134e2a4cde9295064c2bfd5268e91090bf54c12a0400050",
+    "result": "7610",
+    "external_round_id": "34999272",
+    "processing_status": "completed",
+    "created_at": "2026-12-20T21:12:52.000000Z",
+    "revealed_at": "2026-12-20T21:13:00.000000Z"
+}
