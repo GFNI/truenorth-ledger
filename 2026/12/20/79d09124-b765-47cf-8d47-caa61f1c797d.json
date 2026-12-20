@@ -1,0 +1,22 @@
+{
+    "round_id": "79d09124-b765-47cf-8d47-caa61f1c797d",
+    "draw_title": "CHATTER CRACKER #10",
+    "competition_url": "https://odpcompetitions.com/admin/products/chatter-cracker-10",
+    "operator": {
+        "name": "ODP Competitions",
+        "website": "https://odpcompetitions.com",
+        "company_number": "16160056"
+    },
+    "drand_server_seed": "e38aba6fd722583df8fe019262a651bb9e1b38535412f4a53a5d73ffb50f10e0",
+    "drand_seed_hash": "95d75e153d02bc9442dbd36b0bb8b462cefd08ad8d6f8c10855a152e61d8affe501e29f0e3d31e29181f2cc9c8938b0d",
+    "client_seed": "1797763511997",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 100,
+    "max_tickets": 100,
+    "combined_hash": "8e0b518eefeb023f6a93104c9ec53b0e9d3ca4f4c82deb689bdb043017550a90",
+    "result": "47",
+    "external_round_id": "34986718",
+    "processing_status": "completed",
+    "created_at": "2026-12-20T10:45:12.000000Z",
+    "revealed_at": "2026-12-20T10:45:18.000000Z"
+}
