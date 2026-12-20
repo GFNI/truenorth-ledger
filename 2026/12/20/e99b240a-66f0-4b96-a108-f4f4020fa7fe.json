@@ -1,0 +1,22 @@
+{
+    "round_id": "e99b240a-66f0-4b96-a108-f4f4020fa7fe",
+    "draw_title": "£250 Christmas Cash!",
+    "competition_url": "https://woldscompetitions.co.uk/admin/products/ps250-christmas-cash",
+    "operator": {
+        "name": "Wolds Competitions Ltd",
+        "website": "https://woldscompetitions.co.uk",
+        "company_number": "16194134"
+    },
+    "drand_server_seed": "415c9b9796fb04327a46a274c59a61bff24f567b646803c94d30d46a70129521",
+    "drand_seed_hash": "ad41806d915d47cbcd045edb51ef2728eb960d9b60621be45954cd569fd7d97779eed1717e0039b0a3ba42e5563f9872",
+    "client_seed": "1797798597256",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 293,
+    "max_tickets": 500,
+    "combined_hash": "8e908f9d4c90ee129799398c12b72e59cc2614b8d41db209f781f801fbc31c8a",
+    "result": "67",
+    "external_round_id": "34998413",
+    "processing_status": "completed",
+    "created_at": "2026-12-20T20:29:57.000000Z",
+    "revealed_at": "2026-12-20T20:30:03.000000Z"
+}
