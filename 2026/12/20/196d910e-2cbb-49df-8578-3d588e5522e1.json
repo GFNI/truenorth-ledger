@@ -1,0 +1,22 @@
+{
+    "round_id": "196d910e-2cbb-49df-8578-3d588e5522e1",
+    "draw_title": "Lagavulin Distillery Exclusive 13 Year Old",
+    "competition_url": "https://thewhiskyconnection.com/admin/products/lagavulin-distillery-exclusive-13-year-old",
+    "operator": {
+        "name": "The Whisky Connection",
+        "website": "https://thewhiskyconnection.com",
+        "company_number": "SC866375"
+    },
+    "drand_server_seed": "5a99554b11c96c737a89af0ff1d3041fb3a6780be53658564047095aacaea442",
+    "drand_seed_hash": "8620c48852fcd983a6cc9fe2f46d1ab71f558c4d31b973bfb801ea72de01ee0aceada677c1894b6adf3e9b40c4a9de4a",
+    "client_seed": "1797801095626",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 954,
+    "max_tickets": 2000,
+    "combined_hash": "c421cfa502a8aa17f1dc6e9d7975c5f999b4c8756eb5e8b3012bbf227aa8bb0f",
+    "result": "1237",
+    "external_round_id": "34999246",
+    "processing_status": "completed",
+    "created_at": "2026-12-20T21:11:35.000000Z",
+    "revealed_at": "2026-12-20T21:11:42.000000Z"
+}
