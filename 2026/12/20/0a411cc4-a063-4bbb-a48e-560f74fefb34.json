@@ -1,0 +1,22 @@
+{
+    "round_id": "0a411cc4-a063-4bbb-a48e-560f74fefb34",
+    "draw_title": "50g Silver Bar",
+    "competition_url": "https://woldscompetitions.co.uk/admin/products/50g-silver-bar-2",
+    "operator": {
+        "name": "Wolds Competitions Ltd",
+        "website": "https://woldscompetitions.co.uk",
+        "company_number": "16194134"
+    },
+    "drand_server_seed": "dd527bcdd986ebf2187e22b9beb6d7434f775cc17ae8c7ac2e3ebe5ac7ef6dc3",
+    "drand_seed_hash": "ac75bb5981ae6105ca192d173a4bcadcdf95160a82ed9984f9b1d27c53ecb4eeddc13ff9a97e77d1dfc318f3e9c35fe1",
+    "client_seed": "1797798465014",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 161,
+    "max_tickets": 300,
+    "combined_hash": "8975fefc1ae3cc123666fc48339093d918c4dbaaeb0f0e0983635ddfd69be082",
+    "result": "266",
+    "external_round_id": "34998369",
+    "processing_status": "completed",
+    "created_at": "2026-12-20T20:27:45.000000Z",
+    "revealed_at": "2026-12-20T20:27:51.000000Z"
+}
