@@ -1,0 +1,22 @@
+{
+    "round_id": "3b88b54a-77d3-4ff0-a6b3-9cdcd7d65abb",
+    "draw_title": "BIG Blizzard 250,000 Wns | 5p Entry + £250 End Prize",
+    "competition_url": "https://dreamtechcompetitions.co.uk/admin/products/big-blizzard-250000-wns-5p-entry-ps250-end-prize",
+    "operator": {
+        "name": "DreamTech Competitions Ltd",
+        "website": "https://dreamtechcompetitions.co.uk",
+        "company_number": "11789110"
+    },
+    "drand_server_seed": "364398ac07ac38c7fc6e68ba9f669a6f773e5b6cfe12e9e761e9d0aa0cb5de33",
+    "drand_seed_hash": "89273a7906e03deffa76455410568a65046a06f6cdf183b40933c6aedcf2ee7d97fa7d7ef1b313debdeae6c834e6fa43",
+    "client_seed": "1797799404666",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 89362,
+    "max_tickets": 1000000,
+    "combined_hash": "e5a805a8a6ca7441fec6f7f19419703715ee5ea03f313aeb9460c6eaf44832ce",
+    "result": "943206",
+    "external_round_id": "34998682",
+    "processing_status": "completed",
+    "created_at": "2026-12-20T20:43:24.000000Z",
+    "revealed_at": "2026-12-20T20:43:30.000000Z"
+}
