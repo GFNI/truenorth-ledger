@@ -1,0 +1,22 @@
+{
+    "round_id": "e4d8d1f5-bb1a-4305-b86d-6331acc32f21",
+    "draw_title": "Ford Orion",
+    "competition_url": "https://retroshite.com/competition/ford-orion-2",
+    "operator": {
+        "name": "Unit Road Creative LTD",
+        "website": "https://retroshite.com/",
+        "company_number": "SC818301"
+    },
+    "drand_server_seed": "eb0ba71a4f109bc5f472b1bee7169b821ecf68674478fcfb66d08e8635df2644",
+    "drand_seed_hash": "b5b28ddef85f2a070b823aa4e486838cdac30ed8dadcdd23c7ec8ea77460759ee74aa04dab308157d8c721f60c68fafe",
+    "client_seed": "1797801645712",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1,
+    "max_tickets": 2968,
+    "combined_hash": "31be257aa49240463bf425a0c5000acc51b406970155e48c3c4ea398bb8548e4",
+    "result": "2658",
+    "external_round_id": "34999429",
+    "processing_status": "completed",
+    "created_at": "2026-12-20T21:20:45.000000Z",
+    "revealed_at": "2026-12-20T21:20:55.000000Z"
+}
