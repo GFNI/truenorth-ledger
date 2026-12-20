@@ -1,0 +1,22 @@
+{
+    "round_id": "95deace6-9915-4d2f-b0ae-2c42fb5ee542",
+    "draw_title": "AIRPODS 5",
+    "competition_url": "https://epiccompetitions.co.uk/admin/products/airpods-5",
+    "operator": {
+        "name": "Epic Competitions",
+        "website": "https://epiccompetitions.co.uk",
+        "company_number": "Epic Competitions"
+    },
+    "drand_server_seed": "0ae3d7fddcea5ae4781d0634f0a2b6aa996a0d2c9cfc76a041411a1bd1138341",
+    "drand_seed_hash": "8b864db8707d3dc47489691bae1db1db78fcd8b2c052d7304da13a487d4e47607a52abe23681747115a2b8da6a41cd74",
+    "client_seed": "1797800503999",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1953,
+    "max_tickets": 6000,
+    "combined_hash": "20234e1c0cdafe68e5eedd9cd54c6622436ab865e702221c2971887fb40fa538",
+    "result": "849",
+    "external_round_id": "34999049",
+    "processing_status": "completed",
+    "created_at": "2026-12-20T21:01:44.000000Z",
+    "revealed_at": "2026-12-20T21:01:51.000000Z"
+}
