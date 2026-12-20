@@ -1,0 +1,22 @@
+{
+    "round_id": "5801c15a-670e-4049-a435-8c5068de017f",
+    "draw_title": "🎄 1066 Christmas Site Credit Spectacular — £1,000 Prize Pool + 3 FOR 2!",
+    "competition_url": "https://1066competitions.co.uk/admin/products/1066-christmas-site-credit-spectacular-ps1000-prize-pool-3-for-2",
+    "operator": {
+        "name": "1066 Competitions LTD",
+        "website": "https://1066competitions.co.uk",
+        "company_number": "15124408"
+    },
+    "drand_server_seed": "90d755de9493a20a9e90e2a401f97d73163eed54b4f9d2cab72db3ee1a82408d",
+    "drand_seed_hash": "a83f13fe4d21008b38e6a2a3724939d3cfc7adafcc095f82940688c73a320a72ad576244c63895e9cf92b329d925188a",
+    "client_seed": "1797806233304",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 3000,
+    "max_tickets": 3000,
+    "combined_hash": "c8223c9edf36cd2afa9ea556becaff690113cf311d42954e13c86958851b9c87",
+    "result": "2193",
+    "external_round_id": "35000959",
+    "processing_status": "completed",
+    "created_at": "2026-12-20T22:37:13.000000Z",
+    "revealed_at": "2026-12-20T22:37:21.000000Z"
+}
