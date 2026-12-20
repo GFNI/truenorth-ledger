@@ -1,0 +1,22 @@
+{
+    "round_id": "8547c833-1c56-4d0c-8bfb-101b22a435f4",
+    "draw_title": "£20,000 TAX FREE CASH",
+    "competition_url": "https://epiccompetitions.co.uk/admin/products/ps20000-tax-free-cash",
+    "operator": {
+        "name": "Epic Competitions",
+        "website": "https://epiccompetitions.co.uk",
+        "company_number": "Epic Competitions"
+    },
+    "drand_server_seed": "b5136cfae5757d033d673b0f805dce37c582f7bc2e8441e253c375285ab5bcc1",
+    "drand_seed_hash": "922c35cd8b8ef9082ef472b23d0e67f269623b0ba9c09dfa96571d0a40fd948a3a93989d60ac88d14a2a76862db51d53",
+    "client_seed": "1797801774666",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 334129,
+    "max_tickets": 350000,
+    "combined_hash": "625f77a8398c9b8f63052ebf889986aef37d274e68f31bd4d5832b10852d7026",
+    "result": "145491",
+    "external_round_id": "34999472",
+    "processing_status": "completed",
+    "created_at": "2026-12-20T21:22:54.000000Z",
+    "revealed_at": "2026-12-20T21:23:00.000000Z"
+}
