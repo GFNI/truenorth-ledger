@@ -1,0 +1,22 @@
+{
+    "round_id": "67808434-28e6-40e8-8ad6-6296f87783a3",
+    "draw_title": "1080p Drone w/Remote",
+    "competition_url": "https://woldscompetitions.co.uk/admin/products/1080p-drone-wremote-2",
+    "operator": {
+        "name": "Wolds Competitions Ltd",
+        "website": "https://woldscompetitions.co.uk",
+        "company_number": "16194134"
+    },
+    "drand_server_seed": "25be5eaf67267a1cfbf5040c9d41d8948e14fba98f57fd626c3fd6bd6767e59a",
+    "drand_seed_hash": "8d023758cde71f5362086a231c7cc335d349be428217079a2d2e114a232cfe0098585ad357cfaa6ac31f3c454998912d",
+    "client_seed": "1797798201533",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 83,
+    "max_tickets": 330,
+    "combined_hash": "c260cdce27e8c38118e9d11fbd46a1defa650c2fa102ff3aa5b2c0e5b254a359",
+    "result": "267",
+    "external_round_id": "34998281",
+    "processing_status": "completed",
+    "created_at": "2026-12-20T20:23:21.000000Z",
+    "revealed_at": "2026-12-20T20:23:27.000000Z"
+}
