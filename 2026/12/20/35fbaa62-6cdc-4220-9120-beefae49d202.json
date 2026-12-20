@@ -1,0 +1,22 @@
+{
+    "round_id": "35fbaa62-6cdc-4220-9120-beefae49d202",
+    "draw_title": "Daily Giveaway - Ninja Blast Blender",
+    "competition_url": "https://allstarprizes.co.uk/admin/products/daily-giveaway-ninja-blast-blender-5",
+    "operator": {
+        "name": "All Star Prizes Limited",
+        "website": "https://allstar.rafflex.uk",
+        "company_number": "13128010"
+    },
+    "drand_server_seed": "37eae6578fd8835591b57d5aaf406c4eb6416085c0b7d707a96d77cbeb782d9f",
+    "drand_seed_hash": "8e0a2872b7f1287f23a03da85323b8a4d9a31d630d13adfa3ffb1f3216497919db0a75e147b0c56aa122122fa231bc19",
+    "client_seed": "1797725358698",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 2,
+    "max_tickets": 2000,
+    "combined_hash": "027530073b124f75ee9cf629a52e9f0f36bda4e7144dd054ae1df5bd2aaafac0",
+    "result": "195",
+    "external_round_id": "34974000",
+    "processing_status": "completed",
+    "created_at": "2026-12-20T00:09:18.000000Z",
+    "revealed_at": "2026-12-20T00:09:24.000000Z"
+}
