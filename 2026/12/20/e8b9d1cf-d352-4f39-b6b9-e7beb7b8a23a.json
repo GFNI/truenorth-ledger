@@ -1,0 +1,22 @@
+{
+    "round_id": "e8b9d1cf-d352-4f39-b6b9-e7beb7b8a23a",
+    "draw_title": "🦖 Dominozilla Instant Wins",
+    "competition_url": "https://easylivingcompetitions.co.uk/admin/products/dominozilla-instant-wins",
+    "operator": {
+        "name": "ELC Events Ltd",
+        "website": "https://easylivingcompetitions.co.uk",
+        "company_number": "14522361"
+    },
+    "drand_server_seed": "c41c15b76b2892c7421b34b3be7e3f2cd089e3e5c7d4be3a98209a00cb077067",
+    "drand_seed_hash": "b208c0558cc1e1ce8b86079af071e0021949a2b4fcdaf362698bee8fc63ad55a77dbebdfb7b8a6b268027a929fbc0010",
+    "client_seed": "1797797972634",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 4620,
+    "max_tickets": 9999,
+    "combined_hash": "41fc07aaaf52911ec4b4730c67f86562377b48819aca9d2e66728416293854c4",
+    "result": "5343",
+    "external_round_id": "34998205",
+    "processing_status": "completed",
+    "created_at": "2026-12-20T20:19:32.000000Z",
+    "revealed_at": "2026-12-20T20:19:39.000000Z"
+}
