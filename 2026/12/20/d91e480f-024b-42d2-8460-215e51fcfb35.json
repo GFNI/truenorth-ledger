@@ -1,0 +1,22 @@
+{
+    "round_id": "d91e480f-024b-42d2-8460-215e51fcfb35",
+    "draw_title": "🎄 Marv’s Christmas Cracker Weekend Away 🎁",
+    "competition_url": "https://marvalouscompetitions.co.uk/admin/products/marvs-christmas-cracker-weekend-away",
+    "operator": {
+        "name": "Marvalous Competitions LTD",
+        "website": "https://marvalouscompetitions.co.uk",
+        "company_number": "16752993"
+    },
+    "drand_server_seed": "bd660b3b28af28fde90e3feef75cf4c368bd7790348127bb8a9db4a984e286db",
+    "drand_seed_hash": "89db3dc60a4769b2f0eef772cb51d25cd42a264ff308c6160ff211015c49f5d4e8630c7c785a17118481bf2d6901b2fa",
+    "client_seed": "1797775894746",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 85383,
+    "max_tickets": 400000,
+    "combined_hash": "8f708e2dbdd90db90ad6da1a3361587554efd28c93034e56f2d8bcbc3c7c128f",
+    "result": "309648",
+    "external_round_id": "34990846",
+    "processing_status": "completed",
+    "created_at": "2026-12-20T14:11:34.000000Z",
+    "revealed_at": "2026-12-20T14:11:42.000000Z"
+}
