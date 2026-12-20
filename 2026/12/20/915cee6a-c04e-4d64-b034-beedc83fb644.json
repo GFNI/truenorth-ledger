@@ -1,0 +1,22 @@
+{
+    "round_id": "915cee6a-c04e-4d64-b034-beedc83fb644",
+    "draw_title": "🦌 Reindeer Riches 🦌",
+    "competition_url": "https://spin2wincompetitions.co.uk/admin/products/christmas-slot1",
+    "operator": {
+        "name": "Spin2wincompetitions",
+        "website": "https://spin2wincompetitions.co.uk",
+        "company_number": "16414401"
+    },
+    "drand_server_seed": "d63cad13e7ce4b08bf6c610e64e1b04245d64421cdd40a2c869f17edc1b3c8f7",
+    "drand_seed_hash": "a60ead2e67fa1fb21285bef7f1be8cb36edc7ca629015564fd907e7443b549a7a5b73ff4a49473ab382087a2540fa2d6",
+    "client_seed": "1797801385824",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 33033,
+    "max_tickets": 92500,
+    "combined_hash": "3bde6017c1d58fbe009f69432feb8cf28a2bc8d7a5069e8ccc556a29e1de4f8a",
+    "result": "24316",
+    "external_round_id": "34999343",
+    "processing_status": "completed",
+    "created_at": "2026-12-20T21:16:25.000000Z",
+    "revealed_at": "2026-12-20T21:16:33.000000Z"
+}
