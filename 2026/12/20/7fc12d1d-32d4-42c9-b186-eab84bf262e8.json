@@ -1,0 +1,22 @@
+{
+    "round_id": "7fc12d1d-32d4-42c9-b186-eab84bf262e8",
+    "draw_title": "Mystery Graded Card Plinko! #2",
+    "competition_url": "https://collectiblecompetitions.co.uk/admin/products/mystery-graded-card-plinko-2-2",
+    "operator": {
+        "name": "Collectible Competitions LTD",
+        "website": "https://collectiblecompetitions.co.uk",
+        "company_number": "15470913"
+    },
+    "drand_server_seed": "faa78232a9fa2a5ca2f323e8dd61af8ca2d909ba8fccb855ddcc0a6d3905f197",
+    "drand_seed_hash": "863510f0e1293fc9dabe9d837895079de7a7c66599b43bcd4e472845e4d2efc79aed43dc913afa3d6aef1e14b9850e98",
+    "client_seed": "1797799498216",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 37303,
+    "max_tickets": 175000,
+    "combined_hash": "447683a20ff6df55ce0f84665e7c6161aeb6afcee064d2545acb9c24e9f8983b",
+    "result": "24485",
+    "external_round_id": "34998714",
+    "processing_status": "completed",
+    "created_at": "2026-12-20T20:44:58.000000Z",
+    "revealed_at": "2026-12-20T20:45:06.000000Z"
+}
