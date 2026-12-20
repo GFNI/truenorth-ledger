@@ -1,0 +1,22 @@
+{
+    "round_id": "baeddbf6-a7dc-4895-ab39-effad181d95d",
+    "draw_title": "FIND A £500 SANTA (Child Draw)",
+    "competition_url": "https://lakedistrictgiveaways.co.uk/competition/find-a-500-santa",
+    "operator": {
+        "name": "Lake District Giveaways",
+        "website": "https://lakedistrictgiveaways.co.uk",
+        "company_number": "14769141"
+    },
+    "drand_server_seed": "7794c2f924e450bdaf93d25d0be5d848e3d18d188a039829eddaa0cc457f36d9",
+    "drand_seed_hash": "b43fe2b94a04a7028609631640916dcf7afe6ac67cc92301104eeba4cc8f136d640ca5e582f90305704dd6b9bc8ffc1f",
+    "client_seed": "1797798309451",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1,
+    "max_tickets": 19999,
+    "combined_hash": "fa78dcf3ace8d3778d6a3fc353062ac014dc783bdcec0feaf9ab019e6201c7ca",
+    "result": "16954",
+    "external_round_id": "34998317",
+    "processing_status": "completed",
+    "created_at": "2026-12-20T20:25:09.000000Z",
+    "revealed_at": "2026-12-20T20:25:15.000000Z"
+}
