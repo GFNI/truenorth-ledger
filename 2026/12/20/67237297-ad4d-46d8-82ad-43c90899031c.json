@@ -1,0 +1,22 @@
+{
+    "round_id": "67237297-ad4d-46d8-82ad-43c90899031c",
+    "draw_title": "Freebie! £100 Amazon voucher",
+    "competition_url": "https://crazycowcompetitions.co.uk/admin/products/freebie-ps100-amazon-voucher",
+    "operator": {
+        "name": "Crazy Cow Competitions",
+        "website": "https://crazycowcompetitions.co.uk",
+        "company_number": "16254739"
+    },
+    "drand_server_seed": "4b80f61f55d784051a4ae0f6ef95e8f5357bdaae00507dc9b8639a49a9da2b0f",
+    "drand_seed_hash": "afc816c75c8266242fec0d52e3d4a0c6906d4ccec5b5362c17e114314301e00fecae945d1a237a9beadf41fac56f2ef4",
+    "client_seed": "1797804616295",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 328,
+    "max_tickets": 10000,
+    "combined_hash": "ff0afb6b2523d40ca0fcd610e8bcd3d76cde79162d2804d713fd346910a11fa4",
+    "result": "4464",
+    "external_round_id": "35000420",
+    "processing_status": "completed",
+    "created_at": "2026-12-20T22:10:16.000000Z",
+    "revealed_at": "2026-12-20T22:10:24.000000Z"
+}
