@@ -1,0 +1,22 @@
+{
+    "round_id": "f5eb438c-fa96-4b1d-a2a6-e888f0428e93",
+    "draw_title": "£200 B&M VOUCHER",
+    "competition_url": "https://expcomps.com/admin/products/ps200-bm-voucher",
+    "operator": {
+        "name": "EXP COMETITIONS LIMITED",
+        "website": "https://expcomps.com",
+        "company_number": "16756912"
+    },
+    "drand_server_seed": "f1924b07d3f9a345873191fc51e7d70b19196b1a27e0805ae1462c7cf128c352",
+    "drand_seed_hash": "8af7ca5df9b0f41cd38b49ef7bc9ea9333ccdf5ba3d2445115d7b93a9f5b384c353923ae0a1e4eeca888dd7c523f0774",
+    "client_seed": "1797802615009",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 2530,
+    "max_tickets": 4440,
+    "combined_hash": "23fa9c9a583f20e9fd10cf14b5799c8b9d17f29d5ad5e71587a5e065b40c6e24",
+    "result": "2156",
+    "external_round_id": "34999753",
+    "processing_status": "completed",
+    "created_at": "2026-12-20T21:36:55.000000Z",
+    "revealed_at": "2026-12-20T21:37:03.000000Z"
+}
