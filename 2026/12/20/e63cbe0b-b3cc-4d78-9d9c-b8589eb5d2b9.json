@@ -1,0 +1,22 @@
+{
+    "round_id": "e63cbe0b-b3cc-4d78-9d9c-b8589eb5d2b9",
+    "draw_title": "THE MOTHER OF ALL TICKETS.",
+    "competition_url": "https://whiskyclubuk.com/admin/products/the-mother-of-all-tickets-2",
+    "operator": {
+        "name": "Club Comps LTD",
+        "website": "https://whiskyclubuk.com",
+        "company_number": "SC691153"
+    },
+    "drand_server_seed": "520beb336d1a379df22000c6e4f4ccfae0b18e94a7832e58ac331b280e6e9978",
+    "drand_seed_hash": "96384997cacd6588b49d2bf7fe06f5bb45c243bc2a262a344d9785b029cd5146c9800f379951035596d8f47ae4468dbf",
+    "client_seed": "1797804127025",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 89,
+    "max_tickets": 136,
+    "combined_hash": "45f821f2b0b983d7a175343280425b6592c807c43e33673cf66de22523795736",
+    "result": "134",
+    "external_round_id": "35000257",
+    "processing_status": "completed",
+    "created_at": "2026-12-20T22:02:07.000000Z",
+    "revealed_at": "2026-12-20T22:02:15.000000Z"
+}
