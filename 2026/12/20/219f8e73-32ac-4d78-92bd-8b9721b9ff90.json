@@ -1,0 +1,22 @@
+{
+    "round_id": "219f8e73-32ac-4d78-92bd-8b9721b9ff90",
+    "draw_title": "DAY TWENTY -GNOME ON A COMB!",
+    "competition_url": "https://sweepstarz.co.uk/admin/products/day-twenty-gnome-on-a-comb",
+    "operator": {
+        "name": "sweepstarz LTD",
+        "website": "https://sweepstarz.co.uk",
+        "company_number": "15392271"
+    },
+    "drand_server_seed": "7629c2bdf657d7fbe4d68dba1dc2bfb6a7ff5bb36fb4435fc85dbc2137a7fb03",
+    "drand_seed_hash": "87fbb77a8bc55b8af2e0b1d2340163ce2083b08cb693a1048be79362765c6363d32a31678deb406d04cf6b07ce5cb086",
+    "client_seed": "1797797439525",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 15,
+    "max_tickets": 30,
+    "combined_hash": "00693b96c7e47aceaba4b3ddf20690505e7dd1d5231cc48952c71819eb67969f",
+    "result": "15",
+    "external_round_id": "34998027",
+    "processing_status": "completed",
+    "created_at": "2026-12-20T20:10:39.000000Z",
+    "revealed_at": "2026-12-20T20:10:45.000000Z"
+}
