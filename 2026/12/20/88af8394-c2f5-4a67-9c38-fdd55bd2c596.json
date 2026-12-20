@@ -1,0 +1,22 @@
+{
+    "round_id": "88af8394-c2f5-4a67-9c38-fdd55bd2c596",
+    "draw_title": "£1,000 BANK BOOSTER",
+    "competition_url": "https://acecompetitions.co.uk/admin/products/ps1000-bank-booster",
+    "operator": {
+        "name": "ACE COMPS GROUP LTD",
+        "website": "https://acecompetitions.co.uk",
+        "company_number": "SC686957"
+    },
+    "drand_server_seed": "a505f11de5597ecb76f32fb79015904d727c158dac5f265cee515f2a201f6f53",
+    "drand_seed_hash": "8fc28fc87fb7803613062a00eb51dcd370ce28abe0d099302ca07b6a274440febcba77462f751fb6302a15a32903cde8",
+    "client_seed": "1797801264819",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 300,
+    "max_tickets": 400,
+    "combined_hash": "11af3789ae2bb08c1b387cf00e42011250f837a2e6b61fc0e768dff31d5b7416",
+    "result": "290",
+    "external_round_id": "34999302",
+    "processing_status": "completed",
+    "created_at": "2026-12-20T21:14:24.000000Z",
+    "revealed_at": "2026-12-20T21:14:30.000000Z"
+}
