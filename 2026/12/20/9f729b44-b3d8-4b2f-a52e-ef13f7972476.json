@@ -1,0 +1,22 @@
+{
+    "round_id": "9f729b44-b3d8-4b2f-a52e-ef13f7972476",
+    "draw_title": "£750 CASH FOR £1",
+    "competition_url": "https://acecompetitions.co.uk/admin/products/ps750-cash-for-ps1",
+    "operator": {
+        "name": "ACE COMPS GROUP LTD",
+        "website": "https://acecompetitions.co.uk",
+        "company_number": "SC686957"
+    },
+    "drand_server_seed": "8866c551c058b0a02effbd7ce602091c923978cefb9d42a98c6b62393ae2f4ba",
+    "drand_seed_hash": "8c06f4c74c42ab406168caa2fa6c0b9f6d006fe777fb4f6c7fb5670208a5c08593f627328e8e46d557a8aca8011027dd",
+    "client_seed": "1797801157396",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 684,
+    "max_tickets": 1500,
+    "combined_hash": "cee2ea4061c51ad520004b51137eade0514194ed315919164005beedd31ebba5",
+    "result": "311",
+    "external_round_id": "34999267",
+    "processing_status": "completed",
+    "created_at": "2026-12-20T21:12:37.000000Z",
+    "revealed_at": "2026-12-20T21:12:45.000000Z"
+}
