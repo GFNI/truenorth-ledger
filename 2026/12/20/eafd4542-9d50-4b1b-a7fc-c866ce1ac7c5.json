@@ -1,0 +1,22 @@
+{
+    "round_id": "eafd4542-9d50-4b1b-a7fc-c866ce1ac7c5",
+    "draw_title": "Clean Girl Comp!",
+    "competition_url": "https://prizecircleuk.co.uk/admin/products/clean-girl-comp-2",
+    "operator": {
+        "name": "Prize Circle UK",
+        "website": "https://prizecircleuk.co.uk",
+        "company_number": "17207816"
+    },
+    "drand_server_seed": "fb4730faca36900fabc31f8d4996bc9b538807973c78ad31531aff9b4224ac57",
+    "drand_seed_hash": "8390fa0b872a3fb345bb4a4ddd93a1b329a870b14adaaca55150ce7cc01c12cb4d6cba3e9c5b2e7478fddd4636f7cd7d",
+    "client_seed": "1797793825615",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 51,
+    "max_tickets": 1000,
+    "combined_hash": "ad34af42c945cf8febbccf427bacdf5735c3015f2a702b261bc46be5a9407432",
+    "result": "542",
+    "external_round_id": "34996823",
+    "processing_status": "completed",
+    "created_at": "2026-12-20T19:10:25.000000Z",
+    "revealed_at": "2026-12-20T19:10:33.000000Z"
+}
