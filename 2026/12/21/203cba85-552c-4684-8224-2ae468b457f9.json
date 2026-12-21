@@ -1,0 +1,22 @@
+{
+    "round_id": "203cba85-552c-4684-8224-2ae468b457f9",
+    "draw_title": "Win a Campervan – Eve, a 4 Berth Mercedes Sprinter + £2,000 Cash",
+    "competition_url": "https://vanlifecompetitions.co.uk/admin/products/win-eve-the-lwb-mercedes-sprinter-ps2000-cash",
+    "operator": {
+        "name": "Van Life Competitions Ltd",
+        "website": "https://vanlifecompetitions.co.uk",
+        "company_number": "14464473"
+    },
+    "drand_server_seed": "83a4bfa24e1d506288ce883ee7bc2832848d61f20940de97503aa3c07c54d7c2",
+    "drand_seed_hash": "b2228df8f2b948c389708bfe4eabd175a86355b5e59f17712006f90902d3b686a262955aa67b3013e780cc37e2060353",
+    "client_seed": "1797887739602",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 26313,
+    "max_tickets": 31999,
+    "combined_hash": "a6a2afe74b6efa1027555873051b76a26777c13f5bfbdbf45db6eea32b39207a",
+    "result": "809",
+    "external_round_id": "35028127",
+    "processing_status": "completed",
+    "created_at": "2026-12-21T21:15:39.000000Z",
+    "revealed_at": "2026-12-21T21:15:45.000000Z"
+}
