@@ -1,0 +1,22 @@
+{
+    "round_id": "2226f3a1-2d10-45df-904f-11d1a35476b2",
+    "draw_title": "£5 SITE CREDIT BOOSTER",
+    "competition_url": "https://itsworthapunt.co.uk/admin/products/ps5-site-credit-booster-5",
+    "operator": {
+        "name": "Its Worth a Punt LTD",
+        "website": "https://itsworthapunt.co.uk",
+        "company_number": "NI695995"
+    },
+    "drand_server_seed": "8418aca3e4f71f655a1507e03620898a29ebfdbc8f79e09104a54fedca0ca926",
+    "drand_seed_hash": "868b24e18e560cb840bc610ff73affa51f82e14f7a64f3e98bfd3f92f1907e0596ebcc9014c46b6f493d3e74b6cd4f9c",
+    "client_seed": "1797840603736",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 256,
+    "max_tickets": 1000,
+    "combined_hash": "c9d82daff11b441cb730f29f4f5361bee4caea6b58bd9c5b51af765a2fbade24",
+    "result": "418",
+    "external_round_id": "35012415",
+    "processing_status": "completed",
+    "created_at": "2026-12-21T08:10:03.000000Z",
+    "revealed_at": "2026-12-21T08:10:09.000000Z"
+}
