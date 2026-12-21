@@ -1,0 +1,22 @@
+{
+    "round_id": "ca38ee76-d4c7-4e47-9a3c-ff8fbd7b92c4",
+    "draw_title": "The £20 Gamble",
+    "competition_url": "https://chaotic.co.uk/competition/the-ps20-gamble-9869",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "3cc731a74b14400a544d094ee6a3d9c35d1b972d810d8a582b5f7f53847b915f",
+    "drand_seed_hash": "99c004e42614579022c3d42a9abf13f4f7d13a29c1806e0337534219b36735e10b5f4dd337d91014c95bd5080091f3a8",
+    "client_seed": "1797885888377",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1000,
+    "max_tickets": 1000,
+    "combined_hash": "c0ef89fd253940c187292b0fe7cf7774ec90e849eae747621849d4a421bd6d42",
+    "result": "457",
+    "external_round_id": "35027510",
+    "processing_status": "completed",
+    "created_at": "2026-12-21T20:44:48.000000Z",
+    "revealed_at": "2026-12-21T20:44:54.000000Z"
+}
