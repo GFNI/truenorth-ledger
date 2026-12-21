@@ -1,0 +1,22 @@
+{
+    "round_id": "45274cb2-1122-4a78-aed1-5dcd0eef5b91",
+    "draw_title": "The Ultimate Instax Bundle",
+    "competition_url": "https://oneluckyday.co.uk/admin/products/the-ultimate-instax-bundle",
+    "operator": {
+        "name": "One Lucky Day LTD",
+        "website": "https://oneluckyday.co.uk",
+        "company_number": "16789028"
+    },
+    "drand_server_seed": "9b89a135b7b643a52f8d95ac0a3fb5a986102b0437974babc1bfd0dd63d58492",
+    "drand_seed_hash": "a79815d7062ff9a3d0820012f39ccbdd96ee4e6b217b5126dcad3cf86d3d983ca6dc36f3d76cb9405b4714d1490bc9d1",
+    "client_seed": "1797887802338",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 769,
+    "max_tickets": 2500,
+    "combined_hash": "bafe4fda611fb8ef59a5848f1b915f3f573645b3189bc50065252101c492f629",
+    "result": "643",
+    "external_round_id": "35028148",
+    "processing_status": "completed",
+    "created_at": "2026-12-21T21:16:42.000000Z",
+    "revealed_at": "2026-12-21T21:16:48.000000Z"
+}
