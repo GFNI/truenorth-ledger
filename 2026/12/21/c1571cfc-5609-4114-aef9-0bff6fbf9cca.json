@@ -1,0 +1,22 @@
+{
+    "round_id": "c1571cfc-5609-4114-aef9-0bff6fbf9cca",
+    "draw_title": "SANTA'S CHRISTMAS CASH DISASTER!",
+    "competition_url": "https://payoutcompetitions.co.uk/admin/products/santas-christmas-cash-disaster",
+    "operator": {
+        "name": "SJ Competitions NW LTD",
+        "website": "https://payoutcompetitions.co.uk",
+        "company_number": "16299709"
+    },
+    "drand_server_seed": "82d609b744e2aec13b2d162b03a94d69ad3c4688f635927f76933bedaaabcb33",
+    "drand_seed_hash": "968c6fd77928f29759c519a8b733a23c8ecd6afb0140bfd10abc4581ed221a7e07ecf060c7c07a65cc0df988b67e8dad",
+    "client_seed": "1797887144180",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1289,
+    "max_tickets": 20000,
+    "combined_hash": "ed861e8b7ea5f07fb943e5e7a05812da07d7153c67e7633408ce093781fb33ea",
+    "result": "13646",
+    "external_round_id": "35027929",
+    "processing_status": "completed",
+    "created_at": "2026-12-21T21:05:44.000000Z",
+    "revealed_at": "2026-12-21T21:05:51.000000Z"
+}
