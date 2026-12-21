@@ -1,0 +1,22 @@
+{
+    "round_id": "b35c2326-0d1c-4bb1-8d90-8fff5d6ccfa0",
+    "draw_title": "5 Alive",
+    "competition_url": "https://chaotic.co.uk/competition/5-alive-3389",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "94f52d196c1df8218c904d3fccbaff99a325dd0d87d823d2cdf4d35b1e505650",
+    "drand_seed_hash": "8355ac46ed889a2f3169f3b710fa155a95b81ed1b3dd26e2215691608e9d759b58efc499ebfc655e1c05527a2cd24e06",
+    "client_seed": "1797886572505",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 555555,
+    "max_tickets": 555555,
+    "combined_hash": "1cf71110adafd0ba651856a60b404c86255226bf88464cead162011c650d3f93",
+    "result": "168654",
+    "external_round_id": "35027738",
+    "processing_status": "completed",
+    "created_at": "2026-12-21T20:56:12.000000Z",
+    "revealed_at": "2026-12-21T20:56:18.000000Z"
+}
