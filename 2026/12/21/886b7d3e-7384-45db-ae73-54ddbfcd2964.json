@@ -1,0 +1,22 @@
+{
+    "round_id": "886b7d3e-7384-45db-ae73-54ddbfcd2964",
+    "draw_title": "Freebie! £100 junk food shop",
+    "competition_url": "https://crazycowcompetitions.co.uk/admin/products/freebie-ps100-junk-food-shop-2",
+    "operator": {
+        "name": "Crazy Cow Competitions",
+        "website": "https://crazycowcompetitions.co.uk",
+        "company_number": "16254739"
+    },
+    "drand_server_seed": "8ab3c68a916b2a8b9137addbe8220b2f01083e3a0ada6b49b88a36df9a2197a5",
+    "drand_seed_hash": "89f1d4a82a9df7b33fba69df55039b805b74234f8e5b80feb64cfebe4026e2607869c805c608aaaba55f115b7514ba23",
+    "client_seed": "1797891015820",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 313,
+    "max_tickets": 10000,
+    "combined_hash": "ac95862c43f1ee8c81e36b6ace2d17382bb9bb0777b81aeb5d062557491b4664",
+    "result": "7645",
+    "external_round_id": "35029219",
+    "processing_status": "completed",
+    "created_at": "2026-12-21T22:10:15.000000Z",
+    "revealed_at": "2026-12-21T22:10:21.000000Z"
+}
