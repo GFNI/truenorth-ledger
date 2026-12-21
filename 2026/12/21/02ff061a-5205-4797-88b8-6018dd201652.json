@@ -1,0 +1,22 @@
+{
+    "round_id": "02ff061a-5205-4797-88b8-6018dd201652",
+    "draw_title": "£100 Tesco Gift Card With Instants",
+    "competition_url": "https://ogcompetitions.co.uk/lists/ps100-tesco-gift-card-with-instants",
+    "operator": {
+        "name": "OG Competitions",
+        "website": "https://ogcompetitions.co.uk",
+        "company_number": "OG Competitions"
+    },
+    "drand_server_seed": "4e9d85d98e29e75a8fc9f395e8dbbed071c897bf429b841db304e9d33f1976f1",
+    "drand_seed_hash": "827a0e2369492eefd4904d9ac24072e4787890e015b8a352591d3e70bc1830772016126d615ba5d8883ed8b3c91f4e97",
+    "client_seed": "1797891217550",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1,
+    "max_tickets": 50000,
+    "combined_hash": "af89d4a30e2e66779d2770c401fdb9313684ac30b351ae99bbf40f9a83d99b27",
+    "result": "15088",
+    "external_round_id": "35029286",
+    "processing_status": "completed",
+    "created_at": "2026-12-21T22:13:37.000000Z",
+    "revealed_at": "2026-12-21T22:13:47.000000Z"
+}
