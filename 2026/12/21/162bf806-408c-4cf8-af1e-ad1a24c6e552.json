@@ -1,0 +1,22 @@
+{
+    "round_id": "162bf806-408c-4cf8-af1e-ad1a24c6e552",
+    "draw_title": "MONDAY - £200 CASH + £100 INSTANTS",
+    "competition_url": "https://geardowncompetitions.com/admin/products/monday-ps200-cash-ps100-instants-3",
+    "operator": {
+        "name": "Gear Down Competitions",
+        "website": "https://geardowncompetitions.com",
+        "company_number": "12753994"
+    },
+    "drand_server_seed": "e959639dac58d2cb712e01f9bb5d35a13a9575d407e3ab89cf554b5b84bccba6",
+    "drand_seed_hash": "8f7856c44b61d71a1e8983baab94b34af4f36ea9a9cbf0ded3411459e89ff8b0d7abb1c216d9f3d2771714afa82426fc",
+    "client_seed": "1797860994744",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 2035,
+    "max_tickets": 2999,
+    "combined_hash": "82d04cbc98622287a29622874351b3f25b9a2cc933e503fff8ecf856e03b2e82",
+    "result": "1124",
+    "external_round_id": "35019212",
+    "processing_status": "completed",
+    "created_at": "2026-12-21T13:49:54.000000Z",
+    "revealed_at": "2026-12-21T13:50:00.000000Z"
+}
