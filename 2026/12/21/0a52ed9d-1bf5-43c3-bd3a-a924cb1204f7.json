@@ -1,0 +1,22 @@
+{
+    "round_id": "0a52ed9d-1bf5-43c3-bd3a-a924cb1204f7",
+    "draw_title": "Luck o The Loot",
+    "competition_url": "https://chaotic.co.uk/competition/luck-o-the-loot",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "6a3534936ea14e487f19346088145f4771cbedd96511de2384d6f228a1a502e9",
+    "drand_seed_hash": "946a6e386874a4cb86fe4bacc41bc667b3506ec9b05b9919f7177d606230e6b18c645af56281a08f30a2e896bf5d71b8",
+    "client_seed": "1797886712702",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 3999999,
+    "max_tickets": 3999999,
+    "combined_hash": "abc6af61a29bc601fdc498fae7b899653d40c8ed24faf57e8c7c4dd5411fa26a",
+    "result": "2910021",
+    "external_round_id": "35027785",
+    "processing_status": "completed",
+    "created_at": "2026-12-21T20:58:32.000000Z",
+    "revealed_at": "2026-12-21T20:58:39.000000Z"
+}
