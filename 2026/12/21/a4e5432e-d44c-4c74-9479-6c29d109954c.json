@@ -1,0 +1,22 @@
+{
+    "round_id": "a4e5432e-d44c-4c74-9479-6c29d109954c",
+    "draw_title": "12 Days Of Christmas, 12 x Winners Of £1,000 Cash",
+    "competition_url": "https://ogcompetitions.co.uk/lists/12-days-of-christmas-12-x-winners-of-ps1000-cash",
+    "operator": {
+        "name": "OG Competitions",
+        "website": "https://ogcompetitions.co.uk",
+        "company_number": "OG Competitions"
+    },
+    "drand_server_seed": "badd2d38144add8e71f02c6f3682b4f2015be0e0f11861447b927e3274cadb2c",
+    "drand_seed_hash": "acbaef62ef773045b0786d345fa09847982cddbcc0ad27294e91eb17a80e942810231759b52ae1603ec68d8055c2137c",
+    "client_seed": "1797891329111",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1,
+    "max_tickets": 112000,
+    "combined_hash": "4aa8026beb2dd1cd7400fd3f8a1975293b7495e9fc162ec10a0da1da2db7f759",
+    "result": "88267",
+    "external_round_id": "35029324",
+    "processing_status": "completed",
+    "created_at": "2026-12-21T22:15:29.000000Z",
+    "revealed_at": "2026-12-21T22:15:38.000000Z"
+}
