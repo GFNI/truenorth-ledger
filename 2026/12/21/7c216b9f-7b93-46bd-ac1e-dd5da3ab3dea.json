@@ -1,0 +1,22 @@
+{
+    "round_id": "7c216b9f-7b93-46bd-ac1e-dd5da3ab3dea",
+    "draw_title": "Festive Footy Frenzy",
+    "competition_url": "https://scdcomps.co.uk/admin/products/festive-footy-frenzy",
+    "operator": {
+        "name": "SCD",
+        "website": "https://scdcomps.co.uk",
+        "company_number": "17297585"
+    },
+    "drand_server_seed": "29f735aeb5de1593d9794527e52ae07ee84aa6b0000f6991b51d6012d7a315f8",
+    "drand_seed_hash": "94bc2d8b63bc434a20dc5cc5771a65c53e9d88e92a08baba67aca51a40f4bd95d2f0f4896956f933ebec45853eb26f84",
+    "client_seed": "1797880217156",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 6011,
+    "max_tickets": 15000,
+    "combined_hash": "25c0bbd0d1da2e32727aad10fe16f385bba3d73117b48bb836e4a455fd2b8f2f",
+    "result": "5350",
+    "external_round_id": "35025620",
+    "processing_status": "completed",
+    "created_at": "2026-12-21T19:10:17.000000Z",
+    "revealed_at": "2026-12-21T19:10:24.000000Z"
+}
