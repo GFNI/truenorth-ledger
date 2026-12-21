@@ -1,0 +1,22 @@
+{
+    "round_id": "f8a2478c-c4ba-4480-b7da-79801ae119c2",
+    "draw_title": "A Year Supply of Freshwipes",
+    "competition_url": "https://chaotic.co.uk/competition/a-year-supply-of-fresh-wipes",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "32b608c5839792efd970a7a1c13c859f4f74b62f2e2ab3c70280ca4681307b8e",
+    "drand_seed_hash": "919f86b0285d53204ebabf65863612ac136add920970a93580d47a4107eb73682ba5c297c8e71a7b61a5df9366946683",
+    "client_seed": "1797885492853",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 2500,
+    "max_tickets": 2500,
+    "combined_hash": "955be82798304613fdcd278840655258d37e116c68ca5ea5ad5c45ec149c07fc",
+    "result": "1722",
+    "external_round_id": "35027378",
+    "processing_status": "completed",
+    "created_at": "2026-12-21T20:38:12.000000Z",
+    "revealed_at": "2026-12-21T20:38:18.000000Z"
+}
