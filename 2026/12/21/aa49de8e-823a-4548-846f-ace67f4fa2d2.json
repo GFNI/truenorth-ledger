@@ -1,0 +1,22 @@
+{
+    "round_id": "aa49de8e-823a-4548-846f-ace67f4fa2d2",
+    "draw_title": "🎄 12 DAYS OF CHRISTMAS – DAY 10 🎄",
+    "competition_url": "https://caledoniacompetitions.co.uk/admin/products/12-days-of-christmas-day-10",
+    "operator": {
+        "name": "CALEDONIA COMPETITIONS",
+        "website": "https://caledoniacompetitions.co.uk",
+        "company_number": "SC791577"
+    },
+    "drand_server_seed": "9fae60ad055ae518e05f938e47a880486c07db3691b44573d39db80ec5b20e20",
+    "drand_seed_hash": "802a1bd9bd3c4da5c00f1ad4404ebbc7386f4ef3dac71f14f805d8fe65a0795b66aef7a39f2bd13f8d5af05da79096fe",
+    "client_seed": "1797887436802",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 4697,
+    "max_tickets": 25000,
+    "combined_hash": "3e2054789164315bd1a3d1e9dd3cf6196bc4586ff959eda7a7402550472ff56e",
+    "result": "4199",
+    "external_round_id": "35028026",
+    "processing_status": "completed",
+    "created_at": "2026-12-21T21:10:36.000000Z",
+    "revealed_at": "2026-12-21T21:10:42.000000Z"
+}
