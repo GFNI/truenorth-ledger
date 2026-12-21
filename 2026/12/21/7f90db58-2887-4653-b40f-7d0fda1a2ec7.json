@@ -1,0 +1,22 @@
+{
+    "round_id": "7f90db58-2887-4653-b40f-7d0fda1a2ec7",
+    "draw_title": "Toss Pot",
+    "competition_url": "https://everlastingluck.co.uk/admin/products/toss-pot",
+    "operator": {
+        "name": "Everlasting Luck LTD",
+        "website": "https://everlastingluck.co.uk",
+        "company_number": "16132653"
+    },
+    "drand_server_seed": "c44d9f0aa506c8e8e9794ed9f9eb4cf550bcc67593c8691d1e4ed3252cc84781",
+    "drand_seed_hash": "a26f3f4302667e75051dc8dfdef66e44026ba6a66da340aea2d2044f5e0907e58a491f1579e253f3267ed5d3e255e00f",
+    "client_seed": "1797884766346",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 338320,
+    "max_tickets": 1000000,
+    "combined_hash": "4d480ee30601e5bc03c6f063a9ae42a8687c0c9918beec8d5c64da8d6e05498f",
+    "result": "364046",
+    "external_round_id": "35027136",
+    "processing_status": "completed",
+    "created_at": "2026-12-21T20:26:06.000000Z",
+    "revealed_at": "2026-12-21T20:26:12.000000Z"
+}
