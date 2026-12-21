@@ -1,0 +1,22 @@
+{
+    "round_id": "5ac98a80-053f-4997-b31d-6573534fbf63",
+    "draw_title": "Yankee Candle",
+    "competition_url": "https://rushcompetitions.co.uk/admin/products/yankee-candle",
+    "operator": {
+        "name": "Rush Competitions Ltd",
+        "website": "https://rushcompetitions.co.uk",
+        "company_number": "13689949"
+    },
+    "drand_server_seed": "d545f1e843e028ec2de65c59e2424466b1829775ba13cd16024589f2ae758fcb",
+    "drand_seed_hash": "b01087dd08298dfb10ebc549dd1ed77014fabddb56497be983b5fff258f01b72e91f8709a010ffe916a89a6eb57153c4",
+    "client_seed": "1797887479301",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 256,
+    "max_tickets": 299,
+    "combined_hash": "3ca86f0c34087078685691e4610bbe665f1782a160e5bc3f819b39f38bd00c44",
+    "result": "163",
+    "external_round_id": "35028041",
+    "processing_status": "completed",
+    "created_at": "2026-12-21T21:11:19.000000Z",
+    "revealed_at": "2026-12-21T21:11:27.000000Z"
+}
