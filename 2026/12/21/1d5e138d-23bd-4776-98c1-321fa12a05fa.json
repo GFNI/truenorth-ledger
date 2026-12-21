@@ -1,0 +1,22 @@
+{
+    "round_id": "1d5e138d-23bd-4776-98c1-321fa12a05fa",
+    "draw_title": "Christmas Puds",
+    "competition_url": "https://jetcomps.co.uk/admin/products/christmas-puds",
+    "operator": {
+        "name": "Jet Comps",
+        "website": "https://jetcomps.co.uk",
+        "company_number": "15305176"
+    },
+    "drand_server_seed": "fd05cf7b5ec8203d5e1751383314bc2ee692088daf771b6d853459a5e2657742",
+    "drand_seed_hash": "965f69903c0d343d78f47a446dcfd3f7291ce2972c6340830f8673c159d90205c10e93f3d1bd9e353a9a49d192cda94b",
+    "client_seed": "1797885339027",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 85676,
+    "max_tickets": 151500,
+    "combined_hash": "0eedea2dbd123a2f9558f9264cad89afad291c190b2ea0f4628c232416c6fab5",
+    "result": "144831",
+    "external_round_id": "35027327",
+    "processing_status": "completed",
+    "created_at": "2026-12-21T20:35:39.000000Z",
+    "revealed_at": "2026-12-21T20:35:45.000000Z"
+}
