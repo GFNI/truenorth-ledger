@@ -1,0 +1,22 @@
+{
+    "round_id": "37c87a42-c8c6-42f1-a514-9f0f847a87d7",
+    "draw_title": "Free Lego Santa",
+    "competition_url": "https://jetcomps.co.uk/admin/products/free-lego-santa",
+    "operator": {
+        "name": "Jet Comps",
+        "website": "https://jetcomps.co.uk",
+        "company_number": "15305176"
+    },
+    "drand_server_seed": "bd7e1554b56042e8331890b6f0eb87ec2fecb5b5c531d57c460d93590240874c",
+    "drand_seed_hash": "a58719598002eb53aae3a88b2f42edf054f570c85988979578a180de0744a7127d63863d5248a1a55971010c33d0835f",
+    "client_seed": "1797884822485",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 243,
+    "max_tickets": 1000,
+    "combined_hash": "625c2979504ac0eb444fbcf3a55380471caec5448ee11d63f0c19661fefadaa4",
+    "result": "763",
+    "external_round_id": "35027155",
+    "processing_status": "completed",
+    "created_at": "2026-12-21T20:27:02.000000Z",
+    "revealed_at": "2026-12-21T20:27:09.000000Z"
+}
