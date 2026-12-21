@@ -1,0 +1,22 @@
+{
+    "round_id": "3f21e2b3-239c-4bef-85ed-cef6c908b5be",
+    "draw_title": "Daily Giveaway - £50 Tesco Gift Card",
+    "competition_url": "https://allstarprizes.co.uk/admin/products/daily-giveaway-ps50-tesco-gift-card-8",
+    "operator": {
+        "name": "All Star Prizes Limited",
+        "website": "https://allstar.rafflex.uk",
+        "company_number": "13128010"
+    },
+    "drand_server_seed": "687b10ee1de7f786b2835078dd0e3af0af25163b95031ea4b0d8805589609f56",
+    "drand_seed_hash": "86d3e45b0a40ea990059c60a5ab06e97ac4d5942c30b9f94ff2aa336d20e75da267311008a688d24495912ebbfc55f4a",
+    "client_seed": "1797811749718",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 944,
+    "max_tickets": 2000,
+    "combined_hash": "ab2dd919a3650849610d4840d0f5bf5bda9829efb62fb1ace01485e0a21363b3",
+    "result": "1404",
+    "external_round_id": "35002797",
+    "processing_status": "completed",
+    "created_at": "2026-12-21T00:09:09.000000Z",
+    "revealed_at": "2026-12-21T00:09:15.000000Z"
+}
