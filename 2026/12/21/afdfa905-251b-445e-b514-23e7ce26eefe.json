@@ -1,0 +1,22 @@
+{
+    "round_id": "afdfa905-251b-445e-b514-23e7ce26eefe",
+    "draw_title": "🎅 Tap Me, I’m Festive! 🎁",
+    "competition_url": "https://toyboxcompetitions.co.uk/admin/products/tap-me-im-festive",
+    "operator": {
+        "name": "Toybox Competitions",
+        "website": "https://toyboxcompetitions.co.uk",
+        "company_number": "15943815"
+    },
+    "drand_server_seed": "df7943ed8468f171e37cff34bd15fef45f723c14b381602748fcddca829ed4c0",
+    "drand_seed_hash": "b95355ad94839a19d337b79a0624316e42cb24827b81246f759c9984db596616ea7cb4c20ad0c99090c086fe1069f7d9",
+    "client_seed": "1797894626205",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 7409,
+    "max_tickets": 100000,
+    "combined_hash": "b04a305a08a2e50e4473a45cc64de8cde49d48d73c48f75be9f5e8ef4dfd9531",
+    "result": "14289",
+    "external_round_id": "35030423",
+    "processing_status": "completed",
+    "created_at": "2026-12-21T23:10:26.000000Z",
+    "revealed_at": "2026-12-21T23:10:33.000000Z"
+}
