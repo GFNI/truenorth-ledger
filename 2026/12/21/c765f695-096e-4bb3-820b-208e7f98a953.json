@@ -1,0 +1,22 @@
+{
+    "round_id": "c765f695-096e-4bb3-820b-208e7f98a953",
+    "draw_title": "🎁Advent Day 21🎁",
+    "competition_url": "https://cocolococomps.co.uk/admin/products/advent-day-21",
+    "operator": {
+        "name": "CocoLoco Comps Ltd",
+        "website": "https://cocoloco.rafflex.uk",
+        "company_number": "16659215"
+    },
+    "drand_server_seed": "d4c23f117047e9edc45e6f60fdb85de1f4c2781384833794253f8dceae771a20",
+    "drand_seed_hash": "a42b6122aae81d5be8fdb061c6aee03da9a13f5ca1e97d23c5607d0894fa6b55681f9198f477322d301fa31bc01d9c98",
+    "client_seed": "1797884710662",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 62,
+    "max_tickets": 100,
+    "combined_hash": "2ecf8f04c59782bae733c2b57f174ee7db5e1a305cf66a3556e8c17e2ebc5cf7",
+    "result": "51",
+    "external_round_id": "35027118",
+    "processing_status": "completed",
+    "created_at": "2026-12-21T20:25:10.000000Z",
+    "revealed_at": "2026-12-21T20:25:18.000000Z"
+}
