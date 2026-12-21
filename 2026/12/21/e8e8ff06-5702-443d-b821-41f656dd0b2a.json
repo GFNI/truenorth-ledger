@@ -1,0 +1,22 @@
+{
+    "round_id": "e8e8ff06-5702-443d-b821-41f656dd0b2a",
+    "draw_title": "THE BUSHTUCKER TRIALS - WIN UP TO £1500",
+    "competition_url": "https://carleycomps.co.uk/admin/products/the-bushtucker-trials-win-up-to-ps1500",
+    "operator": {
+        "name": "CarleyComps",
+        "website": "https://carleycomps.co.uk",
+        "company_number": "15848123"
+    },
+    "drand_server_seed": "f8c7a005bc454d93178bfc2cb94da232a37c85ad967446066f19d5672112f0de",
+    "drand_seed_hash": "af578896853fa9f5cf66ccaacb4c31d529de8d0f42083a3780ab774ac3876cf15fa2662d2606125bcb0e3538858a8f81",
+    "client_seed": "1797847560952",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 137673,
+    "max_tickets": 199999,
+    "combined_hash": "3801c20b0e892bc3dc67a220dafcc00dc5706560df525dfac9dc57dc89b1588f",
+    "result": "64659",
+    "external_round_id": "35014735",
+    "processing_status": "completed",
+    "created_at": "2026-12-21T10:06:01.000000Z",
+    "revealed_at": "2026-12-21T10:06:09.000000Z"
+}
