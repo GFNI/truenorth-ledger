@@ -1,0 +1,22 @@
+{
+    "round_id": "6e519087-b91d-4297-9952-6d2b508c6dff",
+    "draw_title": "THE £10 GRAND SKYDIVE SLAM! 💷🪂🔥",
+    "competition_url": "https://carleycomps.co.uk/admin/products/the-ps10-grand-skydive-slam",
+    "operator": {
+        "name": "CarleyComps",
+        "website": "https://carleycomps.co.uk",
+        "company_number": "15848123"
+    },
+    "drand_server_seed": "422395817fc214a55ec850c0a3d4e56041670dacb4c1b66006667a3fd520c203",
+    "drand_seed_hash": "8b66a7f205577e0624ebb0651bb35d3d7682c97327595d2be5913a4fd1a9a608c9f2161a62e3ba6d7b61316bf9f8087d",
+    "client_seed": "1797847633296",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 38371,
+    "max_tickets": 169999,
+    "combined_hash": "5759a37562a48f1747ba3af62c4b08bc1b7d6f90ffdf5cc3e254bc62f06762c4",
+    "result": "121121",
+    "external_round_id": "35014759",
+    "processing_status": "completed",
+    "created_at": "2026-12-21T10:07:13.000000Z",
+    "revealed_at": "2026-12-21T10:07:21.000000Z"
+}
