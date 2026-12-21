@@ -1,0 +1,22 @@
+{
+    "round_id": "455e5355-e28d-48fc-bbb4-ece1444b374d",
+    "draw_title": "£500 Christmas Cash Draw · Entries close 9pm UK, 21 December",
+    "competition_url": "https://winraff.co.uk/admin/products/christmas-cash-500-free-draw",
+    "operator": {
+        "name": "Winraff Ltd",
+        "website": "https://winraff.co.uk",
+        "company_number": "16633512"
+    },
+    "drand_server_seed": "ae29e63303c9401fb75810e2d4435d2d1ebec585cd277f4181960ec7016bc1c1",
+    "drand_seed_hash": "90a282cd21a9142821cbdfa683b50cdf7a52d2f6e078b102a1610cd8f9b371decd68ad86e41de764f750897bfb14de69",
+    "client_seed": "1797895151459",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 523,
+    "max_tickets": 1000,
+    "combined_hash": "b0259c607972a365b29b9bdbc7d20cbd9cc140fe12600ad4865a6036e74122b7",
+    "result": "1",
+    "external_round_id": "35030598",
+    "processing_status": "completed",
+    "created_at": "2026-12-21T23:19:11.000000Z",
+    "revealed_at": "2026-12-21T23:19:18.000000Z"
+}
