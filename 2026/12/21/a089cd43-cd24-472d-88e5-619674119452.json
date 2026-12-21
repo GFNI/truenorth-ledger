@@ -1,0 +1,22 @@
+{
+    "round_id": "a089cd43-cd24-472d-88e5-619674119452",
+    "draw_title": "DAY NINETEEN -FOX IN A BOX!",
+    "competition_url": "https://sweepstarz.co.uk/admin/products/day-nineteen-fox-in-a-box",
+    "operator": {
+        "name": "sweepstarz LTD",
+        "website": "https://sweepstarz.co.uk",
+        "company_number": "15392271"
+    },
+    "drand_server_seed": "f4420841fc3057f2997e85c5b0c2358a74abb3f69c5f7dd58ef9d361c91f279a",
+    "drand_seed_hash": "adf80d0d625cfaa2c8058128ec4fbebaaaa003d07923bc9013fd813dd86b0ff239c2e2f1d3c830f48e739b16ab39f0fc",
+    "client_seed": "1797884848797",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 17,
+    "max_tickets": 30,
+    "combined_hash": "8a7a9176f3c4feabfba47a296fc133f0f27b692b0f6f19169ea1edac5d76dbf6",
+    "result": "29",
+    "external_round_id": "35027164",
+    "processing_status": "completed",
+    "created_at": "2026-12-21T20:27:28.000000Z",
+    "revealed_at": "2026-12-21T20:27:36.000000Z"
+}
