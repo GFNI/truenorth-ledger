@@ -1,0 +1,22 @@
+{
+    "round_id": "4e668539-1b5d-4b70-9828-d9a4501dacd4",
+    "draw_title": "In for a penny - £100",
+    "competition_url": "https://giveawaycompetition.com/admin/products/in-for-a-penny-ps100",
+    "operator": {
+        "name": "Giveaway Competitons",
+        "website": "https://giveawaycompetition.rafflex.uk",
+        "company_number": "NI670455"
+    },
+    "drand_server_seed": "afb592894e5b3f893baa87d95e09c3361f67c119b4c9a3142627835f693c1228",
+    "drand_seed_hash": "88751002a316325070efabe0eadc1f90c5240cea9628869123397dd9bb237860c6e5ec4a801ea3011eed1ba6edd8987d",
+    "client_seed": "1797889745788",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 10224,
+    "max_tickets": 15000,
+    "combined_hash": "3db47c7fc7e676608f442b851623f6d2cb5f1d6280b272e09857d9304dfa20ad",
+    "result": "14038",
+    "external_round_id": "35028796",
+    "processing_status": "completed",
+    "created_at": "2026-12-21T21:49:05.000000Z",
+    "revealed_at": "2026-12-21T21:49:12.000000Z"
+}
