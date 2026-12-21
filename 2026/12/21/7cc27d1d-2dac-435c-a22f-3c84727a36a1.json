@@ -1,0 +1,22 @@
+{
+    "round_id": "7cc27d1d-2dac-435c-a22f-3c84727a36a1",
+    "draw_title": "ODP COUNTDOWN TO CHRISTMAS",
+    "competition_url": "https://odpcompetitions.com/admin/products/odp-countdown-to-christmas",
+    "operator": {
+        "name": "ODP Competitions",
+        "website": "https://odpcompetitions.com",
+        "company_number": "16160056"
+    },
+    "drand_server_seed": "4de46b08d2c2bd9cd9b09f5160f058ba21258301ab40c9debfbcaf6967e3c3eb",
+    "drand_seed_hash": "901d1a6adb7038dcbbe6ab16075e76009e18efc962d7a1d899b8fdeba34329ca55d723d3c5d262d7a0c225972a10f2e0",
+    "client_seed": "1797891148181",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 245,
+    "max_tickets": 500,
+    "combined_hash": "5726674794c12bdef0e4766d785f4c96b730814d3ea81568e38efcc628bbc2fa",
+    "result": "360",
+    "external_round_id": "35029264",
+    "processing_status": "completed",
+    "created_at": "2026-12-21T22:12:28.000000Z",
+    "revealed_at": "2026-12-21T22:12:36.000000Z"
+}
