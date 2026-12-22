@@ -1,0 +1,22 @@
+{
+    "round_id": "3aa881df-d542-48e1-a4ba-02faf8ff6f5c",
+    "draw_title": "🩸 Penny Pimples + £100 End Prize",
+    "competition_url": "https://starcompetition.co.uk/admin/products/penny-pimples-ps100-end-prize",
+    "operator": {
+        "name": "Star Competitions LTD",
+        "website": "https://starcompetition.co.uk",
+        "company_number": "Star Competitions LTD"
+    },
+    "drand_server_seed": "6938d43185dd68b596a6758f889c53efa67bb92d0d11fd568b13cb840061ab11",
+    "drand_seed_hash": "868c4831823d204b45ff905b67651af1acc2706233ca254a3cb5920309d6ea46722a96384c8cf36143d967fe58c005a9",
+    "client_seed": "1797974419332",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 578485,
+    "max_tickets": 1000000,
+    "combined_hash": "7318cf97784ef3ca0bb55ed41db9866701ec24610d05025cbb4b2e8c126c263c",
+    "result": "931828",
+    "external_round_id": "35057021",
+    "processing_status": "completed",
+    "created_at": "2026-12-22T21:20:19.000000Z",
+    "revealed_at": "2026-12-22T21:20:27.000000Z"
+}
