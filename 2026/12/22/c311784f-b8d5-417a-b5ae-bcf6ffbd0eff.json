@@ -1,0 +1,22 @@
+{
+    "round_id": "c311784f-b8d5-417a-b5ae-bcf6ffbd0eff",
+    "draw_title": "Win a £1,000 Golden Ticket Into the £100,000 Christmas Eve Cash Draw",
+    "competition_url": "https://kiltedcompetitions.co.uk/admin/products/win-a-ps1000-golden-ticket-into-the-ps100000-christmas-eve-cash-draw-2",
+    "operator": {
+        "name": "Kilted Competitions Limited",
+        "website": "https://kilted.rafflex.uk",
+        "company_number": "Kilted Competitions Limited"
+    },
+    "drand_server_seed": "2beb6b1a9ba6d4b518050af7f1f92968aa89a8ba43860e8efe5a46dbb625d207",
+    "drand_seed_hash": "a7f8b765bc06fadf8103b095ce939c6069394865467353206a98fc2ca8b8c796892c11791a0a596085d1244c80f72242",
+    "client_seed": "1797973809577",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 100,
+    "max_tickets": 100,
+    "combined_hash": "3386acacc520ac896cc4c02147a6ac47160a15f7d418dbdf8dac854de04ecc47",
+    "result": "100",
+    "external_round_id": "35056817",
+    "processing_status": "completed",
+    "created_at": "2026-12-22T21:10:09.000000Z",
+    "revealed_at": "2026-12-22T21:10:15.000000Z"
+}
