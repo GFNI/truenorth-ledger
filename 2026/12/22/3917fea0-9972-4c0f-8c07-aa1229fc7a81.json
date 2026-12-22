@@ -1,0 +1,22 @@
+{
+    "round_id": "3917fea0-9972-4c0f-8c07-aa1229fc7a81",
+    "draw_title": "Carnival Crazy ~ The Revival 🎪",
+    "competition_url": "https://redlemonx.co.uk/admin/products/carnival-crazy-the-revival",
+    "operator": {
+        "name": "Ruby Reds Competitions Limited TA Red Lemon X",
+        "website": "https://redlemonx.co.uk",
+        "company_number": "16212159"
+    },
+    "drand_server_seed": "fd8bb6f147a89d62affbdbd3a2a6f1701c1ec87c5317fbcc50753ce433648ec7",
+    "drand_seed_hash": "996b3c37012eb7ebbc1a72eb83fad96a77025d72b6d638051bf4fa52daeb28d3ec2865cd21a8c9a81a0d9551b7d73cbf",
+    "client_seed": "1797948969950",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 6900,
+    "max_tickets": 6900,
+    "combined_hash": "cb70085458935a0b81a104e175b933f0f4d7043bb8743979af97ed73f8c3c4b2",
+    "result": "3708",
+    "external_round_id": "35048538",
+    "processing_status": "completed",
+    "created_at": "2026-12-22T14:16:10.000000Z",
+    "revealed_at": "2026-12-22T14:16:18.000000Z"
+}
