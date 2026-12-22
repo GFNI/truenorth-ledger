@@ -1,0 +1,22 @@
+{
+    "round_id": "3b2c82e7-d739-416b-a574-02a6c1504521",
+    "draw_title": "AUTODRAW - WIN £150 WORTH OF TICKETS ON THE ULTIMATE CHRISTMAS BONANZA",
+    "competition_url": "https://prizehubuk.co.uk/admin/products/autodraw-win-ps150-worth-of-tickets-on-the-ultimate-christmas-bonanza-2",
+    "operator": {
+        "name": "Prize Hub UK Ltd",
+        "website": "https://prizehubuk.co.uk",
+        "company_number": "15802523"
+    },
+    "drand_server_seed": "e89152bb76f8e7613d90e29f01427c0685915a33578d81e093cc5888cbfad9b4",
+    "drand_seed_hash": "ae3c0889180fe015443989e5b235b7a0aa5b4b8456bdd6f8a1ac9db1a82f35f89c81e5e52ccb972519403d3cf47f694a",
+    "client_seed": "1797968052732",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 5000,
+    "max_tickets": 5000,
+    "combined_hash": "07d7e80b0ce2c5246eeed4184edf593f4d7e2d128040229e3adb52f103cbb010",
+    "result": "3776",
+    "external_round_id": "35054898",
+    "processing_status": "completed",
+    "created_at": "2026-12-22T19:34:12.000000Z",
+    "revealed_at": "2026-12-22T19:34:18.000000Z"
+}
