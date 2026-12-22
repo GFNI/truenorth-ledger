@@ -1,0 +1,22 @@
+{
+    "round_id": "e7a129cf-e6fa-4253-bbb0-6365daad7879",
+    "draw_title": "Laphroaig 35 Year Old or £600 Cash",
+    "competition_url": "https://thewhiskyconnection.com/admin/products/laphroaig-35-year-old-or-ps600-cash",
+    "operator": {
+        "name": "The Whisky Connection",
+        "website": "https://thewhiskyconnection.com",
+        "company_number": "SC866375"
+    },
+    "drand_server_seed": "e0d0d8ae0bc6863ec3fff69a165cb432029f6e632ae650e0f3ed186e69c07afe",
+    "drand_seed_hash": "ab8dd3e7b9a0956c835d6c8574ec99895933af8de99c247dad9213a6fab548aff8f46482446c713532291aa8d3c0fbb2",
+    "client_seed": "1797976884915",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 99,
+    "max_tickets": 99,
+    "combined_hash": "a0da60e77973088ff856e5d9a45613adfeeaa145b891b82a99c89b8069646786",
+    "result": "73",
+    "external_round_id": "35057842",
+    "processing_status": "completed",
+    "created_at": "2026-12-22T22:01:24.000000Z",
+    "revealed_at": "2026-12-22T22:01:30.000000Z"
+}
