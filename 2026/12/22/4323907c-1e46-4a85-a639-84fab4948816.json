@@ -1,0 +1,22 @@
+{
+    "round_id": "4323907c-1e46-4a85-a639-84fab4948816",
+    "draw_title": "Ardbeg Fermutation Special Committee Release",
+    "competition_url": "https://thewhiskyconnection.com/admin/products/ardbeg-fermutation-special-committee-release",
+    "operator": {
+        "name": "The Whisky Connection",
+        "website": "https://thewhiskyconnection.com",
+        "company_number": "SC866375"
+    },
+    "drand_server_seed": "9e79a8cb8447d9a2e73e7dc476c406163faf976c64936a1f1e684c23812e6b35",
+    "drand_seed_hash": "88028963683905d994f2f392912a4aa41e7d19e53aca6d4314ba9b636d183fbdf16945c0b6e24babc16d787d2b613275",
+    "client_seed": "1797975051353",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 89,
+    "max_tickets": 99,
+    "combined_hash": "d6f87f08e1f5fe361a210bf8b971bd7f7429ac99c48de4ccd665871981abc4a3",
+    "result": "52",
+    "external_round_id": "35057231",
+    "processing_status": "completed",
+    "created_at": "2026-12-22T21:30:51.000000Z",
+    "revealed_at": "2026-12-22T21:30:57.000000Z"
+}
