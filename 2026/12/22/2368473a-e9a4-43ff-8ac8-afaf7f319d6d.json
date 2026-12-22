@@ -1,0 +1,22 @@
+{
+    "round_id": "2368473a-e9a4-43ff-8ac8-afaf7f319d6d",
+    "draw_title": "WIN Precise 180 Maxi V2 Darts",
+    "competition_url": "https://dartgearcompetitions.co.uk/admin/products/win-precise-180-maxi-v2-darts-5",
+    "operator": {
+        "name": "Dart Gear ltd",
+        "website": "https://dartgear.rafflex.uk",
+        "company_number": "16239672"
+    },
+    "drand_server_seed": "2715a175f90c42a88f4ffb84da90720bc36806f03e3fc544e7511f298d19d691",
+    "drand_seed_hash": "a9fbf6e4a001bcc67554cf757cf227ad700cbd6c081e7b90ab6514232ad5c6e8b195b6dded1798f1a4a1b891f7ea62b3",
+    "client_seed": "1797971765904",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 68,
+    "max_tickets": 81,
+    "combined_hash": "ee8cd4f25439848a7e154627565342d5e8d267c5fe855c0b3f81a23ea55f10b1",
+    "result": "50",
+    "external_round_id": "35056136",
+    "processing_status": "completed",
+    "created_at": "2026-12-22T20:36:05.000000Z",
+    "revealed_at": "2026-12-22T20:36:12.000000Z"
+}
