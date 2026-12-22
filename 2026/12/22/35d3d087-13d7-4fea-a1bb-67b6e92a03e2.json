@@ -1,0 +1,22 @@
+{
+    "round_id": "35d3d087-13d7-4fea-a1bb-67b6e92a03e2",
+    "draw_title": "XMAS CHARITY COMP - WIN A SIGNED SUPER ENDURO SHIRT",
+    "competition_url": "https://sparkcompetitions.com/admin/products/xmas-charity-comp-win-a-signed-super-enduro-shirt",
+    "operator": {
+        "name": "Spark Competitions Ltd",
+        "website": "https://sparkcompetitions.com",
+        "company_number": "14887831"
+    },
+    "drand_server_seed": "594d4972403a99786c106d04aaeed7a5561a71b2d1841a2cc0fdd42ad05b2e2c",
+    "drand_seed_hash": "a7d319544bbd006836022565cdf604a040e797de460a1da50627e2e0ec0d6a91b6d741e99678f6f5fb5be67c4ca5c049",
+    "client_seed": "1797974412561",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 222,
+    "max_tickets": 4999,
+    "combined_hash": "3109d73f41c70eca684a4fec77444a7f5a588fd052f778ccb3ab83353ccbe6f0",
+    "result": "1456",
+    "external_round_id": "35057018",
+    "processing_status": "completed",
+    "created_at": "2026-12-22T21:20:12.000000Z",
+    "revealed_at": "2026-12-22T21:20:18.000000Z"
+}
