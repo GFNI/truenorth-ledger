@@ -1,0 +1,22 @@
+{
+    "round_id": "94b6963c-c795-4378-af09-1262f7423c30",
+    "draw_title": "CREED AVENTUS + CASH INSTANT WINS",
+    "competition_url": "https://daydreamdraws.co.uk/admin/products/creed-aventus-cash-insttant-wins",
+    "operator": {
+        "name": "Daydream Draws Ltd",
+        "website": "https://daydream.rafflex.uk",
+        "company_number": "SC800000"
+    },
+    "drand_server_seed": "c1ead1d41ae879c7cb463bcbfadda02332d892d4f00f289206905a912cd3e6d7",
+    "drand_seed_hash": "9536da2c314be771f2b67612bd543fb22322a5aaf18e60b785170b15c9c07ed127346fd075911f0b889fd8912247c8df",
+    "client_seed": "1797973219262",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 838,
+    "max_tickets": 2799,
+    "combined_hash": "9e2dd48027b3af7a9c932e66cc9a0a47ae0b47b1388af288f648d814a74bdb13",
+    "result": "1159",
+    "external_round_id": "35056621",
+    "processing_status": "completed",
+    "created_at": "2026-12-22T21:00:19.000000Z",
+    "revealed_at": "2026-12-22T21:00:27.000000Z"
+}
