@@ -1,0 +1,22 @@
+{
+    "round_id": "55a7e6ff-1ec9-42c4-81be-5f4e9710da60",
+    "draw_title": "Penny Dream",
+    "competition_url": "https://odpcompetitions.com/admin/products/penny-dream-3",
+    "operator": {
+        "name": "ODP Competitions",
+        "website": "https://odpcompetitions.com",
+        "company_number": "16160056"
+    },
+    "drand_server_seed": "3b170def5ba09d9884c83fd2baaf8cdbf98445e035d797e701ae4521d8ac43ac",
+    "drand_seed_hash": "a488b03559cfbfe580e87182f939d0248d31d1cdcdab7e3d7adc4cd1690e14d514b4c66d234a392f14017a8f715f8d5e",
+    "client_seed": "1797977443176",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 944733,
+    "max_tickets": 1000000,
+    "combined_hash": "881e0c38f4696e8722d090fe49ba205b73d30a53bf4e5c719adcf42fee2d891f",
+    "result": "318345",
+    "external_round_id": "35058029",
+    "processing_status": "completed",
+    "created_at": "2026-12-22T22:10:43.000000Z",
+    "revealed_at": "2026-12-22T22:10:51.000000Z"
+}
