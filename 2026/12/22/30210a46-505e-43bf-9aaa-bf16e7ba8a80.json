@@ -1,0 +1,22 @@
+{
+    "round_id": "30210a46-505e-43bf-9aaa-bf16e7ba8a80",
+    "draw_title": "Apple Instant Wins + a £500 cash end prize",
+    "competition_url": "https://kiltedcompetitions.co.uk/admin/products/apple-instant-wins-a-ps500-cash-end-prize-2",
+    "operator": {
+        "name": "Kilted Competitions Limited",
+        "website": "https://kilted.rafflex.uk",
+        "company_number": "Kilted Competitions Limited"
+    },
+    "drand_server_seed": "bce4bf9ddea489389f0359dae1b8ea25fe96c61d1ca47c5f698128870a93d007",
+    "drand_seed_hash": "b82ae83651fcb921c9a2cadcfecfb067379fae81e7ac8285cc3beba79e1dbf9d7ff472b9196de10c5dd123eca924e121",
+    "client_seed": "1797973621041",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 2609,
+    "max_tickets": 9999,
+    "combined_hash": "66bb62a88bf1a913c6a8a407a1d585c7dbee8859dbf264ae846d6d78a0ec5f98",
+    "result": "5323",
+    "external_round_id": "35056755",
+    "processing_status": "completed",
+    "created_at": "2026-12-22T21:07:01.000000Z",
+    "revealed_at": "2026-12-22T21:07:09.000000Z"
+}
