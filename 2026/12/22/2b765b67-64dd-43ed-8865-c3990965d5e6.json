@@ -1,0 +1,22 @@
+{
+    "round_id": "2b765b67-64dd-43ed-8865-c3990965d5e6",
+    "draw_title": "£3300 - Find The Santa! 🎅🏻🎅🏿",
+    "competition_url": "https://paramountprizes.co.uk/admin/products/ps3300-find-the-santa",
+    "operator": {
+        "name": "Paramount Prizes",
+        "website": "https://paramountprizes.co.uk",
+        "company_number": "Paramount Prizes"
+    },
+    "drand_server_seed": "73b42e291ca9fc2d372e4081bed20f751ae20e890888c9523262646f69908b22",
+    "drand_seed_hash": "88ada1606f7391c3e8a4c79e3b8486aa40f358300bdc96341fc39e9623725d5ca85a138d9f5cb7137e69fb23157912e1",
+    "client_seed": "1797970936551",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 54000,
+    "max_tickets": 54000,
+    "combined_hash": "a1362a3b66bd2ca17dd932fbb6a076fa6f1c1dd391bcc271207c45d10dffbf75",
+    "result": "48242",
+    "external_round_id": "35055860",
+    "processing_status": "completed",
+    "created_at": "2026-12-22T20:22:16.000000Z",
+    "revealed_at": "2026-12-22T20:22:24.000000Z"
+}
