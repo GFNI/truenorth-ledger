@@ -1,0 +1,22 @@
+{
+    "round_id": "a02fb1e2-e52a-41e2-99f9-cbfdfe3a7533",
+    "draw_title": "KRAMPUS' CHRISTMAS CARNAGE: EVERY TICKET WINS UP TO £350",
+    "competition_url": "https://spookycompetitions.com/admin/products/krampus-every-ticket-wins",
+    "operator": {
+        "name": "Spooky Competitions Ltd",
+        "website": "https://spookycompetitions.com",
+        "company_number": "16323850"
+    },
+    "drand_server_seed": "68ac1fd6b54fae49921ce606bdd096f88eb62dff51efda24cf2806911b8af6ce",
+    "drand_seed_hash": "8eea729a3eac46e5f46e3ce4a63def98c5cc8fcf7c3579f26c9b6e013cd779f7496d9f23cbd094bfcdf9f0a3b3c7f770",
+    "client_seed": "1797968812031",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 2863,
+    "max_tickets": 20000,
+    "combined_hash": "678d2931b1b489daa25e2be3421baa0ed85c8ed75ea7f6a723ae488917755842",
+    "result": "6760",
+    "external_round_id": "35055152",
+    "processing_status": "completed",
+    "created_at": "2026-12-22T19:46:52.000000Z",
+    "revealed_at": "2026-12-22T19:47:00.000000Z"
+}
