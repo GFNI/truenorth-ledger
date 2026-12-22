@@ -1,0 +1,22 @@
+{
+    "round_id": "fb421557-b38a-4110-8f23-7588f4e26133",
+    "draw_title": "Daily Giveaway - £50 Miller & Carter Voucher",
+    "competition_url": "https://allstarprizes.co.uk/admin/products/daily-giveaway-ps50-miller-carter-voucher",
+    "operator": {
+        "name": "All Star Prizes Limited",
+        "website": "https://allstar.rafflex.uk",
+        "company_number": "13128010"
+    },
+    "drand_server_seed": "837064a413ffd88241a2c2cff5b2716dffc854f1e2ea5a923023a310c7ecce07",
+    "drand_seed_hash": "9326109c5e1d456ca7851b2abbb91ecfbbb379c911a138a3e79b92f0e6dcc64ff87df0e01309d7d803ebb39843c9ea7e",
+    "client_seed": "1797898164680",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 432,
+    "max_tickets": 2000,
+    "combined_hash": "89c24a6b5c958815040ce9f30a652deecde497452a9b523ffff359af90ba2ae6",
+    "result": "1578",
+    "external_round_id": "35031602",
+    "processing_status": "completed",
+    "created_at": "2026-12-22T00:09:24.000000Z",
+    "revealed_at": "2026-12-22T00:09:30.000000Z"
+}
