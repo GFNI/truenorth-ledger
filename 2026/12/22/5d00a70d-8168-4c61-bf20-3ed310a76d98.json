@@ -1,0 +1,22 @@
+{
+    "round_id": "5d00a70d-8168-4c61-bf20-3ed310a76d98",
+    "draw_title": "Double Bubble - Win £500 Cash + £500 Ticket bundle into Christmas Eve £100,000 Cash draw #2",
+    "competition_url": "https://kiltedcompetitions.co.uk/admin/products/double-bubble-win-ps500-cash-ps500-ticket-bundle-into-christmas-eve-2",
+    "operator": {
+        "name": "Kilted Competitions Limited",
+        "website": "https://kilted.rafflex.uk",
+        "company_number": "Kilted Competitions Limited"
+    },
+    "drand_server_seed": "af947b4331f6eda990a18c9a7f00164fbb9c97c860448b9f20e67f0a308ab14c",
+    "drand_seed_hash": "8ea46eb7cc873fda661a75afc241302399ddb9e13b80244d35e253baf45cde43b83f79faf6290a2d7346e3322a9f2f87",
+    "client_seed": "1797973858733",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 200,
+    "max_tickets": 200,
+    "combined_hash": "85446be7d01e13f1a7800ef507d37540524c8d2451fc2cfdc822eb8e564ebd97",
+    "result": "190",
+    "external_round_id": "35056834",
+    "processing_status": "completed",
+    "created_at": "2026-12-22T21:10:58.000000Z",
+    "revealed_at": "2026-12-22T21:11:06.000000Z"
+}
