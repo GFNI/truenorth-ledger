@@ -1,0 +1,22 @@
+{
+    "round_id": "20242767-abb7-4ec5-86bd-715198ad47e2",
+    "draw_title": "Santa's Last Penny XL",
+    "competition_url": "https://odpcompetitions.com/admin/products/santas-last-penny-xl-2",
+    "operator": {
+        "name": "ODP Competitions",
+        "website": "https://odpcompetitions.com",
+        "company_number": "16160056"
+    },
+    "drand_server_seed": "85a88611217bfb65f6a833864e3af5d69016f98acdbcebde99a2f174bcfceddc",
+    "drand_seed_hash": "b81bea19f1eb0803fe333f119aa8f28e2ab683456fde850c690a8fbe4234eaa3df26302574db1253e6b60086f010891c",
+    "client_seed": "1797947591069",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 4000000,
+    "max_tickets": 4000000,
+    "combined_hash": "3724e3db6404e78519e1fbf25bb2540d8f9918c988b29df3072a2dc25ae45a46",
+    "result": "1096248",
+    "external_round_id": "35048078",
+    "processing_status": "completed",
+    "created_at": "2026-12-22T13:53:11.000000Z",
+    "revealed_at": "2026-12-22T13:53:18.000000Z"
+}
