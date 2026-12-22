@@ -1,0 +1,22 @@
+{
+    "round_id": "966e9f9f-bc82-4a33-8ede-b51fc1fed706",
+    "draw_title": "Daily Giveaway - £50 Cash",
+    "competition_url": "https://allstarprizes.co.uk/admin/products/daily-giveaway-ps50-cash-5",
+    "operator": {
+        "name": "All Star Prizes Limited",
+        "website": "https://allstar.rafflex.uk",
+        "company_number": "13128010"
+    },
+    "drand_server_seed": "62f17e58ff852041055f6bdef867a6a10b6e6c0fe1058976f9cd8603607baa44",
+    "drand_seed_hash": "a09c2a1ef3aa4b77e73c075562ea379dd3ae6636b6216b631ef0f559d3ceac22eab01b4a3d7b61e104a833076bea1a80",
+    "client_seed": "1797898144603",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1566,
+    "max_tickets": 2000,
+    "combined_hash": "7090dcc925833f751c79f185672916d11288615a728fa3befd8d7355db7d95ff",
+    "result": "1313",
+    "external_round_id": "35031596",
+    "processing_status": "completed",
+    "created_at": "2026-12-22T00:09:04.000000Z",
+    "revealed_at": "2026-12-22T00:09:12.000000Z"
+}
