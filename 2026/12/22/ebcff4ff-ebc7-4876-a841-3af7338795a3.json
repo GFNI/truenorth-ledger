@@ -1,0 +1,22 @@
+{
+    "round_id": "ebcff4ff-ebc7-4876-a841-3af7338795a3",
+    "draw_title": "⚡ HIP HIP’S RED BULL BONANZA! ⚡",
+    "competition_url": "https://hiphipprizehub.com/admin/products/hip-hips-red-bull-bonanza",
+    "operator": {
+        "name": "Hip hip prize hub LTD",
+        "website": "https://hiphipprizehub.com",
+        "company_number": "15429137"
+    },
+    "drand_server_seed": "0c30264d7ed2c88e2349e3847f77587480cad3600756a24e2ef3f3411c01c913",
+    "drand_seed_hash": "a7af116337465671379731759bbacba9dfa5dfce15b1f4cda1c43c62c1cadad5e45372ef2bd0a275312cc46bfec3c1ad",
+    "client_seed": "1797976641106",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 300,
+    "max_tickets": 300,
+    "combined_hash": "c58b79b1b8331a1ba5377b53501fafca5c8b8760b1e67f2ff6ab0db658c88a17",
+    "result": "170",
+    "external_round_id": "35057761",
+    "processing_status": "completed",
+    "created_at": "2026-12-22T21:57:21.000000Z",
+    "revealed_at": "2026-12-22T21:57:27.000000Z"
+}
