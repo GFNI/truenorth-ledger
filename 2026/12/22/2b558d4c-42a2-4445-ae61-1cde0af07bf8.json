@@ -1,0 +1,22 @@
+{
+    "round_id": "2b558d4c-42a2-4445-ae61-1cde0af07bf8",
+    "draw_title": "£500 Cash",
+    "competition_url": "https://spinsnwins.co.uk/admin/products/ps500-cash-8518",
+    "operator": {
+        "name": "Spins N Wins Ltd",
+        "website": "https://spinsnwins.co.uk",
+        "company_number": "NI690563"
+    },
+    "drand_server_seed": "7549e49dc020a1789e174e2fe06e582a99d4f513533690cd2d46c2f23e37102b",
+    "drand_seed_hash": "b6d43c8395c706b4c0a75dad2ed33825d68f5b135abf4828f1ccc5fa974a35cdf394b65307b4ab8efb35b626445d5ec0",
+    "client_seed": "1797974036593",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 302,
+    "max_tickets": 500,
+    "combined_hash": "126ad9aa0a4db5371ceb1133db14546245528e133d465804b3852bac7d243574",
+    "result": "187",
+    "external_round_id": "35056893",
+    "processing_status": "completed",
+    "created_at": "2026-12-22T21:13:56.000000Z",
+    "revealed_at": "2026-12-22T21:14:03.000000Z"
+}
