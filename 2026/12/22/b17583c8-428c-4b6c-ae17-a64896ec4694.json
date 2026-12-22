@@ -1,0 +1,22 @@
+{
+    "round_id": "b17583c8-428c-4b6c-ae17-a64896ec4694",
+    "draw_title": "🛁 Lush Christmas Gift Set",
+    "competition_url": "https://easylivingcompetitions.co.uk/admin/products/lush-christmas-gift-set",
+    "operator": {
+        "name": "ELC Events Ltd",
+        "website": "https://easylivingcompetitions.co.uk",
+        "company_number": "14522361"
+    },
+    "drand_server_seed": "9a02f8b0f216504de8919d841441457e12fef83b88d279cf1ed772d1c30e3e2e",
+    "drand_seed_hash": "8e43f87fb485ef201f371d414c5d868a301eef2968108364e42fea42e8f6a246c73324bd554522827d11909ed027dfd6",
+    "client_seed": "1797970693908",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1072,
+    "max_tickets": 1999,
+    "combined_hash": "a4b7cc1fd7ab70ee0f9798c393a3f4c785e566c0d3336d068b7d557348369fae",
+    "result": "941",
+    "external_round_id": "35055779",
+    "processing_status": "completed",
+    "created_at": "2026-12-22T20:18:13.000000Z",
+    "revealed_at": "2026-12-22T20:18:21.000000Z"
+}
