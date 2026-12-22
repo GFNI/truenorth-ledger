@@ -1,0 +1,22 @@
+{
+    "round_id": "e0e926d8-3367-4ad4-93f6-1c5491357b51",
+    "draw_title": "£50 Website Credit for £2.99",
+    "competition_url": "https://cobra-competitions.co.uk/admin/products/ps50-website-credit-for-ps299",
+    "operator": {
+        "name": "Cobra Competitions",
+        "website": "https://cobra-competitions.co.uk",
+        "company_number": "SC746386"
+    },
+    "drand_server_seed": "0fbd356311c978dd38ebda94f76fccb038d59eef045a28f86b27b7070ec3d9e1",
+    "drand_seed_hash": "abb5742c2ce0a667dd7a3bb3ec09e7082cc948e1983d29f41da532f7a363aec6d018f074bc66b5a800b18d0d455049fa",
+    "client_seed": "1797973834014",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 14,
+    "max_tickets": 29,
+    "combined_hash": "8acd44151c9270c7dce14ce178f65d6d355b9abca151be33fc4cf34ee40ded32",
+    "result": "16",
+    "external_round_id": "35056826",
+    "processing_status": "completed",
+    "created_at": "2026-12-22T21:10:34.000000Z",
+    "revealed_at": "2026-12-22T21:10:42.000000Z"
+}
