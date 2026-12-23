@@ -1,0 +1,22 @@
+{
+    "round_id": "b26dc57b-661a-4fd5-8bb5-8c3cc348bb58",
+    "draw_title": "Nex Playground - Active Play Console",
+    "competition_url": "https://allstarprizes.co.uk/admin/products/nex-playground-active-play-console",
+    "operator": {
+        "name": "All Star Prizes Limited",
+        "website": "https://allstar.rafflex.uk",
+        "company_number": "13128010"
+    },
+    "drand_server_seed": "7be950e5662bfc671293e99be58987f6999645f7fae8727f85a1b0565e4a61e5",
+    "drand_seed_hash": "951a3e85cdf7a9428aae981383cab17b97d367c880eb33f27409b0601d3f40d7bec63cd00d1e5cf678e989705557f628",
+    "client_seed": "1798060415657",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 12960,
+    "max_tickets": 12960,
+    "combined_hash": "f72662530b1027bc244e608f9699da5b150e92717032072ddada4a8e2f82296e",
+    "result": "152",
+    "external_round_id": "35085686",
+    "processing_status": "completed",
+    "created_at": "2026-12-23T21:13:35.000000Z",
+    "revealed_at": "2026-12-23T21:13:42.000000Z"
+}
