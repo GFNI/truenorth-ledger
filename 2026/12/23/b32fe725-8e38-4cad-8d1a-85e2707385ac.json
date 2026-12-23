@@ -1,0 +1,22 @@
+{
+    "round_id": "b32fe725-8e38-4cad-8d1a-85e2707385ac",
+    "draw_title": "1p Penny Vault",
+    "competition_url": "https://odpcompetitions.com/admin/products/1p-penny-vault-4",
+    "operator": {
+        "name": "ODP Competitions",
+        "website": "https://odpcompetitions.com",
+        "company_number": "16160056"
+    },
+    "drand_server_seed": "3042e1570ebff29440807cb28d1e582f59ef5416b638b9e3b284455062701473",
+    "drand_seed_hash": "a7d98db1995f38187e6e554447f4f6f196ca80c4dcff77ebd566ef37c8e12f87f8d41b476ea653442e4804e1fa1312d4",
+    "client_seed": "1798011430029",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1000000,
+    "max_tickets": 1000000,
+    "combined_hash": "3d9d8123be67a65640e8e65d0a971c660d218fa8d958c9c05d05cc9ea60021f7",
+    "result": "696958",
+    "external_round_id": "35069358",
+    "processing_status": "completed",
+    "created_at": "2026-12-23T07:37:10.000000Z",
+    "revealed_at": "2026-12-23T07:37:18.000000Z"
+}
