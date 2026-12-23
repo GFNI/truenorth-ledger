@@ -1,0 +1,22 @@
+{
+    "round_id": "f43e2270-9f59-4050-8fb5-0c78699f35d3",
+    "draw_title": "£50 CASH DRAW FROM SANTA'S SACK (DRAWN 23RD DECEMBER)",
+    "competition_url": "https://itsworthapunt.co.uk/admin/products/ps50-cash-draw-from-santas-sack-drawn-23rd-december",
+    "operator": {
+        "name": "Its Worth a Punt LTD",
+        "website": "https://itsworthapunt.co.uk",
+        "company_number": "NI695995"
+    },
+    "drand_server_seed": "a963be1aa146ac1cf92c589f869fedc4ebc9bacedb87d872e86641ad1b3b2222",
+    "drand_seed_hash": "8b047dc8c0468a40c71759807f96319a5be69175c8f9e2ece133d7aa972dc53cd6ba2677457aeafdca2bb8cc425693d9",
+    "client_seed": "1798057951158",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 135899,
+    "max_tickets": 3799962,
+    "combined_hash": "55c01283ff926c3d5b9e3c5c8119579c51df6cbce1802ebb57c3e7419312ad75",
+    "result": "2666146",
+    "external_round_id": "35084865",
+    "processing_status": "completed",
+    "created_at": "2026-12-23T20:32:31.000000Z",
+    "revealed_at": "2026-12-23T20:32:39.000000Z"
+}
