@@ -1,0 +1,22 @@
+{
+    "round_id": "ba185c9d-ccc2-4434-a830-22d83c1e6706",
+    "draw_title": "MEGA LOW ODDS - £250 Cash + 10 Instant Wins",
+    "competition_url": "https://kiltedcompetitions.co.uk/admin/products/mega-low-odds-ps250-cash-10-instant-wins-13",
+    "operator": {
+        "name": "Kilted Competitions Limited",
+        "website": "https://kilted.rafflex.uk",
+        "company_number": "Kilted Competitions Limited"
+    },
+    "drand_server_seed": "4514eeea82223293c63aac8c6a808464e6306afa9b0698038a1f045c90d1782b",
+    "drand_seed_hash": "b70b95a523462b77957eacdcdfc1212f27a3f3aacd9363de4f220849114278563e04d461f81ba183e054005239ec3b11",
+    "client_seed": "1798060424083",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 110,
+    "max_tickets": 110,
+    "combined_hash": "e9e5a1e87df42a2a039d4877301713f7384ecd205ed660f9dbcf133e47d55427",
+    "result": "76",
+    "external_round_id": "35085689",
+    "processing_status": "completed",
+    "created_at": "2026-12-23T21:13:44.000000Z",
+    "revealed_at": "2026-12-23T21:13:51.000000Z"
+}
