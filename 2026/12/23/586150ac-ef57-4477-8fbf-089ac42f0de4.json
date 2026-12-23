@@ -1,0 +1,22 @@
+{
+    "round_id": "586150ac-ef57-4477-8fbf-089ac42f0de4",
+    "draw_title": "WISH WHEEL WEDNESDAY - ACTIVE PLAYERS ONLY",
+    "competition_url": "https://prizehubuk.co.uk/admin/products/wish-wheel-wednesday-active-players-only-16",
+    "operator": {
+        "name": "Prize Hub UK Ltd",
+        "website": "https://prizehubuk.co.uk",
+        "company_number": "15802523"
+    },
+    "drand_server_seed": "8c78f2e1bb58ae155e296ef7000834ae3cb6fa9e2bd4b09d641d8eef8e6209b8",
+    "drand_seed_hash": "a6f3e32cb97790a78de9399c82cd78ec4bd6287a81d70bd03b3925a8602693be68ef20531f1abbc08596603980512a1a",
+    "client_seed": "1798056483492",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 100,
+    "max_tickets": 100,
+    "combined_hash": "870425f0f61f7b6b08bd629f8e0f9d72da4708cf76e83322b788a8a2bbd5f73c",
+    "result": "32",
+    "external_round_id": "35084375",
+    "processing_status": "completed",
+    "created_at": "2026-12-23T20:08:03.000000Z",
+    "revealed_at": "2026-12-23T20:08:09.000000Z"
+}
