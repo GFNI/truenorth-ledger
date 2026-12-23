@@ -1,0 +1,22 @@
+{
+    "round_id": "9ade16b8-d2b6-41f0-a7cf-0b6acac79773",
+    "draw_title": "PRIZEY PLINKO! £100 STARBUCKS OR COSTA END PRIZE + £200 INSTANT WINS! ☕🏴‍☠️",
+    "competition_url": "https://prizey-competitions.rafflex.uk/admin/products/prizey-plinko-ps100-starbucks-or-costa-end-prize-ps200-instant-wins",
+    "operator": {
+        "name": "Prizey Competitions Ltd",
+        "website": "https://prizeycompetitions.co.uk",
+        "company_number": "16980954"
+    },
+    "drand_server_seed": "c816ccb199c586a35beafc03c149279f05cc84002edf25b7912f7aac6d04f816",
+    "drand_seed_hash": "92ac5fe158fe9570387518022c241042754c980f800a3c5419562f144b35e7cf5b6073d206168b3c0eff6bcdef615e0c",
+    "client_seed": "1798057545651",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 84,
+    "max_tickets": 900,
+    "combined_hash": "37abe068768d2e9858ebfa0c67a4b3b8ec963c14266b886f84f51a5987fbe1fc",
+    "result": "360",
+    "external_round_id": "35084729",
+    "processing_status": "completed",
+    "created_at": "2026-12-23T20:25:45.000000Z",
+    "revealed_at": "2026-12-23T20:25:51.000000Z"
+}
