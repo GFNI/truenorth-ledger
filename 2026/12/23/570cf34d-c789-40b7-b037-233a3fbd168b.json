@@ -1,0 +1,22 @@
+{
+    "round_id": "570cf34d-c789-40b7-b037-233a3fbd168b",
+    "draw_title": "Christmas Domino Run",
+    "competition_url": "https://Skylinecomps.co.uk/admin/products/christmas-domino-run",
+    "operator": {
+        "name": "Skyline Competitions ltd",
+        "website": "https://Skylinecomps.co.uk",
+        "company_number": "16072553"
+    },
+    "drand_server_seed": "659ab680c9a6ccc792a6ba61548e99ffffd02d77b12527b4c2653bae9c299685",
+    "drand_seed_hash": "a9fab8e3ba658f8bc9e0cde97051b2d474063937b47f1e77590f294accfbd6117792c686fbc1cc1d328444ab53c8d086",
+    "client_seed": "1798053215600",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 60916,
+    "max_tickets": 375000,
+    "combined_hash": "e24a1b52397dc111bd2047b3f75232668e0d4dabc37429263ffed7a97359d89a",
+    "result": "145355",
+    "external_round_id": "35083286",
+    "processing_status": "completed",
+    "created_at": "2026-12-23T19:13:35.000000Z",
+    "revealed_at": "2026-12-23T19:13:42.000000Z"
+}
