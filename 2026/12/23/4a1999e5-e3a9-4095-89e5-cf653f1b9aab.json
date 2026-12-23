@@ -1,0 +1,22 @@
+{
+    "round_id": "4a1999e5-e3a9-4095-89e5-cf653f1b9aab",
+    "draw_title": "£500 PRIZE POOL - MEOWTH'S PAY DAY: WIN £250 + CASH INSTANT WINS",
+    "competition_url": "https://prizeforge.co.uk/admin/products/meowths-payday-win-250-cash-500-prize-pool",
+    "operator": {
+        "name": "PrizeForge",
+        "website": "https://prizeforge.co.uk",
+        "company_number": "17154643"
+    },
+    "drand_server_seed": "691b986deb2ee7a1921280f5bb92164ce3422c7635c4d05525b19ad54e8e6397",
+    "drand_seed_hash": "a8caca3c60e78c790a26214bfad57b05822baf8a65beb4411647f0fc2ab15e571839d94e0afa5bc8b105a9d0aac917d0",
+    "client_seed": "1798059899509",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 677,
+    "max_tickets": 1000,
+    "combined_hash": "bdd09450f3a726a029544a7b9fc40092da63b26a4d0c50e1c4a44ea926b33ed9",
+    "result": "46",
+    "external_round_id": "35085514",
+    "processing_status": "completed",
+    "created_at": "2026-12-23T21:04:59.000000Z",
+    "revealed_at": "2026-12-23T21:05:06.000000Z"
+}
