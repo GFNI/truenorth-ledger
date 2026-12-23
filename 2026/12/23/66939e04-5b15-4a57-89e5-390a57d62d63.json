@@ -1,0 +1,22 @@
+{
+    "round_id": "66939e04-5b15-4a57-89e5-390a57d62d63",
+    "draw_title": "CHASE the ACE!",
+    "competition_url": "https://whiskyclubuk.com/admin/products/chase-the-ace",
+    "operator": {
+        "name": "Club Comps LTD",
+        "website": "https://whiskyclubuk.com",
+        "company_number": "SC691153"
+    },
+    "drand_server_seed": "9b2589b164bc7466ea3e5085b4169578f01bbbc68e2553f28970632d451da554",
+    "drand_seed_hash": "a55cea65e2ce8f3533a46a0a1aca7bd65e822170f9fb49014875878dee46746e0ffd1d05a73de11fcd8b89421aa8b5c6",
+    "client_seed": "1798063981131",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 260,
+    "max_tickets": 4000,
+    "combined_hash": "8478cf52029a2d210528512b3b7af436d1f6d09ed75c4f3e5737320344ab716d",
+    "result": "517",
+    "external_round_id": "35086875",
+    "processing_status": "completed",
+    "created_at": "2026-12-23T22:13:01.000000Z",
+    "revealed_at": "2026-12-23T22:13:09.000000Z"
+}
