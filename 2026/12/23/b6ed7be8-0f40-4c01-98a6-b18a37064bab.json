@@ -1,0 +1,22 @@
+{
+    "round_id": "b6ed7be8-0f40-4c01-98a6-b18a37064bab",
+    "draw_title": "£300 FOR 30P",
+    "competition_url": "https://spin2wincompetitions.co.uk/admin/products/ps300-for-30p-3",
+    "operator": {
+        "name": "Spin2wincompetitions",
+        "website": "https://spin2wincompetitions.co.uk",
+        "company_number": "16414401"
+    },
+    "drand_server_seed": "f77cfd5b746e933646c7b4a78eb6c512f419ebbacc7a49c281bce8ee4bec7baa",
+    "drand_seed_hash": "af0b2fe1a86b38816f66b45e044d14d6b47c6ad29978fbf571dbedbde531c6aef72e9d4f45d10ccf9238eb82ec7644e6",
+    "client_seed": "1798060531131",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1174,
+    "max_tickets": 2000,
+    "combined_hash": "8ec0c09943b9ae92849a2d8336fb8b42f64ba1eac1462481485f4f380efc4eac",
+    "result": "255",
+    "external_round_id": "35085725",
+    "processing_status": "completed",
+    "created_at": "2026-12-23T21:15:31.000000Z",
+    "revealed_at": "2026-12-23T21:15:39.000000Z"
+}
