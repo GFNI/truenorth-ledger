@@ -1,0 +1,22 @@
+{
+    "round_id": "f5b65696-d562-480e-922b-db0c2f9533c6",
+    "draw_title": "Hotel Chocolat Velvetiser - Pebble",
+    "competition_url": "https://allstarprizes.co.uk/admin/products/hotel-chocolat-velvetiser-pebble",
+    "operator": {
+        "name": "All Star Prizes Limited",
+        "website": "https://allstar.rafflex.uk",
+        "company_number": "13128010"
+    },
+    "drand_server_seed": "fe8b828aecc223aac7f38382ce913783456d6aab62563be7f444593c56bddc12",
+    "drand_seed_hash": "b4decdf3d0016c9ec31d04bd9f3b3eb0c036a6e0448aa2eed7fad1ee666b89c7ba2b53a5442990f1f6e1d2d0a723c675",
+    "client_seed": "1798059644501",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 5760,
+    "max_tickets": 5760,
+    "combined_hash": "0c539e526dc2ec76139c26bf1364026169a626eda23259f4237ede74db430731",
+    "result": "3981",
+    "external_round_id": "35085429",
+    "processing_status": "completed",
+    "created_at": "2026-12-23T21:00:44.000000Z",
+    "revealed_at": "2026-12-23T21:00:51.000000Z"
+}
