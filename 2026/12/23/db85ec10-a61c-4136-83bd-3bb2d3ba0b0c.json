@@ -1,0 +1,22 @@
+{
+    "round_id": "db85ec10-a61c-4136-83bd-3bb2d3ba0b0c",
+    "draw_title": "£1,500 HIGH ROLLER",
+    "competition_url": "https://spinsnwins.co.uk/admin/products/ps1500-high-roller-3",
+    "operator": {
+        "name": "Spins N Wins Ltd",
+        "website": "https://spinsnwins.co.uk",
+        "company_number": "NI690563"
+    },
+    "drand_server_seed": "2cf5ee68749796c7a1e9b3834a774fd58983f7b9580a1d7d86e4addc7ef95b33",
+    "drand_seed_hash": "b9a5768cf241629760734c44245ce3dd8ce1bd9d0cc294ba01f8c9351a23a734f6547a0938c4fcb92f4413e44bcaea7f",
+    "client_seed": "1798067426540",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 198,
+    "max_tickets": 295,
+    "combined_hash": "f1c6d3617603431d6d6ebe3589c2b8f56715b9d9dbdc1ea9ae97d73cd9e3ad30",
+    "result": "193",
+    "external_round_id": "35088023",
+    "processing_status": "completed",
+    "created_at": "2026-12-23T23:10:26.000000Z",
+    "revealed_at": "2026-12-23T23:10:33.000000Z"
+}
