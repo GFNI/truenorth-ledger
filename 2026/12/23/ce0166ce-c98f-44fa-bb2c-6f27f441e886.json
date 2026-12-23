@@ -1,0 +1,22 @@
+{
+    "round_id": "ce0166ce-c98f-44fa-bb2c-6f27f441e886",
+    "draw_title": "Christmas Day! Pickle JellyCat",
+    "competition_url": "https://classycompetitions.co.uk/admin/products/christmas-day-pickle-jellycat",
+    "operator": {
+        "name": "Classy Competitions Ltd",
+        "website": "https://classycompetitions.rafflex.uk",
+        "company_number": "17126704"
+    },
+    "drand_server_seed": "107c08e6c7cb571e9a7530c30d0523b3637e4df4bf9619a3a1fe5327d33abf33",
+    "drand_seed_hash": "ab73548dade3b2964ea3773f43a7cf6589807d5d695330a9e17692b48f16a9bc1873919ab10419bb49eae2d28b4e9a2a",
+    "client_seed": "1798043169924",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 5000,
+    "max_tickets": 5000,
+    "combined_hash": "5756b65ee7b9559c28bca32cb9d8b49bde438e57ecc6fb948e783f173baf0bfb",
+    "result": "2960",
+    "external_round_id": "35079937",
+    "processing_status": "completed",
+    "created_at": "2026-12-23T16:26:10.000000Z",
+    "revealed_at": "2026-12-23T16:26:15.000000Z"
+}
