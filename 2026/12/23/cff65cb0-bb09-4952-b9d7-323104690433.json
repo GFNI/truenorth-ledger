@@ -1,0 +1,22 @@
+{
+    "round_id": "cff65cb0-bb09-4952-b9d7-323104690433",
+    "draw_title": "Winter Wonderland ❄️",
+    "competition_url": "https://njcomps.co.uk/admin/products/winter-wonderland",
+    "operator": {
+        "name": "N&J ENTERTAINMENT LTD",
+        "website": "https://njcomps.co.uk",
+        "company_number": "16826732"
+    },
+    "drand_server_seed": "e33fd02340fd8ab2c5ac99a24af85facbea2a8690a58db20ca7dd127b75d6baa",
+    "drand_seed_hash": "8afb7e6f67b6090f493f641d7f0524649145a69c08cd2ce6798c0e46b7d3f967f6e3c44b438cd883d712436e39e6c87b",
+    "client_seed": "1798070345571",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 51000,
+    "max_tickets": 51000,
+    "combined_hash": "ea2d3742a7e526724867861c003ea147a226481dff2e4dfa46f2958aae8c800a",
+    "result": "30491",
+    "external_round_id": "35088996",
+    "processing_status": "completed",
+    "created_at": "2026-12-23T23:59:05.000000Z",
+    "revealed_at": "2026-12-23T23:59:12.000000Z"
+}
