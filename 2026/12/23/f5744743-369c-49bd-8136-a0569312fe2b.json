@@ -1,0 +1,22 @@
+{
+    "round_id": "f5744743-369c-49bd-8136-a0569312fe2b",
+    "draw_title": "Daily Giveaway - £50 Nando's Giftcard",
+    "competition_url": "https://allstarprizes.co.uk/admin/products/daily-giveaway-ps50-nandos-giftcard",
+    "operator": {
+        "name": "All Star Prizes Limited",
+        "website": "https://allstar.rafflex.uk",
+        "company_number": "13128010"
+    },
+    "drand_server_seed": "36b512e79c40dcffd8486e0b285658bd20e6032b35375730758e3398ddc65f3e",
+    "drand_seed_hash": "82e6c39b00d37d71b34d9febcc5451704af79a8a22e32685d0113be50fe02659c2a4a1bb858e9b5682297fa4526d8a57",
+    "client_seed": "1797984546605",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1461,
+    "max_tickets": 2000,
+    "combined_hash": "033da058d36d1c073588c3ba09d3d747ef720124908d3318ca801ec7147a7d1b",
+    "result": "388",
+    "external_round_id": "35060396",
+    "processing_status": "completed",
+    "created_at": "2026-12-23T00:09:06.000000Z",
+    "revealed_at": "2026-12-23T00:09:12.000000Z"
+}
