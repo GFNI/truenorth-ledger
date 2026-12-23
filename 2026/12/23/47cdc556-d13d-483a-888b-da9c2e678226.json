@@ -1,0 +1,22 @@
+{
+    "round_id": "47cdc556-d13d-483a-888b-da9c2e678226",
+    "draw_title": "SANTA PINATA!  🔥EVERY TICKET WINS MONEY BACK!🔥",
+    "competition_url": "https://thecollectorsclubcompetitions.com/admin/products/santa-pinata-every-ticket-wins-money-back",
+    "operator": {
+        "name": "The Collectors Club Competitions LTD",
+        "website": "https://thecollectorsclubcompetitions.com",
+        "company_number": "SC751692"
+    },
+    "drand_server_seed": "26e8a339fcefd231e83fe3e439cf20706652f1c980f1d38877778a6f56ca65ac",
+    "drand_seed_hash": "a03b4c1c45e7145a59ee993cf0e6259d3282092b524a2287ddaa40dc0a6c15692e2bfcc5e4e9c720ddf25cd503d5cb2b",
+    "client_seed": "1798027840267",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 530,
+    "max_tickets": 1000,
+    "combined_hash": "3d80ba2c96e865deed3000d18409bcbe9fa2fbcbba762bcdf76ba1dbce3fa2a2",
+    "result": "30",
+    "external_round_id": "35074828",
+    "processing_status": "completed",
+    "created_at": "2026-12-23T12:10:40.000000Z",
+    "revealed_at": "2026-12-23T12:10:48.000000Z"
+}
