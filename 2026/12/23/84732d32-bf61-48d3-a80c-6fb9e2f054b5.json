@@ -1,0 +1,22 @@
+{
+    "round_id": "84732d32-bf61-48d3-a80c-6fb9e2f054b5",
+    "draw_title": "Cash Chaos",
+    "competition_url": "https://northern-competitions.co.uk/admin/products/cash-chaos",
+    "operator": {
+        "name": "Northern Competitions",
+        "website": "https://northern-competitions.co.uk",
+        "company_number": "NO COMPANY"
+    },
+    "drand_server_seed": "cbae06dc0a67d5ded7a6f4d9145e7919b20f674e1546f2a5ccc66a460651a7ad",
+    "drand_seed_hash": "89104c3d87f6276fc1d0285b603661b9358e04075a919d8e9084e95fc7be69d3b2a1b683ab788fe98c2a13965fc203b3",
+    "client_seed": "1798058683063",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 324881,
+    "max_tickets": 369999,
+    "combined_hash": "b7608eb7b3a3a44f4f6ba21c8f3e4883b44e9a7fe2e255c148545987941d8cb5",
+    "result": "59723",
+    "external_round_id": "35085109",
+    "processing_status": "completed",
+    "created_at": "2026-12-23T20:44:43.000000Z",
+    "revealed_at": "2026-12-23T20:44:51.000000Z"
+}
