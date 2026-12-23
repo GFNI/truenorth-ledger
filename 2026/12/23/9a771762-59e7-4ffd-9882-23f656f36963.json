@@ -1,0 +1,22 @@
+{
+    "round_id": "9a771762-59e7-4ffd-9882-23f656f36963",
+    "draw_title": "The Cash Rocket",
+    "competition_url": "https://northern-competitions.co.uk/admin/products/the-cash-rocket",
+    "operator": {
+        "name": "Northern Competitions",
+        "website": "https://northern-competitions.co.uk",
+        "company_number": "NO COMPANY"
+    },
+    "drand_server_seed": "d91523c1bec9d49081565ec10a148f20f8303a46946d81f887a7e6f6b837b180",
+    "drand_seed_hash": "a3981f46c8ff5f1139685949333dbd455bfb0e021536d9e414094d31a1e64b1ca29d52e75e1bfb9052024d7a04ec9656",
+    "client_seed": "1798060031572",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 221425,
+    "max_tickets": 249999,
+    "combined_hash": "25bef109b34efc5a05fcf56a4f1be1aaca3f656da9ab73a2bc74f88937a5548f",
+    "result": "88465",
+    "external_round_id": "35085558",
+    "processing_status": "completed",
+    "created_at": "2026-12-23T21:07:11.000000Z",
+    "revealed_at": "2026-12-23T21:07:18.000000Z"
+}
