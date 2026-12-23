@@ -1,0 +1,22 @@
+{
+    "round_id": "e06796ca-d518-4a1c-a49f-2c8e396399b6",
+    "draw_title": "The Smyths Instant Winner",
+    "competition_url": "https://spinsnwins.co.uk/admin/products/the-smyths-instant-winner",
+    "operator": {
+        "name": "Spins N Wins Ltd",
+        "website": "https://spinsnwins.co.uk",
+        "company_number": "NI690563"
+    },
+    "drand_server_seed": "4aae5da377586aed6be86294bfe4765daa62cd35d7ed4503e74607ffcea3826d",
+    "drand_seed_hash": "ae85fc188b52f17b67dda3f2c764fa2b24897312380b2db7f70036f7502c72200d10d845a74b93ee983070e07e053573",
+    "client_seed": "1798061833634",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 80184,
+    "max_tickets": 700000,
+    "combined_hash": "aaf7a5846c4a340e24717ce6368d6435fe727c28e3b12074595bd29ee58538f1",
+    "result": "169355",
+    "external_round_id": "35086158",
+    "processing_status": "completed",
+    "created_at": "2026-12-23T21:37:13.000000Z",
+    "revealed_at": "2026-12-23T21:37:18.000000Z"
+}
