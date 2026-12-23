@@ -1,0 +1,22 @@
+{
+    "round_id": "7fd78360-76ca-49a5-b939-325d52d70287",
+    "draw_title": "Baubal Bash Pop",
+    "competition_url": "https://Skylinecomps.co.uk/admin/products/baubal-bash-pop",
+    "operator": {
+        "name": "Skyline Competitions ltd",
+        "website": "https://Skylinecomps.co.uk",
+        "company_number": "16072553"
+    },
+    "drand_server_seed": "fe021e2ae24017f11d0487cdb31fd88406403236dc36fdba5c6b845126777be8",
+    "drand_seed_hash": "95b8a3982575ad40740815133a400d3b67e05367aa21075369cb5d20f34509b9784e5c94e4474dbead610e35e6ab9099",
+    "client_seed": "1798053150439",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 558575,
+    "max_tickets": 1000000,
+    "combined_hash": "bc2b1d7d561e5648da043739b90bf6ac0136fb39c3ea6de546a3fddacbe772b1",
+    "result": "63741",
+    "external_round_id": "35083264",
+    "processing_status": "completed",
+    "created_at": "2026-12-23T19:12:30.000000Z",
+    "revealed_at": "2026-12-23T19:12:36.000000Z"
+}
