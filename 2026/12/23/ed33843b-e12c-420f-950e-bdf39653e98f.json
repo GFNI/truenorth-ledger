@@ -1,0 +1,22 @@
+{
+    "round_id": "ed33843b-e12c-420f-950e-bdf39653e98f",
+    "draw_title": "PS5 Disc Edition + GTA 6",
+    "competition_url": "https://odpcompetitions.com/admin/products/ps5-disc-edition-gta-6",
+    "operator": {
+        "name": "ODP Competitions",
+        "website": "https://odpcompetitions.com",
+        "company_number": "16160056"
+    },
+    "drand_server_seed": "270ac5f40b2cc1a9c334100952c991b4f8239b5deddb1d3abc122de6f6315b49",
+    "drand_seed_hash": "9681219e7c984f5e8d5a56469763c236fd79d4a853b2f8d9c9c24e977372347b8696b08bcf87920c6bb95ec5598bcccf",
+    "client_seed": "1798070046372",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1999,
+    "max_tickets": 1999,
+    "combined_hash": "c6a72e59f06608f35b0fac44ae55e23f8f9a28e53986999ad3cd72ee93006da9",
+    "result": "320",
+    "external_round_id": "35088896",
+    "processing_status": "completed",
+    "created_at": "2026-12-23T23:54:06.000000Z",
+    "revealed_at": "2026-12-23T23:54:12.000000Z"
+}
