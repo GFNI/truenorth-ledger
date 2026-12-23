@@ -1,0 +1,22 @@
+{
+    "round_id": "01b4fafa-56b1-4085-958d-ce1fe84ffc6e",
+    "draw_title": "£100 for a penny!",
+    "competition_url": "https://spin2wincompetitions.co.uk/admin/products/ps100-for-a-penny-2",
+    "operator": {
+        "name": "Spin2wincompetitions",
+        "website": "https://spin2wincompetitions.co.uk",
+        "company_number": "16414401"
+    },
+    "drand_server_seed": "aa4c15adc978f1dab28fff818e0a396c63e20cf9a7328dae7b7c4c903f8336f4",
+    "drand_seed_hash": "88de40d2ec3854fad6c3e61bbca210ff8ed190316d20de8dfbf83e5e50b0f081dc3bde487550ae27c1e2aab4b151fde2",
+    "client_seed": "1798060363853",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 14053,
+    "max_tickets": 20000,
+    "combined_hash": "76247f1f4ef0e234361387d4754ec8f53aaf4085174eb9747b3be2de309be420",
+    "result": "6103",
+    "external_round_id": "35085669",
+    "processing_status": "completed",
+    "created_at": "2026-12-23T21:12:43.000000Z",
+    "revealed_at": "2026-12-23T21:12:51.000000Z"
+}
