@@ -1,0 +1,22 @@
+{
+    "round_id": "ec67d46f-ecac-474e-a8b3-2de293a5f0c7",
+    "draw_title": "Lucky Seven Safe",
+    "competition_url": "https://bitofluck.co.uk/admin/products/lucky-seven",
+    "operator": {
+        "name": "Bit of Luck Competitions Ltd",
+        "website": "https://bitofluck.co.uk",
+        "company_number": "17588013"
+    },
+    "drand_server_seed": "7bb31343c0690cb1195126a077726dd3613e4ff119b1e9349a4a8539d16bc6a7",
+    "drand_seed_hash": "83e6b09150f59d14a03feb0b23d240e1917d57c72fd3bab2f757a18ca4c6ef52e15713f9cbf4f094b81d410a9ac06aa8",
+    "client_seed": "1798060219162",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1619,
+    "max_tickets": 17777,
+    "combined_hash": "2bd0c4659596bfb8b02461d0c6da3e76781f3964e44b0c8b6f36fe706e8d127a",
+    "result": "5199",
+    "external_round_id": "35085621",
+    "processing_status": "completed",
+    "created_at": "2026-12-23T21:10:19.000000Z",
+    "revealed_at": "2026-12-23T21:10:27.000000Z"
+}
