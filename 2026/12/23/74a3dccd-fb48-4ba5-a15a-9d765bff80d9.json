@@ -1,0 +1,22 @@
+{
+    "round_id": "74a3dccd-fb48-4ba5-a15a-9d765bff80d9",
+    "draw_title": "Northern Cash Theft!",
+    "competition_url": "https://northern-competitions.co.uk/admin/products/northern-cash-theft",
+    "operator": {
+        "name": "Northern Competitions",
+        "website": "https://northern-competitions.co.uk",
+        "company_number": "NO COMPANY"
+    },
+    "drand_server_seed": "492ea18644b528ea816879360c6e39d02816745a1ade512204a5a2e11797bf0c",
+    "drand_seed_hash": "9839aac22e84c4c488015be235e627aa6df40282dd5946f3dc3c0e856353979e5d4749ecd87c817ec36aa3c2ccb25d21",
+    "client_seed": "1798058985703",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 766149,
+    "max_tickets": 799999,
+    "combined_hash": "0bd66a51c9f5666027e3f0a4eec4d096d1bf1d23ed71a2353e0047235d464445",
+    "result": "357815",
+    "external_round_id": "35085209",
+    "processing_status": "completed",
+    "created_at": "2026-12-23T20:49:45.000000Z",
+    "revealed_at": "2026-12-23T20:49:51.000000Z"
+}
