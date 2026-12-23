@@ -1,0 +1,22 @@
+{
+    "round_id": "afba9a0c-1ae3-435a-be2d-3fdefbab69d3",
+    "draw_title": "It's Raining Cats and Dogs",
+    "competition_url": "https://chaotic.co.uk/competition/its-raining-cats-and-dogs-7601",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "264deeb24a35f4ef44483c24f1805ff955a3fecbb1f54d854d72a66722ae2bbf",
+    "drand_seed_hash": "b830af18426c162186d194736a539fd07fc8272349c088958b40d79c56c67b3e718cb8c72ef37fdd62059b7c65bde484",
+    "client_seed": "1798058897165",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 200000,
+    "max_tickets": 200000,
+    "combined_hash": "aaadc2d6007c7222098cfe6c7cad2d2ed8f979665ac97e1e02e37d274e329a59",
+    "result": "82667",
+    "external_round_id": "35085180",
+    "processing_status": "completed",
+    "created_at": "2026-12-23T20:48:17.000000Z",
+    "revealed_at": "2026-12-23T20:48:24.000000Z"
+}
