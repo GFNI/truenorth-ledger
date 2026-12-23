@@ -1,0 +1,22 @@
+{
+    "round_id": "1abc41a9-a62e-4b9c-8fec-df5b3cd60d56",
+    "draw_title": "Freebie! £100 jd voucher",
+    "competition_url": "https://crazycowcompetitions.co.uk/admin/products/freebie-ps100-jd-voucher",
+    "operator": {
+        "name": "Crazy Cow Competitions",
+        "website": "https://crazycowcompetitions.co.uk",
+        "company_number": "16254739"
+    },
+    "drand_server_seed": "a78b3abbd982ec49e118cb5338861680578bec0c1b6ea332f8bebedefab8af46",
+    "drand_seed_hash": "8b40c0ef8c2ae1d9e9281e8a920db1e78cb2bfbf6b5db8273d41da61e9f3f13f48caad832c6754b979441a347c0a2cd4",
+    "client_seed": "1798063812822",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 307,
+    "max_tickets": 10000,
+    "combined_hash": "cd1c5254e2fafabbfd43703ddd16ea80fbf1a214b4b8eab351d59945fcdc4d5c",
+    "result": "7470",
+    "external_round_id": "35086818",
+    "processing_status": "completed",
+    "created_at": "2026-12-23T22:10:12.000000Z",
+    "revealed_at": "2026-12-23T22:10:18.000000Z"
+}
