@@ -1,0 +1,22 @@
+{
+    "round_id": "58fbf95d-55ac-4d02-b7f0-25999e5e2cd0",
+    "draw_title": "New Holland Kids Electric Ride On Tractor (Child Draw)",
+    "competition_url": "https://ogcompetitions.co.uk/lists/new-holland-kids-electric-ride-on-tractor",
+    "operator": {
+        "name": "OG Competitions",
+        "website": "https://ogcompetitions.co.uk",
+        "company_number": "OG Competitions"
+    },
+    "drand_server_seed": "99981d27dbedc3b58539ff6b37e77313d95263fd5485c2777705a83f0dfc8e66",
+    "drand_seed_hash": "b1e0b27e51287db797b86534c850b1dd96e32ac0cd6fce038c8bfcb358937b56c2b2ca7308123d8602ccb957e0063850",
+    "client_seed": "1798064574795",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1,
+    "max_tickets": 500,
+    "combined_hash": "a985de526febbac5ce26119bc58ddaa5b5753bf79defc0859975529460b59dd9",
+    "result": "422",
+    "external_round_id": "35087072",
+    "processing_status": "completed",
+    "created_at": "2026-12-23T22:22:54.000000Z",
+    "revealed_at": "2026-12-23T22:23:00.000000Z"
+}
