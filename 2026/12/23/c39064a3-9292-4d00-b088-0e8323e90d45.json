@@ -1,0 +1,22 @@
+{
+    "round_id": "c39064a3-9292-4d00-b088-0e8323e90d45",
+    "draw_title": "Snowball Plinko Showdown",
+    "competition_url": "https://Skylinecomps.co.uk/admin/products/snowball-plinko-showdown",
+    "operator": {
+        "name": "Skyline Competitions ltd",
+        "website": "https://Skylinecomps.co.uk",
+        "company_number": "16072553"
+    },
+    "drand_server_seed": "365347c41ab11b25162d8784eb1be7c1105e9cf9c7bae318ba611d1e12e96bff",
+    "drand_seed_hash": "88be23b2a05f89aa0a7bc99581dd816bbd4f4a63e4364836257c0c417cc367a9e44fb7befe5aa87e23931fc8d46fe074",
+    "client_seed": "1798053179390",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 190318,
+    "max_tickets": 320000,
+    "combined_hash": "e45afa4cbbc6e29d9b88a709d1fe7dc481bd812c6bdb79a095e03e8475eb9894",
+    "result": "275685",
+    "external_round_id": "35083274",
+    "processing_status": "completed",
+    "created_at": "2026-12-23T19:12:59.000000Z",
+    "revealed_at": "2026-12-23T19:13:06.000000Z"
+}
