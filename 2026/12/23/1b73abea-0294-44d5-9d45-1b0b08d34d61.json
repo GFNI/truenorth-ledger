@@ -1,0 +1,22 @@
+{
+    "round_id": "1b73abea-0294-44d5-9d45-1b0b08d34d61",
+    "draw_title": "Pokémon - Gotta Scratch Em All",
+    "competition_url": "https://enhancedlifecompetitions.co.uk/admin/products/pokemon",
+    "operator": {
+        "name": "Enhanced Life Competitions",
+        "website": "https://enhancedlifecompetitions.co.uk",
+        "company_number": "15187903"
+    },
+    "drand_server_seed": "76642ca00a674c7af460a2e22c16972dd127fb5c87a20768dda7a75de537ddc2",
+    "drand_seed_hash": "89e4c99f2331bbd000ca8264f950507c88853601b5384bc0c45a0e623fc8161dae59217fe63b74803dc6a3d375f17aae",
+    "client_seed": "1798058890007",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 10521,
+    "max_tickets": 20000,
+    "combined_hash": "65d6d1629e1707f8aeeb2bc87d23a2c59317e934877bc45c6f1f7bc6e055183b",
+    "result": "19078",
+    "external_round_id": "35085178",
+    "processing_status": "completed",
+    "created_at": "2026-12-23T20:48:10.000000Z",
+    "revealed_at": "2026-12-23T20:48:18.000000Z"
+}
