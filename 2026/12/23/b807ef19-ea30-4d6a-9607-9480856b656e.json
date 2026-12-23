@@ -1,0 +1,22 @@
+{
+    "round_id": "b807ef19-ea30-4d6a-9607-9480856b656e",
+    "draw_title": "🦸‍♂️ Mega 25 For 25",
+    "competition_url": "https://easylivingcompetitions.co.uk/admin/products/mega-25-for-25",
+    "operator": {
+        "name": "ELC Events Ltd",
+        "website": "https://easylivingcompetitions.co.uk",
+        "company_number": "14522361"
+    },
+    "drand_server_seed": "eb1effecb6cd3168919cf89c4c0cc6d733d724530ab40c2bc7b036bfaf0f3bf8",
+    "drand_seed_hash": "96f4fbd03a27de61d7260bb495afb8f36777a400b9b1ac9788cbd97605181d0ee8a82d9e70a450588f3f8aa6785d58f7",
+    "client_seed": "1798057023570",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 31886,
+    "max_tickets": 31999,
+    "combined_hash": "7bc9798c80a424b9edc2d583be02f2f75ea0539804b4e8dd8a1503eae4ce61f8",
+    "result": "1328",
+    "external_round_id": "35084555",
+    "processing_status": "completed",
+    "created_at": "2026-12-23T20:17:03.000000Z",
+    "revealed_at": "2026-12-23T20:17:09.000000Z"
+}
