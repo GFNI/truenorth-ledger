@@ -1,0 +1,22 @@
+{
+    "round_id": "b2089d8d-db23-48a2-bcd3-f491821922fb",
+    "draw_title": "WIN £100 CHRISTMAS CASH DASH!",
+    "competition_url": "https://championwincompetitions.co.uk/admin/products/win-ps100-christmas-cash-dash-5",
+    "operator": {
+        "name": "Champion Win Competitions Ltd",
+        "website": "https://championwincompetitions.co.uk",
+        "company_number": "16303779"
+    },
+    "drand_server_seed": "fea8323eee3c86465f5cb71e2705deb7d0c3ea4ef153e37d4321c2dae062b37c",
+    "drand_seed_hash": "84cbc4332207406a483ec8d2f07fab61209e6c0cddc161d5b08c39808d8c453addede1a56b8e0cab07bd0e4b80f8c2e0",
+    "client_seed": "1798057476782",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 210,
+    "max_tickets": 500,
+    "combined_hash": "3014438ce0978fde22932a5be1712b46226e694fa31c1bdc7da728b55cbddf81",
+    "result": "321",
+    "external_round_id": "35084706",
+    "processing_status": "completed",
+    "created_at": "2026-12-23T20:24:36.000000Z",
+    "revealed_at": "2026-12-23T20:24:42.000000Z"
+}
