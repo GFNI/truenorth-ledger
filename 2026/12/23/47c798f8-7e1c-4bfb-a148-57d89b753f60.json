@@ -1,0 +1,22 @@
+{
+    "round_id": "47c798f8-7e1c-4bfb-a148-57d89b753f60",
+    "draw_title": "EVERY TICKET WINS - NEW YEAR GETAWAY! END PRIZE @ RABBIT HOTEL",
+    "competition_url": "https://itsworthapunt.co.uk/admin/products/every-ticket-wins-new-year-getaway-end-prize-at-rabbit-hotel",
+    "operator": {
+        "name": "Its Worth a Punt LTD",
+        "website": "https://itsworthapunt.co.uk",
+        "company_number": "NI695995"
+    },
+    "drand_server_seed": "a005f9a687e715feaee81cc40b4a83552e0faf6533f02bdcde2f823f78f6c5f7",
+    "drand_seed_hash": "8c4667e88283173c2569de2639e9d7f1c20096b77f647600e9ef7928fc7dedae303135ead9c9b43fc5392f7234b24989",
+    "client_seed": "1798058385406",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 63244,
+    "max_tickets": 400000,
+    "combined_hash": "0292e0b61e0dacc5d7d8c205c99752c0333f699d7029cd534480ccb30a2b24df",
+    "result": "170755",
+    "external_round_id": "35085009",
+    "processing_status": "completed",
+    "created_at": "2026-12-23T20:39:45.000000Z",
+    "revealed_at": "2026-12-23T20:39:51.000000Z"
+}
