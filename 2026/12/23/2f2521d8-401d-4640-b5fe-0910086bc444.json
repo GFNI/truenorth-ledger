@@ -1,0 +1,22 @@
+{
+    "round_id": "2f2521d8-401d-4640-b5fe-0910086bc444",
+    "draw_title": "£100 Scratch Card & £100 Lottery Ticket Bundle",
+    "competition_url": "https://ogcompetitions.co.uk/lists/ps100-scratch-card-ps100-lottery-ticket-bundle",
+    "operator": {
+        "name": "OG Competitions",
+        "website": "https://ogcompetitions.co.uk",
+        "company_number": "OG Competitions"
+    },
+    "drand_server_seed": "b6e820205fca5464e43e1df872ebfe7fb040e44f1e7cfbadd891723203183b8a",
+    "drand_seed_hash": "9584d857bd151735187a543abfcdc5f39711cb0df33c34f32c375474c4002d0e38d129a62666656c0c6683cb65f221b5",
+    "client_seed": "1798064340980",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1,
+    "max_tickets": 340,
+    "combined_hash": "61cdbe4758fa0ef1838d7ad63241199760ab9dd5ba30edf6fb17600efc64a41a",
+    "result": "54",
+    "external_round_id": "35086994",
+    "processing_status": "completed",
+    "created_at": "2026-12-23T22:19:00.000000Z",
+    "revealed_at": "2026-12-23T22:19:10.000000Z"
+}
