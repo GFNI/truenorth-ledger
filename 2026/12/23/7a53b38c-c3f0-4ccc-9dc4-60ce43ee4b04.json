@@ -1,0 +1,22 @@
+{
+    "round_id": "7a53b38c-c3f0-4ccc-9dc4-60ce43ee4b04",
+    "draw_title": "🎡 🎅🏼 SANTA'S CASH WHEEL 🎅🏼🎡",
+    "competition_url": "https://gamechangercomps.co.uk/admin/products/santas-cash-wheel",
+    "operator": {
+        "name": "Game Changer Comps Ltd",
+        "website": "https://gamechangercomps.co.uk",
+        "company_number": "SC607610"
+    },
+    "drand_server_seed": "6b6436b29fcd0a71bc392c43d06bcc31d4ede00dcb04165f8a47ebc941f343ca",
+    "drand_seed_hash": "8ff8541b63e2fd77d428ea87445c55d1f4c41b39efdfca6ee31da571a20da55b9b999d7d3b9414749d3ebaff11ecdddf",
+    "client_seed": "1798058336751",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 23443,
+    "max_tickets": 250000,
+    "combined_hash": "9d0206031f2163ec85e5cdd3ead9c00d0492e28e08a04d05033b6b3576b4b6fd",
+    "result": "225534",
+    "external_round_id": "35084993",
+    "processing_status": "completed",
+    "created_at": "2026-12-23T20:38:56.000000Z",
+    "revealed_at": "2026-12-23T20:39:03.000000Z"
+}
