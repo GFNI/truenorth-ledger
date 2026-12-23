@@ -1,0 +1,22 @@
+{
+    "round_id": "b0f0216e-26e6-4d2e-853f-2f6707e6c007",
+    "draw_title": "Ticket to £5K Draw",
+    "competition_url": "https://obriensluckydraws.co.uk/admin/products/ticket-to-ps5k-draw",
+    "operator": {
+        "name": "The Lux Competitions Club Limited",
+        "website": "https://obriensluckydraws.co.uk",
+        "company_number": "14876482"
+    },
+    "drand_server_seed": "1e9998bf311d1cf656174d1ca336c12e384788fdbb25711b9ac9ed353afc68d6",
+    "drand_seed_hash": "92b91663e146e1f6b0a24544af03f13f3da0d9f591785ace0fb3308dd23d370b2962f6472dd2ef9573742fcd4d623902",
+    "client_seed": "1798049415050",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1726,
+    "max_tickets": 2100,
+    "combined_hash": "1c2aa93f5a1fae41f61a2d184981e84a5deb1e565158c86fdff5e0d18952665a",
+    "result": "1473",
+    "external_round_id": "35082019",
+    "processing_status": "completed",
+    "created_at": "2026-12-23T18:10:15.000000Z",
+    "revealed_at": "2026-12-23T18:10:21.000000Z"
+}
