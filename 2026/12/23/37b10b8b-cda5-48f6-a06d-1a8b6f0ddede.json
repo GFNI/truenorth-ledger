@@ -1,0 +1,22 @@
+{
+    "round_id": "37b10b8b-cda5-48f6-a06d-1a8b6f0ddede",
+    "draw_title": "23rd Dec - TAG Heuer F1 Chrono",
+    "competition_url": "https://classycompetitions.co.uk/admin/products/23rd-dec-tag-heuer-f1-chrono",
+    "operator": {
+        "name": "Classy Competitions Ltd",
+        "website": "https://classycompetitions.rafflex.uk",
+        "company_number": "17126704"
+    },
+    "drand_server_seed": "139a70c6c37a95717edb773cf3ced5f439231741ae4c17bf5cb2c965e5c73fe4",
+    "drand_seed_hash": "b8e2225e3d54cd746af674454244f1e0b279fd9fae994b95a2a97eb2cf01f93879f4fcce9d5a45bf8d4cb46f7f295bb8",
+    "client_seed": "1798060242769",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 4867,
+    "max_tickets": 5000,
+    "combined_hash": "5c34b0bca04343f73739661e0c9dd54861dbe876a6274507706a92183adf54d8",
+    "result": "4349",
+    "external_round_id": "35085628",
+    "processing_status": "completed",
+    "created_at": "2026-12-23T21:10:42.000000Z",
+    "revealed_at": "2026-12-23T21:10:48.000000Z"
+}
