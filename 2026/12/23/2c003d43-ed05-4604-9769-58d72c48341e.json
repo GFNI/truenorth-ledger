@@ -1,0 +1,22 @@
+{
+    "round_id": "2c003d43-ed05-4604-9769-58d72c48341e",
+    "draw_title": "WIN THIS HIGHLAND PARK FIRE!",
+    "competition_url": "https://thecollectorsclubcompetitions.com/admin/products/win-this-highland-park-fire",
+    "operator": {
+        "name": "The Collectors Club Competitions LTD",
+        "website": "https://thecollectorsclubcompetitions.com",
+        "company_number": "SC751692"
+    },
+    "drand_server_seed": "5f10e9200fc0a3b5bd33fab800ce64c5f0f82e61f6614f320fa67e2099ed1d09",
+    "drand_seed_hash": "a0ebda0cb7b4e08a705b5b87f5a6eafc44b600bfa2fb2a5e5d79ccf9101b0275cbe3712efa46086fae5af8578bf875d3",
+    "client_seed": "1798060198319",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 63,
+    "max_tickets": 100,
+    "combined_hash": "bf3e324aab75c8869c4e62f8464dd1da65b56a440ee61b046082dcb2ff4a183f",
+    "result": "48",
+    "external_round_id": "35085614",
+    "processing_status": "completed",
+    "created_at": "2026-12-23T21:09:58.000000Z",
+    "revealed_at": "2026-12-23T21:10:06.000000Z"
+}
