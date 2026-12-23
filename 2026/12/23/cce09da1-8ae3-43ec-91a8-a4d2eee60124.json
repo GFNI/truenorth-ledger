@@ -1,0 +1,22 @@
+{
+    "round_id": "cce09da1-8ae3-43ec-91a8-a4d2eee60124",
+    "draw_title": "PENGUIN PAYDAY! WIN UP TO £1,000! MYSTERY MONEY!",
+    "competition_url": "https://prizehubuk.co.uk/admin/products/penguin-payday-win-up-to-ps1000-mystery-money",
+    "operator": {
+        "name": "Prize Hub UK Ltd",
+        "website": "https://prizehubuk.co.uk",
+        "company_number": "15802523"
+    },
+    "drand_server_seed": "d90b22a446d3292bbcbf9919b5fb33daa138a97722427cb64b1d31dd2adadb04",
+    "drand_seed_hash": "94c2c7e6e40afe394aaed275274851dc0ddbfbc061aedc897887da255b019c3c0993f851b806809eaf71f17020a874ff",
+    "client_seed": "1798056783251",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 2930,
+    "max_tickets": 9999,
+    "combined_hash": "3a19bf92d475f4c1fb91c331dd4dcf0d975503d77b3104611c729e9eec69b402",
+    "result": "3595",
+    "external_round_id": "35084475",
+    "processing_status": "completed",
+    "created_at": "2026-12-23T20:13:03.000000Z",
+    "revealed_at": "2026-12-23T20:13:09.000000Z"
+}
