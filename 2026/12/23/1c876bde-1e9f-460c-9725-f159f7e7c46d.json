@@ -1,0 +1,22 @@
+{
+    "round_id": "1c876bde-1e9f-460c-9725-f159f7e7c46d",
+    "draw_title": "Naughty Or Ice Gems",
+    "competition_url": "https://Skylinecomps.co.uk/admin/products/naughty-or-ice-gems",
+    "operator": {
+        "name": "Skyline Competitions ltd",
+        "website": "https://Skylinecomps.co.uk",
+        "company_number": "16072553"
+    },
+    "drand_server_seed": "6d19607aea17c1b7c76a4bde5e9ee691313574a161cd9bc838c686c8f1300bdc",
+    "drand_seed_hash": "a4207d83548ddd21f9d92b9f06d5ece21ad9cbcbf3f5670947de088fd4e8f26e3b639b7dd10bf624aed784638987423a",
+    "client_seed": "1798053024250",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 129083,
+    "max_tickets": 410000,
+    "combined_hash": "0aa293f6fde2851776e4aa97714123cb8eb8debf7de445e3136415a7bec6f627",
+    "result": "380411",
+    "external_round_id": "35083222",
+    "processing_status": "completed",
+    "created_at": "2026-12-23T19:10:24.000000Z",
+    "revealed_at": "2026-12-23T19:10:30.000000Z"
+}
