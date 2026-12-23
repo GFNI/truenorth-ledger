@@ -1,0 +1,22 @@
+{
+    "round_id": "b7f768d9-a279-40cc-a407-8f5672e4ab74",
+    "draw_title": "🪙⚔️ Warhammer Coin Flip — Warhammer Instant Wins + £50 Site Credit End Prize!",
+    "competition_url": "https://1066competitions.co.uk/admin/products/warhammer-coin-flip-warhammer-instant-wins-ps50-site-credit-end-prize",
+    "operator": {
+        "name": "1066 Competitions LTD",
+        "website": "https://1066competitions.co.uk",
+        "company_number": "15124408"
+    },
+    "drand_server_seed": "0336f7168ffe24e1dc88786611bf7c8cb07ff0a3ef335447dc542f7d492ba3c8",
+    "drand_seed_hash": "90aa7787ba06f2ca2f689c928199a12b1288468692f42f5ed7d7fe884282eabfc5d3a9f0b325a91db5395b1efcc62a6e",
+    "client_seed": "1798064169097",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1751,
+    "max_tickets": 6500,
+    "combined_hash": "25eaa2eab26881b72787c5dad497495e32ca7f476dd530a96e1e0011d7255565",
+    "result": "2318",
+    "external_round_id": "35086937",
+    "processing_status": "completed",
+    "created_at": "2026-12-23T22:16:09.000000Z",
+    "revealed_at": "2026-12-23T22:16:15.000000Z"
+}
