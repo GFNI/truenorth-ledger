@@ -1,0 +1,22 @@
+{
+    "round_id": "7d67b292-5d17-4caa-8e1a-b640c01a6910",
+    "draw_title": "Merry Scratch mass",
+    "competition_url": "https://Skylinecomps.co.uk/admin/products/merry-scratch-mass",
+    "operator": {
+        "name": "Skyline Competitions ltd",
+        "website": "https://Skylinecomps.co.uk",
+        "company_number": "16072553"
+    },
+    "drand_server_seed": "7399fabc132ba6e98393af2b841e536c949830b01536b9fda29752f5443404ce",
+    "drand_seed_hash": "84e67934c2ab1cc2139acc41aea7d4da414c19d35a3c36b1f268ff92fde11e347107e807a4fe5636e67695794bcdf27b",
+    "client_seed": "1798053085202",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 157618,
+    "max_tickets": 545000,
+    "combined_hash": "ab70d1b726cce58cce546e6875e2db0d4066e6a8e463e01aa727c301f04c5f70",
+    "result": "346396",
+    "external_round_id": "35083243",
+    "processing_status": "completed",
+    "created_at": "2026-12-23T19:11:25.000000Z",
+    "revealed_at": "2026-12-23T19:11:33.000000Z"
+}
