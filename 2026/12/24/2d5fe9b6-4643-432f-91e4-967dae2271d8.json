@@ -1,0 +1,22 @@
+{
+    "round_id": "2d5fe9b6-4643-432f-91e4-967dae2271d8",
+    "draw_title": "£200 LEGO VOUCHER!",
+    "competition_url": "https://embrcomps.co.uk/admin/products/lego-voucher",
+    "operator": {
+        "name": "EMBR Competitions Chesire Ltd",
+        "website": "https://embrcomps.co.uk",
+        "company_number": "16331295"
+    },
+    "drand_server_seed": "cf19b6f67577a178e5c3fa27cdd4fcc1eed201c51ceafdb0586f3b3f6186116e",
+    "drand_seed_hash": "96f8c44ca993c168b0602ce7d7921b0d0db6ee9b72c38dab162d85e965ac29e4080225395da3e75a3ef33ca5533b6362",
+    "client_seed": "1798146649192",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 178,
+    "max_tickets": 1000,
+    "combined_hash": "bb45dc19d78f64a34b8436f95a37fc9136963aded5f194505bca402ccecf0b82",
+    "result": "172",
+    "external_round_id": "35114430",
+    "processing_status": "completed",
+    "created_at": "2026-12-24T21:10:49.000000Z",
+    "revealed_at": "2026-12-24T21:10:54.000000Z"
+}
