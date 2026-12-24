@@ -1,0 +1,22 @@
+{
+    "round_id": "4d9210be-636f-482e-a45e-6d9ff461c14b",
+    "draw_title": "£200 MAEBE VOUCHER!",
+    "competition_url": "https://embrcomps.co.uk/admin/products/maebe-voucher",
+    "operator": {
+        "name": "EMBR Competitions Chesire Ltd",
+        "website": "https://embrcomps.co.uk",
+        "company_number": "16331295"
+    },
+    "drand_server_seed": "6d9dd897af2a6de635c3d8f40e0bb42a5a11fd46d7259633ffe7e778fe1388db",
+    "drand_seed_hash": "ab2a4ef900cf587d5626d55886cd326860797cf3fbbc3393967e459eab1d308a53d94da25c65802dc924a7eec0102a1f",
+    "client_seed": "1798146684564",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 167,
+    "max_tickets": 1000,
+    "combined_hash": "131737f0f7698b7801dd52078015d8c414e8d37cc97be3f421f6fa2caef06cb6",
+    "result": "228",
+    "external_round_id": "35114442",
+    "processing_status": "completed",
+    "created_at": "2026-12-24T21:11:24.000000Z",
+    "revealed_at": "2026-12-24T21:11:30.000000Z"
+}
