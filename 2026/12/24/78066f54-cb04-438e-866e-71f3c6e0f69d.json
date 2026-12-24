@@ -1,0 +1,22 @@
+{
+    "round_id": "78066f54-cb04-438e-866e-71f3c6e0f69d",
+    "draw_title": "£500 Currys Voucher 💳",
+    "competition_url": "https://punterprizes.com/admin/products/ps500-currys-voucher",
+    "operator": {
+        "name": "Punter Prizes",
+        "website": "https://punterprizes.com",
+        "company_number": "16092650"
+    },
+    "drand_server_seed": "0d105887efde00a3bbb0baf0392688c0e0af5e23b8d9f02f37128314d9f74ab9",
+    "drand_seed_hash": "adafb2805550f9f5aa04b357d67488b9da021b3084276174dc2c087877f1b5e41b58dad369629665f7d163833b447bb0",
+    "client_seed": "1798146454424",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 25000,
+    "max_tickets": 25000,
+    "combined_hash": "434884037dbbd8247813fd2b3fb2e8715c9b2748f22fe1e4f1f13127a779b849",
+    "result": "900",
+    "external_round_id": "35114366",
+    "processing_status": "completed",
+    "created_at": "2026-12-24T21:07:34.000000Z",
+    "revealed_at": "2026-12-24T21:07:42.000000Z"
+}
