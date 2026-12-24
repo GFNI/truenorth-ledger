@@ -1,0 +1,22 @@
+{
+    "round_id": "e8478fd2-4e64-4063-af80-243c8f0fcf5d",
+    "draw_title": "Santa Sleigh Drop - 43 bottles of Macallan to win INSTANTLY",
+    "competition_url": "https://drawdrop.co.uk/admin/products/santa-sleigh-drop2",
+    "operator": {
+        "name": "Tyche Promotions",
+        "website": "https://drawdrop.co.uk",
+        "company_number": "SC845821"
+    },
+    "drand_server_seed": "484a308dc93e46cb16ba313fd73fe74bc8c4f3a1bc8df4de4e15c84add0c4f15",
+    "drand_seed_hash": "abe3b3027ee84b2b909e687d3d93fec5788cc80ed427ac2351d0590d1d6d05604c5ed8c04bb393b62ac5fdef9b42f289",
+    "client_seed": "1798150230924",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 748,
+    "max_tickets": 5000,
+    "combined_hash": "dae521212a927ab39a15d335afe02e0e7e1b0d87ed67b22f39ff088ce55e2700",
+    "result": "4659",
+    "external_round_id": "35115625",
+    "processing_status": "completed",
+    "created_at": "2026-12-24T22:10:31.000000Z",
+    "revealed_at": "2026-12-24T22:10:39.000000Z"
+}
