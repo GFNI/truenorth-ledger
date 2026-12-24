@@ -1,0 +1,22 @@
+{
+    "round_id": "60223ecb-8b20-4139-a5a3-7a2e609db8cf",
+    "draw_title": "DAY TWENTY FOUR-PORT IN A HORT",
+    "competition_url": "https://sweepstarz.co.uk/admin/products/day-twenty-four-port-in-a-hort",
+    "operator": {
+        "name": "sweepstarz LTD",
+        "website": "https://sweepstarz.co.uk",
+        "company_number": "15392271"
+    },
+    "drand_server_seed": "d6ca7db1ad1dd997ee7eb6f1e9abeaaca2dd04e6cc39773cf9bd94d4f03647b0",
+    "drand_seed_hash": "95a6d42e4dac1226d05307aec64cd775e195aa89d09e09d49b0da7c3f3acb097ecca15dd2b4c9785e842de78acd50d92",
+    "client_seed": "1798143091210",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 22,
+    "max_tickets": 30,
+    "combined_hash": "64377b0e46ed7aace235f8a371ceb936b89dca99d015a99d89effd12dcdcac6d",
+    "result": "23",
+    "external_round_id": "35113245",
+    "processing_status": "completed",
+    "created_at": "2026-12-24T20:11:31.000000Z",
+    "revealed_at": "2026-12-24T20:11:39.000000Z"
+}
