@@ -1,0 +1,22 @@
+{
+    "round_id": "552b6d8c-30a0-45a9-b9a3-929ae1f482ab",
+    "draw_title": "2022 GIBRALTAR PROOF SILVER SOVEREIGN OR £15 CASH",
+    "competition_url": "https://goldbankcomps.co.uk/admin/products/2022-gibraltar-proof-silver-sovereign-or-ps15-cash",
+    "operator": {
+        "name": "JWE Competitions Limited",
+        "website": "https://www.goldbankcomps.co.uk",
+        "company_number": "16174576"
+    },
+    "drand_server_seed": "25252c1e421d4e98636108a1679fa7749eb47f0067e450a6d45d9831bf143d78",
+    "drand_seed_hash": "b62c56031b1d29719324400d55e5d842bb8e764ff779fb8a9845cbf017894197147e38d2a4e922fb0d223bb28c28f15f",
+    "client_seed": "1798156509303",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 86,
+    "max_tickets": 100,
+    "combined_hash": "45e1e62587b7287156769df66b062a653b0015157c743f18b5f8363ed76d123a",
+    "result": "42",
+    "external_round_id": "35117717",
+    "processing_status": "completed",
+    "created_at": "2026-12-24T23:55:09.000000Z",
+    "revealed_at": "2026-12-24T23:55:15.000000Z"
+}
