@@ -1,0 +1,22 @@
+{
+    "round_id": "274e1ae5-476a-4175-a493-04440cf870cb",
+    "draw_title": "Daily Giveaway - £50 Pandora Gift Card",
+    "competition_url": "https://allstarprizes.co.uk/admin/products/daily-giveaway-ps50-pandora-gift-card-4",
+    "operator": {
+        "name": "All Star Prizes Limited",
+        "website": "https://allstar.rafflex.uk",
+        "company_number": "13128010"
+    },
+    "drand_server_seed": "9d53dbbe66bf70a718fa5cab7281ce7ed271157efdbb12748743c3ff02bce063",
+    "drand_seed_hash": "b38681b88a7cc1b375554dda22ad4881d7c2077b8036768c8c277ab4dd93c250146b148752c16c5e1e74a654de991ee9",
+    "client_seed": "1798070967643",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1499,
+    "max_tickets": 2000,
+    "combined_hash": "0a25b332c1067419cd0c647196ed89374d17aa1ffd61067e7a98bfac9a3012ac",
+    "result": "1227",
+    "external_round_id": "35089203",
+    "processing_status": "completed",
+    "created_at": "2026-12-24T00:09:27.000000Z",
+    "revealed_at": "2026-12-24T00:09:33.000000Z"
+}
