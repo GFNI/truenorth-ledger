@@ -1,0 +1,22 @@
+{
+    "round_id": "14cffd58-9f4b-459d-8930-f03d7b80ca39",
+    "draw_title": "The Stocking Filler",
+    "competition_url": "https://playerentry.co.uk/admin/products/the-stocking-filler",
+    "operator": {
+        "name": "Player Entry LTD",
+        "website": "https://playerentry.co.uk",
+        "company_number": "16263044"
+    },
+    "drand_server_seed": "dde7923155df3b05fe283f7a7ce64739eb8e9fa6d9cfbab9a8365482386aa9c5",
+    "drand_seed_hash": "805253ee9ff12317a8ec4ae695c7c9fbcdf76fa05a589f9451ff3ea2869a46e46a1fe55e3b888a957fa7cf94a755cbc1",
+    "client_seed": "1798142207666",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 6600,
+    "max_tickets": 200000,
+    "combined_hash": "fd95032b5f4fa18eae8d61f4fab84212f367e8b15ac5166cb285a2f2f735272d",
+    "result": "55294",
+    "external_round_id": "35112950",
+    "processing_status": "completed",
+    "created_at": "2026-12-24T19:56:47.000000Z",
+    "revealed_at": "2026-12-24T19:56:54.000000Z"
+}
