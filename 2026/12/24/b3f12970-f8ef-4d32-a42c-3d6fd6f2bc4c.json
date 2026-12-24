@@ -1,0 +1,22 @@
+{
+    "round_id": "b3f12970-f8ef-4d32-a42c-3d6fd6f2bc4c",
+    "draw_title": "£200 CURRYS VOUCHER!",
+    "competition_url": "https://embrcomps.co.uk/admin/products/currys-voucher",
+    "operator": {
+        "name": "EMBR Competitions Chesire Ltd",
+        "website": "https://embrcomps.co.uk",
+        "company_number": "16331295"
+    },
+    "drand_server_seed": "6bb96d315e6edaa13558913cfa2ea98e628140a6a2744c1fb155e3037c0357e1",
+    "drand_seed_hash": "94d6b0b2d5614395a4d4976e57b494029dd6c763bafed2b5d24decf3c8a3946ae5508b68d21949c962b1f8fdcb605951",
+    "client_seed": "1798146720683",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 156,
+    "max_tickets": 1000,
+    "combined_hash": "b50206bcaca397e60489de86abb6ae281090cf1f79c14e5fd156d7a082b693d2",
+    "result": "518",
+    "external_round_id": "35114455",
+    "processing_status": "completed",
+    "created_at": "2026-12-24T21:12:00.000000Z",
+    "revealed_at": "2026-12-24T21:12:09.000000Z"
+}
