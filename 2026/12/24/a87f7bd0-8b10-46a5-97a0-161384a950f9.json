@@ -1,0 +1,22 @@
+{
+    "round_id": "a87f7bd0-8b10-46a5-97a0-161384a950f9",
+    "draw_title": "CHRISTMAS EVE CASH - £10,000 LOW ODDS CASH",
+    "competition_url": "https://acecompetitions.co.uk/admin/products/christmas-eve-cash-ps10000-low-odds-cash",
+    "operator": {
+        "name": "ACE COMPS GROUP LTD",
+        "website": "https://acecompetitions.co.uk",
+        "company_number": "SC686957"
+    },
+    "drand_server_seed": "78497f4091718413a3b7dd75fc116c75a71bdd9cc52adecdb4e073e8e7ab1911",
+    "drand_seed_hash": "ac16b5e70aaa58580a2bb8ca2b581525c290822f2f5980eb17affcede017ab48f1727568a3e0c08b6c00a742463e4d2e",
+    "client_seed": "1798146460648",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 147,
+    "max_tickets": 175,
+    "combined_hash": "1cb3a0a510fff7186d57fda15015334cf1b697098311595066239e9b453cf68a",
+    "result": "103",
+    "external_round_id": "35114368",
+    "processing_status": "completed",
+    "created_at": "2026-12-24T21:07:40.000000Z",
+    "revealed_at": "2026-12-24T21:07:48.000000Z"
+}
