@@ -1,0 +1,22 @@
+{
+    "round_id": "021fa04d-d4d5-432b-9dd8-b7379b1a8dcc",
+    "draw_title": "WIN - DOUBLE DIPPER V2 PRECISE180 DARTS 23G (AUTO DRAW)",
+    "competition_url": "https://checkoutcompetitions.co.uk/admin/products/win-double-dipper-v2-precise180-darts-23g-auto-draw",
+    "operator": {
+        "name": "BULLSEYE COMPETITIONS LTD",
+        "website": "https://checkoutcompetitions.co.uk",
+        "company_number": "16496446"
+    },
+    "drand_server_seed": "0fd2df5ad8265a24f02e9697547cd80b25fb5c2fc7ce55f6fad3755d3cf8c11f",
+    "drand_seed_hash": "975d18e119e1b868b79c7428ae2a1f63807fffde483d66c56040774af2cc9bee405ca6598e13acbbf50fe52d3842b04a",
+    "client_seed": "1798149668988",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 170,
+    "max_tickets": 170,
+    "combined_hash": "3cbadde0914e0b7e4c31bcfaf97c3bb542f12f2b2bc5f48de32a1b8f02237ae2",
+    "result": "97",
+    "external_round_id": "35115437",
+    "processing_status": "completed",
+    "created_at": "2026-12-24T22:01:09.000000Z",
+    "revealed_at": "2026-12-24T22:01:15.000000Z"
+}
