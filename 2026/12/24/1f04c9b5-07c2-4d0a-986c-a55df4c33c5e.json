@@ -1,0 +1,22 @@
+{
+    "round_id": "1f04c9b5-07c2-4d0a-986c-a55df4c33c5e",
+    "draw_title": "Cadburys Christmas Chocolate Combination Hamper + Cadburys Instant Wins (AUTO DRAW)",
+    "competition_url": "https://goldstargiveaways.co.uk/admin/products/cadburys-christmas-chocolate-combination-hamper-cadburys-instant-wins-auto",
+    "operator": {
+        "name": "Gold Star Giveaways",
+        "website": "https://goldstargiveaways.co.uk",
+        "company_number": "16199031"
+    },
+    "drand_server_seed": "7d31bafcebc2b39bce325e073e6f942c7ce343e24d705c21662bcd72ac0a7bc3",
+    "drand_seed_hash": "91bd47f2afef921a355d7e85a2e25f94189bebf95dec98a3aa5eef14a1fa606622fe3ac13f6d50706377f45a8cba4574",
+    "client_seed": "1798135834165",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 57172,
+    "max_tickets": 88750,
+    "combined_hash": "c7a5db94af0dc2dd873150a296a1112c306d3384140ac15571b170fa63a4a309",
+    "result": "86542",
+    "external_round_id": "35110826",
+    "processing_status": "completed",
+    "created_at": "2026-12-24T18:10:34.000000Z",
+    "revealed_at": "2026-12-24T18:10:42.000000Z"
+}
