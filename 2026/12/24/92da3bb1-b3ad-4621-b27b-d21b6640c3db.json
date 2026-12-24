@@ -1,0 +1,22 @@
+{
+    "round_id": "92da3bb1-b3ad-4621-b27b-d21b6640c3db",
+    "draw_title": "£10,000 Ticket Booster Plinko!",
+    "competition_url": "https://paramountprizes.co.uk/admin/products/ps10000-ticket-booster-plinko",
+    "operator": {
+        "name": "Paramount Prizes",
+        "website": "https://paramountprizes.co.uk",
+        "company_number": "Paramount Prizes"
+    },
+    "drand_server_seed": "f50dacc0b74716f13fe24a43ed196a8e0522156416fc57b8ef0851a9207e1ad4",
+    "drand_seed_hash": "920bf172622c01bdef062edd3976bef344fa916ed103e8aa7841e7c259742ed06ae5f61f5dd9f99ad9eb48877cff1a4b",
+    "client_seed": "1798143044322",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 629912,
+    "max_tickets": 650000,
+    "combined_hash": "10b86f51fbe06773cfa444c82ab1880ff179a061689204cfce64e9a0820d4fd8",
+    "result": "626113",
+    "external_round_id": "35113229",
+    "processing_status": "completed",
+    "created_at": "2026-12-24T20:10:44.000000Z",
+    "revealed_at": "2026-12-24T20:10:51.000000Z"
+}
