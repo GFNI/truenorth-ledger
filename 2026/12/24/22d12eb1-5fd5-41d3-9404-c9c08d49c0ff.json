@@ -1,0 +1,22 @@
+{
+    "round_id": "22d12eb1-5fd5-41d3-9404-c9c08d49c0ff",
+    "draw_title": "£500 CASH",
+    "competition_url": "https://trinityclubcompetitions.co.uk/admin/products/ps500-cash-for-20p-2",
+    "operator": {
+        "name": "TRINITY CLUB COMPETITIONS",
+        "website": "https://trinityclub.rafflex.uk",
+        "company_number": "12594164"
+    },
+    "drand_server_seed": "4501256b638a9693aa76fee4c1790bb277ec9401dd0962fcec2f6bc2cc750a09",
+    "drand_seed_hash": "8f5193ce167f99dea80ad66794bdf54b35f0ed58475d31ea06966eac52ab46ea286f312c8f9dbb81b3ece6bd3cc7ed0b",
+    "client_seed": "1798138297599",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 2383,
+    "max_tickets": 5000,
+    "combined_hash": "fafd1b53f88728403a3b898fd295d40e3fb35ee0dedc08872208aa511ad4936a",
+    "result": "3419",
+    "external_round_id": "35111647",
+    "processing_status": "completed",
+    "created_at": "2026-12-24T18:51:37.000000Z",
+    "revealed_at": "2026-12-24T18:51:45.000000Z"
+}
