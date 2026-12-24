@@ -1,0 +1,22 @@
+{
+    "round_id": "4dc38082-4d9b-4305-9714-73d4c0d0a71c",
+    "draw_title": "£100 Free Christmas Cash!",
+    "competition_url": "https://paramountprizes.co.uk/admin/products/ps100-free-christmas-cash",
+    "operator": {
+        "name": "Paramount Prizes",
+        "website": "https://paramountprizes.co.uk",
+        "company_number": "Paramount Prizes"
+    },
+    "drand_server_seed": "8aebc6352b19d000d1e2ecf44c590d9947a9b717beb5dfa1b5df38cbca66743c",
+    "drand_seed_hash": "b41094377083c509036fed539bf9f3ce9a8554e4e77a1f920069d936bee622cee5fe5e14c12ece298cc7cdf7eb8e31f2",
+    "client_seed": "1798155192237",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 200,
+    "max_tickets": 200,
+    "combined_hash": "5fdadc5b40467dbd0cbd821d7b44f274d845f71bcef2ad80e90bd567740f6b9a",
+    "result": "80",
+    "external_round_id": "35117279",
+    "processing_status": "completed",
+    "created_at": "2026-12-24T23:33:12.000000Z",
+    "revealed_at": "2026-12-24T23:33:21.000000Z"
+}
