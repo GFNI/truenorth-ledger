@@ -1,0 +1,22 @@
+{
+    "round_id": "11d44cb0-fc23-40d3-a192-40cdda6b0ff8",
+    "draw_title": "SLEIGH THE ODDS - WIN ENTRIES INTO OUR XMAS DAY DRAW!",
+    "competition_url": "https://geardowncompetitions.com/admin/products/sleigh-the-odds-win-entries-into-our-xmas-day-draw",
+    "operator": {
+        "name": "Gear Down Competitions",
+        "website": "https://geardowncompetitions.com",
+        "company_number": "12753994"
+    },
+    "drand_server_seed": "1b508ba6278546d81bd7acb431c1eea0219715bb465a2378ff5bc797770ba5e4",
+    "drand_seed_hash": "9750c5fb15b215373d9ef6dc695cba237b24ff75b2a6b70b80bcc795e1c6c96ae877738fc8cc0789e7b1242b99502eb2",
+    "client_seed": "1798150240013",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 12650,
+    "max_tickets": 179999,
+    "combined_hash": "370b7556448ce262646672823596f163dd3647386d8aa833a63bebe2b9eeb0fe",
+    "result": "79218",
+    "external_round_id": "35115628",
+    "processing_status": "completed",
+    "created_at": "2026-12-24T22:10:40.000000Z",
+    "revealed_at": "2026-12-24T22:10:48.000000Z"
+}
