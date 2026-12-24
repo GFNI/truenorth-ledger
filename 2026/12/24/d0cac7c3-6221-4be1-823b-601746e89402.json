@@ -1,0 +1,22 @@
+{
+    "round_id": "d0cac7c3-6221-4be1-823b-601746e89402",
+    "draw_title": "The Christmas Eve CASH JACKPOT",
+    "competition_url": "https://kiltedcompetitions.co.uk/admin/products/the-christmas-eve-cash-jackpot",
+    "operator": {
+        "name": "Kilted Competitions Limited",
+        "website": "https://kilted.rafflex.uk",
+        "company_number": "Kilted Competitions Limited"
+    },
+    "drand_server_seed": "5a47a07b80760283ab67c3cc1ca2fc106d4445a23e4ba8100406c4c03d55ea27",
+    "drand_seed_hash": "88c920631f2d5d5522aed055d40f8dd714f370716e344ba722138a25caf3641934aada83dd64fd40f7db60361c690cec",
+    "client_seed": "1798147083638",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 99999,
+    "max_tickets": 99999,
+    "combined_hash": "1d152f64b3bafe9ce6e32196441080ec90ba096caa9259f9f8e710558f1a2729",
+    "result": "24006",
+    "external_round_id": "35114575",
+    "processing_status": "completed",
+    "created_at": "2026-12-24T21:18:03.000000Z",
+    "revealed_at": "2026-12-24T21:18:09.000000Z"
+}
