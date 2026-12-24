@@ -1,0 +1,22 @@
+{
+    "round_id": "7565c63d-e6b3-4e2f-b624-7e74d101cd6e",
+    "draw_title": "Slots Game Lucky 7s - £377 Jackpot - £127 Main Draw Prize (Auto Draw)",
+    "competition_url": "https://goldstargiveaways.co.uk/admin/products/slots-game-lucky-7s-ps377-jackpot-ps127-main-draw-prize-auto-draw",
+    "operator": {
+        "name": "Gold Star Giveaways",
+        "website": "https://goldstargiveaways.co.uk",
+        "company_number": "16199031"
+    },
+    "drand_server_seed": "95cafeb483d5a2b78e5386633d66f4df20d1ef66ed88edd271dc8d2572794b93",
+    "drand_seed_hash": "99bd254eca28dd6baff44195172385017e6cf520aaf4303f9d67a9a23ad995842041f31303ebc95d4666a0954b2d51f2",
+    "client_seed": "1798135824777",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 14098,
+    "max_tickets": 73200,
+    "combined_hash": "02ac46411174c12f9156274a26592e112c5b74993daeaf9c01fe1632c3614675",
+    "result": "5395",
+    "external_round_id": "35110823",
+    "processing_status": "completed",
+    "created_at": "2026-12-24T18:10:24.000000Z",
+    "revealed_at": "2026-12-24T18:10:33.000000Z"
+}
