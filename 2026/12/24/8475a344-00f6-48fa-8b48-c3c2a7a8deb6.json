@@ -1,0 +1,22 @@
+{
+    "round_id": "8475a344-00f6-48fa-8b48-c3c2a7a8deb6",
+    "draw_title": "🎁UNWRAP THE CASH INSTANTS!🎁",
+    "competition_url": "https://bountycompetitions.co.uk/admin/products/unwrap-the-cash-instants",
+    "operator": {
+        "name": "Bounty Competitions",
+        "website": "https://bountycompetitions.co.uk",
+        "company_number": "SC659814"
+    },
+    "drand_server_seed": "db3b75896da2aa84af6c4c36ca88e7d687504f69572c92fde69f65e448cc4fe8",
+    "drand_seed_hash": "b127471cd27998dc6668f749db055dd345637a2e83cfbae466d47d063eab83b781b196bbfc8644aed500e00713f43220",
+    "client_seed": "1798146609085",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 405831,
+    "max_tickets": 1675000,
+    "combined_hash": "84cbb14a947032fed9e30c4e7afc6065b62a894c1593a2f22ae00d3e7676b233",
+    "result": "265957",
+    "external_round_id": "35114418",
+    "processing_status": "completed",
+    "created_at": "2026-12-24T21:10:09.000000Z",
+    "revealed_at": "2026-12-24T21:10:18.000000Z"
+}
