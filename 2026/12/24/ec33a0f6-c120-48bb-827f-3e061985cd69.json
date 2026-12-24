@@ -1,0 +1,22 @@
+{
+    "round_id": "ec33a0f6-c120-48bb-827f-3e061985cd69",
+    "draw_title": "£200 PLAYSTATION VOUCHER!",
+    "competition_url": "https://embrcomps.co.uk/admin/products/playstation-voucher",
+    "operator": {
+        "name": "EMBR Competitions Chesire Ltd",
+        "website": "https://embrcomps.co.uk",
+        "company_number": "16331295"
+    },
+    "drand_server_seed": "6b3dd9837991e02812635064f91cdf02c8ef17ee2b046872fdaab913e5ffd020",
+    "drand_seed_hash": "b573070bd462059db74c4be605c992c0af1ea51a87639395d5c3897b6bfab2874ff344d9c4d0be2736dca332930a80a3",
+    "client_seed": "1798146702891",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 130,
+    "max_tickets": 1000,
+    "combined_hash": "31282bfead20762a1c2b8a28745c157488959b7243f26ef8521c775bf7d67586",
+    "result": "202",
+    "external_round_id": "35114449",
+    "processing_status": "completed",
+    "created_at": "2026-12-24T21:11:43.000000Z",
+    "revealed_at": "2026-12-24T21:11:51.000000Z"
+}
