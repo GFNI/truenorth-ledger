@@ -1,0 +1,22 @@
+{
+    "round_id": "d4901411-269a-416a-a2b5-a2390746755f",
+    "draw_title": "EVERY SINGLE TICKET WINS 🎁",
+    "competition_url": "https://winbigcompetitions.co.uk/admin/products/every-single-ticket-wins",
+    "operator": {
+        "name": "Win Big Competitions Ltd",
+        "website": "https://winbigcompetitions.co.uk",
+        "company_number": "16085605"
+    },
+    "drand_server_seed": "ddcc72163350ce2531f995e065edfe1311f4e27840bc640274600d0a3f26b38c",
+    "drand_seed_hash": "98b4cf8670e5ea2fc1e5f4788daed32e791f2dd91da696a506607e24fb17a4664e636d4a07b379137c3645589ae22ff2",
+    "client_seed": "1798146375431",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 50000,
+    "max_tickets": 50000,
+    "combined_hash": "38daf2d074fc26caba706b0932619b9a3645e33fe730f0054b3fe56c9d72b7dc",
+    "result": "26505",
+    "external_round_id": "35114339",
+    "processing_status": "completed",
+    "created_at": "2026-12-24T21:06:15.000000Z",
+    "revealed_at": "2026-12-24T21:06:21.000000Z"
+}
