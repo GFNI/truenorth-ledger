@@ -1,0 +1,22 @@
+{
+    "round_id": "4a9c7aae-3547-44ec-aacb-87df42544897",
+    "draw_title": "Big Money Christmas",
+    "competition_url": "https://chaotic.co.uk/competition/big-money-christmass",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "03ddabb974d4948e9517bd33822c16c253d2c011fc517c2c59c7530f4cd81be0",
+    "drand_seed_hash": "9914418436da50d7247187a512063d58c20f200ddae469b0cfe091d86531810a3fabbacf6871784032e9e30ec3949e6d",
+    "client_seed": "1798144433507",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 399305,
+    "max_tickets": 999999,
+    "combined_hash": "5c78385e800d818a20fdffdb6cc7c163929e958ec44f934b7ee20cd663146e15",
+    "result": "760713",
+    "external_round_id": "35113692",
+    "processing_status": "completed",
+    "created_at": "2026-12-24T20:33:53.000000Z",
+    "revealed_at": "2026-12-24T20:34:00.000000Z"
+}
