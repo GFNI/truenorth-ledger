@@ -1,0 +1,22 @@
+{
+    "round_id": "62af1413-7205-4fcd-9c35-de78ae9a62e1",
+    "draw_title": "Pouncy's Takeaway Treat",
+    "competition_url": "https://pouncecompetitions.co.uk/admin/products/pouncys-takeaway-treat",
+    "operator": {
+        "name": "Pounce Ltd",
+        "website": "https://pouncecompetitions.co.uk",
+        "company_number": "17495392"
+    },
+    "drand_server_seed": "73f9e1576f9b61c3d21ab6de6da3981ffbdf748c87eb29d3bd34eed430a0f356",
+    "drand_seed_hash": "aaf4812e93460c0177f24b5cd409a858e13a169037d4990caacc09e852d8784d95d32ec8686c1f748f07334eb18f5a21",
+    "client_seed": "1798133805624",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 51,
+    "max_tickets": 1000,
+    "combined_hash": "2afdb4418d3a24bae7e16d11d672b8b08d9ebd006b67ba983996f87998d050c1",
+    "result": "331",
+    "external_round_id": "35110149",
+    "processing_status": "completed",
+    "created_at": "2026-12-24T17:36:45.000000Z",
+    "revealed_at": "2026-12-24T17:36:51.000000Z"
+}
