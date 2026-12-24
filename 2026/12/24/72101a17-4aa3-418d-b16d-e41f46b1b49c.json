@@ -1,0 +1,22 @@
+{
+    "round_id": "72101a17-4aa3-418d-b16d-e41f46b1b49c",
+    "draw_title": "£30K TREES AND CRACKERS",
+    "competition_url": "https://trinityclubcompetitions.co.uk/admin/products/ps30k-trees-and-crackers",
+    "operator": {
+        "name": "TRINITY CLUB COMPETITIONS",
+        "website": "https://trinityclub.rafflex.uk",
+        "company_number": "12594164"
+    },
+    "drand_server_seed": "a35a6df7afaec1ec82443f0094e835f5d1f74a644cf7500131b1e9f8ed26828f",
+    "drand_seed_hash": "8e48d22ca95e0157bb62bb4594bd5cb16a54b8f45ef19028a1ab56f99f12dcf5de785bab998528547752e003f80654e2",
+    "client_seed": "1798138195153",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 441713,
+    "max_tickets": 450000,
+    "combined_hash": "1338058270ce6f5bc44e1741dc35e5b6f0ef5f38e493a1cf6706bdccecae70ba",
+    "result": "230116",
+    "external_round_id": "35111613",
+    "processing_status": "completed",
+    "created_at": "2026-12-24T18:49:55.000000Z",
+    "revealed_at": "2026-12-24T18:50:03.000000Z"
+}
