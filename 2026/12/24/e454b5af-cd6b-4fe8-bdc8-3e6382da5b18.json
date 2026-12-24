@@ -1,0 +1,22 @@
+{
+    "round_id": "e454b5af-cd6b-4fe8-bdc8-3e6382da5b18",
+    "draw_title": "The Christmas Eve Box",
+    "competition_url": "https://giveawaycompetition.com/admin/products/the-christmas-eve-box",
+    "operator": {
+        "name": "Giveaway Competitons",
+        "website": "https://giveawaycompetition.rafflex.uk",
+        "company_number": "NI670455"
+    },
+    "drand_server_seed": "cee7a75363bd473c144e5fcc7f7f2fa47a854239cf5f55f7995f190d614ed7de",
+    "drand_seed_hash": "914d2da47ede0c99831c2c8478da0759b9a5d59ae6d5f7b0b8bf99ca2b8142c3cfdcd8415e18540d98423c39bbf2bf2b",
+    "client_seed": "1798149311377",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1419,
+    "max_tickets": 3000,
+    "combined_hash": "c3480fee969d8d170281fcc7d4460f8b265ac02f0abd9a9598f56765d5989cf7",
+    "result": "1076",
+    "external_round_id": "35115318",
+    "processing_status": "completed",
+    "created_at": "2026-12-24T21:55:11.000000Z",
+    "revealed_at": "2026-12-24T21:55:18.000000Z"
+}
