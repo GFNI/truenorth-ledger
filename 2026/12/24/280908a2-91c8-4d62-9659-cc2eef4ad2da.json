@@ -1,0 +1,22 @@
+{
+    "round_id": "280908a2-91c8-4d62-9659-cc2eef4ad2da",
+    "draw_title": "Arborist Climbing Bundle",
+    "competition_url": "https://outlawcomps.com/admin/products/arborist-climbing-bundle",
+    "operator": {
+        "name": "Outlaw Brothers Ltd",
+        "website": "https://outlawcomps.com",
+        "company_number": "SC908634"
+    },
+    "drand_server_seed": "3cf9782ed759849fa81cc3b7da0f9e6773e06d3d5e0e79b85743875a921d8426",
+    "drand_seed_hash": "91bdd18e0d1b6535c1b2230738acf43eab552c777c8055334d26a35d9c759418843ac255fd38e5003cef673e0384983a",
+    "client_seed": "1798146204660",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 146,
+    "max_tickets": 320,
+    "combined_hash": "a1e5384cf9eac84926a07a3246be7b08f08437e697706ade6d41b15784a14a17",
+    "result": "98",
+    "external_round_id": "35114282",
+    "processing_status": "completed",
+    "created_at": "2026-12-24T21:03:24.000000Z",
+    "revealed_at": "2026-12-24T21:03:30.000000Z"
+}
