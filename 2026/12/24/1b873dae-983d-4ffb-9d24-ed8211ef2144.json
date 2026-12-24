@@ -1,0 +1,22 @@
+{
+    "round_id": "1b873dae-983d-4ffb-9d24-ed8211ef2144",
+    "draw_title": "£200 AMAZON VOUCHER!",
+    "competition_url": "https://embrcomps.co.uk/admin/products/amazon-voucher",
+    "operator": {
+        "name": "EMBR Competitions Chesire Ltd",
+        "website": "https://embrcomps.co.uk",
+        "company_number": "16331295"
+    },
+    "drand_server_seed": "9312b08ff50bea1ea8db28b4130000a0964262f4e69502f3bb9c7301e25130c7",
+    "drand_seed_hash": "82cf499652c26c49f18e46a14f729a4137158903e6944ca121beedf98d5d97583765d0bf3b9677cc69a158b3b43a70d9",
+    "client_seed": "1798146669635",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 172,
+    "max_tickets": 1000,
+    "combined_hash": "552702c71abb5d856b72a80f3a7a5566167729d33dada3350d26a4ad2769c4ae",
+    "result": "126",
+    "external_round_id": "35114437",
+    "processing_status": "completed",
+    "created_at": "2026-12-24T21:11:09.000000Z",
+    "revealed_at": "2026-12-24T21:11:15.000000Z"
+}
