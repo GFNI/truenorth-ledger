@@ -1,0 +1,22 @@
+{
+    "round_id": "bf34ce6a-d894-4b05-b7e1-0e67dd51ff0f",
+    "draw_title": "3 Un-Wise Men 🌟",
+    "competition_url": "https://paramountprizes.co.uk/admin/products/3-un-wise-men",
+    "operator": {
+        "name": "Paramount Prizes",
+        "website": "https://paramountprizes.co.uk",
+        "company_number": "Paramount Prizes"
+    },
+    "drand_server_seed": "738313316e66104770b083e3d7a1f6272db81437af6edafe44ccf457cc83432f",
+    "drand_seed_hash": "a49e19adffd3c291157319133dfdf032da7902f8ea258016f6ef76a6a85b59e966fefb7fc90b0064b6d9fc4f43611d6f",
+    "client_seed": "1798138761997",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 20000,
+    "max_tickets": 20000,
+    "combined_hash": "77a97086c5d457ce3652990cafed0c321c4b7140839e563f7350e1f8d1e10b00",
+    "result": "10360",
+    "external_round_id": "35111802",
+    "processing_status": "completed",
+    "created_at": "2026-12-24T18:59:22.000000Z",
+    "revealed_at": "2026-12-24T18:59:30.000000Z"
+}
