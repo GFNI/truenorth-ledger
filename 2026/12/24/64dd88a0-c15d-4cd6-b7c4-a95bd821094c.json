@@ -1,0 +1,22 @@
+{
+    "round_id": "64dd88a0-c15d-4cd6-b7c4-a95bd821094c",
+    "draw_title": "🎅🎄 ETIAW – SANTA’S SQUAD 🎄🎅",
+    "competition_url": "https://hiphipprizehub.com/admin/products/etiaw-santas-squad",
+    "operator": {
+        "name": "Hip hip prize hub LTD",
+        "website": "https://hiphipprizehub.com",
+        "company_number": "15429137"
+    },
+    "drand_server_seed": "0b22504bd56d2b10bdf28a0a4d33c8b3bea4b67d75bc38942cf9bc2f8da0a218",
+    "drand_seed_hash": "8e0c603ca6fc1dc7bf90378c16a8f83b82e9346dd11749e14b77253508ff1ca4b0b91d485ac25209448d5c6e66a42af6",
+    "client_seed": "1798146523570",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1000,
+    "max_tickets": 1000,
+    "combined_hash": "56e370ae873f7bfc77994061194d5ba78f80041dd15a8fbe4800e0aa3ed1eda2",
+    "result": "815",
+    "external_round_id": "35114389",
+    "processing_status": "completed",
+    "created_at": "2026-12-24T21:08:43.000000Z",
+    "revealed_at": "2026-12-24T21:08:51.000000Z"
+}
