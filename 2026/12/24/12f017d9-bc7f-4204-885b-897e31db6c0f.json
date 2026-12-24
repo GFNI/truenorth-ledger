@@ -1,0 +1,22 @@
+{
+    "round_id": "12f017d9-bc7f-4204-885b-897e31db6c0f",
+    "draw_title": "£200 TALA VOUCHER!",
+    "competition_url": "https://embrcomps.co.uk/admin/products/tala-voucher",
+    "operator": {
+        "name": "EMBR Competitions Chesire Ltd",
+        "website": "https://embrcomps.co.uk",
+        "company_number": "16331295"
+    },
+    "drand_server_seed": "b77cb78a0ca8dc93d7d43e25cc26ad8579a8a9e31aa67e1d95e07d455669cdd6",
+    "drand_seed_hash": "b20c241a156c076d814f7d5e1c881464c7fefb20c75462817062919eca21e71e9a376fa041e08c1677639e518d9de78d",
+    "client_seed": "1798146711537",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 162,
+    "max_tickets": 1000,
+    "combined_hash": "0ceaa6a4f1393c81ce2890ac0383618bdffcbe1381ace64a400f83af14ac1b2c",
+    "result": "317",
+    "external_round_id": "35114452",
+    "processing_status": "completed",
+    "created_at": "2026-12-24T21:11:51.000000Z",
+    "revealed_at": "2026-12-24T21:12:00.000000Z"
+}
