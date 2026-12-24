@@ -1,0 +1,22 @@
+{
+    "round_id": "a76ce538-5dde-493f-927e-fd9825594448",
+    "draw_title": "Snowball Slalom ❄️",
+    "competition_url": "https://punterprizes.com/admin/products/snowball-slalom-3",
+    "operator": {
+        "name": "Punter Prizes",
+        "website": "https://punterprizes.com",
+        "company_number": "16092650"
+    },
+    "drand_server_seed": "dacfddad050b5de920fd81b0bf5b1a9906a64a0a72f9007521e4a837665c60b2",
+    "drand_seed_hash": "acc2c571964c9780f3ab406cc301c21acb95708ea015dbb650777e54f1c2d26fe214d70b69bfbe1bbe608489cc74d27e",
+    "client_seed": "1798146494369",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 123880,
+    "max_tickets": 125000,
+    "combined_hash": "41ed6461aa100e3026cbb9a12d9e1dd84001ebb0dfe54c2560aade57892f84d3",
+    "result": "4290",
+    "external_round_id": "35114379",
+    "processing_status": "completed",
+    "created_at": "2026-12-24T21:08:14.000000Z",
+    "revealed_at": "2026-12-24T21:08:21.000000Z"
+}
