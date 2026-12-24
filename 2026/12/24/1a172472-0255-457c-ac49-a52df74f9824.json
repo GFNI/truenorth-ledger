@@ -1,0 +1,22 @@
+{
+    "round_id": "1a172472-0255-457c-ac49-a52df74f9824",
+    "draw_title": "£200 SMYTHS VOUCHER!",
+    "competition_url": "https://embrcomps.co.uk/admin/products/smyths-voucher",
+    "operator": {
+        "name": "EMBR Competitions Chesire Ltd",
+        "website": "https://embrcomps.co.uk",
+        "company_number": "16331295"
+    },
+    "drand_server_seed": "689a17beb174354521a71914004a3f8454af013f324beca4c4d290313e7db580",
+    "drand_seed_hash": "844a953a96c2ebd632205d2c6b9d209c861ccd05bcc18b701b164b8cfc01aea9302e6300147843bb55ca5a5ea7ac3cf8",
+    "client_seed": "1798146654639",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 160,
+    "max_tickets": 1000,
+    "combined_hash": "ad3ad9f5a03846b0fa2e38fc70f7d406c32c6c6a8fd2f6fb22fdaa6adabda7c2",
+    "result": "254",
+    "external_round_id": "35114433",
+    "processing_status": "completed",
+    "created_at": "2026-12-24T21:10:54.000000Z",
+    "revealed_at": "2026-12-24T21:11:03.000000Z"
+}
