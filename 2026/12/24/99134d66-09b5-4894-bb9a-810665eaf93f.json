@@ -1,0 +1,22 @@
+{
+    "round_id": "99134d66-09b5-4894-bb9a-810665eaf93f",
+    "draw_title": "Win a Neo Tools 2800W Generator",
+    "competition_url": "https://sparkcompetitions.com/admin/products/win-a-neo-tools-2800w-generator",
+    "operator": {
+        "name": "Spark Competitions Ltd",
+        "website": "https://sparkcompetitions.com",
+        "company_number": "14887831"
+    },
+    "drand_server_seed": "f2abc84b47d4b886fbd5152c8a5edde128d998b29e28a4d04314d7186c4ba997",
+    "drand_seed_hash": "92fd6abcd8b0ccb743cf89e05d7bf10099a588d3dfb740933422dd38dfe1d5ab4903ad8d7f378b7363b4576c0f6cd298",
+    "client_seed": "1798148413319",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 186,
+    "max_tickets": 249,
+    "combined_hash": "a8e182ccf69d30e7f5ca63beb2efe1977da8149f5833270b97c6037dde07a69f",
+    "result": "149",
+    "external_round_id": "35115019",
+    "processing_status": "completed",
+    "created_at": "2026-12-24T21:40:13.000000Z",
+    "revealed_at": "2026-12-24T21:40:21.000000Z"
+}
