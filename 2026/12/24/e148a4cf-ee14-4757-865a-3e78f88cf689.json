@@ -1,0 +1,22 @@
+{
+    "round_id": "e148a4cf-ee14-4757-865a-3e78f88cf689",
+    "draw_title": "11\" iPad 128gb",
+    "competition_url": "https://dreamtechcompetitions.co.uk/admin/products/11-ipad-128gb",
+    "operator": {
+        "name": "DreamTech Competitions Ltd",
+        "website": "https://dreamtechcompetitions.co.uk",
+        "company_number": "11789110"
+    },
+    "drand_server_seed": "84a2e5f2344f45dbf83637f8250253b66a683eccc880991e994b3341280f5078",
+    "drand_seed_hash": "932976658502af10da0277d01ec1bc82559a471f5919b6540ebbf3d243f3467ab8c64f8a0cc1a27859e62ea726301e3e",
+    "client_seed": "1798144833572",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 114,
+    "max_tickets": 210,
+    "combined_hash": "68df6bd4e7e46e4a8659c6b555b6ecb4d20b92cf907450bbc59cd4e2d9f12406",
+    "result": "107",
+    "external_round_id": "35113826",
+    "processing_status": "completed",
+    "created_at": "2026-12-24T20:40:33.000000Z",
+    "revealed_at": "2026-12-24T20:40:42.000000Z"
+}
