@@ -1,0 +1,22 @@
+{
+    "round_id": "1d05ff83-0e56-4e30-b7d8-79739d09b9ed",
+    "draw_title": "Rudolph’s Reels 🦌",
+    "competition_url": "https://redlemonx.co.uk/admin/products/rudolphs-reels",
+    "operator": {
+        "name": "Ruby Reds Competitions Limited TA Red Lemon X",
+        "website": "https://redlemonx.co.uk",
+        "company_number": "16212159"
+    },
+    "drand_server_seed": "2006ffcd1deda77dd7f9cc9d1417acf55c9bba860f00e9dccdc8557fd87bbdae",
+    "drand_seed_hash": "afad5127bf5ddfcf36aeeb33464f32920b019b39453ca7cf1914979701551a7bc4ed6f64c4130453e9bcc1195550c5bc",
+    "client_seed": "1798100466685",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 6000,
+    "max_tickets": 6000,
+    "combined_hash": "aa2528622ab70f3fa9abadfeb75f326098d9a555bb5de174e71f46dd59b3352f",
+    "result": "2251",
+    "external_round_id": "35099036",
+    "processing_status": "completed",
+    "created_at": "2026-12-24T08:21:06.000000Z",
+    "revealed_at": "2026-12-24T08:21:12.000000Z"
+}
