@@ -1,0 +1,22 @@
+{
+    "round_id": "b5dece12-7089-4936-97bd-fc40b5d6c72c",
+    "draw_title": "£1,000 Christmas Eve Cash Draw",
+    "competition_url": "https://pouncecompetitions.co.uk/admin/products/ps1000-christmas-eve-cash-draw",
+    "operator": {
+        "name": "Pounce Ltd",
+        "website": "https://pouncecompetitions.co.uk",
+        "company_number": "17495392"
+    },
+    "drand_server_seed": "93c7ef7cfa39b62075a533a85bff74f3133ae33bff5a4a175effaed6accd20f4",
+    "drand_seed_hash": "a1a610414d8f067768718f79e8717abf209989126ddbc148f9aa115c4d99c17a94ffa6f4252910315a3ee33a101c80ed",
+    "client_seed": "1798146155271",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 728,
+    "max_tickets": 1999,
+    "combined_hash": "9b19e12a680db86335da03110f257149eb2e26da387a9aa153a73e989e2bb9b1",
+    "result": "1105",
+    "external_round_id": "35114266",
+    "processing_status": "completed",
+    "created_at": "2026-12-24T21:02:35.000000Z",
+    "revealed_at": "2026-12-24T21:02:42.000000Z"
+}
