@@ -1,0 +1,22 @@
+{
+    "round_id": "81edbde3-02d8-4ff8-9a59-e77d6c91987f",
+    "draw_title": "£5K FLIP THE HALLS",
+    "competition_url": "https://trinityclubcompetitions.co.uk/admin/products/ps5k-flip-the-halls",
+    "operator": {
+        "name": "TRINITY CLUB COMPETITIONS",
+        "website": "https://trinityclub.rafflex.uk",
+        "company_number": "12594164"
+    },
+    "drand_server_seed": "a407f438f875a65df910305e17982619a38375a98a75d7d67462705fe22931dd",
+    "drand_seed_hash": "b29fe1759d0ced82ece3aea14b6aebec4b3695eca3f0842a690e494d3c565891bbf079a8014e4dc0eb8069c4358d7004",
+    "client_seed": "1798138077617",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 2724,
+    "max_tickets": 10000,
+    "combined_hash": "d4ccef8bf320920ff6459d8540765c8506f9f792410921b982533eaae386db05",
+    "result": "8565",
+    "external_round_id": "35111573",
+    "processing_status": "completed",
+    "created_at": "2026-12-24T18:47:57.000000Z",
+    "revealed_at": "2026-12-24T18:48:03.000000Z"
+}
