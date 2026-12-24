@@ -1,0 +1,22 @@
+{
+    "round_id": "d5085c85-a9e6-4157-a6a8-fb7e7a5b58dc",
+    "draw_title": "🍭 Candy Crush + £500 End Prize",
+    "competition_url": "https://starcompetition.co.uk/admin/products/candy-crush-ps500-end-prize",
+    "operator": {
+        "name": "Star Competitions LTD",
+        "website": "https://starcompetition.co.uk",
+        "company_number": "Star Competitions LTD"
+    },
+    "drand_server_seed": "f0263ab90ca316c7809bd2306c5a11d667f9e7258689e1d6134c13f1ac9d91ba",
+    "drand_seed_hash": "8cd95237e25dc7b48e3ff41a4fdbfe2670464f73dad0e70d84ba0946b618a86ee2ddd70eb280182dd705e5d259a65155",
+    "client_seed": "1798147213338",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 156872,
+    "max_tickets": 450000,
+    "combined_hash": "349e22352a4732a9bc91356323a9392929a91ef3a85b38e882411275d5505ad6",
+    "result": "11173",
+    "external_round_id": "35114618",
+    "processing_status": "completed",
+    "created_at": "2026-12-24T21:20:13.000000Z",
+    "revealed_at": "2026-12-24T21:20:18.000000Z"
+}
