@@ -1,0 +1,22 @@
+{
+    "round_id": "393ee5cb-52c3-4e46-8c0f-48026b37c4fb",
+    "draw_title": "Win 25x Tickets Into £5K Cash On Christmas Eve - 25p (Draw 5)",
+    "competition_url": "https://expcomps.com/admin/products/win-25x-tickets-into-ps5k-cash-on-christmas-eve-25p-draw-5",
+    "operator": {
+        "name": "EXP COMETITIONS LIMITED",
+        "website": "https://expcomps.com",
+        "company_number": "16756912"
+    },
+    "drand_server_seed": "00915f7e12045e0e8cb9646ec3098b497ac00c620117a76f06a482028cea423f",
+    "drand_seed_hash": "8c7e66dc73fedeed59cd2b6f2ec1d06c098c6592dd2a68fb7f0645a3dc2463255ae18ce3d807a1b6618155b295cea5bd",
+    "client_seed": "1798143081738",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 264,
+    "max_tickets": 275,
+    "combined_hash": "b17dbd6986b64cad7c90c5ad7be13bde3830e5cfbf5f3e04bb16c59f9ffff5e9",
+    "result": "62",
+    "external_round_id": "35113241",
+    "processing_status": "completed",
+    "created_at": "2026-12-24T20:11:21.000000Z",
+    "revealed_at": "2026-12-24T20:11:27.000000Z"
+}
