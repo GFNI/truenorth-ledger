@@ -1,0 +1,22 @@
+{
+    "round_id": "3b559372-ff2a-404d-b845-5405d47f072c",
+    "draw_title": "5,000X Tickets into \"Christmas Eve £10,000\"",
+    "competition_url": "https://ryscompetitions.com/admin/products/5000x-tickets-into-christmas-eve-ps10000-4",
+    "operator": {
+        "name": "NW CAPITAL INVESTMENTS GROUP LTD",
+        "website": "https://ryscompetitions.rafflex.uk",
+        "company_number": "14838367"
+    },
+    "drand_server_seed": "984f7912511305f59da8473028c421ee6c2c58d01e2c8ec0765088989fae1cdb",
+    "drand_seed_hash": "8306382a190374c02dbaf25c3f7881724f5e43dc25ce8210ff4011938eaaf166fd15baaab7fa6c8087d70b081d356a5c",
+    "client_seed": "1798121256961",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 25000,
+    "max_tickets": 25000,
+    "combined_hash": "be88c88ef5045ea82788b2fadb18a70764819bb53b9e50eae69731268fbbc87c",
+    "result": "6879",
+    "external_round_id": "35105966",
+    "processing_status": "completed",
+    "created_at": "2026-12-24T14:07:36.000000Z",
+    "revealed_at": "2026-12-24T14:07:42.000000Z"
+}
