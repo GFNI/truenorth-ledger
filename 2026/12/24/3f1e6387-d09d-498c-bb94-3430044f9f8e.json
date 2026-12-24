@@ -1,0 +1,22 @@
+{
+    "round_id": "3f1e6387-d09d-498c-bb94-3430044f9f8e",
+    "draw_title": "Snowballing Cash",
+    "competition_url": "https://playerentry.co.uk/admin/products/snowballing-cash",
+    "operator": {
+        "name": "Player Entry LTD",
+        "website": "https://playerentry.co.uk",
+        "company_number": "16263044"
+    },
+    "drand_server_seed": "4c22d756f048a3039204255fa134caef9206f309c2e43245693b7f2065a3f8f8",
+    "drand_seed_hash": "8d6b7e41dd15180a99922152c87acc71133250521d682b06a9aa58180e54a41edf794eeb6458b850563dfb5ab86f9bb0",
+    "client_seed": "1798142176866",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 28078,
+    "max_tickets": 450000,
+    "combined_hash": "b9b67e6d80c509cfe37f260101a0dbd858fa22e2dacae6a26789685ac04fdc20",
+    "result": "120858",
+    "external_round_id": "35112940",
+    "processing_status": "completed",
+    "created_at": "2026-12-24T19:56:17.000000Z",
+    "revealed_at": "2026-12-24T19:56:24.000000Z"
+}
