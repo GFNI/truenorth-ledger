@@ -1,0 +1,22 @@
+{
+    "round_id": "98045c4e-eb7e-46cb-968e-690f1ca1be1f",
+    "draw_title": "Santa Sleigh Drop",
+    "competition_url": "https://playerentry.co.uk/admin/products/santa-sleigh-drop",
+    "operator": {
+        "name": "Player Entry LTD",
+        "website": "https://playerentry.co.uk",
+        "company_number": "16263044"
+    },
+    "drand_server_seed": "80b864a38ec109b0ce2e61e7023467e553d41aa92bec89d26b4fc6aaecbc6105",
+    "drand_seed_hash": "89a48649d4ab5057026adc90edd1c9f4d5e0c6440d673071836462f25083ccd72e7ad8bc4feb401714ff25c6c783aa88",
+    "client_seed": "1798142234835",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 3644,
+    "max_tickets": 150000,
+    "combined_hash": "08d8c1aa4bb6d6c680924c99a4d7807854a186f7f1030f038760758580a39892",
+    "result": "130473",
+    "external_round_id": "35112959",
+    "processing_status": "completed",
+    "created_at": "2026-12-24T19:57:14.000000Z",
+    "revealed_at": "2026-12-24T19:57:21.000000Z"
+}
