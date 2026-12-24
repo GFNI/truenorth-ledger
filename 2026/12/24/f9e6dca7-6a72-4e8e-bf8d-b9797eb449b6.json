@@ -1,0 +1,22 @@
+{
+    "round_id": "f9e6dca7-6a72-4e8e-bf8d-b9797eb449b6",
+    "draw_title": "Naughty Or Nice 🎄",
+    "competition_url": "https://punterprizes.com/admin/products/naughty-or-nice",
+    "operator": {
+        "name": "Punter Prizes",
+        "website": "https://punterprizes.com",
+        "company_number": "16092650"
+    },
+    "drand_server_seed": "39b94fadd639444b66b397b9fc82630daf5ed1b998d1f7b1890a7f42f89825eb",
+    "drand_seed_hash": "a8285f7ae5ca603215da8fc98e21fb7dcaef0896186accac5fffb5e57b3a10853835df5be8408279855b48a2a782fd67",
+    "client_seed": "1798139420257",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 67079,
+    "max_tickets": 175000,
+    "combined_hash": "0ab945123f8fd3dceb567eeb8cd9bd2cddee4dd48395d29b83003215ba601f48",
+    "result": "134243",
+    "external_round_id": "35112021",
+    "processing_status": "completed",
+    "created_at": "2026-12-24T19:10:20.000000Z",
+    "revealed_at": "2026-12-24T19:10:27.000000Z"
+}
