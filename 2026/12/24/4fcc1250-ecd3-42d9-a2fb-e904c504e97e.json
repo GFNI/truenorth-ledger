@@ -1,0 +1,22 @@
+{
+    "round_id": "4fcc1250-ecd3-42d9-a2fb-e904c504e97e",
+    "draw_title": "£200 PRO:DIRECT VOUCHER!",
+    "competition_url": "https://embrcomps.co.uk/admin/products/prodirect-voucher",
+    "operator": {
+        "name": "EMBR Competitions Chesire Ltd",
+        "website": "https://embrcomps.co.uk",
+        "company_number": "16331295"
+    },
+    "drand_server_seed": "972fa0b37935e36268b623f5ee8973ea908d9ffdcd493b1d439d76dbc7b0c799",
+    "drand_seed_hash": "8eec2ac39bb7469df4e176524ff18ee175ec1fe5ba1f00f12deb4450fe8d5392b318082bb133216274a3e13905798b08",
+    "client_seed": "1798146675671",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 157,
+    "max_tickets": 1000,
+    "combined_hash": "c31ed8e6190e20cd8227d44d872428652f2ae789a5d92dade9e70e6a702a4719",
+    "result": "332",
+    "external_round_id": "35114440",
+    "processing_status": "completed",
+    "created_at": "2026-12-24T21:11:15.000000Z",
+    "revealed_at": "2026-12-24T21:11:24.000000Z"
+}
