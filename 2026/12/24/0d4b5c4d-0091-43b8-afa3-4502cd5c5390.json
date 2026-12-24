@@ -1,0 +1,22 @@
+{
+    "round_id": "0d4b5c4d-0091-43b8-afa3-4502cd5c5390",
+    "draw_title": "Half Million Pound Drop | 27,100+ Prizes + £2,000 End Prize",
+    "competition_url": "https://dreamtechcompetitions.co.uk/admin/products/half-million-pound-drop-27100-prizes-ps2000-end-prize",
+    "operator": {
+        "name": "DreamTech Competitions Ltd",
+        "website": "https://dreamtechcompetitions.co.uk",
+        "company_number": "11789110"
+    },
+    "drand_server_seed": "46494e5eaa4a1a1d8c8f3a1050ed967297a7c546f99ff60159aebf176394adf3",
+    "drand_seed_hash": "aecad44a6cf5e5e9dfb0ea9a1fbe862ae4736cd87887ae932f167fcb8618f8e4220915644718281b33ecb77d51f903a8",
+    "client_seed": "1798144812104",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 182112,
+    "max_tickets": 3000000,
+    "combined_hash": "8e396cbf3823b080c2a871843a29cd9bdcff8c7bcf730d970785c38683b5cc7f",
+    "result": "1540879",
+    "external_round_id": "35113818",
+    "processing_status": "completed",
+    "created_at": "2026-12-24T20:40:12.000000Z",
+    "revealed_at": "2026-12-24T20:40:18.000000Z"
+}
