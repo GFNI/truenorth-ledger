@@ -1,0 +1,22 @@
+{
+    "round_id": "0c46569c-07ee-4d99-8807-b5c360b44d72",
+    "draw_title": "Win a £1,000 Golden Ticket Into the £10,000 EVERY MONTH FOR A YEAR Main Draw #2",
+    "competition_url": "https://kiltedcompetitions.co.uk/admin/products/win-a-ps1000-golden-ticket-into-the-ps10000-every-month-for-a-year-main-2",
+    "operator": {
+        "name": "Kilted Competitions Limited",
+        "website": "https://kilted.rafflex.uk",
+        "company_number": "Kilted Competitions Limited"
+    },
+    "drand_server_seed": "b16b1bad80550c71970de219ad29718f51e4dfb39ccb0ccab8c6e953cd8f4648",
+    "drand_seed_hash": "ae5fb467d8d06cc2984e7b8fdc900c6dbb229e0ee97ee12b7fdc93c331ee0086c88589caaf3d3679adae7a1e8b4d1497",
+    "client_seed": "1798146459473",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 100,
+    "max_tickets": 100,
+    "combined_hash": "8fb59a567e70337afda0f5b5c23bcd7edebc53ac52918e8695129236ec32778e",
+    "result": "100",
+    "external_round_id": "35114367",
+    "processing_status": "completed",
+    "created_at": "2026-12-24T21:07:39.000000Z",
+    "revealed_at": "2026-12-24T21:07:45.000000Z"
+}
