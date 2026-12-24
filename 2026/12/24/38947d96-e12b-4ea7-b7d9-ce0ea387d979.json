@@ -1,0 +1,22 @@
+{
+    "round_id": "38947d96-e12b-4ea7-b7d9-ce0ea387d979",
+    "draw_title": "WIN £50 CASH THIS CHRISTMAS EVE!",
+    "competition_url": "https://championwincompetitions.co.uk/admin/products/win-ps50-cash-this-christmas-eve",
+    "operator": {
+        "name": "Champion Win Competitions Ltd",
+        "website": "https://championwincompetitions.co.uk",
+        "company_number": "16303779"
+    },
+    "drand_server_seed": "48c06f5ac81c684fbe6e3f379a7e6b52ce2697ae263ce58cd49f4b89c32df47a",
+    "drand_seed_hash": "b1613f7ab8084c4bbed500b7d8ec43262ad09105e7a899956e51bec7861e653e0c669c94904d194be9a0f81ce7ba9e5b",
+    "client_seed": "1798155607734",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 89,
+    "max_tickets": 299,
+    "combined_hash": "871f32e69740e4cb1c84373a99af35bf7b440fbff82d648bbf972f50f5b66546",
+    "result": "288",
+    "external_round_id": "35117417",
+    "processing_status": "completed",
+    "created_at": "2026-12-24T23:40:07.000000Z",
+    "revealed_at": "2026-12-24T23:40:15.000000Z"
+}
