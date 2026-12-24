@@ -1,0 +1,22 @@
+{
+    "round_id": "e5e1a883-85d4-4067-aae1-8755fbedc3d4",
+    "draw_title": "WIN 1 ENTRY (£100) INTO THE MAIN DRAW - £10,000 CHRISTMAS EVE LOW ODDS CASH #3",
+    "competition_url": "https://acecompetitions.co.uk/admin/products/win-1-entry-ps100-into-the-main-draw-ps10000-christmas-eve-low-odds-cash-3",
+    "operator": {
+        "name": "ACE COMPS GROUP LTD",
+        "website": "https://acecompetitions.co.uk",
+        "company_number": "SC686957"
+    },
+    "drand_server_seed": "d4b41eb326b62d22a011505323c0875139ec6c38ebf1d9d093fec8c86bf5daff",
+    "drand_seed_hash": "860f07d70aea59897d0088e40bf12401b353adc45664c856a4ed25903d8ce45e3a0c8ed209921e3bf41ffb909a62d2af",
+    "client_seed": "1798107128045",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 125,
+    "max_tickets": 125,
+    "combined_hash": "7ee177c5d1c193c762c288d2ebe81e738ac7f94a2d268715be0847c12a802216",
+    "result": "63",
+    "external_round_id": "35101257",
+    "processing_status": "completed",
+    "created_at": "2026-12-24T10:12:08.000000Z",
+    "revealed_at": "2026-12-24T10:12:15.000000Z"
+}
