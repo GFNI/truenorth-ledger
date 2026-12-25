@@ -1,0 +1,22 @@
+{
+    "round_id": "37fe8a6d-b600-47b6-9ce1-1efe3fbf4400",
+    "draw_title": "🎟️ 600 TICKETS INTO £5K DRAW + 100x INSTANTS🎄",
+    "competition_url": "https://optimisedodds.com/admin/products/600-tickets-into-ps5k-draw-100x-instants",
+    "operator": {
+        "name": "Optimised Odds LTD",
+        "website": "https://optimisedodds.com",
+        "company_number": "16029183"
+    },
+    "drand_server_seed": "91abdb220b16aa9dbdefe517530240e02091272e1138592927471224b6e028b4",
+    "drand_seed_hash": "a44f00e348b7f50b1e6d54721a326a30f3b4683ef2b69b951b20dd7825bfd2347db7687a025f7c7c147e2ff3a44265a2",
+    "client_seed": "1798234820781",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 117,
+    "max_tickets": 1000,
+    "combined_hash": "5bef5db718ffc2dad598ce83bbb3fd8ece9de8b2b2465cebe71a1d8bf8094ead",
+    "result": "652",
+    "external_round_id": "35143821",
+    "processing_status": "completed",
+    "created_at": "2026-12-25T21:40:20.000000Z",
+    "revealed_at": "2026-12-25T21:40:27.000000Z"
+}
