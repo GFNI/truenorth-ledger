@@ -1,0 +1,22 @@
+{
+    "round_id": "a25b7633-5d63-46a5-8607-86ecc282acfc",
+    "draw_title": "Pokémon 30th Anniversary Celebration ETB",
+    "competition_url": "https://collectiblecompetitions.co.uk/admin/products/pokemon-30th-anniversary-celebration-etb-10",
+    "operator": {
+        "name": "Collectible Competitions LTD",
+        "website": "https://collectiblecompetitions.co.uk",
+        "company_number": "15470913"
+    },
+    "drand_server_seed": "64d135ffd42b545486daf0991b53c1d8bad0354f052600234532e5b45039db48",
+    "drand_seed_hash": "b5a5f8515d616d80fcc34fa98de2802f974c940abe4ff6b55967277a9b48cf71401be74393804aaf353e24f51bae584b",
+    "client_seed": "1798236848395",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 201,
+    "max_tickets": 300,
+    "combined_hash": "969b3d20c2da5409efb00806bd16dff89b8a678aa7a4dd76d8e6a6fb31bc3684",
+    "result": "39",
+    "external_round_id": "35144497",
+    "processing_status": "completed",
+    "created_at": "2026-12-25T22:14:08.000000Z",
+    "revealed_at": "2026-12-25T22:14:15.000000Z"
+}
