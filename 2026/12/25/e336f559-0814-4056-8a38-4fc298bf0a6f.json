@@ -1,0 +1,22 @@
+{
+    "round_id": "e336f559-0814-4056-8a38-4fc298bf0a6f",
+    "draw_title": "£150 For 15p!",
+    "competition_url": "https://speedcompetitions.co.uk/competition/ps150-for-15p",
+    "operator": {
+        "name": "Speed Competitions Ltd",
+        "website": "https://speedcompetitions.co.uk/",
+        "company_number": "14433938"
+    },
+    "drand_server_seed": "150daaa1b768b4100d9915eed2b7f1699c04d3e5e23833b3fdcdef1f29f1fb79",
+    "drand_seed_hash": "92f0cb1ac9bc0667655a53ccfdd92fb6ad6df1b62f38995bcb47d2e250135ceeca0f969fef0e65af62f38eafef07a719",
+    "client_seed": "1798232303365",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1145,
+    "max_tickets": 2000,
+    "combined_hash": "0a9e06f1a4dac50b48dc82cba92b794eff9e3c236dfac6b0a2787e727551f46b",
+    "result": "731",
+    "external_round_id": "35142982",
+    "processing_status": "completed",
+    "created_at": "2026-12-25T20:58:23.000000Z",
+    "revealed_at": "2026-12-25T20:58:30.000000Z"
+}
