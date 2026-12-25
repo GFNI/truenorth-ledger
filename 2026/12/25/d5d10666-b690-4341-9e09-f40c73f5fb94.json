@@ -1,0 +1,22 @@
+{
+    "round_id": "d5d10666-b690-4341-9e09-f40c73f5fb94",
+    "draw_title": "Penny Jackpot",
+    "competition_url": "https://spinsnwins.co.uk/admin/products/penny-jackpot",
+    "operator": {
+        "name": "Spins N Wins Ltd",
+        "website": "https://spinsnwins.co.uk",
+        "company_number": "NI690563"
+    },
+    "drand_server_seed": "5d9878eeec4aa700de8d8ef743660c9e458982ac983b106a70c5ddc55e456c7d",
+    "drand_seed_hash": "827971829d7238680b1dcecc55ce624bd45c461c25183bf0f5f6041aa60a92e8260fc7056c74d0ccf4b24d3506d1b03a",
+    "client_seed": "1798233090979",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1177953,
+    "max_tickets": 5000000,
+    "combined_hash": "a314722ffccce3b0116b74c30e9feba8b6613e62f129f440cda3845b6984c194",
+    "result": "1005540",
+    "external_round_id": "35143245",
+    "processing_status": "completed",
+    "created_at": "2026-12-25T21:11:31.000000Z",
+    "revealed_at": "2026-12-25T21:11:39.000000Z"
+}
