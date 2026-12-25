@@ -1,0 +1,22 @@
+{
+    "round_id": "14f33a71-9de9-474f-9c65-950865071401",
+    "draw_title": "Win A Lego Toy Story Slinky Dog Bookends",
+    "competition_url": "https://speedcompetitions.co.uk/competition/win-a-lego-toy-story-slinky-dog-bookends",
+    "operator": {
+        "name": "Speed Competitions Ltd",
+        "website": "https://speedcompetitions.co.uk/",
+        "company_number": "14433938"
+    },
+    "drand_server_seed": "e5419759bcb348e1cc91883f8e1a7ad0fb06cc79cdbf808fe0bb662c3bf32567",
+    "drand_seed_hash": "a025d573fb4f6b5700d27444aa62fc38a3f694cfabf189b02e0e0563fb0feb36a58a5d328ef95f5c684bad83376a6a2a",
+    "client_seed": "1798231200025",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1267,
+    "max_tickets": 2800,
+    "combined_hash": "4b683d29561d9b121694741df19116ae9a40c8ec3b1b738509981ae6bfd478e6",
+    "result": "1852",
+    "external_round_id": "35142614",
+    "processing_status": "completed",
+    "created_at": "2026-12-25T20:40:00.000000Z",
+    "revealed_at": "2026-12-25T20:40:06.000000Z"
+}
