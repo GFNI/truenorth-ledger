@@ -1,0 +1,22 @@
+{
+    "round_id": "ea761142-788d-421e-9201-7461571d3b58",
+    "draw_title": "Win A Jellycat Christmas Bundle",
+    "competition_url": "https://speedcompetitions.co.uk/competition/win-a-jellycat-christmas-bundle",
+    "operator": {
+        "name": "Speed Competitions Ltd",
+        "website": "https://speedcompetitions.co.uk/",
+        "company_number": "14433938"
+    },
+    "drand_server_seed": "963668687b25c7befb7705760c3c457ed1527fb50f97d9a63e05d4f6ff9349a2",
+    "drand_seed_hash": "88c77e471a85cb155841400fe3f6f590323de3d3efc08284d35c49f353e6b4fcb67ce7b30c012338dd9d7a6b2c36c452",
+    "client_seed": "1798232277119",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 5330,
+    "max_tickets": 11960,
+    "combined_hash": "78479a448d1d12b9c0e25ad7ed47e1e62a1b92546049ce82cd19cf09fefcf7e7",
+    "result": "2889",
+    "external_round_id": "35142974",
+    "processing_status": "completed",
+    "created_at": "2026-12-25T20:57:57.000000Z",
+    "revealed_at": "2026-12-25T20:58:06.000000Z"
+}
