@@ -1,0 +1,22 @@
+{
+    "round_id": "d1d3f01a-2f88-4339-af56-9d0c0e35d677",
+    "draw_title": "🎄✨ CHRISTMAS GOLD – 60 SOVEREIGN INSTANT WINS + 1oz GOLD END PRIZE! ✨🎄",
+    "competition_url": "https://goldbankcomps.co.uk/admin/products/christmas-gold-60-sovereign-instant-wins-1oz-gold-end-prize",
+    "operator": {
+        "name": "JWE Competitions Limited",
+        "website": "https://www.goldbankcomps.co.uk",
+        "company_number": "16174576"
+    },
+    "drand_server_seed": "774d31baeee38636ba5c1441906ee341061364047d78cb08ca6013e98770c7fe",
+    "drand_seed_hash": "b18b141e4513e346a4874ea49c26eee35b6089fed3c3bb29df15fdc12ee929e8a3ddf76f46666664a8e958d7eff7b547",
+    "client_seed": "1798233048758",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 53875,
+    "max_tickets": 100000,
+    "combined_hash": "3ab9d19326f775b9be0f7ed4e4592e44d2df80de726bf52f4d097b4ddb5faf14",
+    "result": "95195",
+    "external_round_id": "35143230",
+    "processing_status": "completed",
+    "created_at": "2026-12-25T21:10:48.000000Z",
+    "revealed_at": "2026-12-25T21:10:54.000000Z"
+}
