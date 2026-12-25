@@ -1,0 +1,22 @@
+{
+    "round_id": "2dc19e73-c746-4b5b-ba12-30e166eec484",
+    "draw_title": "£250 For 25p!",
+    "competition_url": "https://speedcompetitions.co.uk/competition/ps250-for-25p",
+    "operator": {
+        "name": "Speed Competitions Ltd",
+        "website": "https://speedcompetitions.co.uk/",
+        "company_number": "14433938"
+    },
+    "drand_server_seed": "54fa2c24e5301ed17d9fe04cca6ff7406c29363f2eeee4d51e0b7d1034e3db54",
+    "drand_seed_hash": "a517d200c1e6bd2644aff8a51c9f2d8ae1e8ebea0bf02d573ee67df10a3335d5625b0d4c4ed89661e2bed94c3efed0d5",
+    "client_seed": "1798232341415",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1023,
+    "max_tickets": 2000,
+    "combined_hash": "c49950012ebbada16cbb8a5f66c9d03067b76dd3a7bf35090b00d36da7139755",
+    "result": "1461",
+    "external_round_id": "35142995",
+    "processing_status": "completed",
+    "created_at": "2026-12-25T20:59:01.000000Z",
+    "revealed_at": "2026-12-25T20:59:09.000000Z"
+}
