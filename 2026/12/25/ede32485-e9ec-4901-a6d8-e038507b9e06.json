@@ -1,0 +1,22 @@
+{
+    "round_id": "ede32485-e9ec-4901-a6d8-e038507b9e06",
+    "draw_title": "Win A £100 Vue Gift Card",
+    "competition_url": "https://speedcompetitions.co.uk/competition/win-a-ps100-vue-gift-card",
+    "operator": {
+        "name": "Speed Competitions Ltd",
+        "website": "https://speedcompetitions.co.uk/",
+        "company_number": "14433938"
+    },
+    "drand_server_seed": "0452d3609039a3cff8bdecfabc9468b1052fb6df21430bb61fca0bb1b7437f42",
+    "drand_seed_hash": "b7dbc271b4cd7bb42ecd9a357779e2d5d31a7cff998c7b7278e88a67ebc471c8ef9b6deda72f9665b1a939f7e94abe64",
+    "client_seed": "1798232466066",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 900,
+    "max_tickets": 2000,
+    "combined_hash": "e360d85ede7d15d5f8d93ec9ad787dfc98eaff0ae9019dd2a37a6068cb2357de",
+    "result": "884",
+    "external_round_id": "35143037",
+    "processing_status": "completed",
+    "created_at": "2026-12-25T21:01:06.000000Z",
+    "revealed_at": "2026-12-25T21:01:15.000000Z"
+}
