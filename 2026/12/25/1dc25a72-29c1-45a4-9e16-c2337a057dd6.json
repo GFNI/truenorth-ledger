@@ -1,0 +1,22 @@
+{
+    "round_id": "1dc25a72-29c1-45a4-9e16-c2337a057dd6",
+    "draw_title": "Daily Giveaway - £50 Boots Gift Card",
+    "competition_url": "https://allstarprizes.co.uk/admin/products/daily-giveaway-ps50-boots-gift-card",
+    "operator": {
+        "name": "All Star Prizes Limited",
+        "website": "https://allstar.rafflex.uk",
+        "company_number": "13128010"
+    },
+    "drand_server_seed": "c9c83d173eca84b327b8c088c4196dc50886e3615f77aee6b527e92417e5d53d",
+    "drand_seed_hash": "b8d58963d42e08b711440b72acbc5e4079f0c8b94c429c586b2d83ada2835ac8410ee245e3cfe12d3bd7b3ada22e445a",
+    "client_seed": "1798157355622",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1179,
+    "max_tickets": 2000,
+    "combined_hash": "0536e07dc5df64bb419bcb756b2d53a2d234118b0e5bc13ddef306f8138351af",
+    "result": "1894",
+    "external_round_id": "35117999",
+    "processing_status": "completed",
+    "created_at": "2026-12-25T00:09:15.000000Z",
+    "revealed_at": "2026-12-25T00:09:21.000000Z"
+}
