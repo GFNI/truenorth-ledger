@@ -1,0 +1,22 @@
+{
+    "round_id": "216a8b22-fce1-47d9-b1a5-11d06c07e895",
+    "draw_title": "All I Want For Christmas",
+    "competition_url": "https://a9competitions.co.uk/admin/products/all-i-want-for-christmas",
+    "operator": {
+        "name": "A9 Competitions Ltd",
+        "website": "https://a9competitions.co.uk",
+        "company_number": "SC729793"
+    },
+    "drand_server_seed": "ba72864dacde5245d17e76a001bfceaa3a6cee4e75b076e448870e1c3db1b387",
+    "drand_seed_hash": "a2c3992d8ff603992e029bd2eb407bae3bed0f61608f193a394c051f12545e65f273fceb361ad3bd7dc70edb2d501977",
+    "client_seed": "1798234423568",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 2170,
+    "max_tickets": 7499,
+    "combined_hash": "d05ce563095b14d8b44633957785c270e8051684cdd62a658d454edb9c8181cd",
+    "result": "1882",
+    "external_round_id": "35143688",
+    "processing_status": "completed",
+    "created_at": "2026-12-25T21:33:43.000000Z",
+    "revealed_at": "2026-12-25T21:33:48.000000Z"
+}
