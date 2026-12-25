@@ -1,0 +1,22 @@
+{
+    "round_id": "fe4feb6b-f352-46de-a67a-3024f5d66dac",
+    "draw_title": "WIN - PAUL MEYER V2 PRECISE180 DARTS (AUTO DRAW)",
+    "competition_url": "https://checkoutcompetitions.co.uk/admin/products/win-paul-meyer-v2-precise180-darts-auto-draw",
+    "operator": {
+        "name": "BULLSEYE COMPETITIONS LTD",
+        "website": "https://checkoutcompetitions.co.uk",
+        "company_number": "16496446"
+    },
+    "drand_server_seed": "1d94eac060cee03f643b565b98184242f07c6e87140fa6a09fff3244fd067ebd",
+    "drand_seed_hash": "84b5c3e81b89191b68e6f21f7f45de9963df95033f1047aeac4dcc860077d8d2cc27079f890380fea8f4ddce0d7a8682",
+    "client_seed": "1798238463641",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 144,
+    "max_tickets": 170,
+    "combined_hash": "d3fb2161e656de6eaa33ca21ba5e1a26cef4e50f076e303f9e1e10fb37bdae20",
+    "result": "168",
+    "external_round_id": "35145036",
+    "processing_status": "completed",
+    "created_at": "2026-12-25T22:41:03.000000Z",
+    "revealed_at": "2026-12-25T22:41:12.000000Z"
+}
