@@ -1,0 +1,22 @@
+{
+    "round_id": "2c636966-13c6-470c-8bec-20962f5e60c2",
+    "draw_title": "THE ULTIMATE £30K CHRISTMAS DINNER PARTY",
+    "competition_url": "https://geardowncompetitions.com/admin/products/the-ultimate-ps30k-christmas-dinner-party",
+    "operator": {
+        "name": "Gear Down Competitions",
+        "website": "https://geardowncompetitions.com",
+        "company_number": "12753994"
+    },
+    "drand_server_seed": "463df1adc0d3fbff4f9d59c4cc4bb921969268a5be2a69cf1a157f86821b89ca",
+    "drand_seed_hash": "a07611a5fc57d91bdc25240bd280b6506f6a4bad29ddbf9184223e7f115d24f165d51e4b24de460e99c689f0ca67e3c3",
+    "client_seed": "1798238038912",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 101142,
+    "max_tickets": 750000,
+    "combined_hash": "05cf2bf31c539fd5c6142a9fa44ceda02b8f53008c915217f90cf194c672a633",
+    "result": "484534",
+    "external_round_id": "35144894",
+    "processing_status": "completed",
+    "created_at": "2026-12-25T22:33:58.000000Z",
+    "revealed_at": "2026-12-25T22:34:06.000000Z"
+}
