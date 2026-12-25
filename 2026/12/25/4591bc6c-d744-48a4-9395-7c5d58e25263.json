@@ -1,0 +1,22 @@
+{
+    "round_id": "4591bc6c-d744-48a4-9395-7c5d58e25263",
+    "draw_title": "Win A Turtle Beach Stealth Pro II",
+    "competition_url": "https://speedcompetitions.co.uk/competition/win-a-turtle-beach-stealth-pro-ii",
+    "operator": {
+        "name": "Speed Competitions Ltd",
+        "website": "https://speedcompetitions.co.uk/",
+        "company_number": "14433938"
+    },
+    "drand_server_seed": "d3dd58ceb77756e566cc899aca9cd98291daba77cf3eef889846c0d3dea9b0a4",
+    "drand_seed_hash": "aa712a09b7979ce2c611e2721372c73b67806d0b3892a88a5bc6cd8afdc120c81a63d0d13b75281e78f9af1c74dbabba",
+    "client_seed": "1798231829128",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 2764,
+    "max_tickets": 5980,
+    "combined_hash": "c3dce1699194a1f9d26494d7fa28134132c17effbcdb798b15a65d233bf117ea",
+    "result": "2956",
+    "external_round_id": "35142824",
+    "processing_status": "completed",
+    "created_at": "2026-12-25T20:50:29.000000Z",
+    "revealed_at": "2026-12-25T20:50:36.000000Z"
+}
