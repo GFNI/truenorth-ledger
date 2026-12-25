@@ -1,0 +1,22 @@
+{
+    "round_id": "71953d08-5d1f-471e-910f-db2842902d6a",
+    "draw_title": "Apple Watch SE 3 – 44mm GPS in Midnight",
+    "competition_url": "https://allstarprizes.co.uk/admin/products/apple-watch-se-3-44mm-gps-in-midnight-2",
+    "operator": {
+        "name": "All Star Prizes Limited",
+        "website": "https://allstar.rafflex.uk",
+        "company_number": "13128010"
+    },
+    "drand_server_seed": "f431d55cec050805eeef0582bc9e0e2368de6a34f7fe9d3bf4612a1f8cb7d941",
+    "drand_seed_hash": "86d699e96d0e97f870ae387cdb0b0f9e1bcd93e9bde0e8bb4d72c018f3e0c04bcde75932610e12f219c10d6731297471",
+    "client_seed": "1798233009170",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 11435,
+    "max_tickets": 12000,
+    "combined_hash": "723135382dec2982238815ee2a8c4f8a9db16ccbe56b812f494f03e1ad611d60",
+    "result": "2163",
+    "external_round_id": "35143217",
+    "processing_status": "completed",
+    "created_at": "2026-12-25T21:10:09.000000Z",
+    "revealed_at": "2026-12-25T21:10:15.000000Z"
+}
