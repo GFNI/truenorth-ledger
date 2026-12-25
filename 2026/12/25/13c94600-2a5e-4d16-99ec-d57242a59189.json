@@ -1,0 +1,22 @@
+{
+    "round_id": "13c94600-2a5e-4d16-99ec-d57242a59189",
+    "draw_title": "Win A Lego Batman Returns Batmobile",
+    "competition_url": "https://speedcompetitions.co.uk/competition/win-a-lego-batman-returns-batmobile",
+    "operator": {
+        "name": "Speed Competitions Ltd",
+        "website": "https://speedcompetitions.co.uk/",
+        "company_number": "14433938"
+    },
+    "drand_server_seed": "f4248ba0e99a5a8165bcbd3458f76fd1392617e967a8af97ed21beae953019c2",
+    "drand_seed_hash": "841e745acaee1a53a0b773f5fec2abcb480da8cbca6edef1c40ae2c9a2136cb5ba694b41abe53de8fbe191bb8708ebe3",
+    "client_seed": "1798231176021",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1782,
+    "max_tickets": 3800,
+    "combined_hash": "20739ec92bb088cbcfcf8419ba1fbcec6bd72603371fa8f53a9df8e5100ad56e",
+    "result": "377",
+    "external_round_id": "35142607",
+    "processing_status": "completed",
+    "created_at": "2026-12-25T20:39:36.000000Z",
+    "revealed_at": "2026-12-25T20:39:45.000000Z"
+}
