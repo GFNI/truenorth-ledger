@@ -1,0 +1,22 @@
+{
+    "round_id": "00df4d6e-7f23-4a62-920b-275557526f04",
+    "draw_title": "Win A DJI Lito 1, 4K Camera Drone",
+    "competition_url": "https://speedcompetitions.co.uk/competition/win-a-dji-lito-1-4k-camera-drone",
+    "operator": {
+        "name": "Speed Competitions Ltd",
+        "website": "https://speedcompetitions.co.uk/",
+        "company_number": "14433938"
+    },
+    "drand_server_seed": "69efaf8447575b8539b0b3a6a1d66097dbabd49b70c37bf83b61d2fc326d25f8",
+    "drand_seed_hash": "b837e919040c6a706145b012779c1cefede9b028b43344fe304d82229141a5b1c333a40dd0cc0cd60effbe8e4f88b01d",
+    "client_seed": "1798231847550",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 2219,
+    "max_tickets": 5083,
+    "combined_hash": "e37066883c766e0c45d92b3b4133ff4dbdedb01f50ad1d09172c2789fb870b94",
+    "result": "2601",
+    "external_round_id": "35142830",
+    "processing_status": "completed",
+    "created_at": "2026-12-25T20:50:47.000000Z",
+    "revealed_at": "2026-12-25T20:50:54.000000Z"
+}
