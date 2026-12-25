@@ -1,0 +1,22 @@
+{
+    "round_id": "9ae86681-38d3-45cc-a9da-967b9fce14a0",
+    "draw_title": "£500 for 50p!",
+    "competition_url": "https://speedcompetitions.co.uk/competition/ps500-for-50p",
+    "operator": {
+        "name": "Speed Competitions Ltd",
+        "website": "https://speedcompetitions.co.uk/",
+        "company_number": "14433938"
+    },
+    "drand_server_seed": "644d9072dfa07ad473cb59d581727980ece17e2899aaab4aad2e173d8ee1037d",
+    "drand_seed_hash": "aeccdb12368a61e35cd4199d652a5433d866334b81d15eb28d6d74b4b7f37c4eb02f92b0f1d35bf378e619c1817a63dd",
+    "client_seed": "1798232388543",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1044,
+    "max_tickets": 2000,
+    "combined_hash": "107a29b5ceccbfad25e0d36a6370efcc1e130f72f8d69f6d3b5717856f422a3c",
+    "result": "321",
+    "external_round_id": "35143010",
+    "processing_status": "completed",
+    "created_at": "2026-12-25T20:59:48.000000Z",
+    "revealed_at": "2026-12-25T20:59:54.000000Z"
+}
