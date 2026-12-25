@@ -1,0 +1,22 @@
+{
+    "round_id": "a60e03f8-8f7c-4408-8064-e7ef6d289b46",
+    "draw_title": "£35k Plinko - Prizes, Cash, Credit - Winner Chooses!",
+    "competition_url": "https://paramountprizes.co.uk/admin/products/ps35k-plinko-prizes-cash-credit-winner-chooses",
+    "operator": {
+        "name": "Paramount Prizes",
+        "website": "https://paramountprizes.co.uk",
+        "company_number": "Paramount Prizes"
+    },
+    "drand_server_seed": "abb64a9f26df4f0dd48508640695f54d3169a6448681ccc855c3a6ed4581bdce",
+    "drand_seed_hash": "9563c210317f8277df9d6f69fe0dce1adb237e07248d7a281b233c51ab9d2d0cc623d3d5cfaf5eaf78778539c7979b62",
+    "client_seed": "1798229422233",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 293592,
+    "max_tickets": 750000,
+    "combined_hash": "2ac214647375435915023ff76feeddab1a30c9fabe67277150930a5f839dc385",
+    "result": "582027",
+    "external_round_id": "35142022",
+    "processing_status": "completed",
+    "created_at": "2026-12-25T20:10:22.000000Z",
+    "revealed_at": "2026-12-25T20:10:30.000000Z"
+}
