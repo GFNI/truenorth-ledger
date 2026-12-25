@@ -1,0 +1,22 @@
+{
+    "round_id": "2e28535b-5743-4576-99a1-a03415f878c3",
+    "draw_title": "The Palmer Gem Hunt",
+    "competition_url": "https://scdcomps.co.uk/admin/products/the-palmer-gem-hunt",
+    "operator": {
+        "name": "SCD",
+        "website": "https://scdcomps.co.uk",
+        "company_number": "17297585"
+    },
+    "drand_server_seed": "e842226af6bd6f7c1f0e044f49e6ba26fecd45edaed6507edabed30854d91b71",
+    "drand_seed_hash": "b05b62d2bc79233139fc465ddd3d3847fe5e5dd0a4b9e7e134bc44463fd81f045c4354c484fa1138e792d9f8eb18be56",
+    "client_seed": "1798231754351",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 2000,
+    "max_tickets": 2000,
+    "combined_hash": "f2a46aecce7674e509f37f540d0ec7e51aa09c653bdfd142f216bd55cc00d9d1",
+    "result": "19",
+    "external_round_id": "35142799",
+    "processing_status": "completed",
+    "created_at": "2026-12-25T20:49:14.000000Z",
+    "revealed_at": "2026-12-25T20:49:21.000000Z"
+}
