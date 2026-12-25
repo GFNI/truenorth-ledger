@@ -1,0 +1,22 @@
+{
+    "round_id": "9384ff67-0c3d-40ae-b366-79d2466251df",
+    "draw_title": "Win A £200 Dunelm Gift Card",
+    "competition_url": "https://speedcompetitions.co.uk/competition/win-a-ps200-dunelm-gift-card",
+    "operator": {
+        "name": "Speed Competitions Ltd",
+        "website": "https://speedcompetitions.co.uk/",
+        "company_number": "14433938"
+    },
+    "drand_server_seed": "a900954cb8a288c80a3eeae220a1bbb3d3132977745f57ccf0f761add661ff02",
+    "drand_seed_hash": "a92ac7fa970683a8d2043117be2a6b03d3d1852ed36bd44a7ade26943bb3913dadb574e68ea70a92fab9d1617fd08080",
+    "client_seed": "1798231254086",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1935,
+    "max_tickets": 4000,
+    "combined_hash": "abd5b16361ec64085a3d69040d8d1156a01231be8bd79ae668246a18c8bcf380",
+    "result": "2956",
+    "external_round_id": "35142633",
+    "processing_status": "completed",
+    "created_at": "2026-12-25T20:40:54.000000Z",
+    "revealed_at": "2026-12-25T20:41:03.000000Z"
+}
