@@ -1,0 +1,22 @@
+{
+    "round_id": "c1c2d97b-702c-4835-ba58-5107a00c38ce",
+    "draw_title": "Xbox X + GTA 6",
+    "competition_url": "https://odpcompetitions.com/admin/products/xbox-x-gta-6",
+    "operator": {
+        "name": "ODP Competitions",
+        "website": "https://odpcompetitions.com",
+        "company_number": "16160056"
+    },
+    "drand_server_seed": "251b8c2d08ec4aa4cdf4e750bda7ffb7e820867934f19a1fa7efc30cc542d516",
+    "drand_seed_hash": "8c3b661d14e8b8abd9002104409e53aaa622289da577b4a4563d99bbaf1c7144dadbe3c99a6b1ec1b883cc5a0f9a0902",
+    "client_seed": "1798236673060",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 6223,
+    "max_tickets": 9999,
+    "combined_hash": "0fb4ce27a5c45c7ffd09287665fe2a24342e32803aca62df10a76229c4f7c5ff",
+    "result": "4728",
+    "external_round_id": "35144439",
+    "processing_status": "completed",
+    "created_at": "2026-12-25T22:11:13.000000Z",
+    "revealed_at": "2026-12-25T22:11:21.000000Z"
+}
