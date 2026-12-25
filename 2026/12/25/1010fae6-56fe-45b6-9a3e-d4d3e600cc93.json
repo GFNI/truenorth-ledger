@@ -1,0 +1,22 @@
+{
+    "round_id": "1010fae6-56fe-45b6-9a3e-d4d3e600cc93",
+    "draw_title": "Win A Turtle Beach Stealth Ultra II",
+    "competition_url": "https://speedcompetitions.co.uk/competition/win-a-turtle-beach-stealth-ultra-ii",
+    "operator": {
+        "name": "Speed Competitions Ltd",
+        "website": "https://speedcompetitions.co.uk/",
+        "company_number": "14433938"
+    },
+    "drand_server_seed": "a7abe0a6ab71b58b6a73def1c21c580bcd5b96a8b3319edbba4d6709d38ab925",
+    "drand_seed_hash": "b5985da4a24a78d8feca7b1223cc345507990c330c173385e625aad7b3c38ab40c216dececabfb677dda51b6443def49",
+    "client_seed": "1798231815131",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1560,
+    "max_tickets": 3600,
+    "combined_hash": "0a4c05445c1356bf95cc2b4ffe6dd0cc6ffe9f7fcad68707a8da851245223c0b",
+    "result": "1435",
+    "external_round_id": "35142819",
+    "processing_status": "completed",
+    "created_at": "2026-12-25T20:50:15.000000Z",
+    "revealed_at": "2026-12-25T20:50:21.000000Z"
+}
