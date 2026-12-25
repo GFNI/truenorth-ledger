@@ -1,0 +1,22 @@
+{
+    "round_id": "333df7ac-d4e0-48bd-8e07-990ae7d01644",
+    "draw_title": "£1000 For £1!",
+    "competition_url": "https://speedcompetitions.co.uk/competition/ps1000-for-ps1",
+    "operator": {
+        "name": "Speed Competitions Ltd",
+        "website": "https://speedcompetitions.co.uk/",
+        "company_number": "14433938"
+    },
+    "drand_server_seed": "562eb28993716290070f0e120fc13f62b47ab5e1b91bfd4f964433156a11dddd",
+    "drand_seed_hash": "a0265efe33e94e6e1b50f4c70caa1f53fc1df4f34a79e3ddeeae2bf2f0f47a0c9628b650796b127ba840c254b3454573",
+    "client_seed": "1798232436613",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1190,
+    "max_tickets": 2000,
+    "combined_hash": "969d96ed804299d5f643eda165e0a254eca63266da70748d215ea0ace4162ae1",
+    "result": "935",
+    "external_round_id": "35143026",
+    "processing_status": "completed",
+    "created_at": "2026-12-25T21:00:36.000000Z",
+    "revealed_at": "2026-12-25T21:00:42.000000Z"
+}
