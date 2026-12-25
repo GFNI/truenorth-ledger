@@ -1,0 +1,22 @@
+{
+    "round_id": "5a957453-62e4-4315-bf72-1bb4932762dc",
+    "draw_title": "Win A Lego Pikachu and Poke Ball",
+    "competition_url": "https://speedcompetitions.co.uk/competition/win-a-lego-pikachu-and-poke-ball",
+    "operator": {
+        "name": "Speed Competitions Ltd",
+        "website": "https://speedcompetitions.co.uk/",
+        "company_number": "14433938"
+    },
+    "drand_server_seed": "07a6163d823b91cc34690ec7502d7b38fe40c1f9da381e661e7278564e6a2ae8",
+    "drand_seed_hash": "a4b27e83e609e0255afbce0b5432a4fee2193f2aa85e50ab613c2bfbff16b02c8a7251b5d0db36ce7506d453b3f31a29",
+    "client_seed": "1798231156056",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1480,
+    "max_tickets": 3600,
+    "combined_hash": "23b7afd81a5807022235447ee1cd7a1cf065896eca130daf1a3ede9e231a1200",
+    "result": "2740",
+    "external_round_id": "35142600",
+    "processing_status": "completed",
+    "created_at": "2026-12-25T20:39:16.000000Z",
+    "revealed_at": "2026-12-25T20:39:24.000000Z"
+}
