@@ -1,0 +1,22 @@
+{
+    "round_id": "9e71582b-4f53-495e-b953-c8d70ba784c7",
+    "draw_title": "£5,000 for 1p - Christmas Day Special",
+    "competition_url": "https://allstarprizes.co.uk/admin/products/ps5000-for-1p-christmas-day-special",
+    "operator": {
+        "name": "All Star Prizes Limited",
+        "website": "https://allstar.rafflex.uk",
+        "company_number": "13128010"
+    },
+    "drand_server_seed": "965f60394563ead9825cd56eb3f98180544d623d1a302a15153a3edd9e8197f6",
+    "drand_seed_hash": "a9afa0d3a77f041816e8c7d9e4fe1c79e46ab63b0594189aaae2e9107756441c892752096ace3d8fe9e60902c4b69955",
+    "client_seed": "1798233015629",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 999621,
+    "max_tickets": 1000000,
+    "combined_hash": "9f9fad4db57379fbd5b37cbc4b882d8c9f5163da477416f7898a8ace35bf2a45",
+    "result": "224224",
+    "external_round_id": "35143220",
+    "processing_status": "completed",
+    "created_at": "2026-12-25T21:10:15.000000Z",
+    "revealed_at": "2026-12-25T21:10:24.000000Z"
+}
