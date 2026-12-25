@@ -1,0 +1,22 @@
+{
+    "round_id": "6393ccc0-3d71-4d2a-8f53-2fe2df5608c5",
+    "draw_title": "Win A Amazon Kindle Paperwhite 16GB",
+    "competition_url": "https://speedcompetitions.co.uk/competition/win-a-amazon-kindle-paperwhite-16gb",
+    "operator": {
+        "name": "Speed Competitions Ltd",
+        "website": "https://speedcompetitions.co.uk/",
+        "company_number": "14433938"
+    },
+    "drand_server_seed": "03c8afcff07dff74aaf9757b9b612a988e5c7be81c41f0b5379997ffee1d2773",
+    "drand_seed_hash": "a256690c58afcba7d624b18c0a30a73f53d3184becbcc3a938c6e0fe0716bdfb1c097aa805de79277c911c482ce86d20",
+    "client_seed": "1798230960865",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1481,
+    "max_tickets": 3700,
+    "combined_hash": "e489341bdd2538864e1f4b661c6adb8d37af4ca2066341014687a89cf244a8bf",
+    "result": "3405",
+    "external_round_id": "35142535",
+    "processing_status": "completed",
+    "created_at": "2026-12-25T20:36:00.000000Z",
+    "revealed_at": "2026-12-25T20:36:09.000000Z"
+}
