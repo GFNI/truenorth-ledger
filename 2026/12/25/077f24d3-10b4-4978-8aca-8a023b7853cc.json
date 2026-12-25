@@ -1,0 +1,22 @@
+{
+    "round_id": "077f24d3-10b4-4978-8aca-8a023b7853cc",
+    "draw_title": "£500 MIXED SCRATCH CARDS",
+    "competition_url": "https://anotheroneraffles.co.uk/admin/products/ps500-mixed-scratch-cards",
+    "operator": {
+        "name": "anotherone ltd",
+        "website": "https://anotheroneraffles.co.uk",
+        "company_number": "15002488"
+    },
+    "drand_server_seed": "2b435dc1d8c6625e51c273e2d9fcdec8f366b3b3276d36b2301b30175008f002",
+    "drand_seed_hash": "8476f8fd4c1076c25b75c52c2be797ef6bfab2f7022c73e1f3f120d052ecc5ae708a1f1cf1d3fb34529f8e5ab014ef2d",
+    "client_seed": "1798236838975",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 710,
+    "max_tickets": 1235,
+    "combined_hash": "33b261b4f9ebb7d56711ea7560b60ec59693a6e08df8f21abae114ab96225561",
+    "result": "682",
+    "external_round_id": "35144493",
+    "processing_status": "completed",
+    "created_at": "2026-12-25T22:13:58.000000Z",
+    "revealed_at": "2026-12-25T22:14:03.000000Z"
+}
