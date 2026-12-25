@@ -1,0 +1,22 @@
+{
+    "round_id": "e893f6f2-680f-49d5-b0f6-1c39cc6d3425",
+    "draw_title": "🎅 Christmas Day £5K 🎅",
+    "competition_url": "https://bountycompetitions.co.uk/admin/products/christmas-day-ps5k",
+    "operator": {
+        "name": "Bounty Competitions",
+        "website": "https://bountycompetitions.co.uk",
+        "company_number": "SC659814"
+    },
+    "drand_server_seed": "cf42886a779cd0717e0be0d1a03390a538ce502ae284ea588ae75cf93dd2889d",
+    "drand_seed_hash": "b2bf7885afad1fff4dfb7436c188ae8bfa63154784837da179ea18090364a634c3310d4102d2d4f66ba14f2e5d8e7ffc",
+    "client_seed": "1798203224211",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 40000,
+    "max_tickets": 40000,
+    "combined_hash": "d8512b8680df793a43aa3013d7c8e869f8935a4efa8740d68cd5c4225849faeb",
+    "result": "25945",
+    "external_round_id": "35133289",
+    "processing_status": "completed",
+    "created_at": "2026-12-25T12:53:44.000000Z",
+    "revealed_at": "2026-12-25T12:53:51.000000Z"
+}
