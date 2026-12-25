@@ -1,0 +1,22 @@
+{
+    "round_id": "f911953b-2474-452b-bd3b-066df087b00e",
+    "draw_title": "Santa's £1,000 Christmas Gift",
+    "competition_url": "https://dreammakerscompetitions.co.uk/admin/products/santas-ps1000-christmas-gift",
+    "operator": {
+        "name": "Dream Maker Competitions",
+        "website": "https://dreammakerscompetitions.co.uk",
+        "company_number": "NI699917"
+    },
+    "drand_server_seed": "8c4ea8a76679f1a71b9f2718cab4a4c3210ca0c3dd8b17eeb9059cb9692033f8",
+    "drand_seed_hash": "9754dd9bb20b7f92e03bc500dc07db8f368e86edcdc2af611c2c4fb076f2f2c0442953013c65b241acabc9dbc194b9be",
+    "client_seed": "1798232711044",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 83034,
+    "max_tickets": 300000,
+    "combined_hash": "7326c25cbdda1abdff709c964cab76d5cc19ae28e69b4cc22ea7ae106d130825",
+    "result": "127700",
+    "external_round_id": "35143118",
+    "processing_status": "completed",
+    "created_at": "2026-12-25T21:05:11.000000Z",
+    "revealed_at": "2026-12-25T21:05:18.000000Z"
+}
