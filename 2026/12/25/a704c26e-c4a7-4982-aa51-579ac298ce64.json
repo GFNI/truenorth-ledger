@@ -1,0 +1,22 @@
+{
+    "round_id": "a704c26e-c4a7-4982-aa51-579ac298ce64",
+    "draw_title": "Win A COSTWAY 24V Kids Ride on Truck",
+    "competition_url": "https://speedcompetitions.co.uk/competition/win-a-costway-24v-kids-ride-on-truck",
+    "operator": {
+        "name": "Speed Competitions Ltd",
+        "website": "https://speedcompetitions.co.uk/",
+        "company_number": "14433938"
+    },
+    "drand_server_seed": "ac09801dea87ff9d1a424ef27c366829a3bd96dc0e0611fd92c2f6363fd63f5e",
+    "drand_seed_hash": "94025290bb97265d0eda97f4b6e6bc04f2e885521ee5fa547014dd3f8426bd223f93f7d44c67b10e87eef4717e1b9dc9",
+    "client_seed": "1798231946307",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 2742,
+    "max_tickets": 5799,
+    "combined_hash": "0ec67646fa79b2e30892da433f62abd486b8f1bd0546ffdba62cd0c76c82ac7c",
+    "result": "4931",
+    "external_round_id": "35142863",
+    "processing_status": "completed",
+    "created_at": "2026-12-25T20:52:26.000000Z",
+    "revealed_at": "2026-12-25T20:52:33.000000Z"
+}
