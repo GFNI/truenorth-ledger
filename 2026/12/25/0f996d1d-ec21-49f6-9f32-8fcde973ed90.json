@@ -1,0 +1,22 @@
+{
+    "round_id": "0f996d1d-ec21-49f6-9f32-8fcde973ed90",
+    "draw_title": "£500 QUICKY,LOWEST TICKETS,GUARANTEED DRAW, only 899 TICKETS, AUTODRAW",
+    "competition_url": "https://winnersclubni.com/admin/products/ps500-quickylowest-ticketsguaranteed-draw-only-899-tickets-autodraw",
+    "operator": {
+        "name": "winners club ni",
+        "website": "https://winnersclubni.com",
+        "company_number": "NI694008"
+    },
+    "drand_server_seed": "61f4189bf2f963c2488ea784519693feb005de2d5e42d4fdbcd86c9906f22339",
+    "drand_seed_hash": "8ebdee72035092b61abba91934cf9e9390923c181a9898dd0c514b6f8db87026973fb28f79b5ea6d336be733ff587d5e",
+    "client_seed": "1798222273803",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 899,
+    "max_tickets": 899,
+    "combined_hash": "c42fe8d38cfce7c9fc69d3337c376d9d745c2ca58feb191292459686ae517c35",
+    "result": "383",
+    "external_round_id": "35139639",
+    "processing_status": "completed",
+    "created_at": "2026-12-25T18:11:13.000000Z",
+    "revealed_at": "2026-12-25T18:11:21.000000Z"
+}
