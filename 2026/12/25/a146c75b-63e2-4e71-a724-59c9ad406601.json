@@ -1,0 +1,22 @@
+{
+    "round_id": "a146c75b-63e2-4e71-a724-59c9ad406601",
+    "draw_title": "ODP’s 12 Christmas Treat 4",
+    "competition_url": "https://odpcompetitions.com/admin/products/odps-12-christmas-treat-4",
+    "operator": {
+        "name": "ODP Competitions",
+        "website": "https://odpcompetitions.com",
+        "company_number": "16160056"
+    },
+    "drand_server_seed": "30e2628658c1b1e6d6b27c4222a1d696439164f22d4630421813d36063ed647c",
+    "drand_seed_hash": "86d0178126e04d0d92992b99986308251e2e3cdf5c067e958c04fc95b25f889734c36adfb71bc08459536ea4008dad95",
+    "client_seed": "1798200627521",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 62,
+    "max_tickets": 200,
+    "combined_hash": "495d025810027acc0ed1157159e085fc4d5bdb6183f1a3f42f2d15dbe87de1df",
+    "result": "162",
+    "external_round_id": "35132423",
+    "processing_status": "completed",
+    "created_at": "2026-12-25T12:10:27.000000Z",
+    "revealed_at": "2026-12-25T12:10:33.000000Z"
+}
