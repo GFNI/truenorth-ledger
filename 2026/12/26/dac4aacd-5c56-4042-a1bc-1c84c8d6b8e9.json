@@ -1,0 +1,22 @@
+{
+    "round_id": "dac4aacd-5c56-4042-a1bc-1c84c8d6b8e9",
+    "draw_title": "Magic Carpet",
+    "competition_url": "https://chaotic.co.uk/competition/magic-carpet-3393",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "d04efef427b2c4c107b16d4be674fc4a3503200c0de5a3f7727b2a5fca174074",
+    "drand_seed_hash": "82f1cab71696e2d72dc315db004d7be6f52ada1a4d7f2feeb4e2466781a9f502f8da99dff0e33b3e24d41a0713542ebf",
+    "client_seed": "1798317707662",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 500000,
+    "max_tickets": 500000,
+    "combined_hash": "c1e9c4e8733f607a7559ff25ae636ded22b5c8d81471f9fb42c061dc2a5ce06c",
+    "result": "219010",
+    "external_round_id": "35171450",
+    "processing_status": "completed",
+    "created_at": "2026-12-26T20:41:47.000000Z",
+    "revealed_at": "2026-12-26T20:41:54.000000Z"
+}
