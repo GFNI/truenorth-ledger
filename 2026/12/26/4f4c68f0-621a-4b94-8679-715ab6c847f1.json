@@ -1,0 +1,22 @@
+{
+    "round_id": "4f4c68f0-621a-4b94-8679-715ab6c847f1",
+    "draw_title": "Gourmet Steak Hamper 🥩",
+    "competition_url": "https://paramountprizes.co.uk/admin/products/gourmet-steak-hamper",
+    "operator": {
+        "name": "Paramount Prizes",
+        "website": "https://paramountprizes.co.uk",
+        "company_number": "Paramount Prizes"
+    },
+    "drand_server_seed": "ad32853791ce60fd45638303f9da6c01e6d6f182105e61fa67ef12ffe197abca",
+    "drand_seed_hash": "afda86474d31f3a022e61b4d5b1321b99fdfe987634fd87fa18e67ca85b955d4be383ef8ca5c1c250a81703157208a38",
+    "client_seed": "1798315838740",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 666,
+    "max_tickets": 1000,
+    "combined_hash": "0fef9fad43786d719699022602f7dbbf88a6290679d413d7a224934bf11c5690",
+    "result": "792",
+    "external_round_id": "35170827",
+    "processing_status": "completed",
+    "created_at": "2026-12-26T20:10:38.000000Z",
+    "revealed_at": "2026-12-26T20:10:45.000000Z"
+}
