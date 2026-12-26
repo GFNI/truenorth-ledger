@@ -1,0 +1,22 @@
+{
+    "round_id": "9d8fc911-2b01-487c-95ae-84521386f711",
+    "draw_title": "The Tw*t Who Stole The Cash",
+    "competition_url": "https://luckypupprizes.co.uk/admin/products/the-twt-who-stole-the-cash",
+    "operator": {
+        "name": "Lucky Pup Prizes Limited",
+        "website": "https://luckypupprizes.co.uk",
+        "company_number": "16808618"
+    },
+    "drand_server_seed": "31c0083c58e9ae3517afd6ba36f0e586b58597f0ad5ee5e644e82b650c4935d5",
+    "drand_seed_hash": "a0028a258dd5cee95f49a0c096803add34333b70e328b48131b2fd9284581a7dbe67b0123ed9d88ca03d99430cc4ad6c",
+    "client_seed": "1798319371497",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 7803,
+    "max_tickets": 9999,
+    "combined_hash": "4b0c0b0dc9166647bed1c36776185b7487205765ece2443e4c97e49162cbffa0",
+    "result": "9736",
+    "external_round_id": "35172005",
+    "processing_status": "completed",
+    "created_at": "2026-12-26T21:09:31.000000Z",
+    "revealed_at": "2026-12-26T21:09:39.000000Z"
+}
