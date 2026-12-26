@@ -1,0 +1,22 @@
+{
+    "round_id": "f1cbe4c1-432e-4dc5-8c77-7754a3e8bf29",
+    "draw_title": "Cracked!",
+    "competition_url": "https://chaotic.co.uk/competition/cracked-6147",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "09ac7dced52f8e04e1bcc625ea9c94a683a9ca06fc04a6dcad3b7c6449bc1803",
+    "drand_seed_hash": "a4bce33cc226c529bd34d37abd6f758a1db1f31f3788abeff9adbdbf5e15c3a4b8800c104c8af952dbf9377597916b96",
+    "client_seed": "1798317621747",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 9999,
+    "max_tickets": 9999,
+    "combined_hash": "24a1a417e3350b9c780d0f0c3997a2b9545683610774a5215ebc7c6e54866b74",
+    "result": "4795",
+    "external_round_id": "35171421",
+    "processing_status": "completed",
+    "created_at": "2026-12-26T20:40:21.000000Z",
+    "revealed_at": "2026-12-26T20:40:27.000000Z"
+}
