@@ -1,0 +1,22 @@
+{
+    "round_id": "2caddd42-d278-4ff2-8e9f-8f6a499991c7",
+    "draw_title": "€100 Daily Auto",
+    "competition_url": "https://primecompetitions.com/admin/products/eur100-daily-auto",
+    "operator": {
+        "name": "Prime Competitionz Limited",
+        "website": "https://primecompetitions.eu",
+        "company_number": "14920535"
+    },
+    "drand_server_seed": "b61bbb8600ba91e6dbad4d88478e15dd25f3cdc695bb1191ca643c3cd966ae09",
+    "drand_seed_hash": "b77bb34f5b9f8133138da841fe16bb41dd731895c0c94d322c6bb6cd0fefce002225446ac2efe2b254d846ecb06aa36d",
+    "client_seed": "1798319424950",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 132,
+    "max_tickets": 199,
+    "combined_hash": "aaa35285986b0653803084a9ba9bfde8f7bf88dce25bf23377ae4645945d9028",
+    "result": "107",
+    "external_round_id": "35172023",
+    "processing_status": "completed",
+    "created_at": "2026-12-26T21:10:25.000000Z",
+    "revealed_at": "2026-12-26T21:10:33.000000Z"
+}
