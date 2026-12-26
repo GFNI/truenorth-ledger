@@ -1,0 +1,22 @@
+{
+    "round_id": "33976c70-2889-4077-8264-86bfc689184d",
+    "draw_title": "Catch The Worm",
+    "competition_url": "https://chaotic.co.uk/competition/catch-the-worm-6477",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "7bd15cc3acc0e8ff48a6d9cf01ff255c7e19dcfcbfd97824f7e6194f5b7cfefe",
+    "drand_seed_hash": "b62dbeb274f71298e3f3e1d028d2f8dc62c7fbe4c9a9a8a75705c45cea12b0a3925c0a6416e7907c427f62510c10d48e",
+    "client_seed": "1798317883169",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 2000,
+    "max_tickets": 2000,
+    "combined_hash": "3ce69370624b15002d8f3a8022f45d9df077a79208e9dbcce84daa737e723608",
+    "result": "925",
+    "external_round_id": "35171509",
+    "processing_status": "completed",
+    "created_at": "2026-12-26T20:44:43.000000Z",
+    "revealed_at": "2026-12-26T20:44:51.000000Z"
+}
