@@ -1,0 +1,22 @@
+{
+    "round_id": "b3dc9d74-0e4c-42ff-84c7-2a32bb2c6d4f",
+    "draw_title": "Pop It Like It's Hot! 🎈",
+    "competition_url": "https://paramountprizes.co.uk/admin/products/pop-it-like-its-hot",
+    "operator": {
+        "name": "Paramount Prizes",
+        "website": "https://paramountprizes.co.uk",
+        "company_number": "Paramount Prizes"
+    },
+    "drand_server_seed": "1a3015da84cfcbab1b1a1d4c8da9b0dab34f0c91021eef499b3f9aec7e2a5edf",
+    "drand_seed_hash": "899dc072ba7d208dce10f988744963fb8c70f3a6f3672e2a4eb59d5585ffd30c4124254f893b1f0aceaead6d7322f2cb",
+    "client_seed": "1798312268679",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 50000,
+    "max_tickets": 50000,
+    "combined_hash": "0de45cf66efe01bd73af1438b48a0a07644d4b7a126c6d1c1c3ec7c15a5347d4",
+    "result": "32830",
+    "external_round_id": "35169637",
+    "processing_status": "completed",
+    "created_at": "2026-12-26T19:11:08.000000Z",
+    "revealed_at": "2026-12-26T19:11:15.000000Z"
+}
