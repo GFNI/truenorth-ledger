@@ -1,0 +1,22 @@
+{
+    "round_id": "50022fc5-cbb4-4edc-ad5e-b3c5b090cf27",
+    "draw_title": "SMEG Kettle & Toaster Bundle",
+    "competition_url": "https://dreamtechcompetitions.co.uk/admin/products/smeg-kettle-toaster-bundle",
+    "operator": {
+        "name": "DreamTech Competitions Ltd",
+        "website": "https://dreamtechcompetitions.co.uk",
+        "company_number": "11789110"
+    },
+    "drand_server_seed": "c54c8d8b7c24ea623f5341b9d76d05fb8a6e583249d2b47d8e3cf87a2e16e077",
+    "drand_seed_hash": "882114d3ca6627ccb1ef0ffcf8ae7fedcba49459b53f118a90201ae881650d23d93587e53203cfa054c6bfddd0da2617",
+    "client_seed": "1798317583533",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 171,
+    "max_tickets": 325,
+    "combined_hash": "073f32b4798a626cdb0c85bd3f5cf0ac02ac17cfdace426749c457fcffc006d3",
+    "result": "216",
+    "external_round_id": "35171409",
+    "processing_status": "completed",
+    "created_at": "2026-12-26T20:39:43.000000Z",
+    "revealed_at": "2026-12-26T20:39:51.000000Z"
+}
