@@ -1,0 +1,22 @@
+{
+    "round_id": "6bc2ae8a-6eaa-4d3b-9a76-433241d9ccb2",
+    "draw_title": "🏆Ford Focus RS 2.3 EcoBoost🏆",
+    "competition_url": "https://bountycompetitions.co.uk/admin/products/ford-focus-rs-23-ecoboost",
+    "operator": {
+        "name": "Bounty Competitions",
+        "website": "https://bountycompetitions.co.uk",
+        "company_number": "SC659814"
+    },
+    "drand_server_seed": "4ba0662ab1b6cc314d70fb03a16512a911349ff4c8f75e54b4f8dbe310d0f5f9",
+    "drand_seed_hash": "951febb377544b159afa2cd4a1082f9951981f6df680a8fc1f3d6d620745173685445dc2e3b3b9bf79f332c03d3ad749",
+    "client_seed": "1798320765073",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 33512,
+    "max_tickets": 40000,
+    "combined_hash": "7e91cca12c79a0ac70457c9ec5f4c3fd6d3071bd14612d292b15ba3da38f9ddd",
+    "result": "18367",
+    "external_round_id": "35172469",
+    "processing_status": "completed",
+    "created_at": "2026-12-26T21:32:45.000000Z",
+    "revealed_at": "2026-12-26T21:32:51.000000Z"
+}
