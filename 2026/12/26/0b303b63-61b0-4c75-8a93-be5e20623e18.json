@@ -1,0 +1,22 @@
+{
+    "round_id": "0b303b63-61b0-4c75-8a93-be5e20623e18",
+    "draw_title": "🎤OASIS TOUR - 2 PASSES - CELTIC PARK 21ST MAY 2027 #26🎤",
+    "competition_url": "https://bountycompetitions.co.uk/admin/products/oasis-tour-2-passes-celtic-park-21st-may-2027-26",
+    "operator": {
+        "name": "Bounty Competitions",
+        "website": "https://bountycompetitions.co.uk",
+        "company_number": "SC659814"
+    },
+    "drand_server_seed": "4ddc10c07b73d853969e14b2ef39d108c29017ea82860e929560e1ae56f0eefc",
+    "drand_seed_hash": "b529c07709b4f3832873f300f7edd7e26235d2ac4dd20ba78844db2fce1be19cc5ccc27c1d75994724d8367b0622b2a8",
+    "client_seed": "1798313945791",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 2200,
+    "max_tickets": 2200,
+    "combined_hash": "07f48b552a4ac659abac3846883c6a8d79f8270e37a574971bf2f1ae4252eb55",
+    "result": "1536",
+    "external_round_id": "35170196",
+    "processing_status": "completed",
+    "created_at": "2026-12-26T19:39:05.000000Z",
+    "revealed_at": "2026-12-26T19:39:12.000000Z"
+}
