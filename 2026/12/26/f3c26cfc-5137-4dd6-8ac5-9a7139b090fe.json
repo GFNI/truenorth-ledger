@@ -1,0 +1,22 @@
+{
+    "round_id": "f3c26cfc-5137-4dd6-8ac5-9a7139b090fe",
+    "draw_title": "Double Up",
+    "competition_url": "https://chaotic.co.uk/competition/double-up-8298",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "42b5c01e4c83188af36030d39ced735872fbc8b98c8fedbbf1e2bfcd5cd06f7b",
+    "drand_seed_hash": "aa98872657b3b9da4b17205067fc43e3fbce430714cf211a85a61e91eec23c6ce1e4f74ec3948868f1d2bdbe9f4aa99a",
+    "client_seed": "1798317926453",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 800,
+    "max_tickets": 800,
+    "combined_hash": "209bfd4eb2ef039cd4797f272160f25912af4d769b1f45dfd503551bd2c72010",
+    "result": "769",
+    "external_round_id": "35171523",
+    "processing_status": "completed",
+    "created_at": "2026-12-26T20:45:26.000000Z",
+    "revealed_at": "2026-12-26T20:45:33.000000Z"
+}
