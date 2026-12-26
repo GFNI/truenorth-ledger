@@ -1,0 +1,22 @@
+{
+    "round_id": "e412c41d-bd0e-413e-84e0-90a81861655e",
+    "draw_title": "Lucky Spins",
+    "competition_url": "https://spinsnwins.co.uk/admin/products/lucky-spins",
+    "operator": {
+        "name": "Spins N Wins Ltd",
+        "website": "https://spinsnwins.co.uk",
+        "company_number": "NI690563"
+    },
+    "drand_server_seed": "38ee67c4582c181936c73da8e9b3081e1a39f56a32b8841a581b6a0d4d6209c0",
+    "drand_seed_hash": "8648d99e517f624c1b68c88b89be006585a00cf677993e1be981ce1a75ff18268b3024d6c875c7cdba8fa38dd9f072ea",
+    "client_seed": "1798319452003",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1795,
+    "max_tickets": 4995,
+    "combined_hash": "f4c219153954a0e31cb50e16bf263aa8d106e138192412cfbd90341d58de2386",
+    "result": "4205",
+    "external_round_id": "35172032",
+    "processing_status": "completed",
+    "created_at": "2026-12-26T21:10:52.000000Z",
+    "revealed_at": "2026-12-26T21:11:00.000000Z"
+}
