@@ -1,0 +1,22 @@
+{
+    "round_id": "4751459c-d78f-41ca-8748-91eef8c62eb9",
+    "draw_title": "Double Trouble Wheel",
+    "competition_url": "https://chaotic.co.uk/competition/double-trouble-wheel",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "9180c4e4cf2415ec37970d674d09e7cc82e9a82811f449d50953ec055d012e19",
+    "drand_seed_hash": "96f44f32c1988f496151a6856df2169cb29dd7f65e2cc1c23aa6125d7d88bdfc91bb9eee3e1497d11a538f00af393fa1",
+    "client_seed": "1798319236031",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 99999,
+    "max_tickets": 99999,
+    "combined_hash": "75ed718b123c3e3f61334008fbe418c451cc8afabb466c9ed0c4bbde0a2a6789",
+    "result": "22777",
+    "external_round_id": "35171960",
+    "processing_status": "completed",
+    "created_at": "2026-12-26T21:07:16.000000Z",
+    "revealed_at": "2026-12-26T21:07:24.000000Z"
+}
