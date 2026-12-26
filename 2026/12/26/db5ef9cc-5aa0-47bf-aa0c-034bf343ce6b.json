@@ -1,0 +1,22 @@
+{
+    "round_id": "db5ef9cc-5aa0-47bf-aa0c-034bf343ce6b",
+    "draw_title": "10 Winners of £100 Cash – Awesome Instant Wins To Be Found",
+    "competition_url": "https://kiltedcompetitions.co.uk/admin/products/10-winners-of-ps100-cash-awesome-instant-wins-to-be-found",
+    "operator": {
+        "name": "Kilted Competitions Limited",
+        "website": "https://kilted.rafflex.uk",
+        "company_number": "Kilted Competitions Limited"
+    },
+    "drand_server_seed": "00c36af05b5c05984acd28a69c30d601608b02ff65f9b50b7dfbe99a5e5b668a",
+    "drand_seed_hash": "86060c63502cfbc594a37b7e285176d3e9b882f0cdc1f6de4eec9cff193940c76b4e98c98f73ba57fad85b3e30ab5178",
+    "client_seed": "1798319524384",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 2110,
+    "max_tickets": 2499,
+    "combined_hash": "b382851750e8e0f28333469d548a88cb25d1b67279d64501a5717231ad61967f",
+    "result": "1129",
+    "external_round_id": "35172056",
+    "processing_status": "completed",
+    "created_at": "2026-12-26T21:12:04.000000Z",
+    "revealed_at": "2026-12-26T21:12:12.000000Z"
+}
