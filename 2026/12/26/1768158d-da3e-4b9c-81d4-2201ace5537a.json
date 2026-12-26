@@ -1,0 +1,22 @@
+{
+    "round_id": "1768158d-da3e-4b9c-81d4-2201ace5537a",
+    "draw_title": "🥊£10K BOXING DAY - ENTER FOR 20P #211🥊",
+    "competition_url": "https://bountycompetitions.co.uk/admin/products/ps10k-boxing-day-enter-for-20p-211",
+    "operator": {
+        "name": "Bounty Competitions",
+        "website": "https://bountycompetitions.co.uk",
+        "company_number": "SC659814"
+    },
+    "drand_server_seed": "4a0eb829ad08277d35275b095041bf98b2f332b7fa5990e615c45f060e571455",
+    "drand_seed_hash": "a61977fd2b8c2bd5f8d7d4749fa7d5dacaa972d1c2f27d08c096a5e01eb5a698a590dcfbe5b11e8d9a1a772e6792d590",
+    "client_seed": "1798320461496",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 75000,
+    "max_tickets": 75000,
+    "combined_hash": "198eae3b0c009e6785a826ed7e7d0d78ae8f1e1d9fcf0fab43b2a0105f5eb1b5",
+    "result": "45386",
+    "external_round_id": "35172368",
+    "processing_status": "completed",
+    "created_at": "2026-12-26T21:27:41.000000Z",
+    "revealed_at": "2026-12-26T21:27:48.000000Z"
+}
