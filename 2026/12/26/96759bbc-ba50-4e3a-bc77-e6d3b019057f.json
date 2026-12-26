@@ -1,0 +1,22 @@
+{
+    "round_id": "96759bbc-ba50-4e3a-bc77-e6d3b019057f",
+    "draw_title": "Jaffa Cakes Are Back!",
+    "competition_url": "https://dreamcashgiveaways.co.uk/admin/products/jaffa-cakes-are-back",
+    "operator": {
+        "name": "Dream Cash Giveaways",
+        "website": "https://dreamcashgiveaways.co.uk",
+        "company_number": "15880861"
+    },
+    "drand_server_seed": "cea2f88afa0d1457f97ec2175825bece2f7aa6c1d0fb83d47a7a5b125ada9a8a",
+    "drand_seed_hash": "aa2d9080ef1b52876abb97dc349733dff3a3254841e95d15f917cca65651c3388cfe25489febc46d8298e98fe9021bf8",
+    "client_seed": "1798315830554",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 44,
+    "max_tickets": 200,
+    "combined_hash": "20b38fb763e0746449475e64b88251aa664fc07c6fe16ca7579550a21d8446f1",
+    "result": "33",
+    "external_round_id": "35170824",
+    "processing_status": "completed",
+    "created_at": "2026-12-26T20:10:30.000000Z",
+    "revealed_at": "2026-12-26T20:10:36.000000Z"
+}
