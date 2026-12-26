@@ -1,0 +1,22 @@
+{
+    "round_id": "dc3c7d94-b7f2-480b-b2c2-2ddb245e81f4",
+    "draw_title": "Porky's Cash Hunt",
+    "competition_url": "https://chaotic.co.uk/competition/porkys-cash-hunt-9454",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "db99b4c6834bf292d3d654ee96bad739031c4e5d59544e84a707bc791ba6ba14",
+    "drand_seed_hash": "a30242e0df4b218733967c4fa706b9f32a0c1eaa7179d9474e08e67097b9f4d950ab803f026813a44bcaaf91f2e92238",
+    "client_seed": "1798319032705",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 999999,
+    "max_tickets": 999999,
+    "combined_hash": "13722a766bfeb5c35f50a8cafe4a339c039d10f6dba15e2cee8e5547c249c436",
+    "result": "495186",
+    "external_round_id": "35171892",
+    "processing_status": "completed",
+    "created_at": "2026-12-26T21:03:52.000000Z",
+    "revealed_at": "2026-12-26T21:04:00.000000Z"
+}
