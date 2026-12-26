@@ -1,0 +1,22 @@
+{
+    "round_id": "930d10ea-cb7b-4831-b27b-ac2ceea2288d",
+    "draw_title": "£300k Boxing Day Bump Up | 2 x £10k Jackpot Instants + £2,500 End Prize",
+    "competition_url": "https://dreamtechcompetitions.co.uk/admin/products/ps300k-boxing-day-bump-up-2-x-ps10k-jackpot-instants-ps2500-end-prize",
+    "operator": {
+        "name": "DreamTech Competitions Ltd",
+        "website": "https://dreamtechcompetitions.co.uk",
+        "company_number": "11789110"
+    },
+    "drand_server_seed": "909ff9b51e09fccd392f08758af2e3c74e6de16947da5ecf5842b1bf49b1c33b",
+    "drand_seed_hash": "b8504840de2652fb96e17d46f4735da2ac2f36b22912709ab9ca81c223e296ea00702b64e9e966d74af97d42f89ef5b8",
+    "client_seed": "1798317700483",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 235031,
+    "max_tickets": 2880000,
+    "combined_hash": "3b559291224b00bc5490d9fbdf6981d6b16a9a0859ed55d4b49420daf8a7a952",
+    "result": "46396",
+    "external_round_id": "35171448",
+    "processing_status": "completed",
+    "created_at": "2026-12-26T20:41:40.000000Z",
+    "revealed_at": "2026-12-26T20:41:48.000000Z"
+}
