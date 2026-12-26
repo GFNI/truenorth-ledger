@@ -1,0 +1,22 @@
+{
+    "round_id": "2ebca3b9-6e1f-4e39-8396-5fe5b18a6218",
+    "draw_title": "Boxing",
+    "competition_url": "https://obriensluckydraws.co.uk/admin/products/boxing",
+    "operator": {
+        "name": "The Lux Competitions Club Limited",
+        "website": "https://obriensluckydraws.co.uk",
+        "company_number": "14876482"
+    },
+    "drand_server_seed": "e21e2caffdb49ebf754749b0fb96272402a62ab223a70bd71a33734ba9ae3ce1",
+    "drand_seed_hash": "ad853985a38e6836e20a3b74017dfd114812135136ea33791c019458463b11834656b77ee6a80bfce82f8fb938ff4724",
+    "client_seed": "1798319416640",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 6014,
+    "max_tickets": 24242,
+    "combined_hash": "fd942346639914029d35998bd225d0d2696b774d4e81d47e8480fc6646b2340a",
+    "result": "6100",
+    "external_round_id": "35172020",
+    "processing_status": "completed",
+    "created_at": "2026-12-26T21:10:16.000000Z",
+    "revealed_at": "2026-12-26T21:10:24.000000Z"
+}
