@@ -1,0 +1,22 @@
+{
+    "round_id": "b3cf0fdb-9afd-4e74-9a73-f8641f9eda7b",
+    "draw_title": "Greedy Gorilla's Gold - Every Ticket Wins! Win Upto £2,500 Cash",
+    "competition_url": "https://ryscompetitions.com/admin/products/greedy-gorillas-gold-every-ticket-wins-win-upto-ps2500-cash",
+    "operator": {
+        "name": "NW CAPITAL INVESTMENTS GROUP LTD",
+        "website": "https://ryscompetitions.rafflex.uk",
+        "company_number": "14838367"
+    },
+    "drand_server_seed": "364eb5c269bbe95d9f6bd099515b4c3c67824fe0e669b82ca11dceb8290fb0af",
+    "drand_seed_hash": "a638bdca05c93f46e11d0eae101a7f6d1aa81f40e9982affde25ed3e0211e0a19e8298b9b15bfeafaf7c158c10f34b83",
+    "client_seed": "1798319443073",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 2568,
+    "max_tickets": 10000,
+    "combined_hash": "ee9dc676d004804db63b5a7765767e2394ba0724c0c15636678a5a9f3833b7dc",
+    "result": "8047",
+    "external_round_id": "35172029",
+    "processing_status": "completed",
+    "created_at": "2026-12-26T21:10:43.000000Z",
+    "revealed_at": "2026-12-26T21:10:51.000000Z"
+}
