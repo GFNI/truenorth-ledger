@@ -1,0 +1,22 @@
+{
+    "round_id": "292e970c-d119-4e15-8885-55244ae0f18f",
+    "draw_title": "Pick Your LEGO Dream Garage",
+    "competition_url": "https://dreamcashgiveaways.co.uk/admin/products/pick-your-lego-dream-garage",
+    "operator": {
+        "name": "Dream Cash Giveaways",
+        "website": "https://dreamcashgiveaways.co.uk",
+        "company_number": "15880861"
+    },
+    "drand_server_seed": "9681551ed56bd13802a88b8bd097783cba4f5c84f80a1599dea26902f3a6167e",
+    "drand_seed_hash": "8b05026f7640febb49df189f761fadd0ab919171735774e7040e9f44ac29ea3d3bc0b1fc86e68364ecbfe37e87597e28",
+    "client_seed": "1798315824808",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 250,
+    "max_tickets": 500,
+    "combined_hash": "a6062c3f334d98d537bc3756b0e775f7c7d4447009d6877daf84b4cac8cf6ceb",
+    "result": "395",
+    "external_round_id": "35170822",
+    "processing_status": "completed",
+    "created_at": "2026-12-26T20:10:24.000000Z",
+    "revealed_at": "2026-12-26T20:10:30.000000Z"
+}
