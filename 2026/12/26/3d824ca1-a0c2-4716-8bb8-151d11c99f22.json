@@ -1,0 +1,22 @@
+{
+    "round_id": "3d824ca1-a0c2-4716-8bb8-151d11c99f22",
+    "draw_title": "AUTODRAW -  Win £400 BOXING DAY CASH",
+    "competition_url": "https://kiltedcompetitions.co.uk/admin/products/autodraw-win-ps400-boxing-day-cash",
+    "operator": {
+        "name": "Kilted Competitions Limited",
+        "website": "https://kilted.rafflex.uk",
+        "company_number": "Kilted Competitions Limited"
+    },
+    "drand_server_seed": "f13d61f8f34911cc356eb667b0605c2978a960c3cf0418abe3ee37d940b4e01c",
+    "drand_seed_hash": "b500400e3d1709a92f34debcf19ad95bc8fc6cad23745a3468409329f1068abaf1f0a6612f0d0ef8e14f7eac1bfcaa61",
+    "client_seed": "1798318848786",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1869,
+    "max_tickets": 1869,
+    "combined_hash": "6dc5cf440d5e5f0ff45124110096bb410558bc1247bc4f928f04bdeff0eb8024",
+    "result": "834",
+    "external_round_id": "35171830",
+    "processing_status": "completed",
+    "created_at": "2026-12-26T21:00:48.000000Z",
+    "revealed_at": "2026-12-26T21:00:54.000000Z"
+}
