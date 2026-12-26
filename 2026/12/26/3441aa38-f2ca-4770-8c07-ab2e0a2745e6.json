@@ -1,0 +1,22 @@
+{
+    "round_id": "3441aa38-f2ca-4770-8c07-ab2e0a2745e6",
+    "draw_title": "WIN 100 TICKETS INTO 50K COMP! 26/12 (AUTODRAWN)",
+    "competition_url": "https://goatcompetitionsni.co.uk/admin/products/win-100-tickets-into-50k-comp-2612-autodrawn-2",
+    "operator": {
+        "name": "GOAT COMPETITIONS NI",
+        "website": "https://goatcompetitionsni.co.uk",
+        "company_number": "NI696153"
+    },
+    "drand_server_seed": "5e7587f2624446a84c60eabc368d5d12b9b6983712a327a5a4054c39a3a0056c",
+    "drand_seed_hash": "87b517fb9a12dd34661523f5eb3abae7dd0e6487cdb038b071951804b49f8604c18df022800157303d1aecb2fdaa87fe",
+    "client_seed": "1798328404278",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 13471,
+    "max_tickets": 15000,
+    "combined_hash": "59c62417d32091f2b22d2293ba8e263f27a99ee0af48237d0d1302916fd62ca4",
+    "result": "11042",
+    "external_round_id": "35175015",
+    "processing_status": "completed",
+    "created_at": "2026-12-26T23:40:04.000000Z",
+    "revealed_at": "2026-12-26T23:40:09.000000Z"
+}
