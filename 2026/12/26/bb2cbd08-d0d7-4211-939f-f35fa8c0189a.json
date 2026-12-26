@@ -1,0 +1,22 @@
+{
+    "round_id": "bb2cbd08-d0d7-4211-939f-f35fa8c0189a",
+    "draw_title": "£1000 Cash - Only 75 Tickets",
+    "competition_url": "https://paramountprizes.co.uk/admin/products/ps1000-cash-only-75-tickets-17",
+    "operator": {
+        "name": "Paramount Prizes",
+        "website": "https://paramountprizes.co.uk",
+        "company_number": "Paramount Prizes"
+    },
+    "drand_server_seed": "a1f4a4221640bd5cac103d6a26091675d4ceea0d10bee0c4b0cb9e14ee3da7ef",
+    "drand_seed_hash": "91251c5c7bbbce52aa243d8bdda9e76a93a8afd9d91d7a21f87b647bcad7b8f384f7e3bd2fe1535c49cb87e9ff755ae3",
+    "client_seed": "1798311486684",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 75,
+    "max_tickets": 75,
+    "combined_hash": "55a62ecc3821fe4f63557790f5d08db561213de823add7f54818ededcf776254",
+    "result": "52",
+    "external_round_id": "35169377",
+    "processing_status": "completed",
+    "created_at": "2026-12-26T18:58:06.000000Z",
+    "revealed_at": "2026-12-26T18:58:15.000000Z"
+}
