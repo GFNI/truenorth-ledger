@@ -1,0 +1,22 @@
+{
+    "round_id": "cea2d5d7-46d4-43e0-bef4-0cde401cbdb5",
+    "draw_title": "What's in your box?",
+    "competition_url": "https://chaotic.co.uk/competition/whats-in-your-box-8230",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "ea78ae0ef2e7ce6f11817d1e5818e87a819eb2b2160039e0dfd8def117e89cb4",
+    "drand_seed_hash": "8adced4b520ef3df4f55b000a3f2c6b9a76182df6666eac72e1d0dd85ced2c792ce6256492263c42a82ee4030e95b99a",
+    "client_seed": "1798319157722",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 4000,
+    "max_tickets": 4000,
+    "combined_hash": "eb07c463dd69a31f0b07f7df8c694a5257ceab6a9b36eed521edce10354ab4ee",
+    "result": "3468",
+    "external_round_id": "35171933",
+    "processing_status": "completed",
+    "created_at": "2026-12-26T21:05:57.000000Z",
+    "revealed_at": "2026-12-26T21:06:03.000000Z"
+}
