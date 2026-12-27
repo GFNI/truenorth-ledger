@@ -1,0 +1,22 @@
+{
+    "round_id": "392b4e2b-d6eb-4ada-83a5-f56d77def451",
+    "draw_title": "Shark Attack",
+    "competition_url": "https://bestoddsuk.co.uk/admin/products/shark-attack-2",
+    "operator": {
+        "name": "Best Odds Uk Ltd",
+        "website": "https://bestoddsuk.co.uk",
+        "company_number": "17500404"
+    },
+    "drand_server_seed": "249141fa094d2c642112279038923d9c0f349e930324a7b11031ac1a2d957e80",
+    "drand_seed_hash": "833e9642c2e35afbafe07569d502380ff51f627303b3ba21abd5cd856d722509cbd810f36fbbba3ae8c39c004b954eaf",
+    "client_seed": "1798398607661",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 2683,
+    "max_tickets": 20000,
+    "combined_hash": "c2be95caf49923f43bc78d335914c31045f80edb3147ea5cd63e8990ba4a2e17",
+    "result": "11331",
+    "external_round_id": "35198417",
+    "processing_status": "completed",
+    "created_at": "2026-12-27T19:10:07.000000Z",
+    "revealed_at": "2026-12-27T19:10:15.000000Z"
+}
