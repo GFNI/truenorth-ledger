@@ -1,0 +1,22 @@
+{
+    "round_id": "851e5ad1-f0de-4b43-900c-98d3e2e7fdd9",
+    "draw_title": "Demi’s Den: LEGO Star Wars Millennium Falcon",
+    "competition_url": "https://everlastingluck.co.uk/admin/products/demis-den-lego-star-wars-millennium-falcon",
+    "operator": {
+        "name": "Everlasting Luck LTD",
+        "website": "https://everlastingluck.co.uk",
+        "company_number": "16132653"
+    },
+    "drand_server_seed": "78b3dadbef1065b3590c821ef705dad0c9d853e959bbbce537990bb17d8c4485",
+    "drand_seed_hash": "b5d8d8e5cbce69ed8148c57e3fe769ec4fa4d66b4f7ec77a42b0b7ed2f1de1a4a627910a18ff482f934a811113e4c0df",
+    "client_seed": "1798403560362",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1684,
+    "max_tickets": 5500,
+    "combined_hash": "f58ea4096dad156a2750422fe9bc836b1156d349cee8691d9f52e29a7530006e",
+    "result": "2446",
+    "external_round_id": "35200068",
+    "processing_status": "completed",
+    "created_at": "2026-12-27T20:32:40.000000Z",
+    "revealed_at": "2026-12-27T20:32:48.000000Z"
+}
