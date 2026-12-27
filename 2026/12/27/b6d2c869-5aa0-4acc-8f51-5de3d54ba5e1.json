@@ -1,0 +1,22 @@
+{
+    "round_id": "b6d2c869-5aa0-4acc-8f51-5de3d54ba5e1",
+    "draw_title": "EPIC 180 BUNDLE",
+    "competition_url": "https://epiccompetitions.co.uk/admin/products/epic-180-bundle",
+    "operator": {
+        "name": "Epic Competitions",
+        "website": "https://epiccompetitions.co.uk",
+        "company_number": "Epic Competitions"
+    },
+    "drand_server_seed": "109ebc48eee896627c2fa737e05c8b67b5afcbe3fb19fe2ee436af28ca772db1",
+    "drand_seed_hash": "8df9195841ccbd051aed70df9f74f4669bb82b656fe6d09eace6bf3eeadfe1996412e7f9160550d014bc64253e71a695",
+    "client_seed": "1798406714220",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 19999,
+    "max_tickets": 20000,
+    "combined_hash": "9d78aa89a69faa8a5f2f5e84072f25e77a9fe088f223f13109a38f82dba6f9b3",
+    "result": "10590",
+    "external_round_id": "35201119",
+    "processing_status": "completed",
+    "created_at": "2026-12-27T21:25:14.000000Z",
+    "revealed_at": "2026-12-27T21:25:21.000000Z"
+}
