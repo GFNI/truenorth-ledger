@@ -1,0 +1,22 @@
+{
+    "round_id": "b0fa793b-dc5c-4cff-a298-9e1df372d615",
+    "draw_title": "Yamaha DT125R",
+    "competition_url": "https://retroshite.com/competition/yamaha-dt125r",
+    "operator": {
+        "name": "Unit Road Creative LTD",
+        "website": "https://retroshite.com/",
+        "company_number": "SC818301"
+    },
+    "drand_server_seed": "5e6ad55085769f2c4f94b6ce54451bc51d31fe406f762996c4932c79f0204820",
+    "drand_seed_hash": "aac2422c91a193e0cc4c1d979cbda556e16c84402dd75d6394425e20827d4398fde30b52112bf0912f526e7965d6cf38",
+    "client_seed": "1798405885158",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1,
+    "max_tickets": 3975,
+    "combined_hash": "81423ffb989231afb6436ef7f9b19b3c2cdf6ef7194f0d16fd55600abd404f04",
+    "result": "1860",
+    "external_round_id": "35200843",
+    "processing_status": "completed",
+    "created_at": "2026-12-27T21:11:25.000000Z",
+    "revealed_at": "2026-12-27T21:11:34.000000Z"
+}
