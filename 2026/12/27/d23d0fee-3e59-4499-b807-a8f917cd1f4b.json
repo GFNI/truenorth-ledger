@@ -1,0 +1,22 @@
+{
+    "round_id": "d23d0fee-3e59-4499-b807-a8f917cd1f4b",
+    "draw_title": "500G SILVER BAR OR £800 CASH #5",
+    "competition_url": "https://magmacomps.co.uk/admin/products/500g-silver-bar-or-ps800-cash-5",
+    "operator": {
+        "name": "Magma Competitions Ltd",
+        "website": "https://magmacomps.rafflex.uk",
+        "company_number": "16657592"
+    },
+    "drand_server_seed": "d9151bc8ea3eba2d434cc2c0a8e498e233b6358352af2baba7983ba9514444fe",
+    "drand_seed_hash": "a56c4cadf08c37112b078104e7503693798be3db1b83b304a1cb84e09f15433deb00d3cbbd3e336409dd0a1ea7203932",
+    "client_seed": "1798406135801",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 511,
+    "max_tickets": 999,
+    "combined_hash": "b5a4ab251947a59518c6df994806f144cb28574ed31fbe55fff072d3bc925ea0",
+    "result": "452",
+    "external_round_id": "35200926",
+    "processing_status": "completed",
+    "created_at": "2026-12-27T21:15:35.000000Z",
+    "revealed_at": "2026-12-27T21:15:42.000000Z"
+}
