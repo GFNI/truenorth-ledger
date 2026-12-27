@@ -1,0 +1,22 @@
+{
+    "round_id": "034ce54c-bedc-4474-8cb2-6d75849c213b",
+    "draw_title": "Festive Fortune 20K",
+    "competition_url": "https://a9competitions.co.uk/admin/products/festive-fortune-20k",
+    "operator": {
+        "name": "A9 Competitions Ltd",
+        "website": "https://a9competitions.co.uk",
+        "company_number": "SC729793"
+    },
+    "drand_server_seed": "7b9943623cfaa24a8b30d329e7edbc7af0be96412ceb3a6bab1d7449beb147aa",
+    "drand_seed_hash": "969847fd9c3e322b3cba6f9d7c29c018e6f175bd68a95fd33a791f2d51050af52bc60d0ec5dfc40a7368ddf6d37b83db",
+    "client_seed": "1798407193617",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 2944,
+    "max_tickets": 20999,
+    "combined_hash": "85a0d192c68bc792578ff32e5a2322cc7b3fabf2c5efe3a3ce5f496f50a28272",
+    "result": "7955",
+    "external_round_id": "35201279",
+    "processing_status": "completed",
+    "created_at": "2026-12-27T21:33:13.000000Z",
+    "revealed_at": "2026-12-27T21:33:21.000000Z"
+}
