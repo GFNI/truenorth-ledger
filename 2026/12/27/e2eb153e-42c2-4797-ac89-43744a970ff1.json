@@ -1,0 +1,22 @@
+{
+    "round_id": "e2eb153e-42c2-4797-ac89-43744a970ff1",
+    "draw_title": "Pokemon Instants - £100 End Prize",
+    "competition_url": "https://enhancedlifecompetitions.co.uk/admin/products/pokemon-instants-ps100-end-prize",
+    "operator": {
+        "name": "Enhanced Life Competitions",
+        "website": "https://enhancedlifecompetitions.co.uk",
+        "company_number": "15187903"
+    },
+    "drand_server_seed": "bd0c82109093e97c2f0409641ceb3aa7a0a763f9666b1a4de9f98d313063a7ef",
+    "drand_seed_hash": "812bba3aaab03b3c94bf0f390ce491223211adf6f46d8a25c02bbc44d6c571660680e8b419cfb22c943b6594b70908d2",
+    "client_seed": "1798403992231",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 3796,
+    "max_tickets": 4000,
+    "combined_hash": "0e2cb6b764380894c4c4669b879a47f9774ad13de9f0b6bdca80bc896582f860",
+    "result": "1359",
+    "external_round_id": "35200212",
+    "processing_status": "completed",
+    "created_at": "2026-12-27T20:39:52.000000Z",
+    "revealed_at": "2026-12-27T20:40:00.000000Z"
+}
