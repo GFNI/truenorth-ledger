@@ -1,0 +1,22 @@
+{
+    "round_id": "2acb0fbb-79cd-4f48-9715-3be02ff26b98",
+    "draw_title": "Pot of Gold Drop",
+    "competition_url": "https://bitofluck.co.uk/admin/products/pot-of-gold-drops",
+    "operator": {
+        "name": "Bit of Luck Competitions Ltd",
+        "website": "https://bitofluck.co.uk",
+        "company_number": "17588013"
+    },
+    "drand_server_seed": "c50d90d4ad443048d08e8097f3d91bfb522bac3eb2770f0fb539ff586c79e7d7",
+    "drand_seed_hash": "8061f86d6c89853948e064b23d1257299959800fdf627586964e21c8f6062b17892eea2a2f6eddb9cfab6c63d348a56e",
+    "client_seed": "1798405839911",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 8564,
+    "max_tickets": 200000,
+    "combined_hash": "71beb0743ad902f2e661b44ee7331b156496c0221607ac3f1fed436c11fb94da",
+    "result": "140146",
+    "external_round_id": "35200828",
+    "processing_status": "completed",
+    "created_at": "2026-12-27T21:10:39.000000Z",
+    "revealed_at": "2026-12-27T21:10:48.000000Z"
+}
