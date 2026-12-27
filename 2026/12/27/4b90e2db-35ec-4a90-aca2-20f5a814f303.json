@@ -1,0 +1,22 @@
+{
+    "round_id": "4b90e2db-35ec-4a90-aca2-20f5a814f303",
+    "draw_title": "£300 Supermarket Gift Card - Winner Chooses",
+    "competition_url": "https://paramountprizes.co.uk/admin/products/ps300-supermarket-gift-card-winner-chooses-2",
+    "operator": {
+        "name": "Paramount Prizes",
+        "website": "https://paramountprizes.co.uk",
+        "company_number": "Paramount Prizes"
+    },
+    "drand_server_seed": "4a89798f45ab7774f01738b62840e2f034b783a3a14001290006feeb841e83f4",
+    "drand_seed_hash": "ac0bb91daf5b9e5aff61ffebd194a5d7e0701c016f51defddc57f5e2a7e20dfacfb8949f25fa38032d40c988cdf9e47c",
+    "client_seed": "1798402260648",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 951,
+    "max_tickets": 1500,
+    "combined_hash": "3cd87d226c3a7cc2456fef65aa3ae106d21ff4cf2a463694f9ad543e1b1a99f4",
+    "result": "1201",
+    "external_round_id": "35199634",
+    "processing_status": "completed",
+    "created_at": "2026-12-27T20:11:00.000000Z",
+    "revealed_at": "2026-12-27T20:11:06.000000Z"
+}
