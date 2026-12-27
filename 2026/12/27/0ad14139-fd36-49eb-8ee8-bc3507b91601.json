@@ -1,0 +1,22 @@
+{
+    "round_id": "0ad14139-fd36-49eb-8ee8-bc3507b91601",
+    "draw_title": "Weekly Free Cash £100",
+    "competition_url": "https://spicycompetitions.co.uk/admin/products/weekly-free-cash-ps100-4",
+    "operator": {
+        "name": "Spicy Competitions",
+        "website": "https://spicycompetitions.rafflex.uk",
+        "company_number": "17495933"
+    },
+    "drand_server_seed": "b366764145d21e098e755ee11f86706824d4777c4bc3ebe5293a47586e7da80e",
+    "drand_seed_hash": "a3ddb7621f1bc715851dfbc25597895429a34d9a1ce28ac9e54cf8a7b809a94153598edc00db93550e9f65619c7785ce",
+    "client_seed": "1798402863695",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 33,
+    "max_tickets": 5000,
+    "combined_hash": "ee47eb78262478e685a45eb32fd2cb52e357ff87c26a3cb81dcab82d5f0728a0",
+    "result": "295",
+    "external_round_id": "35199835",
+    "processing_status": "completed",
+    "created_at": "2026-12-27T20:21:03.000000Z",
+    "revealed_at": "2026-12-27T20:21:09.000000Z"
+}
