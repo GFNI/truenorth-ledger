@@ -1,0 +1,22 @@
+{
+    "round_id": "b8f53796-a1c5-41ed-a256-9dba0d61f307",
+    "draw_title": "Bauble Bounce - £250 End Prize",
+    "competition_url": "https://enhancedlifecompetitions.co.uk/admin/products/baublebounce",
+    "operator": {
+        "name": "Enhanced Life Competitions",
+        "website": "https://enhancedlifecompetitions.co.uk",
+        "company_number": "15187903"
+    },
+    "drand_server_seed": "e1accff63db97273640b5f79774104f5d92c68447c410b8b07e6ce092944f208",
+    "drand_seed_hash": "b8e0b4a6e1b640517a7bda6dc8a12599316a98be56ebcd0fa6e1439306057eeed8c90bdf8e3e1e6a0c04caf24399f987",
+    "client_seed": "1798404084717",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 72911,
+    "max_tickets": 225000,
+    "combined_hash": "9d2ab2fd5edf1ae2bc05d8c02e7d6b6ab458328111210c652a6662c0bf5c2b9d",
+    "result": "211966",
+    "external_round_id": "35200242",
+    "processing_status": "completed",
+    "created_at": "2026-12-27T20:41:24.000000Z",
+    "revealed_at": "2026-12-27T20:41:30.000000Z"
+}
