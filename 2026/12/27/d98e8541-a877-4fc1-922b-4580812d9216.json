@@ -1,0 +1,22 @@
+{
+    "round_id": "d98e8541-a877-4fc1-922b-4580812d9216",
+    "draw_title": "John Lewis Spa Day Box",
+    "competition_url": "https://paramountprizes.co.uk/admin/products/john-lewis-spa-day-box",
+    "operator": {
+        "name": "Paramount Prizes",
+        "website": "https://paramountprizes.co.uk",
+        "company_number": "Paramount Prizes"
+    },
+    "drand_server_seed": "11a5f16c8721d4f10e38d102ff8f292a1e9c5f3958c742758c9d21116ed2cd21",
+    "drand_seed_hash": "b4121be6bb5c7aa1d27ace577a8175b36989fe954610cd2ae3b0192d0a67c7d5992c4b1097498067a23f3c825b5b41d1",
+    "client_seed": "1798402266944",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1170,
+    "max_tickets": 1300,
+    "combined_hash": "56f63f1d5cd29dc41abfd4c0151855c9c8b1c3decb6063ce89c7222bc1780dad",
+    "result": "595",
+    "external_round_id": "35199636",
+    "processing_status": "completed",
+    "created_at": "2026-12-27T20:11:06.000000Z",
+    "revealed_at": "2026-12-27T20:11:12.000000Z"
+}
