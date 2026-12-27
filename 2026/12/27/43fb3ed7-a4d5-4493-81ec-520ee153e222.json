@@ -1,0 +1,22 @@
+{
+    "round_id": "43fb3ed7-a4d5-4493-81ec-520ee153e222",
+    "draw_title": "🧝 Elf & Safety",
+    "competition_url": "https://easylivingcompetitions.co.uk/admin/products/elf-safety",
+    "operator": {
+        "name": "ELC Events Ltd",
+        "website": "https://easylivingcompetitions.co.uk",
+        "company_number": "14522361"
+    },
+    "drand_server_seed": "b28abdc66e78b3ea37c160011e8f9e0b0823480312edd1d55c7ac058871f5df5",
+    "drand_seed_hash": "9462640187e14b39e5854b1476fe98c1655aea06266cea4ce9049c6a67f58ed028b17b356c3101a6d4cbb143b56d909f",
+    "client_seed": "1798402263023",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 395480,
+    "max_tickets": 400000,
+    "combined_hash": "98fa6bf3fdea520ae8cc3fe358bf418a48c1eea2d711560d0bbaeaba32d94f37",
+    "result": "339993",
+    "external_round_id": "35199635",
+    "processing_status": "completed",
+    "created_at": "2026-12-27T20:11:03.000000Z",
+    "revealed_at": "2026-12-27T20:11:09.000000Z"
+}
