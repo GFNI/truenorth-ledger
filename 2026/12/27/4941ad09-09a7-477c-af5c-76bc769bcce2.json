@@ -1,0 +1,22 @@
+{
+    "round_id": "4941ad09-09a7-477c-af5c-76bc769bcce2",
+    "draw_title": "Everyone's a winner - Max 4 tickets per person",
+    "competition_url": "https://drawdrop.co.uk/admin/products/everyones-a-winner-max-4-tickets-per-person",
+    "operator": {
+        "name": "Tyche Promotions",
+        "website": "https://drawdrop.co.uk",
+        "company_number": "SC845821"
+    },
+    "drand_server_seed": "0785795e0413568f7a49e93177ec1addebdf1d8c91150076af5940c1e4e6ad00",
+    "drand_seed_hash": "8bf1da9fdcf224079e38955d25e8c1df42827299ef2260b9e25a8a5e2771296cfd73d662769ec819c2f458eed68ea45f",
+    "client_seed": "1798409466207",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 166,
+    "max_tickets": 400,
+    "combined_hash": "c5e288f3250cfb1c92de301c89a47571e40812cb4a5cc2a8f63545d173ca0a07",
+    "result": "38",
+    "external_round_id": "35202036",
+    "processing_status": "completed",
+    "created_at": "2026-12-27T22:11:06.000000Z",
+    "revealed_at": "2026-12-27T22:11:12.000000Z"
+}
