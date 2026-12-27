@@ -1,0 +1,22 @@
+{
+    "round_id": "84c452d2-7b29-477a-951f-ea8704c76f33",
+    "draw_title": "Samsung 50-inch Crystal UHD 4K Smart TV",
+    "competition_url": "https://paramountprizes.co.uk/admin/products/samsung-50-inch-crystal-uhd-4k-smart-tv",
+    "operator": {
+        "name": "Paramount Prizes",
+        "website": "https://paramountprizes.co.uk",
+        "company_number": "Paramount Prizes"
+    },
+    "drand_server_seed": "037f2fb1e939ad73f90ff868762b851129e0698e907a893cf562d7ead8be2477",
+    "drand_seed_hash": "b099ebab32cc83829af777184123b6e30e086cc05f00071697fa77f5f8fbd60ee918c7f7f7e70945708deaf5284072f0",
+    "client_seed": "1798402272558",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1002,
+    "max_tickets": 1500,
+    "combined_hash": "091df3c7bfb49e9c62e589a84c9ede4096fdf2a9ded96657b3ad9f35127b0bb7",
+    "result": "166",
+    "external_round_id": "35199638",
+    "processing_status": "completed",
+    "created_at": "2026-12-27T20:11:12.000000Z",
+    "revealed_at": "2026-12-27T20:11:19.000000Z"
+}
