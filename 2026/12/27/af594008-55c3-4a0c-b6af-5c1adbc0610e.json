@@ -1,0 +1,22 @@
+{
+    "round_id": "af594008-55c3-4a0c-b6af-5c1adbc0610e",
+    "draw_title": "20p Instant Wins",
+    "competition_url": "https://a9competitions.co.uk/admin/products/20p-instant-wins-2",
+    "operator": {
+        "name": "A9 Competitions Ltd",
+        "website": "https://a9competitions.co.uk",
+        "company_number": "SC729793"
+    },
+    "drand_server_seed": "62aaa747cd3ed617515e6512c8865a50d55d29c75dfc6a5323b51cabe6545628",
+    "drand_seed_hash": "acb9629f2fa94e673523e7393a434adc5a227750feb60000d6b354a1e351ade653197edce03e789fedfc188c9360b851",
+    "client_seed": "1798407158013",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 11110,
+    "max_tickets": 79999,
+    "combined_hash": "1c761bf149d9db58a80aeb30b8dfee7e78d27fecd8ab5c4ac57be819acb1973d",
+    "result": "39329",
+    "external_round_id": "35201267",
+    "processing_status": "completed",
+    "created_at": "2026-12-27T21:32:38.000000Z",
+    "revealed_at": "2026-12-27T21:32:45.000000Z"
+}
