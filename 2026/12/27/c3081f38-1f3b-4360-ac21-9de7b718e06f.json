@@ -1,0 +1,22 @@
+{
+    "round_id": "c3081f38-1f3b-4360-ac21-9de7b718e06f",
+    "draw_title": "Boxing Bundles & Bucks",
+    "competition_url": "https://enhancedlifecompetitions.co.uk/admin/products/boxingbundlesbucks",
+    "operator": {
+        "name": "Enhanced Life Competitions",
+        "website": "https://enhancedlifecompetitions.co.uk",
+        "company_number": "15187903"
+    },
+    "drand_server_seed": "16977208d2d72859064c7bb10a7e4d572d720dfa381dad4075a6a2c42b3f9aa8",
+    "drand_seed_hash": "83679f4904b4604cb90143b4d80e8d56b8d0e030cc02298d88b7430fd3c3188ae5bb289d5be5ce05f65b523c527a1071",
+    "client_seed": "1798400433746",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 83883,
+    "max_tickets": 300000,
+    "combined_hash": "efee25286fb387c1434e65096fd0e227b582584d18b1a73f4b6c7ee28d5211e8",
+    "result": "74640",
+    "external_round_id": "35199026",
+    "processing_status": "completed",
+    "created_at": "2026-12-27T19:40:33.000000Z",
+    "revealed_at": "2026-12-27T19:40:42.000000Z"
+}
