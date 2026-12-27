@@ -1,0 +1,22 @@
+{
+    "round_id": "d959f410-38ee-4e4d-9728-5d3ae269c303",
+    "draw_title": "WHAT DAY EVEN IS IT? 27 x £100 INSTANT WINS",
+    "competition_url": "https://daydreamdraws.co.uk/admin/products/what-day-even-is-it-27-x-ps100-instant-wins",
+    "operator": {
+        "name": "Daydream Draws Ltd",
+        "website": "https://daydream.rafflex.uk",
+        "company_number": "SC800000"
+    },
+    "drand_server_seed": "d9c92ef2c8fa0ad08d911a950ecd11463c1d1623adf7b60336909845090c7f6a",
+    "drand_seed_hash": "a10d97804a852361704c10eac22cabd318584d6b2f6f80f86b39f841fc7af9bdbe8f71c369880819daac1651d8918781",
+    "client_seed": "1798404615750",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 6325,
+    "max_tickets": 20777,
+    "combined_hash": "ceaf22b79f391cf97fa2f4a444d96198c58f6e0e770ee4e52421b2dee745b2c5",
+    "result": "999",
+    "external_round_id": "35200420",
+    "processing_status": "completed",
+    "created_at": "2026-12-27T20:50:15.000000Z",
+    "revealed_at": "2026-12-27T20:50:24.000000Z"
+}
