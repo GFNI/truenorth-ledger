@@ -1,0 +1,22 @@
+{
+    "round_id": "68e19c4b-c80f-4176-a84d-205dc58ec67f",
+    "draw_title": "Good Luck Pop",
+    "competition_url": "https://bitofluck.co.uk/admin/products/good-luck-pop",
+    "operator": {
+        "name": "Bit of Luck Competitions Ltd",
+        "website": "https://bitofluck.co.uk",
+        "company_number": "17588013"
+    },
+    "drand_server_seed": "4658a31e0ce3d7675d0c2a44304133637f1ce3492507f2a728e15b1a4b493808",
+    "drand_seed_hash": "a2e72e94cb754441a6d05773c8f611851608fd4f36c0fc814bbf811cce7b8fc455d09833cb5f367f03dd8602a1322053",
+    "client_seed": "1798405831023",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 35,
+    "max_tickets": 5000,
+    "combined_hash": "69e8b028fbb1c188400fb78c8545f358bc36122a2cc51a4d2f366d0f8677ef66",
+    "result": "2474",
+    "external_round_id": "35200825",
+    "processing_status": "completed",
+    "created_at": "2026-12-27T21:10:31.000000Z",
+    "revealed_at": "2026-12-27T21:10:39.000000Z"
+}
