@@ -1,0 +1,22 @@
+{
+    "round_id": "15e756e6-1945-4906-9362-fd8f6e1babd4",
+    "draw_title": "Glenfiddich x Aston Martin Formula One™ Team 16 Year Old (Second Release)",
+    "competition_url": "https://whiskyclubuk.com/admin/products/clubhouse-classics-glenfiddich-x-aston-martin-formula-one-team-16-year-old-second-release",
+    "operator": {
+        "name": "Club Comps LTD",
+        "website": "https://whiskyclubuk.com",
+        "company_number": "SC691153"
+    },
+    "drand_server_seed": "7012d050727b92bb3954d36442185fca456c396ae1e7f3156ce003295767db73",
+    "drand_seed_hash": "a21002c32af522df7504a51d90267d44d91c1781860c1f25d1d89c215ea15130c921e68570d6fb320d8391a8a6a91d6f",
+    "client_seed": "1798379944943",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 75,
+    "max_tickets": 75,
+    "combined_hash": "8afbbbc40d81ca644b227e578ff9c30ebba5a31b13d4428ec8ca520a1db6bacd",
+    "result": "38",
+    "external_round_id": "35192196",
+    "processing_status": "completed",
+    "created_at": "2026-12-27T13:59:05.000000Z",
+    "revealed_at": "2026-12-27T13:59:12.000000Z"
+}
