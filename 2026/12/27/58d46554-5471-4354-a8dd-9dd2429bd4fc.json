@@ -1,0 +1,22 @@
+{
+    "round_id": "58d46554-5471-4354-a8dd-9dd2429bd4fc",
+    "draw_title": "In For A Penny!",
+    "competition_url": "https://ecnicompetitions.com/admin/products/in-for-a-penny",
+    "operator": {
+        "name": "ecni competitions",
+        "website": "https://ecnicompetitions.com",
+        "company_number": "ni726050"
+    },
+    "drand_server_seed": "790228b4c7498eea11675ff9a984b0963edb199c27049de7ec253f8f2082a7a6",
+    "drand_seed_hash": "b88f931f56661ad03b44e31e2438c7830b88c7bfd2c4828acbddee5c7ad2ad4a6406013e3a66a41189c5b4ae5058138d",
+    "client_seed": "1798405855121",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 190607,
+    "max_tickets": 649999,
+    "combined_hash": "ed51b95be4274753e82d3bc10d7e113f60504a2489744750298ce7f2bfbeae20",
+    "result": "324157",
+    "external_round_id": "35200833",
+    "processing_status": "completed",
+    "created_at": "2026-12-27T21:10:55.000000Z",
+    "revealed_at": "2026-12-27T21:11:03.000000Z"
+}
