@@ -1,0 +1,22 @@
+{
+    "round_id": "f2b6a06c-b8b4-4cf1-8716-e2b6a09eecf6",
+    "draw_title": "Grab A Grand - £100k  Instant Wins £1000 End Prize",
+    "competition_url": "https://enhancedlifecompetitions.co.uk/admin/products/flippa-grand",
+    "operator": {
+        "name": "Enhanced Life Competitions",
+        "website": "https://enhancedlifecompetitions.co.uk",
+        "company_number": "15187903"
+    },
+    "drand_server_seed": "bc622fe7fa1d6ea115922e2065e2c900e9ec9f389fb05041a71305c403e4f9d3",
+    "drand_seed_hash": "935d285ed62eb065cd876d19303880ed1e8344db2b28d2040e14f5e05c5883b9a9884eb329b4ff0d64100551f5f7e979",
+    "client_seed": "1798404456047",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 22728,
+    "max_tickets": 100000,
+    "combined_hash": "a5422dc21569a6113ddf8e0d5c793dacf4a21c78a5edde90c6372fd28a31de95",
+    "result": "46086",
+    "external_round_id": "35200366",
+    "processing_status": "completed",
+    "created_at": "2026-12-27T20:47:36.000000Z",
+    "revealed_at": "2026-12-27T20:47:42.000000Z"
+}
