@@ -1,0 +1,22 @@
+{
+    "round_id": "4433ba61-2a02-4c14-a1c2-37849bdc00ad",
+    "draw_title": "Grab A Grand",
+    "competition_url": "https://spinsnwins.co.uk/admin/products/grab-a-grand",
+    "operator": {
+        "name": "Spins N Wins Ltd",
+        "website": "https://spinsnwins.co.uk",
+        "company_number": "NI690563"
+    },
+    "drand_server_seed": "b512e04805f0b1a9cb01c06483ef1542ded3026e727c87f80e3065eb6a4db644",
+    "drand_seed_hash": "8848bc0bea4922ba67857de7dca6665fd7e13e23f8704c4dce1f97125e5bc55be38953c83ac6abc97b2715c70a54d9ca",
+    "client_seed": "1798405882031",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 6932,
+    "max_tickets": 56000,
+    "combined_hash": "ab28eed02f62470a32926fb2162619d1e738692fd79c8167087a8fa65f43c20e",
+    "result": "4908",
+    "external_round_id": "35200842",
+    "processing_status": "completed",
+    "created_at": "2026-12-27T21:11:22.000000Z",
+    "revealed_at": "2026-12-27T21:11:30.000000Z"
+}
