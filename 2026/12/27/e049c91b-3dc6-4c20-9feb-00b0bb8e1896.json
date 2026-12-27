@@ -1,0 +1,22 @@
+{
+    "round_id": "e049c91b-3dc6-4c20-9feb-00b0bb8e1896",
+    "draw_title": "Cookie Cash! 🍪",
+    "competition_url": "https://paramountprizes.co.uk/admin/products/cookie-cash",
+    "operator": {
+        "name": "Paramount Prizes",
+        "website": "https://paramountprizes.co.uk",
+        "company_number": "Paramount Prizes"
+    },
+    "drand_server_seed": "13bc6c9cffa679fc7be1eb6258121cf1774778e8de3dba3925191dca0a162e06",
+    "drand_seed_hash": "80c19994f7d44f77169315e7e1957d6606588426ab1ab72c0faf52ada748b8f2489088444a777ccb228a0ecc03164dbd",
+    "client_seed": "1798402251642",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 19134,
+    "max_tickets": 22000,
+    "combined_hash": "57beb93467525f48722cd10d9b073e1761f3c60d45b196eecdfad3842887acc2",
+    "result": "12120",
+    "external_round_id": "35199632",
+    "processing_status": "completed",
+    "created_at": "2026-12-27T20:10:51.000000Z",
+    "revealed_at": "2026-12-27T20:11:00.000000Z"
+}
