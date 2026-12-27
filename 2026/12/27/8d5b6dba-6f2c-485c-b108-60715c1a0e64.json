@@ -1,0 +1,22 @@
+{
+    "round_id": "8d5b6dba-6f2c-485c-b108-60715c1a0e64",
+    "draw_title": "Citroen BX 16V GTI",
+    "competition_url": "https://retroshite.com/competition/citroen-bx-16v-gti",
+    "operator": {
+        "name": "Unit Road Creative LTD",
+        "website": "https://retroshite.com/",
+        "company_number": "SC818301"
+    },
+    "drand_server_seed": "f71d9a870da22db2833a18a60cc3a3167898a036ab541e364ee5d1a8352fc870",
+    "drand_seed_hash": "88b741ab52dd45eb4683904b11e9245a48b42f3ce03855d465d32e0f7b0ba1cea55be9103bf5a3457e217ff93ee72b2d",
+    "client_seed": "1798405976437",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1,
+    "max_tickets": 12345,
+    "combined_hash": "52c85059837e25eefc7bae84b83a019e07c0d3cf1aa0eae9856ab0c11f6f7a5e",
+    "result": "5597",
+    "external_round_id": "35200873",
+    "processing_status": "completed",
+    "created_at": "2026-12-27T21:12:56.000000Z",
+    "revealed_at": "2026-12-27T21:13:06.000000Z"
+}
