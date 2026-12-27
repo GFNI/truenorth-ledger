@@ -1,0 +1,22 @@
+{
+    "round_id": "31966857-ee7f-4559-a954-a09d086e7e9f",
+    "draw_title": "Christmas Candy (Slots Game)",
+    "competition_url": "https://collectiblecompetitions.co.uk/admin/products/christmas-candy-slots-game",
+    "operator": {
+        "name": "Collectible Competitions LTD",
+        "website": "https://collectiblecompetitions.co.uk",
+        "company_number": "15470913"
+    },
+    "drand_server_seed": "2ed0a35cd3c98c15f1a2794a232defbb41a68c886a0aef9bf2a5a4d86fd5eca2",
+    "drand_seed_hash": "952d1841af0532f3c37b430342ec849e50a4cb24da59279d44e7fb069c509ba5178716ecc4db036b5ed1c64062ed2780",
+    "client_seed": "1798404026311",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 4234,
+    "max_tickets": 40000,
+    "combined_hash": "35924efb95bc24f3b85e283b073d5a4735e5bd0814af0c99f2d142460a39581f",
+    "result": "30454",
+    "external_round_id": "35200223",
+    "processing_status": "completed",
+    "created_at": "2026-12-27T20:40:26.000000Z",
+    "revealed_at": "2026-12-27T20:40:33.000000Z"
+}
