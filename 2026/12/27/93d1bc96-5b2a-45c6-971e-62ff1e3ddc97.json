@@ -1,0 +1,22 @@
+{
+    "round_id": "93d1bc96-5b2a-45c6-971e-62ff1e3ddc97",
+    "draw_title": "🚵 Ride the Wild – Weekly Feeder Competition!",
+    "competition_url": "https://toyboxcompetitions.co.uk/admin/products/ride-the-wild-weekly-feeder",
+    "operator": {
+        "name": "Toybox Competitions",
+        "website": "https://toyboxcompetitions.co.uk",
+        "company_number": "15943815"
+    },
+    "drand_server_seed": "98bb4eef28eeeb5d3357c05a60078abb7a23ac3f0cf514e40a98e21dd134db2f",
+    "drand_seed_hash": "a3f2ab6ae6f97123b8442c690d469cf812bfcb1aeb66a49847aa488cc3e1e134b118fa2ebf2a37f869a60d32ec2a249f",
+    "client_seed": "1798406233126",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 259,
+    "max_tickets": 1000,
+    "combined_hash": "86ef8a916feeeec4a975a1a3e13d55e8f761747c6e802e4feda715961cef8cfa",
+    "result": "607",
+    "external_round_id": "35200959",
+    "processing_status": "completed",
+    "created_at": "2026-12-27T21:17:13.000000Z",
+    "revealed_at": "2026-12-27T21:17:21.000000Z"
+}
