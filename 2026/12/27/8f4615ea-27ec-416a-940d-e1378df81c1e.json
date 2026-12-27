@@ -1,0 +1,22 @@
+{
+    "round_id": "8f4615ea-27ec-416a-940d-e1378df81c1e",
+    "draw_title": "Shark Raving Mad",
+    "competition_url": "https://bestoddsuk.co.uk/admin/products/shark-raving-mad-2",
+    "operator": {
+        "name": "Best Odds Uk Ltd",
+        "website": "https://bestoddsuk.co.uk",
+        "company_number": "17500404"
+    },
+    "drand_server_seed": "7cd0aea2b72715eb30f22f543ed6f46f3378a3dfa8f6cb78242d88e051a8eb72",
+    "drand_seed_hash": "b44359be01ce2f3fad2a705a01cb9ccbfb448330f6ea930e947b3bc680f14dbafa2a5238bcbc52bb9d6184f136af2002",
+    "client_seed": "1798404621589",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 49217,
+    "max_tickets": 175000,
+    "combined_hash": "8ebe5de03ba08285c93e30a1f5b8c349a796af23232864e327942cefb3ee8352",
+    "result": "165015",
+    "external_round_id": "35200422",
+    "processing_status": "completed",
+    "created_at": "2026-12-27T20:50:21.000000Z",
+    "revealed_at": "2026-12-27T20:50:30.000000Z"
+}
