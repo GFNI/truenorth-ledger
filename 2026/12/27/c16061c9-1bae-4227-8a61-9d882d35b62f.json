@@ -1,0 +1,22 @@
+{
+    "round_id": "c16061c9-1bae-4227-8a61-9d882d35b62f",
+    "draw_title": "100 Entries to Range Rover Evoque",
+    "competition_url": "https://a9competitions.co.uk/admin/products/100-entries-to-range-rover-evoque-2",
+    "operator": {
+        "name": "A9 Competitions Ltd",
+        "website": "https://a9competitions.co.uk",
+        "company_number": "SC729793"
+    },
+    "drand_server_seed": "fed415c3f4bb9fa1a410f35c011c532ae35a56a55a76638cbfa6643d62dabc1f",
+    "drand_seed_hash": "8b5e8234aecedf253fb2bfbab175b11d59df09787439e4b936235782ed4282dc4aabb14b0a0068d47f30f359add3b3df",
+    "client_seed": "1798407121706",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 275,
+    "max_tickets": 400,
+    "combined_hash": "981e4533e83c5efa224bdf9c09c00ccc98c41a298dcba3642849767044cc9caf",
+    "result": "233",
+    "external_round_id": "35201255",
+    "processing_status": "completed",
+    "created_at": "2026-12-27T21:32:01.000000Z",
+    "revealed_at": "2026-12-27T21:32:09.000000Z"
+}
