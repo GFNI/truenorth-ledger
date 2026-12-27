@@ -1,0 +1,22 @@
+{
+    "round_id": "600cd617-c90a-4534-bfa0-f4a35cb015d4",
+    "draw_title": "Demi’s Den: LEGO Disney Stitch",
+    "competition_url": "https://everlastingluck.co.uk/admin/products/demis-den-lego-disney-stitch",
+    "operator": {
+        "name": "Everlasting Luck LTD",
+        "website": "https://everlastingluck.co.uk",
+        "company_number": "16132653"
+    },
+    "drand_server_seed": "2c909a747c984abd89b71ee604ecfbe9b1570fd7c3dbff8979ee34e96d8b397a",
+    "drand_seed_hash": "938ac53c631c2fd8d98c1888b8c28046707eecef32ccae9297e62b2bf78dd4a5302212df1cd4ddaa6b2cdfa986d24eae",
+    "client_seed": "1798403715501",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 3020,
+    "max_tickets": 5000,
+    "combined_hash": "e6e6b17c83b9e761f293de90e1394028d4e1755e7c674595c6029852aa206a26",
+    "result": "3767",
+    "external_round_id": "35200120",
+    "processing_status": "completed",
+    "created_at": "2026-12-27T20:35:15.000000Z",
+    "revealed_at": "2026-12-27T20:35:24.000000Z"
+}
