@@ -1,0 +1,22 @@
+{
+    "round_id": "1ca9b4e1-849f-4e43-99d3-7da4ed8a7526",
+    "draw_title": "10 TICKETS INTO OUR £5000 CASH LOW ODDS WORTH £200 #2",
+    "competition_url": "https://magmacomps.co.uk/admin/products/10-tickets-into-our-ps5000-cash-low-odds-worth-ps200-2",
+    "operator": {
+        "name": "Magma Competitions Ltd",
+        "website": "https://magmacomps.rafflex.uk",
+        "company_number": "16657592"
+    },
+    "drand_server_seed": "29d67110288922487bb0f5ccd96c2076e53d28bd899a05ead51ff2f94854dd75",
+    "drand_seed_hash": "8c8688bcb8b752ec4a971451fa2baef07a7453433a6579c45bdd4fc597cbce63efbfa5a28df8b309025c49b53eaa3571",
+    "client_seed": "1798398008500",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 300,
+    "max_tickets": 300,
+    "combined_hash": "0658b5bb1922295e721f8fda02edb0d227aacaaa7092002c0fc4908d55301934",
+    "result": "43",
+    "external_round_id": "35198217",
+    "processing_status": "completed",
+    "created_at": "2026-12-27T19:00:08.000000Z",
+    "revealed_at": "2026-12-27T19:00:15.000000Z"
+}
