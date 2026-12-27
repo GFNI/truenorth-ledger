@@ -1,0 +1,22 @@
+{
+    "round_id": "6fb7d436-f5a9-42cc-85ca-0eb3e28e7d18",
+    "draw_title": "Domino Run - £500 END PRIZE plus TECH AND CASH Prizes",
+    "competition_url": "https://cobra-competitions.co.uk/admin/products/domino-run-ps500-end-prize-plus-tech-and-cash-prizes",
+    "operator": {
+        "name": "Cobra Competitions",
+        "website": "https://cobra-competitions.co.uk",
+        "company_number": "SC746386"
+    },
+    "drand_server_seed": "7a01f98cc5cbab4ac5e6ded86676bcf25c029a80eb5ee95548a5e686403e693a",
+    "drand_seed_hash": "b00f20aa2e28df4633d95adc1592e45d8aa616c6c3f2a1ac4cc76556b5c9c7ffe616afe2c0e1a872983ebeb607ad30b9",
+    "client_seed": "1798405848955",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 7372,
+    "max_tickets": 102999,
+    "combined_hash": "dc3d289a009ff98d7539857bf7c887e2f4476c53c421d0d27dacb6e462b19a52",
+    "result": "23651",
+    "external_round_id": "35200830",
+    "processing_status": "completed",
+    "created_at": "2026-12-27T21:10:48.000000Z",
+    "revealed_at": "2026-12-27T21:10:54.000000Z"
+}
