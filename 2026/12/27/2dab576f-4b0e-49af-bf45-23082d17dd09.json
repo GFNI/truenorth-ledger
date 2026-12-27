@@ -1,0 +1,22 @@
+{
+    "round_id": "2dab576f-4b0e-49af-bf45-23082d17dd09",
+    "draw_title": "The Minelab Manticore",
+    "competition_url": "https://woldscompetitions.co.uk/admin/products/the-minelab-manticore",
+    "operator": {
+        "name": "Wolds Competitions Ltd",
+        "website": "https://woldscompetitions.co.uk",
+        "company_number": "16194134"
+    },
+    "drand_server_seed": "52819abf1edd812cd29883a54bb50aa495f6e9cbbd9ffe8bccb1efa77d252aba",
+    "drand_seed_hash": "96735c816d07d81fa98a9bc2a790d1500c367855a3ba11f2f607a3a1566788974723bafd13d67f21f683d6df84a9dcf6",
+    "client_seed": "1798403337586",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1042,
+    "max_tickets": 3000,
+    "combined_hash": "a4b4c090da2dad84b43401811ee3eaf2d870d2dfd4cde4f8abd0624d3cab2667",
+    "result": "261",
+    "external_round_id": "35199994",
+    "processing_status": "completed",
+    "created_at": "2026-12-27T20:28:57.000000Z",
+    "revealed_at": "2026-12-27T20:29:06.000000Z"
+}
