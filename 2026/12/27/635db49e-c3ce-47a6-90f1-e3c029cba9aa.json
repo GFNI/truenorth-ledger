@@ -1,0 +1,22 @@
+{
+    "round_id": "635db49e-c3ce-47a6-90f1-e3c029cba9aa",
+    "draw_title": "Winners Choice",
+    "competition_url": "https://collectiblecompetitions.co.uk/admin/products/winners-choice-3",
+    "operator": {
+        "name": "Collectible Competitions LTD",
+        "website": "https://collectiblecompetitions.co.uk",
+        "company_number": "15470913"
+    },
+    "drand_server_seed": "68338ec4027ad192e783320d0e41afec848522b47616c40dd9ed6d00d2f89a31",
+    "drand_seed_hash": "893b575e49b5177c1f49619b5d6eb18ab134a91e2e862d5ed9d1abf1a77d85221639f81fa5337d4d0d74261c9e66e088",
+    "client_seed": "1798404514736",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 781,
+    "max_tickets": 1750,
+    "combined_hash": "5be3b1d12a9bbeb11f6d53f1889e29cdf54a8fcade6c6c9867a9d799eff0cdd5",
+    "result": "1220",
+    "external_round_id": "35200385",
+    "processing_status": "completed",
+    "created_at": "2026-12-27T20:48:34.000000Z",
+    "revealed_at": "2026-12-27T20:48:39.000000Z"
+}
