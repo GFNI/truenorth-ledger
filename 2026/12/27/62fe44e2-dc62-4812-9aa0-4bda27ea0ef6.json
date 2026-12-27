@@ -1,0 +1,22 @@
+{
+    "round_id": "62fe44e2-dc62-4812-9aa0-4bda27ea0ef6",
+    "draw_title": "£50 TICKET BUNDLE INTO TRIPLE THREAT",
+    "competition_url": "https://spin2wincompetitions.co.uk/admin/products/ps50-ticket-bundle-into-triple-threat-2",
+    "operator": {
+        "name": "Spin2wincompetitions",
+        "website": "https://spin2wincompetitions.co.uk",
+        "company_number": "16414401"
+    },
+    "drand_server_seed": "f220487476df38277ad377c8ca44a7de191710a7a5b6ea55e0cd81a2c21d8560",
+    "drand_seed_hash": "824160476e0e40925012dd1efbba565a3df51dca44c6a5520e19d07ae046b069e2c614c76827fbbd24516ab8b417251c",
+    "client_seed": "1798406231107",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 200,
+    "max_tickets": 200,
+    "combined_hash": "78efcf16b367ff343858abb69c60f7de4b5887e8c9648e8f2fe35e3f02f5ef1b",
+    "result": "9",
+    "external_round_id": "35200958",
+    "processing_status": "completed",
+    "created_at": "2026-12-27T21:17:11.000000Z",
+    "revealed_at": "2026-12-27T21:17:18.000000Z"
+}
