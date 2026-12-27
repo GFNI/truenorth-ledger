@@ -1,0 +1,22 @@
+{
+    "round_id": "c726d2dd-eb22-41d1-ac22-622e7e6342ac",
+    "draw_title": "Nikka Whisky From The Barrel",
+    "competition_url": "https://whiskyclubuk.com/admin/products/clubhouse-classics-nikka-whisky-from-the-barrel",
+    "operator": {
+        "name": "Club Comps LTD",
+        "website": "https://whiskyclubuk.com",
+        "company_number": "SC691153"
+    },
+    "drand_server_seed": "006c503aa06881e07d5d54402a5d08e802319286ee75716d2f0ac26dff84d289",
+    "drand_seed_hash": "a418737b1b02ef954f754eb7e1914fd8a9b1cabea213b0f883733051d03bd69cd492909cff35443957b8396dafd7d06b",
+    "client_seed": "1798406835111",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 170,
+    "max_tickets": 170,
+    "combined_hash": "2c53e2c0b0549ce83480a40937216f6b7bb1259407ab1bda95e3be2574e55a18",
+    "result": "121",
+    "external_round_id": "35201160",
+    "processing_status": "completed",
+    "created_at": "2026-12-27T21:27:15.000000Z",
+    "revealed_at": "2026-12-27T21:27:24.000000Z"
+}
