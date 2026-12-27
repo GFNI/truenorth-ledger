@@ -1,0 +1,22 @@
+{
+    "round_id": "bbe25873-3508-460b-b02c-07ab02ed782e",
+    "draw_title": "CHRISTMAS GIVEBACK 🎁",
+    "competition_url": "https://spin2wincompetitions.co.uk/admin/products/christmas-giveback",
+    "operator": {
+        "name": "Spin2wincompetitions",
+        "website": "https://spin2wincompetitions.co.uk",
+        "company_number": "16414401"
+    },
+    "drand_server_seed": "082f51d932b764d5b2b3d351f67c51349a796720fcd1c5e7cc95610b4eb03813",
+    "drand_seed_hash": "8c166d934a603cf2e863d5b8a3a15cc8b5ee45451b21dc6c56b8f0bcc96f654b8025efeb4a42917b87c0379fc88ce10b",
+    "client_seed": "1798405995864",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 67,
+    "max_tickets": 100,
+    "combined_hash": "25b2c816acd2f66894efc76752a9f389f621622423e47940f86e0854da91b208",
+    "result": "58",
+    "external_round_id": "35200880",
+    "processing_status": "completed",
+    "created_at": "2026-12-27T21:13:15.000000Z",
+    "revealed_at": "2026-12-27T21:13:24.000000Z"
+}
