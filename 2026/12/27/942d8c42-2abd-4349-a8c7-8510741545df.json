@@ -1,0 +1,22 @@
+{
+    "round_id": "942d8c42-2abd-4349-a8c7-8510741545df",
+    "draw_title": "EVERY TICKET WINS! - £1000 MAIN PRIZE AND £10K IN INSTANT WINS!",
+    "competition_url": "https://redhotraffles.co.uk/admin/products/every-ticket-wins-ps1000-main-prize-and-ps10k-in-instant-wins",
+    "operator": {
+        "name": "Red Hot Raffles Ltd",
+        "website": "https://redhotraffles.rafflex.uk",
+        "company_number": "13853424"
+    },
+    "drand_server_seed": "71316b314267017106c9fa1967bc9c39fe6e8965f7ef64bc38dc532d3c88aa9d",
+    "drand_seed_hash": "95d3bf83c2bac6d127fce4a199634819b1e4e464903218dab20dee3063ea3d63c1e9987ec9075f21f439bb136792bb74",
+    "client_seed": "1798408433492",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 16500,
+    "max_tickets": 16500,
+    "combined_hash": "517d8608e54d9b841fd8bd570cdbaa03da65a58b0138103d8ad10a6cb09e6a16",
+    "result": "9634",
+    "external_round_id": "35201692",
+    "processing_status": "completed",
+    "created_at": "2026-12-27T21:53:53.000000Z",
+    "revealed_at": "2026-12-27T21:54:00.000000Z"
+}
