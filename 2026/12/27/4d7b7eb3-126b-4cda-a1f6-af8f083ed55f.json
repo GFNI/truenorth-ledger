@@ -1,0 +1,22 @@
+{
+    "round_id": "4d7b7eb3-126b-4cda-a1f6-af8f083ed55f",
+    "draw_title": "Big Balloon Cash Pop 🎈",
+    "competition_url": "https://winandgrin.co.uk/admin/products/big-balloon-cash-pop",
+    "operator": {
+        "name": "WINANDGRIN LTD",
+        "website": "https://winandgrin.co.uk",
+        "company_number": "15970727"
+    },
+    "drand_server_seed": "0abb98e9e524131301ff6fe1df9497a0838265cbce4ef1081f01b881fd72fa25",
+    "drand_seed_hash": "8a5b6c92b630d99353931e18c752df5deff17437744745f794deb268a9de19ed024492eac0d0dd30d2591f820d78365a",
+    "client_seed": "1798403532039",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 7817,
+    "max_tickets": 10000,
+    "combined_hash": "55bfbfb59f2ad7559b321811efeb59171de78771399ccfa4f4c1ae3d721b09a2",
+    "result": "2454",
+    "external_round_id": "35200058",
+    "processing_status": "completed",
+    "created_at": "2026-12-27T20:32:12.000000Z",
+    "revealed_at": "2026-12-27T20:32:18.000000Z"
+}
