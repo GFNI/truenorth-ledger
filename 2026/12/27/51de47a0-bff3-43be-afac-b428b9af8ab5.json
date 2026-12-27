@@ -1,0 +1,22 @@
+{
+    "round_id": "51de47a0-bff3-43be-afac-b428b9af8ab5",
+    "draw_title": "£500 Supermarket Food Shop",
+    "competition_url": "https://kiltedcompetitions.co.uk/admin/products/ps500-supermarket-food-shop-2",
+    "operator": {
+        "name": "Kilted Competitions Limited",
+        "website": "https://kilted.rafflex.uk",
+        "company_number": "Kilted Competitions Limited"
+    },
+    "drand_server_seed": "5517cc6167651b46643f86e12f94a53fc71da7678309b990b15f1971f77cbecb",
+    "drand_seed_hash": "965374160187d7a639f2f16944df4b7370b0a9da5408a45b90ad28f1c935788fb0583689a8356cf3ff5121cf099907c8",
+    "client_seed": "1798405874312",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 3200,
+    "max_tickets": 3200,
+    "combined_hash": "7394c461033ace0a7aedf952a478b9109059a5b29494f05af9614724685cf9f7",
+    "result": "1012",
+    "external_round_id": "35200839",
+    "processing_status": "completed",
+    "created_at": "2026-12-27T21:11:14.000000Z",
+    "revealed_at": "2026-12-27T21:11:21.000000Z"
+}
