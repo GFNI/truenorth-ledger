@@ -1,0 +1,22 @@
+{
+    "round_id": "b4df9390-93b0-4d6e-bc23-184bc11ca365",
+    "draw_title": "Drop Point",
+    "competition_url": "https://spinsnwins.co.uk/admin/products/drop-point",
+    "operator": {
+        "name": "Spins N Wins Ltd",
+        "website": "https://spinsnwins.co.uk",
+        "company_number": "NI690563"
+    },
+    "drand_server_seed": "90e9db6570e049243ebe9e4817e143d8a7f665851e73cf2e22d1dcb61147c227",
+    "drand_seed_hash": "ae739d058a70a171452453aa4e289ea6383bd7f723f0a4517caa2dfce34cd3e5e3bcccfb16dcf92459b91be95114c0a5",
+    "client_seed": "1798402280863",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 35983,
+    "max_tickets": 400000,
+    "combined_hash": "679f2ec0a8b993fdb2cc62c1c9cb354f8904d79591d91f0b5d75d4c51bda8805",
+    "result": "280936",
+    "external_round_id": "35199641",
+    "processing_status": "completed",
+    "created_at": "2026-12-27T20:11:20.000000Z",
+    "revealed_at": "2026-12-27T20:11:27.000000Z"
+}
