@@ -1,0 +1,22 @@
+{
+    "round_id": "760c2b3d-d7eb-4497-a74d-5ab9251c527e",
+    "draw_title": "2 x Everton vs Man City Hospitality",
+    "competition_url": "https://paramountprizes.co.uk/admin/products/2-x-everton-vs-man-city-hospitality",
+    "operator": {
+        "name": "Paramount Prizes",
+        "website": "https://paramountprizes.co.uk",
+        "company_number": "Paramount Prizes"
+    },
+    "drand_server_seed": "83c12890111524e1cc689ad4653defc70699b37c3d878971500d49f6bbd33d63",
+    "drand_seed_hash": "8df3fb1d6c87aa35d6d20e4ca119b90b35cc41f4d48fd96e7441f632d1fc4f7f483539e0f568e4c361e121bde66e2ac0",
+    "client_seed": "1798402245292",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 103,
+    "max_tickets": 600,
+    "combined_hash": "f06c497a51ce52c7ea89d543d5733381fa0e65cecef144022fe67175cd86d54c",
+    "result": "169",
+    "external_round_id": "35199629",
+    "processing_status": "completed",
+    "created_at": "2026-12-27T20:10:45.000000Z",
+    "revealed_at": "2026-12-27T20:10:51.000000Z"
+}
