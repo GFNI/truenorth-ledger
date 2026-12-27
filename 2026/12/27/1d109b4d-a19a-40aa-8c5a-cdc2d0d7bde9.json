@@ -1,0 +1,22 @@
+{
+    "round_id": "1d109b4d-a19a-40aa-8c5a-cdc2d0d7bde9",
+    "draw_title": "£100 Amazon Voucher",
+    "competition_url": "https://woldscompetitions.co.uk/admin/products/ps100-amazon-voucher",
+    "operator": {
+        "name": "Wolds Competitions Ltd",
+        "website": "https://woldscompetitions.co.uk",
+        "company_number": "16194134"
+    },
+    "drand_server_seed": "efc2cb6cd0156b8333b59d709227792abff4c834488108a707e277f538a84299",
+    "drand_seed_hash": "880bf59d744a3cdd88da7efb248b9a2e9fd858d00be064711484e32ce661f7eed4838c2a2444f2df4c1cc84fc42f2918",
+    "client_seed": "1798402929884",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 133,
+    "max_tickets": 200,
+    "combined_hash": "f93b6ae70437ba800170a7f77b7adbbc7aa9127d7caed9ff043b2b777f1dea7c",
+    "result": "66",
+    "external_round_id": "35199857",
+    "processing_status": "completed",
+    "created_at": "2026-12-27T20:22:09.000000Z",
+    "revealed_at": "2026-12-27T20:22:15.000000Z"
+}
