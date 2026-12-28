@@ -1,0 +1,22 @@
+{
+    "round_id": "9e1434c5-d207-416f-ad0e-03aaa3b2b453",
+    "draw_title": "Every Ticket Wins",
+    "competition_url": "https://spinsnwins.co.uk/admin/products/every-ticket-wins-7",
+    "operator": {
+        "name": "Spins N Wins Ltd",
+        "website": "https://spinsnwins.co.uk",
+        "company_number": "NI690563"
+    },
+    "drand_server_seed": "3117b857950e876147741e9d9a480d396a52eff2da67d8f4509e7c80f21d571b",
+    "drand_seed_hash": "8ffdef44fc16449528458c629d15bec6486910f6f7c04e3f2fa4ff46b1d847f3fd1fb3ccd348cd0ccf26a905f65e8018",
+    "client_seed": "1798492273431",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 2862,
+    "max_tickets": 11000,
+    "combined_hash": "2ff08895eb556c3abc3c09181457580493c16df6b41942b995596d56e51db429",
+    "result": "9568",
+    "external_round_id": "35229639",
+    "processing_status": "completed",
+    "created_at": "2026-12-28T21:11:13.000000Z",
+    "revealed_at": "2026-12-28T21:11:21.000000Z"
+}
