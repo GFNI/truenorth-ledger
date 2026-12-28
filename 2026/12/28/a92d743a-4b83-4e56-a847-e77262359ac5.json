@@ -1,0 +1,22 @@
+{
+    "round_id": "a92d743a-4b83-4e56-a847-e77262359ac5",
+    "draw_title": "Spinvasion",
+    "competition_url": "https://chaotic.co.uk/competition/spinvasion-1674",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "91d058bb9c2ca151983aca3d8949c000f627565c669cb63215b9eb70909d3916",
+    "drand_seed_hash": "99f61007c08a72d651252faceb811c7829bec6149b1956c3707620c6ee8fc54cd51add35b90b408bcfcb387ea7afa65a",
+    "client_seed": "1798490827918",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 5000,
+    "max_tickets": 5000,
+    "combined_hash": "98b5ebf5eee58ce8c62b99cdd0a3a187b721115752c44b476ccdbaff9b80b785",
+    "result": "369",
+    "external_round_id": "35229157",
+    "processing_status": "completed",
+    "created_at": "2026-12-28T20:47:07.000000Z",
+    "revealed_at": "2026-12-28T20:47:15.000000Z"
+}
