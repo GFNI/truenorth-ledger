@@ -1,0 +1,22 @@
+{
+    "round_id": "26a1321f-15ef-4139-9bcf-c9879e61b666",
+    "draw_title": "Santas Little Angels",
+    "competition_url": "https://jetcomps.co.uk/admin/products/santaslittleangels",
+    "operator": {
+        "name": "Jet Comps",
+        "website": "https://jetcomps.co.uk",
+        "company_number": "15305176"
+    },
+    "drand_server_seed": "1813b9d1a85799ab38b15fafa8ec640af2f292ccfda5cd883c5be4aeb3e92c24",
+    "drand_seed_hash": "b2b6c825aafec717c4152d968a87e0889562eea4c032efbe1908e142e72a0c7057e400bc7ad50e426b69229277748b2b",
+    "client_seed": "1798490097813",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 617813,
+    "max_tickets": 621499,
+    "combined_hash": "a34813eb56fa1c1fc8728e52dc915f756817086c7a38156578699d2b7c4e05d2",
+    "result": "498385",
+    "external_round_id": "35228913",
+    "processing_status": "completed",
+    "created_at": "2026-12-28T20:34:57.000000Z",
+    "revealed_at": "2026-12-28T20:35:03.000000Z"
+}
