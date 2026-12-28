@@ -1,0 +1,22 @@
+{
+    "round_id": "da4d7323-6a07-4107-93d2-f91764d959aa",
+    "draw_title": "Reindeer Riches",
+    "competition_url": "https://jetcomps.co.uk/admin/products/reindeer-riches",
+    "operator": {
+        "name": "Jet Comps",
+        "website": "https://jetcomps.co.uk",
+        "company_number": "15305176"
+    },
+    "drand_server_seed": "d50377e399953458b18ac85ba997feaf87b83b9186804367d2a6999e4d917793",
+    "drand_seed_hash": "ac489630c520c9af435ac7b118ec3fb498ec5be48505abfb9a5c524ff42c5d4947321ac5fb0a6b5423022f183677d5f3",
+    "client_seed": "1798489116863",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 175836,
+    "max_tickets": 425000,
+    "combined_hash": "ac669e8d133fcafad71a22d52228c8a20743d20509081d9c5144d0fba0f66977",
+    "result": "218429",
+    "external_round_id": "35228587",
+    "processing_status": "completed",
+    "created_at": "2026-12-28T20:18:36.000000Z",
+    "revealed_at": "2026-12-28T20:18:45.000000Z"
+}
