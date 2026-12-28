@@ -1,0 +1,22 @@
+{
+    "round_id": "a8c2d21e-3bc0-42b7-889e-a8f3ecf97afd",
+    "draw_title": "🎲😡 FLIP THE BOARD! OVER 5,000 INSTANT WINS – WIN UP TO £400 INSTANTLY! 💸🎄",
+    "competition_url": "https://carleycomps.co.uk/admin/products/flip-the-board-over-5000-instant-wins-win-up-to-ps400-instantly",
+    "operator": {
+        "name": "CarleyComps",
+        "website": "https://carleycomps.co.uk",
+        "company_number": "15848123"
+    },
+    "drand_server_seed": "9336e5dadf962c25174a19cdbc6a3fc27e9e8e42ce498dc2245b03622e2a9f82",
+    "drand_seed_hash": "a4f74d327fa7b4cbcd355fad04c6894e67c3e1e7ba7d21043b1243dd8da111dcbe59f6744333a11b8195fd58a7561e22",
+    "client_seed": "1798488610246",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 93501,
+    "max_tickets": 299999,
+    "combined_hash": "f98ed9fb8e1669153e635ed22ddc5fb7fe0e781cf3f434c0cc68b62819edc862",
+    "result": "153214",
+    "external_round_id": "35228418",
+    "processing_status": "completed",
+    "created_at": "2026-12-28T20:10:10.000000Z",
+    "revealed_at": "2026-12-28T20:10:18.000000Z"
+}
