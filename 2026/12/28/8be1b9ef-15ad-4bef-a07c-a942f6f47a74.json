@@ -1,0 +1,22 @@
+{
+    "round_id": "8be1b9ef-15ad-4bef-a07c-a942f6f47a74",
+    "draw_title": "🍭 CANDY RUSH – SCRATCH & WIN! 🍬",
+    "competition_url": "https://toyboxcompetitions.co.uk/admin/products/candy-rush",
+    "operator": {
+        "name": "Toybox Competitions",
+        "website": "https://toyboxcompetitions.co.uk",
+        "company_number": "15943815"
+    },
+    "drand_server_seed": "38da1f68224c81965cab60c529addf03b4cdede5a30b295a2ee905c85e523ef9",
+    "drand_seed_hash": "89f06dc407d98c4ddc8b6a3503286b0a2c5c36914390a67b9f19b2ed3b912e2776f5aeb1af1f49c21d933a0b3e9f23bf",
+    "client_seed": "1798499418689",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1039,
+    "max_tickets": 20000,
+    "combined_hash": "118c9a01de5083a72da374ef6fb83c9b7052edf437453b021c02724c94026117",
+    "result": "5618",
+    "external_round_id": "35232020",
+    "processing_status": "completed",
+    "created_at": "2026-12-28T23:10:18.000000Z",
+    "revealed_at": "2026-12-28T23:10:24.000000Z"
+}
