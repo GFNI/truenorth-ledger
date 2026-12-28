@@ -1,0 +1,22 @@
+{
+    "round_id": "c0564bbe-3d00-4ecd-9f63-c16246598d3d",
+    "draw_title": "£750 Cash - Only 56 Tickets",
+    "competition_url": "https://paramountprizes.co.uk/admin/products/ps750-cash-only-56-tickets-5",
+    "operator": {
+        "name": "Paramount Prizes",
+        "website": "https://paramountprizes.co.uk",
+        "company_number": "Paramount Prizes"
+    },
+    "drand_server_seed": "a3a463f872778d0c03d1fc65946b05336b8a917b4a82b0faf3dd5b201e56b83f",
+    "drand_seed_hash": "9408f42e1e229e42e22a3fb97660d31f5ceaf314937947ff4eb6c82037b2cca4d49dc5f28aedfe4353571b88f389141e",
+    "client_seed": "1798487354242",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 56,
+    "max_tickets": 56,
+    "combined_hash": "f84e2cd4ddd88dc926e356d9a72b0417a60520540f83aec7755601a79614d0a1",
+    "result": "49",
+    "external_round_id": "35227999",
+    "processing_status": "completed",
+    "created_at": "2026-12-28T19:49:14.000000Z",
+    "revealed_at": "2026-12-28T19:49:21.000000Z"
+}
