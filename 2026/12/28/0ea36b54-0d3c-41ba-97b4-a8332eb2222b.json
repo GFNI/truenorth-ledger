@@ -1,0 +1,22 @@
+{
+    "round_id": "0ea36b54-0d3c-41ba-97b4-a8332eb2222b",
+    "draw_title": "Gingerbread Race",
+    "competition_url": "https://jetcomps.co.uk/admin/products/gingerbread-race",
+    "operator": {
+        "name": "Jet Comps",
+        "website": "https://jetcomps.co.uk",
+        "company_number": "15305176"
+    },
+    "drand_server_seed": "37cfda959faa703ec45ff487fe72f57cef5c1db5e75bae5b448975b1f9a431b9",
+    "drand_seed_hash": "84ffd8fb1b1d687f8cff242fc3a72d94584b049ba5a4c56f09dea636fbfe8e80c995233be0b9df4b4db97b49b62b588f",
+    "client_seed": "1798489186565",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 409092,
+    "max_tickets": 800000,
+    "combined_hash": "46144f1b73ad0c9f1d76facf162d32ad0306f73257e132e05bca32340c9b0ae3",
+    "result": "567367",
+    "external_round_id": "35228610",
+    "processing_status": "completed",
+    "created_at": "2026-12-28T20:19:46.000000Z",
+    "revealed_at": "2026-12-28T20:19:54.000000Z"
+}
