@@ -1,0 +1,22 @@
+{
+    "round_id": "cd1ee884-038c-4b94-bd9e-c1f26353b769",
+    "draw_title": "🪙BOUNTY'S COIN FLIPPER🪙",
+    "competition_url": "https://bountycompetitions.co.uk/admin/products/bountys-coin-flipper",
+    "operator": {
+        "name": "Bounty Competitions",
+        "website": "https://bountycompetitions.co.uk",
+        "company_number": "SC659814"
+    },
+    "drand_server_seed": "78b39388e2a8eecb9796122af5236c012474de1c13c1fd4518f9d27df34bcca0",
+    "drand_seed_hash": "aaaeb582077c45f5f2b90bcbe9a54a2821db021ece4bff0a480555e2b85c2c779507ee4e107589b054f84d7336693089",
+    "client_seed": "1798492209461",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 80107,
+    "max_tickets": 552000,
+    "combined_hash": "9f8328c16188c03026f97772e78f76109191f2cfa8f3242bac3225136f6f04cd",
+    "result": "417824",
+    "external_round_id": "35229617",
+    "processing_status": "completed",
+    "created_at": "2026-12-28T21:10:09.000000Z",
+    "revealed_at": "2026-12-28T21:10:15.000000Z"
+}
