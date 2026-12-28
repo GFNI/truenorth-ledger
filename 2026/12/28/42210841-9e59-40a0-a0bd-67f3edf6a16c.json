@@ -1,0 +1,22 @@
+{
+    "round_id": "42210841-9e59-40a0-a0bd-67f3edf6a16c",
+    "draw_title": "Plenty of Twenties",
+    "competition_url": "https://chaotic.co.uk/competition/plenty-of-twenties-1557",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "b28f70196c9099b772143eae63c2538b5997d7347f8c30ef0ee337c898ef797a",
+    "drand_seed_hash": "8632de3e7ad829aa1c2e81975aee2fee61559ab1e326b3c8e27415544c52d35093f79dbdfa619fed249541ce85ad2972",
+    "client_seed": "1798490693783",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1000,
+    "max_tickets": 1000,
+    "combined_hash": "ba1374a30b4086a0ff33275966dcff88634c3ecab0a904395542d1450af571a3",
+    "result": "435",
+    "external_round_id": "35229112",
+    "processing_status": "completed",
+    "created_at": "2026-12-28T20:44:53.000000Z",
+    "revealed_at": "2026-12-28T20:45:00.000000Z"
+}
