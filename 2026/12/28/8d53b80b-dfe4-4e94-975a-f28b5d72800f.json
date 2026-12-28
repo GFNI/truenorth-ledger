@@ -1,0 +1,22 @@
+{
+    "round_id": "8d53b80b-dfe4-4e94-975a-f28b5d72800f",
+    "draw_title": "Leprechauns Luck",
+    "competition_url": "https://chaotic.co.uk/competition/leprechauns-luck-3456",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "4fd6be35ddb67964b8b807f982706b59337e90015d9f183c74d3ce5822ee433a",
+    "drand_seed_hash": "977ae54a885ffcc590efdf13cf6c7f417f72cd71f327616ba084ec5ff6bab9204db655d25c9b2e90d1eb0838f799ba9c",
+    "client_seed": "1798490653159",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 5000,
+    "max_tickets": 5000,
+    "combined_hash": "0e8d42148afd87ad20b073b97eb40556cc92e70363bc1817981966283bfe5c68",
+    "result": "807",
+    "external_round_id": "35229099",
+    "processing_status": "completed",
+    "created_at": "2026-12-28T20:44:13.000000Z",
+    "revealed_at": "2026-12-28T20:44:21.000000Z"
+}
