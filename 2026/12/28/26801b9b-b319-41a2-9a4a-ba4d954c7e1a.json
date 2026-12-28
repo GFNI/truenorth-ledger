@@ -1,0 +1,22 @@
+{
+    "round_id": "26801b9b-b319-41a2-9a4a-ba4d954c7e1a",
+    "draw_title": "£1,000 CASH - LOW ODDS",
+    "competition_url": "https://classycompetitions.co.uk/admin/products/ps1000-cash-low-odds-8",
+    "operator": {
+        "name": "Classy Competitions Ltd",
+        "website": "https://classycompetitions.rafflex.uk",
+        "company_number": "17126704"
+    },
+    "drand_server_seed": "1949bd46c9ec31dc87c215b59966d29d8c8977d4f02cb025fda1f4de8de43c92",
+    "drand_seed_hash": "b9624232b32b00c3dbf7fbea7af6b062d1a51116317d63500aa0fc8b5b9be4404d9dd1553c90feeb3d86e9f27820bbe0",
+    "client_seed": "1798492216096",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 65,
+    "max_tickets": 75,
+    "combined_hash": "5cbedc108dbc6eeff93159c85f0b998880c453613766bf26980a2b6b72217951",
+    "result": "9",
+    "external_round_id": "35229620",
+    "processing_status": "completed",
+    "created_at": "2026-12-28T21:10:16.000000Z",
+    "revealed_at": "2026-12-28T21:10:24.000000Z"
+}
