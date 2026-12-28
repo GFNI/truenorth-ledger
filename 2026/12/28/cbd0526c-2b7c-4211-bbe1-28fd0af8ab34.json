@@ -1,0 +1,22 @@
+{
+    "round_id": "cbd0526c-2b7c-4211-bbe1-28fd0af8ab34",
+    "draw_title": "Daily Giveaway - Paco Rabanne Invictus 50ml",
+    "competition_url": "https://allstarprizes.co.uk/admin/products/daily-giveaway-paco-rabanne-invictus-50ml",
+    "operator": {
+        "name": "All Star Prizes Limited",
+        "website": "https://allstar.rafflex.uk",
+        "company_number": "13128010"
+    },
+    "drand_server_seed": "8bb431553d7655211e26311e17e7cdf9f0783d8c28e3d753e6837ad1d5a10d61",
+    "drand_seed_hash": "82d93e0f352f4f3b5e5758808e76d3b62693cc3e7a44ebe4b691749f9366585c919d9ca28f84aee8b928b8c71c6df2db",
+    "client_seed": "1798416543568",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1091,
+    "max_tickets": 2000,
+    "combined_hash": "0d8380895663595b15731831394938c2f806ad1ef1bea361b6fed77f097b15e6",
+    "result": "750",
+    "external_round_id": "35204396",
+    "processing_status": "completed",
+    "created_at": "2026-12-28T00:09:03.000000Z",
+    "revealed_at": "2026-12-28T00:09:12.000000Z"
+}
