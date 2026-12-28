@@ -1,0 +1,22 @@
+{
+    "round_id": "c1af0c06-8669-4e87-9571-e2aa865bdfc0",
+    "draw_title": "Kids food & treats bundle",
+    "competition_url": "https://ohanacomps.com/admin/products/kids-food-treats-bundle",
+    "operator": {
+        "name": "Ohana Competitions Ltd",
+        "website": "https://ohanacomps.com",
+        "company_number": "SC891635"
+    },
+    "drand_server_seed": "cbb97d84db4cc71be249032bb2c16fc06f55a7a846ef8e82beb1a433059b0ba7",
+    "drand_seed_hash": "8789b01034583b5d2dc166bdcbb9562917fa546b787617fdc457f5128e338d4168c01ee253199c8ea010421908a73252",
+    "client_seed": "1798492257660",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 9,
+    "max_tickets": 40,
+    "combined_hash": "1addc293746fdd08f54fe6f9af26b425d3a54b688b1149da2438032fa33efd4b",
+    "result": "19",
+    "external_round_id": "35229633",
+    "processing_status": "completed",
+    "created_at": "2026-12-28T21:10:57.000000Z",
+    "revealed_at": "2026-12-28T21:11:03.000000Z"
+}
