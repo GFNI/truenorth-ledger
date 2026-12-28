@@ -1,0 +1,22 @@
+{
+    "round_id": "6a644dc6-e756-44da-b452-1bde6614f83d",
+    "draw_title": "🐷 3 Piggies 3 Winners",
+    "competition_url": "https://toyboxcompetitions.co.uk/admin/products/3-piggies-3-winners",
+    "operator": {
+        "name": "Toybox Competitions",
+        "website": "https://toyboxcompetitions.co.uk",
+        "company_number": "15943815"
+    },
+    "drand_server_seed": "b96786f7a897b56baeabc5e712e4ec55cf6983a209f0cfd327210e04366cce5d",
+    "drand_seed_hash": "816c7004405c81e5456c43c8513a97d67abc64bfda93dd91acd8825bde65716163f1ca38e7a46887a7101744732f90e9",
+    "client_seed": "1798499433574",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1046,
+    "max_tickets": 8000,
+    "combined_hash": "30a8fe202acaa42a685f7ff4b08d2c735d98b87a7a03f9268174f602d84e012b",
+    "result": "113",
+    "external_round_id": "35232025",
+    "processing_status": "completed",
+    "created_at": "2026-12-28T23:10:33.000000Z",
+    "revealed_at": "2026-12-28T23:10:39.000000Z"
+}
