@@ -1,0 +1,22 @@
+{
+    "round_id": "88c63fb6-e450-40f3-99ac-a4f3f47fdf06",
+    "draw_title": "£2,000 With 5 x £2,000s",
+    "competition_url": "https://ogcompetitions.co.uk/lists/ps2000-with-5-x-ps2000s",
+    "operator": {
+        "name": "OG Competitions",
+        "website": "https://ogcompetitions.co.uk",
+        "company_number": "OG Competitions"
+    },
+    "drand_server_seed": "96d555287c5ee304b5859c8e15fb4db049f0b5612e4c412ef14f012ee469f05a",
+    "drand_seed_hash": "ae94eac59d89891447b194968bf4d45afac85978029af0cf26809ea58704b33ccbecf5d105d80e5daa0571e3183e7b17",
+    "client_seed": "1798496609875",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1,
+    "max_tickets": 8000,
+    "combined_hash": "52f788f025749b597a3e2be99532fa64ac8b88c1e59249e14a523f950c36a52e",
+    "result": "4051",
+    "external_round_id": "35231084",
+    "processing_status": "completed",
+    "created_at": "2026-12-28T22:23:29.000000Z",
+    "revealed_at": "2026-12-28T22:23:39.000000Z"
+}
