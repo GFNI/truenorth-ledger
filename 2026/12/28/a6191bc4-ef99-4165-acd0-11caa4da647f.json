@@ -1,0 +1,22 @@
+{
+    "round_id": "a6191bc4-ef99-4165-acd0-11caa4da647f",
+    "draw_title": "£5,000 Bank Holiday Cash",
+    "competition_url": "https://allstarprizes.co.uk/admin/products/ps5000-bank-holiday-cash",
+    "operator": {
+        "name": "All Star Prizes Limited",
+        "website": "https://allstar.rafflex.uk",
+        "company_number": "13128010"
+    },
+    "drand_server_seed": "4fbe9d6b344f076aedd0b076c8761e38cde0f4828ea430e38425fb1bcabd1212",
+    "drand_seed_hash": "b8e7fec55d69feb5c15fb6f252a201d13236ef0ccde82800da0baf8451d0e900380ecbb974edd88eae9af051eedcffe2",
+    "client_seed": "1798494239622",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 774545,
+    "max_tickets": 1200000,
+    "combined_hash": "2b84e64de893e6de4c53306b51ca790b062c9d148bcd25a54812dd7a18500b3e",
+    "result": "152748",
+    "external_round_id": "35230294",
+    "processing_status": "completed",
+    "created_at": "2026-12-28T21:43:59.000000Z",
+    "revealed_at": "2026-12-28T21:44:06.000000Z"
+}
