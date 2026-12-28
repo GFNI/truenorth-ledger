@@ -1,0 +1,22 @@
+{
+    "round_id": "400bb7c6-1c46-4b44-96d0-996264922997",
+    "draw_title": "Chaotic Name Game",
+    "competition_url": "https://chaotic.co.uk/competition/chaotic-name-game-6267",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "78ecee3f117b38f76c325913497c20ef81a0fee7a1098a7a466f1949a1dc8fbb",
+    "drand_seed_hash": "867816fecfae7aa7fe67a6d20f4ba5a45773cf98f6114603d4d914a10d13a33394fecf589cb0803aef9614d28d322bbe",
+    "client_seed": "1798490779832",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 4000,
+    "max_tickets": 4000,
+    "combined_hash": "fff113c4a9a3f9b267f453a9a666c358e25224be9afe0daa9a532bc6b1d110e9",
+    "result": "1472",
+    "external_round_id": "35229141",
+    "processing_status": "completed",
+    "created_at": "2026-12-28T20:46:19.000000Z",
+    "revealed_at": "2026-12-28T20:46:27.000000Z"
+}
