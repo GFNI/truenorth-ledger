@@ -1,0 +1,22 @@
+{
+    "round_id": "602d7360-8138-4cc6-b206-56505857507c",
+    "draw_title": "Midnight Mooo-Lah",
+    "competition_url": "https://chaotic.co.uk/competition/midnight-mooo-lah-4681",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "c9d349db30f01bdc4539f826270a6bfd8d6b4ece07fed549ea0b15cf6926fa86",
+    "drand_seed_hash": "a359c80db8040d73228a8857e65b2ae10491199507d2f4ec1a57ac77dfbac5aaeab2a9c9384f7d8bbc0081cbd891be77",
+    "client_seed": "1798490728008",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 3000,
+    "max_tickets": 3000,
+    "combined_hash": "dee25cd093effe78382d010d840246d56ce926173ed33f138fb05ab4dd6558be",
+    "result": "1319",
+    "external_round_id": "35229124",
+    "processing_status": "completed",
+    "created_at": "2026-12-28T20:45:28.000000Z",
+    "revealed_at": "2026-12-28T20:45:36.000000Z"
+}
