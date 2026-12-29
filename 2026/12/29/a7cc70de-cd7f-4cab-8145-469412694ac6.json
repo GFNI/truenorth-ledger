@@ -1,0 +1,22 @@
+{
+    "round_id": "a7cc70de-cd7f-4cab-8145-469412694ac6",
+    "draw_title": "🦃🎄 GOBBLE GOBBLE GOLD! 🎄🦃",
+    "competition_url": "https://sweepstarz.co.uk/admin/products/gobble-gobble-gold",
+    "operator": {
+        "name": "sweepstarz LTD",
+        "website": "https://sweepstarz.co.uk",
+        "company_number": "15392271"
+    },
+    "drand_server_seed": "2aad4aeee88ef31afc94b9e162e579bfee674cc1cff4ec9fa70e0cfcd1886ca5",
+    "drand_seed_hash": "908526e5936cedad043301bd794c640e797cfebce0b7ac9150f662eb4dc44f6a435360b0ca2c1ec11478da0ad2cdc44b",
+    "client_seed": "1798571369221",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 35786,
+    "max_tickets": 199999,
+    "combined_hash": "1968c7e033f3aa991f968346fdcaa4e6e3ef811215c8b1c986b9ce961f323190",
+    "result": "183553",
+    "external_round_id": "35256004",
+    "processing_status": "completed",
+    "created_at": "2026-12-29T19:09:29.000000Z",
+    "revealed_at": "2026-12-29T19:09:36.000000Z"
+}
