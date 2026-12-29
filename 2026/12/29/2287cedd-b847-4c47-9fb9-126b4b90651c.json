@@ -1,0 +1,22 @@
+{
+    "round_id": "2287cedd-b847-4c47-9fb9-126b4b90651c",
+    "draw_title": "TEST 304d17f sells out",
+    "competition_url": "https://dark.demo.rafflex.io/admin/products/test-304d17f-sells-out",
+    "operator": {
+        "name": "Dark Demo RaffleX",
+        "website": "https://dark.demo.rafflex.io",
+        "company_number": "12341234"
+    },
+    "drand_server_seed": "2084120689242141f880c4aa82deae2352100a3a984acba626781cb94cb6d6fd",
+    "drand_seed_hash": "b6ad0c9e752ed60a8104e4b4d40070e27c1ddc4cccdb0bc259486f59dd69256703f81685c638fe9e191fa7b303d3579e",
+    "client_seed": "1798544232407",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 20,
+    "max_tickets": 20,
+    "combined_hash": "1b8a9ea64d5c9a02504de331b9580d4b1e11ebddf4ae2478a896681b87be026d",
+    "result": "20",
+    "external_round_id": "35246959",
+    "processing_status": "completed",
+    "created_at": "2026-12-29T11:37:12.000000Z",
+    "revealed_at": "2026-12-29T11:37:21.000000Z"
+}
