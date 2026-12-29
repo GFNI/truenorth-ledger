@@ -1,0 +1,22 @@
+{
+    "round_id": "103d6915-55f4-424c-be4e-0b200d646a6d",
+    "draw_title": "Daily Giveaway - Argos Home Heated Throw",
+    "competition_url": "https://allstarprizes.co.uk/admin/products/daily-giveaway-argos-home-heated-throw",
+    "operator": {
+        "name": "All Star Prizes Limited",
+        "website": "https://allstar.rafflex.uk",
+        "company_number": "13128010"
+    },
+    "drand_server_seed": "2fea7978803feba45026a2a4a155f4543110ae1faed4970d286cac646ecbd475",
+    "drand_seed_hash": "82304206191988a393f40d4cc87ba3fe2b7dab462def9f7ef487d061f8bd796601b0dc19f41c60c71883cde62082a086",
+    "client_seed": "1798502955677",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1408,
+    "max_tickets": 2000,
+    "combined_hash": "074ab0d733a0efd28cfb3c319d07b14448753aeb3c73b390d0f12ea184886aef",
+    "result": "728",
+    "external_round_id": "35233200",
+    "processing_status": "completed",
+    "created_at": "2026-12-29T00:09:15.000000Z",
+    "revealed_at": "2026-12-29T00:09:24.000000Z"
+}
