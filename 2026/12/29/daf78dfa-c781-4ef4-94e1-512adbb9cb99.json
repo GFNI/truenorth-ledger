@@ -1,0 +1,22 @@
+{
+    "round_id": "daf78dfa-c781-4ef4-94e1-512adbb9cb99",
+    "draw_title": "£50 One4All Vouchers",
+    "competition_url": "https://the900club.co.uk/admin/products/ps50-one4all-vouchers-3",
+    "operator": {
+        "name": "The 900 Club LTD",
+        "website": "https://the900club.co.uk",
+        "company_number": "SC901243"
+    },
+    "drand_server_seed": "b059c5b61b15be4626169e37aa2b6f6e59c7456bed36f0a8c59993b97254594a",
+    "drand_seed_hash": "a66addaafd282370f7efaf5a5d55f3f010feb3f0cd97f707940ed173ce5ad3bc09b42ed7007a62d16907eaa1c670fad0",
+    "client_seed": "1798574070413",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 67,
+    "max_tickets": 150,
+    "combined_hash": "6cb872021de5a09e9dc2803d5bd3e49c487ce6684b699bd196f1db64546a7985",
+    "result": "49",
+    "external_round_id": "35256904",
+    "processing_status": "completed",
+    "created_at": "2026-12-29T19:54:30.000000Z",
+    "revealed_at": "2026-12-29T19:54:36.000000Z"
+}
