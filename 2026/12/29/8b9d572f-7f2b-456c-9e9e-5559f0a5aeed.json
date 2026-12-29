@@ -1,0 +1,22 @@
+{
+    "round_id": "8b9d572f-7f2b-456c-9e9e-5559f0a5aeed",
+    "draw_title": "🚂 Rudolph's Railway",
+    "competition_url": "https://easylivingcompetitions.co.uk/admin/products/rudolphs-railway-2",
+    "operator": {
+        "name": "ELC Events Ltd",
+        "website": "https://easylivingcompetitions.co.uk",
+        "company_number": "14522361"
+    },
+    "drand_server_seed": "14c48fc66af4e7b29f0aeb8811ff6c3608fb2374e812b25458881feaba9f60fa",
+    "drand_seed_hash": "84259e73328568bf1be073497f4b2188981200e45d0dd1ad740509b8cd36341178d5f00b109b98e19236bd787a10fe85",
+    "client_seed": "1798575654497",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 31749,
+    "max_tickets": 112500,
+    "combined_hash": "146755e0715569ec37f2c7e0366b625cce2913e9ebdbd2554a56abb41a98b1df",
+    "result": "5833",
+    "external_round_id": "35257432",
+    "processing_status": "completed",
+    "created_at": "2026-12-29T20:20:54.000000Z",
+    "revealed_at": "2026-12-29T20:21:00.000000Z"
+}
