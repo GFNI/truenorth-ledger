@@ -1,0 +1,22 @@
+{
+    "round_id": "78d7a716-dd51-4316-a886-1db406b33def",
+    "draw_title": "£777 CASH DASH",
+    "competition_url": "https://kiltedcompetitions.co.uk/admin/products/ps777-cash-dash",
+    "operator": {
+        "name": "Kilted Competitions Limited",
+        "website": "https://kilted.rafflex.uk",
+        "company_number": "Kilted Competitions Limited"
+    },
+    "drand_server_seed": "9b289cdf8c08f96caefc9e9d77153087f4622f8e2a4a49d4f6e121efe327a794",
+    "drand_seed_hash": "976a440f19a4cca614fc1fbfa7e495bbc032fb4526d853f70c5d7c91a8a4d14e58b4366d77acd2183ebd2304991567a5",
+    "client_seed": "1798578661016",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1999,
+    "max_tickets": 1999,
+    "combined_hash": "86648873132a5f5243447ea9bd84032f856593c9e4a4fd58b70169dec6a9d5a7",
+    "result": "115",
+    "external_round_id": "35258435",
+    "processing_status": "completed",
+    "created_at": "2026-12-29T21:11:01.000000Z",
+    "revealed_at": "2026-12-29T21:11:09.000000Z"
+}
