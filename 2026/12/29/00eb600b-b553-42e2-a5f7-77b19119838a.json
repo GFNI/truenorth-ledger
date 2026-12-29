@@ -1,0 +1,22 @@
+{
+    "round_id": "00eb600b-b553-42e2-a5f7-77b19119838a",
+    "draw_title": "PENNY SLOTS! PLUS INSTANT WINS",
+    "competition_url": "https://lockoscompetitions.com/admin/products/penny-slots-plus-instant-wins-2",
+    "operator": {
+        "name": "lockoscompetitions",
+        "website": "https://lockoscompetitions.com",
+        "company_number": "15596757"
+    },
+    "drand_server_seed": "1220f71775c1eb2ff3255ae9cbefc780338fb119b20e012f620e3eab0401269e",
+    "drand_seed_hash": "8f431ae46800ed75f4c93c0c3cf58caae8831717f57b761d42ea63114fed5099b64963f3a7148cc65ef9a916fd47020c",
+    "client_seed": "1798575452639",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 350018,
+    "max_tickets": 520000,
+    "combined_hash": "41fc2207065b6b73f9229a1d8d77bd5b2268b891ca6fbb11a808047da97009e2",
+    "result": "133314",
+    "external_round_id": "35257365",
+    "processing_status": "completed",
+    "created_at": "2026-12-29T20:17:32.000000Z",
+    "revealed_at": "2026-12-29T20:17:39.000000Z"
+}
