@@ -1,0 +1,22 @@
+{
+    "round_id": "ba5044d1-25ea-4f0a-9423-ce8e7005523b",
+    "draw_title": "DRAM & SMOKE! DALMORE EDITION!",
+    "competition_url": "https://whiskyclubuk.com/admin/products/dram-smoke-dalmore-edition",
+    "operator": {
+        "name": "Club Comps LTD",
+        "website": "https://whiskyclubuk.com",
+        "company_number": "SC691153"
+    },
+    "drand_server_seed": "bbd8f741df5b98836696b712fb16fcd7305ded9f6ed0417c5c21907d485c00a5",
+    "drand_seed_hash": "a48c7ddd4a64ea8ddce66df7135e4910f88642be6642c764a2fdfbef8b595d6d32e43ca693b7f7cf0e618717dd2dde0a",
+    "client_seed": "1798582339070",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 501,
+    "max_tickets": 999,
+    "combined_hash": "6b648f6a582e3781ce0f670be5cf1a6ca39f4fb79b73e23f9e01afd87b1f2597",
+    "result": "823",
+    "external_round_id": "35259660",
+    "processing_status": "completed",
+    "created_at": "2026-12-29T22:12:19.000000Z",
+    "revealed_at": "2026-12-29T22:12:24.000000Z"
+}
