@@ -1,0 +1,22 @@
+{
+    "round_id": "7c2bb951-4928-41c4-9fc5-f73305ace8e4",
+    "draw_title": "TEST 304d17f ends on time",
+    "competition_url": "https://dark.demo.rafflex.io/admin/products/test-304d17f-ends-on-time",
+    "operator": {
+        "name": "Dark Demo RaffleX",
+        "website": "https://dark.demo.rafflex.io",
+        "company_number": "12341234"
+    },
+    "drand_server_seed": "394ae5ab3aa8568a7b56c23a133f45bbbb44f366b7d2fe9764c629bd2bd7ecc4",
+    "drand_seed_hash": "8d484c5d3ca86c109381a4f4a3b99df13dc4d72d27466b59d9a81f96a00023ae8b9cc51573f60b91a10229573233eea7",
+    "client_seed": "1798545436109",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 7,
+    "max_tickets": 50,
+    "combined_hash": "739f43970027411a418408dd4b39ccc757a28213d92dabf73cac8c25f573e0b9",
+    "result": "48",
+    "external_round_id": "35247360",
+    "processing_status": "completed",
+    "created_at": "2026-12-29T11:57:16.000000Z",
+    "revealed_at": "2026-12-29T11:57:24.000000Z"
+}
