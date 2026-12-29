@@ -1,0 +1,22 @@
+{
+    "round_id": "78d845d0-a606-4ae7-b609-34784617afca",
+    "draw_title": "2022 LION OF ENGLAND 1oz FINE GOLD COIN OR £2,800 CASH + 10 SILVER INSTANT WINS",
+    "competition_url": "https://goldbankcomps.co.uk/admin/products/2022-lion-of-england-1oz-fine-gold-coin-or-ps2800-cash-10-silver-instant-wins",
+    "operator": {
+        "name": "JWE Competitions Limited",
+        "website": "https://www.goldbankcomps.co.uk",
+        "company_number": "16174576"
+    },
+    "drand_server_seed": "472c6ed1046f8552031f56f74da396dcd42f2208616376bc494d21a559c5cf1e",
+    "drand_seed_hash": "83e3fef814983e39dc63e0aa5f85c340e5105b119e9a1c5ca0646113dbc922db52b1765430223912b7f93795fe2e6830",
+    "client_seed": "1798578799509",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 5184,
+    "max_tickets": 6000,
+    "combined_hash": "ed0d1830efdaaf9ff8bdd30e184d5552c40e7caa64cd515b435d9ce36eec2daf",
+    "result": "2798",
+    "external_round_id": "35258481",
+    "processing_status": "completed",
+    "created_at": "2026-12-29T21:13:19.000000Z",
+    "revealed_at": "2026-12-29T21:13:27.000000Z"
+}
