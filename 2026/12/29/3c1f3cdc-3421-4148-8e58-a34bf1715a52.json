@@ -1,0 +1,22 @@
+{
+    "round_id": "3c1f3cdc-3421-4148-8e58-a34bf1715a52",
+    "draw_title": "Let There Be Luck 🎤",
+    "competition_url": "https://punterprizes.com/admin/products/let-there-be-luck",
+    "operator": {
+        "name": "Punter Prizes",
+        "website": "https://punterprizes.com",
+        "company_number": "16092650"
+    },
+    "drand_server_seed": "a5bd92b942c4c9974aa8865894fb41b97ebc40489a380e60f281967d1a653173",
+    "drand_seed_hash": "81ef6205d726bd2ca145830419a33fbe206839211194a0b6a0dd7dfc1e3cdd00a68699710dabee999e363ce7e7757911",
+    "client_seed": "1798568714523",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 144280,
+    "max_tickets": 150000,
+    "combined_hash": "974c2c99c298dcddff57fdc9e3f07612abf7ada10ea03beead458cfb685fddd2",
+    "result": "17240",
+    "external_round_id": "35255119",
+    "processing_status": "completed",
+    "created_at": "2026-12-29T18:25:14.000000Z",
+    "revealed_at": "2026-12-29T18:25:21.000000Z"
+}
