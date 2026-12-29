@@ -1,0 +1,22 @@
+{
+    "round_id": "a7d55df1-4f6b-43b0-83c5-29bba63df6b0",
+    "draw_title": "Emoji Positivity Race #3",
+    "competition_url": "https://odpcompetitions.com/admin/products/emoji-positivity-race-3-2",
+    "operator": {
+        "name": "ODP Competitions",
+        "website": "https://odpcompetitions.com",
+        "company_number": "16160056"
+    },
+    "drand_server_seed": "e5926ccfc3b0e1d47b9a4b563b394d7ceb6309b1d0dc2fbd1d1e139456c810ee",
+    "drand_seed_hash": "856f5a2a169ba71646c9f2b19bb6f9305850a475fb46b67aba3a4d38bb095822fffbc95fe10fb75f34f6ad4941bb8edc",
+    "client_seed": "1798541352242",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 100,
+    "max_tickets": 100,
+    "combined_hash": "6b6ef38f8d8f939e0ceca1f330307c0db0339c3a05a27441cf7938c17a71462d",
+    "result": "4",
+    "external_round_id": "35245998",
+    "processing_status": "completed",
+    "created_at": "2026-12-29T10:49:12.000000Z",
+    "revealed_at": "2026-12-29T10:49:18.000000Z"
+}
