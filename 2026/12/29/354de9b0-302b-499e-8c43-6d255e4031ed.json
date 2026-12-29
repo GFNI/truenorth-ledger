@@ -1,0 +1,22 @@
+{
+    "round_id": "354de9b0-302b-499e-8c43-6d255e4031ed",
+    "draw_title": "Pouncey's Tuesday Tip",
+    "competition_url": "https://pouncecompetitions.co.uk/admin/products/pounceys-tuesday-tip",
+    "operator": {
+        "name": "Pounce Ltd",
+        "website": "https://pouncecompetitions.co.uk",
+        "company_number": "17495392"
+    },
+    "drand_server_seed": "b6ccec41448b5dba5b098fa14d793ac14b66e54b67e37a2bf0b741a585c57e9a",
+    "drand_seed_hash": "83fc0222269a803385a4fecd5974a297da3aab1ffc834cf885e5a5ad78f0be4146de923cc571f0c3a7083113f37594a4",
+    "client_seed": "1798574571523",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 98,
+    "max_tickets": 400,
+    "combined_hash": "55cc2d013e9641930bb52f9f5fb903b4c95484e372999fdbad14431ec0473c9c",
+    "result": "246",
+    "external_round_id": "35257071",
+    "processing_status": "completed",
+    "created_at": "2026-12-29T20:02:51.000000Z",
+    "revealed_at": "2026-12-29T20:02:57.000000Z"
+}
