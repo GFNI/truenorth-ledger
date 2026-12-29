@@ -1,0 +1,22 @@
+{
+    "round_id": "9f06e665-c151-434d-b670-2cc34c67c084",
+    "draw_title": "🎉 Christmas Cracker! 🎉",
+    "competition_url": "https://sweepstarz.co.uk/admin/products/christmas-cracker",
+    "operator": {
+        "name": "sweepstarz LTD",
+        "website": "https://sweepstarz.co.uk",
+        "company_number": "15392271"
+    },
+    "drand_server_seed": "26ee52db823b43d0e0dddb87d355cab3c02c0d1f793192f14ac195689bc1be9b",
+    "drand_seed_hash": "aaeea40d1f3824490ca25858efd4a87fa8a78340e1824e18ca88fcae4adb0abefd0e308d6c88de598ea51d54bd28a469",
+    "client_seed": "1798571142866",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 3767,
+    "max_tickets": 26000,
+    "combined_hash": "f58030f5e37b8574b28098f6546eae0c8d86b3c67efc710d17395f33bc56ed39",
+    "result": "6662",
+    "external_round_id": "35255928",
+    "processing_status": "completed",
+    "created_at": "2026-12-29T19:05:42.000000Z",
+    "revealed_at": "2026-12-29T19:05:48.000000Z"
+}
