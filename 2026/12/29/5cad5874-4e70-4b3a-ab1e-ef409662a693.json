@@ -1,0 +1,22 @@
+{
+    "round_id": "5cad5874-4e70-4b3a-ab1e-ef409662a693",
+    "draw_title": "2026 SEYMOUR PANTHER 10oz FINE SILVER COIN OR £350 CASH + 10 SILVER INSTANT WINS",
+    "competition_url": "https://goldbankcomps.co.uk/admin/products/2026-seymour-panther-10oz-fine-silver-coin-or-ps350-cash-10-silver-instant-wins",
+    "operator": {
+        "name": "JWE Competitions Limited",
+        "website": "https://www.goldbankcomps.co.uk",
+        "company_number": "16174576"
+    },
+    "drand_server_seed": "ef722e416172e98a189a18773f4cdbedb9b31742420a69f991aacfa17842420d",
+    "drand_seed_hash": "aeac9967ce98bb6eb19dd2b9c6ea328542593343fc3d4af7d1260facc42157d6c887837545c3f56b3e8d9cc52f114f9c",
+    "client_seed": "1798578641471",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 3000,
+    "max_tickets": 3000,
+    "combined_hash": "1863d6cb424c326d7f7b25e0744fe3aa4c1990cad302d58a0a1040d87c4954b9",
+    "result": "1921",
+    "external_round_id": "35258428",
+    "processing_status": "completed",
+    "created_at": "2026-12-29T21:10:41.000000Z",
+    "revealed_at": "2026-12-29T21:10:48.000000Z"
+}
