@@ -1,0 +1,22 @@
+{
+    "round_id": "113fe76c-72bd-4b8f-a738-c92d11bfdc8b",
+    "draw_title": "Penny Buzz",
+    "competition_url": "https://odpcompetitions.com/admin/products/penny-buzz-3",
+    "operator": {
+        "name": "ODP Competitions",
+        "website": "https://odpcompetitions.com",
+        "company_number": "16160056"
+    },
+    "drand_server_seed": "92244ba94f5cf0d410670bc908c8754aa2655b57024fc1e70305ec3971d81229",
+    "drand_seed_hash": "b7fe07545593b6d52e020a3d13673cf514d2758f1580da5452b75147218e464242399496f9275812743d486786ca4922",
+    "client_seed": "1798582291113",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 936287,
+    "max_tickets": 1000000,
+    "combined_hash": "07e5cc74eafec63ee898a75c9eae931ddc94908215ee7eb1847f7b58acbfcf8e",
+    "result": "585032",
+    "external_round_id": "35259645",
+    "processing_status": "completed",
+    "created_at": "2026-12-29T22:11:31.000000Z",
+    "revealed_at": "2026-12-29T22:11:39.000000Z"
+}
