@@ -1,0 +1,22 @@
+{
+    "round_id": "d5ce1bbe-dc91-4007-bb5b-33f44249c6a0",
+    "draw_title": "WIN - MRV2 PRECISE180 DARTS 23G (AUTO DRAW)",
+    "competition_url": "https://checkoutcompetitions.co.uk/admin/products/win-mrv2-precise180-darts-23g-auto-draw",
+    "operator": {
+        "name": "BULLSEYE COMPETITIONS LTD",
+        "website": "https://checkoutcompetitions.co.uk",
+        "company_number": "16496446"
+    },
+    "drand_server_seed": "2a0f5a06dbe966beb233cf38f1682b90084471a7702dcccbfb0708225ee577f6",
+    "drand_seed_hash": "a0191f3a9b5759ff00229867478ea97b4917a4b3e89545311c8bac08dbca6d1953b166335531b496f8be2917521dcc6a",
+    "client_seed": "1798584039688",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 103,
+    "max_tickets": 165,
+    "combined_hash": "f6274f870d04a8572b6f90519c29861777597b86d76ef5aeb89b63e7b1590baf",
+    "result": "155",
+    "external_round_id": "35260227",
+    "processing_status": "completed",
+    "created_at": "2026-12-29T22:40:39.000000Z",
+    "revealed_at": "2026-12-29T22:40:45.000000Z"
+}
