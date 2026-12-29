@@ -1,0 +1,22 @@
+{
+    "round_id": "6285a06f-3ba8-4405-be1a-f57fcee1a561",
+    "draw_title": "Daily Giveaway - £50 JD Voucher",
+    "competition_url": "https://allstarprizes.co.uk/admin/products/daily-giveaway-ps50-jd-voucher-3",
+    "operator": {
+        "name": "All Star Prizes Limited",
+        "website": "https://allstar.rafflex.uk",
+        "company_number": "13128010"
+    },
+    "drand_server_seed": "78cfe2058006e06552947317436232d7d85366f808b8a765860e72775b1e01be",
+    "drand_seed_hash": "a8d5cf6eb0f1b3ad82d050026e7ea801d9bf9c04017aea5d1de496c2a9c8670b66295dc02e97d56cf741954dba9a6f2a",
+    "client_seed": "1798502970653",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1286,
+    "max_tickets": 2000,
+    "combined_hash": "c8ca2564dbfe63229026d395b88263718fab576d9f3b26640efcb547ca06b371",
+    "result": "345",
+    "external_round_id": "35233205",
+    "processing_status": "completed",
+    "created_at": "2026-12-29T00:09:30.000000Z",
+    "revealed_at": "2026-12-29T00:09:39.000000Z"
+}
