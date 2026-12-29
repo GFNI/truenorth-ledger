@@ -1,0 +1,22 @@
+{
+    "round_id": "25e095ae-b8a7-4b55-bcf9-3f92ab52b1f1",
+    "draw_title": "Ascended Heroes ETB",
+    "competition_url": "https://collectiblecompetitions.co.uk/admin/products/ascended-heroes-etb-12",
+    "operator": {
+        "name": "Collectible Competitions LTD",
+        "website": "https://collectiblecompetitions.co.uk",
+        "company_number": "15470913"
+    },
+    "drand_server_seed": "a4b344759e13def66c6aa8b6080203808cd63af611fbca62630c15d4b3d58c47",
+    "drand_seed_hash": "ad3319c30ce8acdfea4b326fa482c50256b36caf9ae05332acf9e163d8b6b5bfff6cac4579a61722fa1c307be45e61ed",
+    "client_seed": "1798582219762",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 140,
+    "max_tickets": 300,
+    "combined_hash": "70404da82a6da2ea2b6767f16029c67272afa321326ac3174424b98d88ff4a41",
+    "result": "257",
+    "external_round_id": "35259621",
+    "processing_status": "completed",
+    "created_at": "2026-12-29T22:10:19.000000Z",
+    "revealed_at": "2026-12-29T22:10:27.000000Z"
+}
