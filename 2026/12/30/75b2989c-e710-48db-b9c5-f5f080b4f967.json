@@ -1,0 +1,22 @@
+{
+    "round_id": "75b2989c-e710-48db-b9c5-f5f080b4f967",
+    "draw_title": "The Hearach Selfridges Exclusive",
+    "competition_url": "https://thewhiskyconnection.com/admin/products/the-hearach-selfridges-exclusive",
+    "operator": {
+        "name": "The Whisky Connection",
+        "website": "https://thewhiskyconnection.com",
+        "company_number": "SC866375"
+    },
+    "drand_server_seed": "25bde1feb5112811bb80494937d9624f906a65bb61d90e4adf332250ed38686e",
+    "drand_seed_hash": "8bb9ece7a68fe154195e84c83c78957e4df6765ef2e81b5145a4ec01c4c46a1e43d3ee745a74a8ace1a3e51fba3d1085",
+    "client_seed": "1798660922828",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 20,
+    "max_tickets": 20,
+    "combined_hash": "bde6b27d82cef42bd67af5494767f882b5bb7a1d55019c4cffc6fd4961c73c1f",
+    "result": "18",
+    "external_round_id": "35285855",
+    "processing_status": "completed",
+    "created_at": "2026-12-30T20:02:02.000000Z",
+    "revealed_at": "2026-12-30T20:02:09.000000Z"
+}
