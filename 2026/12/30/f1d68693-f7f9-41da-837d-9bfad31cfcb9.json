@@ -1,0 +1,22 @@
+{
+    "round_id": "f1d68693-f7f9-41da-837d-9bfad31cfcb9",
+    "draw_title": "🐶PUPPY POCKET CHANGE🐾",
+    "competition_url": "https://twintailscompetitions.co.uk/admin/products/puppy-pocket-change",
+    "operator": {
+        "name": "TwinTails Competitions Ltd",
+        "website": "https://twintailscompetitions.co.uk",
+        "company_number": "17048936"
+    },
+    "drand_server_seed": "652cf1d214d987deee98596d27fb4cd568bdc1c3aa843e83880e5763e849fca7",
+    "drand_seed_hash": "81b888d599314cfc0a8c4499ff3edf45ea087acc3d6d265e58e8fe70e8cd4fd00491636731319fb89b1a95c84218e507",
+    "client_seed": "1798660895369",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 16000,
+    "max_tickets": 16000,
+    "combined_hash": "d540d5099cecbbab132ab05a7ddaf5a3f0077f09b9e795c7f796ac85675e5f95",
+    "result": "10710",
+    "external_round_id": "35285846",
+    "processing_status": "completed",
+    "created_at": "2026-12-30T20:01:35.000000Z",
+    "revealed_at": "2026-12-30T20:01:42.000000Z"
+}
