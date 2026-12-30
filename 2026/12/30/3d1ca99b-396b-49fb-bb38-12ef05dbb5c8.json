@@ -1,0 +1,22 @@
+{
+    "round_id": "3d1ca99b-396b-49fb-bb38-12ef05dbb5c8",
+    "draw_title": "Riley 3-in-1 Folding Pool Table",
+    "competition_url": "https://thecashkings.co.uk/admin/products/riley-3-in-1-folding-pool-table",
+    "operator": {
+        "name": "The Cash Kings",
+        "website": "https://thecashkings.rafflex.uk",
+        "company_number": "16150769"
+    },
+    "drand_server_seed": "583288f941a2a45f3de94bac23cf58e606383f8f022dbe39e052224752a665fc",
+    "drand_seed_hash": "a6e40f1bcf6a708f79f5a6a4a1de4f9f675491e042dc5b9a14fa70807a4af2e0bea340cb3325bb72693d8d675930555d",
+    "client_seed": "1798626734164",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 740,
+    "max_tickets": 740,
+    "combined_hash": "834a63010de7446b2db8220cf8dc4ecd856551ce8900e4f6cbe9735838271809",
+    "result": "256",
+    "external_round_id": "35274459",
+    "processing_status": "completed",
+    "created_at": "2026-12-30T10:32:14.000000Z",
+    "revealed_at": "2026-12-30T10:32:21.000000Z"
+}
