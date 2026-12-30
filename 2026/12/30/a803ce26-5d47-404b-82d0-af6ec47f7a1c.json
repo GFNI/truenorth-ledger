@@ -1,0 +1,22 @@
+{
+    "round_id": "a803ce26-5d47-404b-82d0-af6ec47f7a1c",
+    "draw_title": "TEST T1070 D",
+    "competition_url": "https://dark.demo.rafflex.io/admin/products/test-t1070-d",
+    "operator": {
+        "name": "Dark Demo RaffleX",
+        "website": "https://dark.demo.rafflex.io",
+        "company_number": "12341234"
+    },
+    "drand_server_seed": "ea2ade8da49624c01b2dac01bf3216d8f3e5b0ba479f4252abe0cec72e61aec4",
+    "drand_seed_hash": "b1fb08927a1e7387ffb23461f4f8c2619dd3288cb66e7976bda8656f94ca6334f9000bdbf8f048ba958dd389b3b9c8ea",
+    "client_seed": "1798628416707",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 2,
+    "max_tickets": 50,
+    "combined_hash": "2c48c5c08f0ace3226ead091f0812ac647dfa6ab15f28887f76e38efd679e2c7",
+    "result": "41",
+    "external_round_id": "35275020",
+    "processing_status": "completed",
+    "created_at": "2026-12-30T11:00:16.000000Z",
+    "revealed_at": "2026-12-30T11:00:24.000000Z"
+}
