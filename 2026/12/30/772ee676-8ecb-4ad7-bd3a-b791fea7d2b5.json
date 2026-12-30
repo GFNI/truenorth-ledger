@@ -1,0 +1,22 @@
+{
+    "round_id": "772ee676-8ecb-4ad7-bd3a-b791fea7d2b5",
+    "draw_title": "❄️ ARCTIC BINGO – INSTANT WINS! 🐻‍❄️",
+    "competition_url": "https://caledoniacompetitions.co.uk/admin/products/arctic-bingo-instant-wins",
+    "operator": {
+        "name": "CALEDONIA COMPETITIONS",
+        "website": "https://caledoniacompetitions.co.uk",
+        "company_number": "SC791577"
+    },
+    "drand_server_seed": "c5c388be364ab85b6a495f242841149147991970f142ab694f129b872f79e738",
+    "drand_seed_hash": "a5b8308adbe8513f41441db995ba75603c036e3034b9029939962f4efab9f1abb0c68375f4bd463f8ee90a17dc8cbf29",
+    "client_seed": "1798657593359",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 277076,
+    "max_tickets": 333333,
+    "combined_hash": "2f99540a5c36a2ec1c5c1ff3bd482d9acb0b2ce4ee9c3653c75cd59eb886f5ea",
+    "result": "316573",
+    "external_round_id": "35284745",
+    "processing_status": "completed",
+    "created_at": "2026-12-30T19:06:33.000000Z",
+    "revealed_at": "2026-12-30T19:06:39.000000Z"
+}
