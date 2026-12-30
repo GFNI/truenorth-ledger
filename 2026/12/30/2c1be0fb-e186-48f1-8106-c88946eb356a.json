@@ -1,0 +1,22 @@
+{
+    "round_id": "2c1be0fb-e186-48f1-8106-c88946eb356a",
+    "draw_title": "ABERDEEN VS HEARTS - MATCH DAY EXPERIENCE FOR 4",
+    "competition_url": "https://acecompetitions.co.uk/admin/products/aberdeen-vs-hearts",
+    "operator": {
+        "name": "ACE COMPS GROUP LTD",
+        "website": "https://acecompetitions.co.uk",
+        "company_number": "SC686957"
+    },
+    "drand_server_seed": "43f43d7f66ecd4ef27bb21152897fb89f71bf851c205705cc4ad0888ec4ec1e4",
+    "drand_seed_hash": "820a3850c0a2f03e8e8cfa59b653239a55a91a7035d2916964df05f9f7af2079f072ece1f7365de6a2ee4497caf8c590",
+    "client_seed": "1798665386361",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 114,
+    "max_tickets": 250,
+    "combined_hash": "af44d58042a8e7537047d409dbec13ab7a20d4256e75d69de556afb586d046c0",
+    "result": "150",
+    "external_round_id": "35287343",
+    "processing_status": "completed",
+    "created_at": "2026-12-30T21:16:26.000000Z",
+    "revealed_at": "2026-12-30T21:16:33.000000Z"
+}
