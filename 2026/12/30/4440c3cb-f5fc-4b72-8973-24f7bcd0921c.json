@@ -1,0 +1,22 @@
+{
+    "round_id": "4440c3cb-f5fc-4b72-8973-24f7bcd0921c",
+    "draw_title": "🍀THE LUCKY PAW GIVEAWAY🍀",
+    "competition_url": "https://twintailscompetitions.co.uk/admin/products/the-lucky-paw-giveaway",
+    "operator": {
+        "name": "TwinTails Competitions Ltd",
+        "website": "https://twintailscompetitions.co.uk",
+        "company_number": "17048936"
+    },
+    "drand_server_seed": "56933e9e307f70f025a4eecb2381e75ff6bd4fd83ed7b9969991f9ae6c0f3593",
+    "drand_seed_hash": "a3c395c05b24b3ae04eb280d2bc90140d4dbdf5353ec895c3aa0d5f71f34ea395fda59a34cbc1d1a8a71546b1543514d",
+    "client_seed": "1798660845605",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 17,
+    "max_tickets": 50,
+    "combined_hash": "5228ceb75d74bfa4379149a9b6934b9540d78ced0127b1b2d123c8dbe3731bb6",
+    "result": "17",
+    "external_round_id": "35285829",
+    "processing_status": "completed",
+    "created_at": "2026-12-30T20:00:45.000000Z",
+    "revealed_at": "2026-12-30T20:00:51.000000Z"
+}
