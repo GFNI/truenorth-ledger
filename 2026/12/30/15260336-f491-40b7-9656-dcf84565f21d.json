@@ -1,0 +1,22 @@
+{
+    "round_id": "15260336-f491-40b7-9656-dcf84565f21d",
+    "draw_title": "Childrens Balance Dome",
+    "competition_url": "https://chaotic.co.uk/competition/childrens-balance-dome-1262",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "70cc7d9943d7d510f6856e63433caabfb51c0defb089f7190c1e7f204dab7dd9",
+    "drand_seed_hash": "b74dd72341794389e2b2c7e5dbb6cac6eb8f82f04038b79ef849f671888fea355d1dfd0e32ed4db4e200cf0f74f458e7",
+    "client_seed": "1798663845125",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1199,
+    "max_tickets": 1199,
+    "combined_hash": "aeca4fb282b2b314b2fc7db1ed11f7adf9a0e23b583af5af4e42b527dcb3e751",
+    "result": "336",
+    "external_round_id": "35286829",
+    "processing_status": "completed",
+    "created_at": "2026-12-30T20:50:45.000000Z",
+    "revealed_at": "2026-12-30T20:50:51.000000Z"
+}
