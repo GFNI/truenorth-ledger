@@ -1,0 +1,22 @@
+{
+    "round_id": "3ee679c7-918e-4906-a239-0da3a120fdb8",
+    "draw_title": "WIN £500 OF ENTRIES INTO THE MAIN DRAW - £10,000 CASH",
+    "competition_url": "https://acecompetitions.co.uk/admin/products/win-ps500-of-entries-into-the-main-draw-ps10000-cash",
+    "operator": {
+        "name": "ACE COMPS GROUP LTD",
+        "website": "https://acecompetitions.co.uk",
+        "company_number": "SC686957"
+    },
+    "drand_server_seed": "bff67e3f51d7bc7979f0d0ffc5692409eeeb24b8ecd453d12e0dfdb2541f8cf7",
+    "drand_seed_hash": "af077b798e7f814a14449d78a610170d2d4a4110d14dcf48cc9ab1c1e07310033b513e36888c492aadf7e2e31cb6cd63",
+    "client_seed": "1798665015774",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 103,
+    "max_tickets": 125,
+    "combined_hash": "fa8077b374cafa765c7446c2ace756f273363de13476bb51859232fdb1810196",
+    "result": "92",
+    "external_round_id": "35287219",
+    "processing_status": "completed",
+    "created_at": "2026-12-30T21:10:15.000000Z",
+    "revealed_at": "2026-12-30T21:10:21.000000Z"
+}
