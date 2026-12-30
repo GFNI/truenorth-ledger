@@ -1,0 +1,22 @@
+{
+    "round_id": "ee54f41a-4c6a-47a7-8b91-2d942bb5bf7e",
+    "draw_title": "Xbox Series S 512GB + GTA VI",
+    "competition_url": "https://allstarprizes.co.uk/admin/products/xbox-series-s-512gb-gta-vi-3",
+    "operator": {
+        "name": "All Star Prizes Limited",
+        "website": "https://allstar.rafflex.uk",
+        "company_number": "13128010"
+    },
+    "drand_server_seed": "98657973d41dee857e1d23f86d5973d60025ce9398f16773dd2705e3ebef836d",
+    "drand_seed_hash": "96d56f2788e71ae01690c01b4daacf924d74a608c27db1bf6279f9f46c32157026235ce356ed2bd7f1a66599d74c4dc9",
+    "client_seed": "1798667390296",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 19614,
+    "max_tickets": 21780,
+    "combined_hash": "4ca53e79f638abc598d638d01d64ac96bc38220d06464d04a4a32bc7b3662fe3",
+    "result": "5585",
+    "external_round_id": "35288011",
+    "processing_status": "completed",
+    "created_at": "2026-12-30T21:49:50.000000Z",
+    "revealed_at": "2026-12-30T21:49:57.000000Z"
+}
