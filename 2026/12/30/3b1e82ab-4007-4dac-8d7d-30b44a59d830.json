@@ -1,0 +1,22 @@
+{
+    "round_id": "3b1e82ab-4007-4dac-8d7d-30b44a59d830",
+    "draw_title": "WIN £100 CASH + 10 x £50 Instants to be WON",
+    "competition_url": "https://kiltedcompetitions.co.uk/admin/products/win-ps100-cash-10-x-ps50-instants-to-be-won-20",
+    "operator": {
+        "name": "Kilted Competitions Limited",
+        "website": "https://kilted.rafflex.uk",
+        "company_number": "Kilted Competitions Limited"
+    },
+    "drand_server_seed": "a14bd901dcc9d3a6f640fa781f6d7d29a173cf56881daca13f41c84568bb13c8",
+    "drand_seed_hash": "8ee66e61c048eb1584e0df1eccac1a9d9751ba5aafb45bec4228451d48a2334b840114fe2804458af5c5077c83a6efda",
+    "client_seed": "1798664816015",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 400,
+    "max_tickets": 400,
+    "combined_hash": "67cc73bbf27a4dde5559aedde9eb3f828e2eb6d6b6321b20e3126017acde6ee2",
+    "result": "360",
+    "external_round_id": "35287153",
+    "processing_status": "completed",
+    "created_at": "2026-12-30T21:06:56.000000Z",
+    "revealed_at": "2026-12-30T21:07:03.000000Z"
+}
