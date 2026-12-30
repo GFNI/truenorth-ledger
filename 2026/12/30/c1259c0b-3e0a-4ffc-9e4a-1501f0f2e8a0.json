@@ -1,0 +1,22 @@
+{
+    "round_id": "c1259c0b-3e0a-4ffc-9e4a-1501f0f2e8a0",
+    "draw_title": "Balloon Pop - £325 Jackpot + £100 Main Prize",
+    "competition_url": "https://goldstargiveaways.co.uk/admin/products/balloon-pop-ps325-jackpot-ps100-main-prize",
+    "operator": {
+        "name": "Gold Star Giveaways",
+        "website": "https://goldstargiveaways.co.uk",
+        "company_number": "16199031"
+    },
+    "drand_server_seed": "db270fe48e8dc5f9cd667f3e3058e9673487c4d61efa81b0401d32be5fd6091e",
+    "drand_seed_hash": "94c759118aefa56ee26bbc5d1dfa06dc1c3918c6d33fe99b61b51edf4eb4c0288dd2105565934ce93f7bd08fd717a7d2",
+    "client_seed": "1798654553122",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 24108,
+    "max_tickets": 225000,
+    "combined_hash": "0aabf4ba1eef672ae48d79249b4c99009c43101c7d4aeb66ad90bc69e50ec8d4",
+    "result": "96747",
+    "external_round_id": "35283732",
+    "processing_status": "completed",
+    "created_at": "2026-12-30T18:15:53.000000Z",
+    "revealed_at": "2026-12-30T18:16:00.000000Z"
+}
