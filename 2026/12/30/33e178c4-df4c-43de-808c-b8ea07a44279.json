@@ -1,0 +1,22 @@
+{
+    "round_id": "33e178c4-df4c-43de-808c-b8ea07a44279",
+    "draw_title": "Rimowa Large Suitcase",
+    "competition_url": "https://chaotic.co.uk/competition/rimowa-large-suitcase",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "da9bd5397cc89034d5b91dbd3ccef7fe6d0a67189043b57d781a136c654ddbb9",
+    "drand_seed_hash": "b0c3b6db97d355814d940f98b79db03a6b412dc7087e36cc1ee041f1c8f26f5e9a71bac8bd0b1cb09ec761c1cae2aa54",
+    "client_seed": "1798664276834",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1899,
+    "max_tickets": 1899,
+    "combined_hash": "f57d2766b068c02f5c560f6f8af7a68ddd80bf014b40873e38bbf686697adbd2",
+    "result": "1490",
+    "external_round_id": "35286973",
+    "processing_status": "completed",
+    "created_at": "2026-12-30T20:57:56.000000Z",
+    "revealed_at": "2026-12-30T20:58:03.000000Z"
+}
