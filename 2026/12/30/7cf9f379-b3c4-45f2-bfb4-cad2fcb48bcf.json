@@ -1,0 +1,22 @@
+{
+    "round_id": "7cf9f379-b3c4-45f2-bfb4-cad2fcb48bcf",
+    "draw_title": "New Year Snacks!",
+    "competition_url": "https://chaotic.co.uk/competition/new-year-snacks-2992",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "8e9e2e148acb65130d41c0ebbfe3a452a2e962f2f72aa1abd9cae8e51435a10f",
+    "drand_seed_hash": "ad1430860864781f3d3e151170b71ef1c5abe335dc70b912573b5cea58c10d2e292ebc8eb0639b57a06a621511f001eb",
+    "client_seed": "1798663394320",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 2000,
+    "max_tickets": 2000,
+    "combined_hash": "d2304694025788f0d77c0af5d46483496afc2b462f64521c50fe3f796d7a9220",
+    "result": "1987",
+    "external_round_id": "35286679",
+    "processing_status": "completed",
+    "created_at": "2026-12-30T20:43:14.000000Z",
+    "revealed_at": "2026-12-30T20:43:21.000000Z"
+}
