@@ -1,0 +1,22 @@
+{
+    "round_id": "adac969f-1b55-4008-ab9d-de5fcff78003",
+    "draw_title": "Kongs Cash Hunt",
+    "competition_url": "https://chaotic.co.uk/competition/kongs-cash-hunt-4912",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "be6f1929275adffa6db03d7faebaedcfc7aef0fa260a6f26375bf5b093960117",
+    "drand_seed_hash": "ae6eca305f60f6b3967772957dcac3bd5a397c517e3537c137d10c50c7dd2d64aadd3a73243f435bb9271d579e7dc4f1",
+    "client_seed": "1798663918271",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 999999,
+    "max_tickets": 999999,
+    "combined_hash": "4386392c7b8b45ff7a9d274d3f2e498dd386bdf78e0d57bf9fa29996e4d4ae14",
+    "result": "968169",
+    "external_round_id": "35286854",
+    "processing_status": "completed",
+    "created_at": "2026-12-30T20:51:58.000000Z",
+    "revealed_at": "2026-12-30T20:52:06.000000Z"
+}
