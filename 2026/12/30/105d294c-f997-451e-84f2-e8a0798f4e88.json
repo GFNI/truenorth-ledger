@@ -1,0 +1,22 @@
+{
+    "round_id": "105d294c-f997-451e-84f2-e8a0798f4e88",
+    "draw_title": "Jingle Jackpot Scratch",
+    "competition_url": "https://Skylinecomps.co.uk/admin/products/jingle-jackpot-scratch",
+    "operator": {
+        "name": "Skyline Competitions ltd",
+        "website": "https://Skylinecomps.co.uk",
+        "company_number": "16072553"
+    },
+    "drand_server_seed": "8c491c5b7c82c2b40e3f7fbf959257841e0dbbd49c74a729ab82c541b758f026",
+    "drand_seed_hash": "a63a0b843fef334268b20d353e917ce344f09932226b106c143a104eef8d88a002ba784dfd2b3a67c2980aaa4a1e8aad",
+    "client_seed": "1798657974157",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 2494,
+    "max_tickets": 8000,
+    "combined_hash": "f4b096fd834ab65b3c1a984dbd510e57ab8e36d5e86703ee88a176b6b069b04b",
+    "result": "7349",
+    "external_round_id": "35284872",
+    "processing_status": "completed",
+    "created_at": "2026-12-30T19:12:54.000000Z",
+    "revealed_at": "2026-12-30T19:13:00.000000Z"
+}
