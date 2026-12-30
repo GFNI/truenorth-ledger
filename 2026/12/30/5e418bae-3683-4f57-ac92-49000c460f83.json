@@ -1,0 +1,22 @@
+{
+    "round_id": "5e418bae-3683-4f57-ac92-49000c460f83",
+    "draw_title": "£1,000 Cash With 10 x £500s",
+    "competition_url": "https://ogcompetitions.co.uk/lists/ps1000-cash-with-10-x-ps500s-2",
+    "operator": {
+        "name": "OG Competitions",
+        "website": "https://ogcompetitions.co.uk",
+        "company_number": "OG Competitions"
+    },
+    "drand_server_seed": "c8065b0e12a918bac7f3369f2c41fc2680fafcd9c1471fb9bd8b0c3c8fe8d329",
+    "drand_seed_hash": "b4ab30a0d6f13dcbd3e423977ca15816c449e336db7a6bb927fce8e5e226fdfd01ddaef9e203961cbee9876e87cc41a2",
+    "client_seed": "1798669707374",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1,
+    "max_tickets": 70000,
+    "combined_hash": "bf7b06118d3c8c674a9b124bbf2de5dd5f5e7a485542b1d8fc8a48379c475874",
+    "result": "37568",
+    "external_round_id": "35288783",
+    "processing_status": "completed",
+    "created_at": "2026-12-30T22:28:27.000000Z",
+    "revealed_at": "2026-12-30T22:28:37.000000Z"
+}
