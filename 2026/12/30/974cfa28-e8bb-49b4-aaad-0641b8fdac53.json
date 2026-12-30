@@ -1,0 +1,22 @@
+{
+    "round_id": "974cfa28-e8bb-49b4-aaad-0641b8fdac53",
+    "draw_title": "Pokemon Destined Rivals ETB",
+    "competition_url": "https://collectiblecompetitions.co.uk/admin/products/pokemon-destined-rivals-etb-18",
+    "operator": {
+        "name": "Collectible Competitions LTD",
+        "website": "https://collectiblecompetitions.co.uk",
+        "company_number": "15470913"
+    },
+    "drand_server_seed": "7958915a1a6ba5a2a8fa3a58dd9a1df2056d3a07e700122ab98d914d90290f13",
+    "drand_seed_hash": "972ac4055f208e4b729409b7a9c9e9911d11d4645702d8597ec0df121fa054faeff7499f563427b292a197f8e550e836",
+    "client_seed": "1798668609757",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 120,
+    "max_tickets": 200,
+    "combined_hash": "e1109522a2458aed5e7c80a968febf612ed6b43422087e2bc3e3cf065270fe9e",
+    "result": "130",
+    "external_round_id": "35288417",
+    "processing_status": "completed",
+    "created_at": "2026-12-30T22:10:09.000000Z",
+    "revealed_at": "2026-12-30T22:10:15.000000Z"
+}
