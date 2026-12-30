@@ -1,0 +1,22 @@
+{
+    "round_id": "c7fc4506-fa95-44df-9e91-6a77a36a3e38",
+    "draw_title": "Frosty Fortunes Spin",
+    "competition_url": "https://Skylinecomps.co.uk/admin/products/frosty-fortunes-spin",
+    "operator": {
+        "name": "Skyline Competitions ltd",
+        "website": "https://Skylinecomps.co.uk",
+        "company_number": "16072553"
+    },
+    "drand_server_seed": "517fd368daa89eddb0646492e7856158bf8c4f6230074e51ad966eab6401515a",
+    "drand_seed_hash": "b7980274ef099b6f6ddffaefe98321b556113f0346fe92a28ac14c6a71d4e88127b18e8afd2eab8ca56bead881537a8c",
+    "client_seed": "1798658055398",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 7836,
+    "max_tickets": 8000,
+    "combined_hash": "d65664929d1ca2224706a9eee30729ed393e2910238dc9d6a6c090b0044fdfac",
+    "result": "1367",
+    "external_round_id": "35284899",
+    "processing_status": "completed",
+    "created_at": "2026-12-30T19:14:15.000000Z",
+    "revealed_at": "2026-12-30T19:14:21.000000Z"
+}
