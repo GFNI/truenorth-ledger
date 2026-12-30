@@ -1,0 +1,22 @@
+{
+    "round_id": "905f1f9f-5d77-4d37-b68a-4cc507c9fdfc",
+    "draw_title": "Penny moolah",
+    "competition_url": "https://crazycowcompetitions.co.uk/admin/products/penny-moolah",
+    "operator": {
+        "name": "Crazy Cow Competitions",
+        "website": "https://crazycowcompetitions.co.uk",
+        "company_number": "16254739"
+    },
+    "drand_server_seed": "086946bd78d9a2ef78a0cc684918b7e54300815c25eb72b5eb0d34e910d8d4ec",
+    "drand_seed_hash": "8d33617969296a23f173c1cf6173e4e75cfaa3025a6ce9ef7476cc04ff59807e3287eb30366fa4b5b14818644a630492",
+    "client_seed": "1798642933133",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 4000000,
+    "max_tickets": 4000000,
+    "combined_hash": "ebaff3028a49ccaf10627385f7e1ee225a29caaf2403c4e04a1104e1f182db0e",
+    "result": "1524716",
+    "external_round_id": "35279859",
+    "processing_status": "completed",
+    "created_at": "2026-12-30T15:02:13.000000Z",
+    "revealed_at": "2026-12-30T15:02:21.000000Z"
+}
