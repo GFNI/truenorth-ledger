@@ -1,0 +1,22 @@
+{
+    "round_id": "7a9be841-82d7-435b-b0f1-b5b4c2b9d962",
+    "draw_title": "Free…..  but you gotta be quick!!",
+    "competition_url": "https://ecnicompetitions.com/admin/products/free-but-you-gotta-be-quick",
+    "operator": {
+        "name": "ecni competitions",
+        "website": "https://ecnicompetitions.com",
+        "company_number": "ni726050"
+    },
+    "drand_server_seed": "8ea87bc7c6f75f40a7fe99c1f1128f2bb3b734a94f3e7ba776c72fcff5b9f3ea",
+    "drand_seed_hash": "955a1b1b50c4306c08f445dc7955284636daba5e0af846540c15e00e3bba1c02c378eb97a853b51eef1cb68ba9098f8b",
+    "client_seed": "1798669327028",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 5,
+    "max_tickets": 5,
+    "combined_hash": "d407a268050220c710187fc2542a20beab50248ba0d27cb5f1e46ee15aacf0af",
+    "result": "1",
+    "external_round_id": "35288657",
+    "processing_status": "completed",
+    "created_at": "2026-12-30T22:22:07.000000Z",
+    "revealed_at": "2026-12-30T22:22:15.000000Z"
+}
