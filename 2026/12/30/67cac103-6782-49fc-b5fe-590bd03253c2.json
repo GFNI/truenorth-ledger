@@ -1,0 +1,22 @@
+{
+    "round_id": "67cac103-6782-49fc-b5fe-590bd03253c2",
+    "draw_title": "£2,000 CASH LOW ODDS ONLY 399 TICKETS",
+    "competition_url": "https://magmacomps.co.uk/admin/products/ps2000-cash-low-odds-only-399-tickets-2",
+    "operator": {
+        "name": "Magma Competitions Ltd",
+        "website": "https://magmacomps.rafflex.uk",
+        "company_number": "16657592"
+    },
+    "drand_server_seed": "5f0b453643564ddb23a11bdbec6c063f34f0563ebe5c7065251d69b9f07a44b5",
+    "drand_seed_hash": "8be6d7ff9779f4e464a8133ffefdb801d0faeccdeeb71731c6d2a6d2c4329c810943e1f88fe71223b5189a9f9b67e3cc",
+    "client_seed": "1798665024268",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 257,
+    "max_tickets": 399,
+    "combined_hash": "9b0bb5a1d8f1144f650356e3035088125aa2bb02b9aaf763b6e8e413db30af85",
+    "result": "254",
+    "external_round_id": "35287222",
+    "processing_status": "completed",
+    "created_at": "2026-12-30T21:10:24.000000Z",
+    "revealed_at": "2026-12-30T21:10:30.000000Z"
+}
