@@ -1,0 +1,22 @@
+{
+    "round_id": "eb8646ab-09d7-47fc-92b8-49f86e539462",
+    "draw_title": "🎱 Festive Bingo 🎱",
+    "competition_url": "https://marvalouscompetitions.co.uk/admin/products/festive-bingo",
+    "operator": {
+        "name": "Marvalous Competitions LTD",
+        "website": "https://marvalouscompetitions.co.uk",
+        "company_number": "16752993"
+    },
+    "drand_server_seed": "b9d1ff889ce5b417204827df230606d56fd565a21fc76c21535c237af0d95830",
+    "drand_seed_hash": "b3234c3e891b9ea7788c282c1ba5352035db0940538e2b4a2066273a89d0831707c6db645033ea8444d2a919071d8ffd",
+    "client_seed": "1798657814879",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 60682,
+    "max_tickets": 150000,
+    "combined_hash": "86b2b9763d0954ae86b87a3eb7e01588bdf2fb9acab4ce524f00666b44df4bb7",
+    "result": "31351",
+    "external_round_id": "35284819",
+    "processing_status": "completed",
+    "created_at": "2026-12-30T19:10:14.000000Z",
+    "revealed_at": "2026-12-30T19:10:21.000000Z"
+}
