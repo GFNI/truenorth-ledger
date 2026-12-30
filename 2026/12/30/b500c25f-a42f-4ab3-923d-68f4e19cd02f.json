@@ -1,0 +1,22 @@
+{
+    "round_id": "b500c25f-a42f-4ab3-923d-68f4e19cd02f",
+    "draw_title": "🎈 GARY'S LIVE BALLOON POP – POP OR SWAP?",
+    "competition_url": "https://caledoniacompetitions.co.uk/admin/products/garys-live-balloon-pop-pop-or-swap",
+    "operator": {
+        "name": "CALEDONIA COMPETITIONS",
+        "website": "https://caledoniacompetitions.co.uk",
+        "company_number": "SC791577"
+    },
+    "drand_server_seed": "3cfe3b900a872ccaeeb4f618936ed167008d4b492ac5e0f9c4ede4b60fd47508",
+    "drand_seed_hash": "ae4057c8b806eeb17dbab33af8565fa8cd19c1df74c9868990f2209f4815c1fd3af18bb064b0b5371afbb6a165ca3442",
+    "client_seed": "1798657636928",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 340264,
+    "max_tickets": 369999,
+    "combined_hash": "b9ceec97142b6fad63d46d8918fc6afa551863e7013110483dfcff93c975df10",
+    "result": "325922",
+    "external_round_id": "35284760",
+    "processing_status": "completed",
+    "created_at": "2026-12-30T19:07:17.000000Z",
+    "revealed_at": "2026-12-30T19:07:24.000000Z"
+}
