@@ -1,0 +1,22 @@
+{
+    "round_id": "15b05f73-4047-4a3d-ae51-06711b661dee",
+    "draw_title": "PENNY PARADISE - 5 MAIN WINNERS 🌴",
+    "competition_url": "https://winbigcompetitions.co.uk/admin/products/penny-paradise-5-main-winners",
+    "operator": {
+        "name": "Win Big Competitions Ltd",
+        "website": "https://winbigcompetitions.co.uk",
+        "company_number": "16085605"
+    },
+    "drand_server_seed": "9f2f2c3fad70f8d03768977a5b3d395b752057eccd2dfe3297a06eb72b70aba9",
+    "drand_seed_hash": "b2c5009bef3037aafd5f4939f807559db3a3e863e25cc84e4380daf7bc71965481b7eaca7f1e887bd422c6eecd153ef8",
+    "client_seed": "1798657405259",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1000000,
+    "max_tickets": 1000000,
+    "combined_hash": "635c9f78bd36606f0781ff42855e1175f5e884d1074c0514332aea6a4328cbb6",
+    "result": "709796",
+    "external_round_id": "35284683",
+    "processing_status": "completed",
+    "created_at": "2026-12-30T19:03:25.000000Z",
+    "revealed_at": "2026-12-30T19:03:33.000000Z"
+}
