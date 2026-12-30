@@ -1,0 +1,22 @@
+{
+    "round_id": "63b57d4f-c8bc-470e-910b-0f3152e7ce5f",
+    "draw_title": "Win Talisker 10 Year Old 2015, Old Particular",
+    "competition_url": "https://drawdrop.co.uk/admin/products/talisker-old-particular",
+    "operator": {
+        "name": "Tyche Promotions",
+        "website": "https://drawdrop.co.uk",
+        "company_number": "SC845821"
+    },
+    "drand_server_seed": "3baba2420316aed04d25ae36d0af1e52bcd4e6241a5aebad90397dceb80cc4ab",
+    "drand_seed_hash": "95361d137ef1a8778d3e2764e6f98d6f234490437f3f8bad568dcb6e4f00b8ed2be1f68cceae9ddc650fddf3c1d6a2da",
+    "client_seed": "1798668702781",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 56,
+    "max_tickets": 459,
+    "combined_hash": "273b9344935eacfa9c7f354b5970856d01a60911b832ec5cae51b3691f55a34c",
+    "result": "59",
+    "external_round_id": "35288448",
+    "processing_status": "completed",
+    "created_at": "2026-12-30T22:11:42.000000Z",
+    "revealed_at": "2026-12-30T22:11:48.000000Z"
+}
