@@ -1,0 +1,22 @@
+{
+    "round_id": "7c5b61c7-6a61-437d-aa6e-90f77ae93fcc",
+    "draw_title": "DOMINOUGH INSTANT WIN COMP",
+    "competition_url": "https://golfdailydraw.co.uk/admin/products/dominough-instant-win-comp",
+    "operator": {
+        "name": "Golf Daily Draw",
+        "website": "https://golfdailydraw.co.uk",
+        "company_number": "13112546"
+    },
+    "drand_server_seed": "75d9e73aa3b9fad69fc69cc193294808b5318c9a61840171a169a65d6a67d2c8",
+    "drand_seed_hash": "a708fe5719d750c9d8b6bae1d7c9bc0bbe204a1262bfcb9352f9f3cdcb19939fb0effef7ab0ae67fdf1c735cfdf3305c",
+    "client_seed": "1798668005232",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 38604,
+    "max_tickets": 299999,
+    "combined_hash": "c6bbb6c427f6393a169bac5235645820c3d4ddc30dc7dffb03a2e69135900237",
+    "result": "20960",
+    "external_round_id": "35288216",
+    "processing_status": "completed",
+    "created_at": "2026-12-30T22:00:05.000000Z",
+    "revealed_at": "2026-12-30T22:00:12.000000Z"
+}
