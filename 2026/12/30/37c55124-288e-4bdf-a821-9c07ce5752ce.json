@@ -1,0 +1,22 @@
+{
+    "round_id": "37c55124-288e-4bdf-a821-9c07ce5752ce",
+    "draw_title": "FREE TO ENTER – VLC MERCH GIVEAWAY",
+    "competition_url": "https://vanlifecompetitions.co.uk/admin/products/free-to-enter-vlc-merch-giveaway",
+    "operator": {
+        "name": "Van Life Competitions Ltd",
+        "website": "https://vanlifecompetitions.co.uk",
+        "company_number": "14464473"
+    },
+    "drand_server_seed": "41bd664e7a6862cebefec3f01d76ac0d8ede30874097e07fd1f82e31a929668b",
+    "drand_seed_hash": "a20a76001524db485e52239bc152ccd84eb15e5640c74cfedb100ed6c4b21e62056b1c2ddabd754e53f65d43efa1e596",
+    "client_seed": "1798661450296",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 504,
+    "max_tickets": 1999,
+    "combined_hash": "864c3e58e42b0ae465a08a3ec5c11a296f1ba980d41bcaa0c109d4eccd519787",
+    "result": "440",
+    "external_round_id": "35286031",
+    "processing_status": "completed",
+    "created_at": "2026-12-30T20:10:50.000000Z",
+    "revealed_at": "2026-12-30T20:10:57.000000Z"
+}
