@@ -1,0 +1,22 @@
+{
+    "round_id": "ca2e8de4-11fd-499b-b866-d9a42deeb710",
+    "draw_title": "Ring In The New Year 🎉",
+    "competition_url": "https://spin2wincompetitions.co.uk/admin/products/ring-in-the-new-year",
+    "operator": {
+        "name": "Spin2wincompetitions",
+        "website": "https://spin2wincompetitions.co.uk",
+        "company_number": "16414401"
+    },
+    "drand_server_seed": "7e48c9734fd1224a00053440beff699aa65bc46181f1b21e641e1aff7e7a9d78",
+    "drand_seed_hash": "b48899ea7b4761c375f8c5125bd5169c5b439bbb8a8bb96e706beb9362a0e4be3cef7f17a03fe0e8db9b098534de5ccb",
+    "client_seed": "1798664866861",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 253,
+    "max_tickets": 500,
+    "combined_hash": "e4ba73c767e48de42ef4ca996cea2a38583886f96ff3becee6381a2d5a8bbe40",
+    "result": "469",
+    "external_round_id": "35287170",
+    "processing_status": "completed",
+    "created_at": "2026-12-30T21:07:46.000000Z",
+    "revealed_at": "2026-12-30T21:07:54.000000Z"
+}
