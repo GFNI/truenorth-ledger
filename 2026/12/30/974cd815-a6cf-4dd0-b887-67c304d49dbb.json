@@ -1,0 +1,22 @@
+{
+    "round_id": "974cd815-a6cf-4dd0-b887-67c304d49dbb",
+    "draw_title": "The Paramount Club | Daily Draw | 30 Dec 2026",
+    "competition_url": "https://paramountprizes.co.uk/admin/products/club-daily-1-20261230",
+    "operator": {
+        "name": "Paramount Prizes",
+        "website": "https://paramountprizes.co.uk",
+        "company_number": "Paramount Prizes"
+    },
+    "drand_server_seed": "f9cd82bb986e1dc4b001a3fcf92c7e9c99706dd60816a7254b4f6425707813ea",
+    "drand_seed_hash": "8c66eec03686d7bf663c93348b52db80bbd4db0efa56d783052814e9f668332f9c0926025f2e56412ef0aba79f3c9f94",
+    "client_seed": "1798661442619",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 39,
+    "max_tickets": 500,
+    "combined_hash": "7a277bbbbeed2f7240246303d30800e0669db64c2978eb5b658de30bd57b49f1",
+    "result": "427",
+    "external_round_id": "35286028",
+    "processing_status": "completed",
+    "created_at": "2026-12-30T20:10:42.000000Z",
+    "revealed_at": "2026-12-30T20:10:48.000000Z"
+}
