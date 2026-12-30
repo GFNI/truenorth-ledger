@@ -1,0 +1,22 @@
+{
+    "round_id": "bc3faa07-b740-4f9e-b8a7-a9f69aea22a2",
+    "draw_title": "WEDNESDAY £10K #214 🏆",
+    "competition_url": "https://bountycompetitions.co.uk/admin/products/wednesday-ps10k-214",
+    "operator": {
+        "name": "Bounty Competitions",
+        "website": "https://bountycompetitions.co.uk",
+        "company_number": "SC659814"
+    },
+    "drand_server_seed": "903b7703f7cc5d67d400e44256dc84018478c4c1edad6287ff97fcbd8b849595",
+    "drand_seed_hash": "8e2981641d1a38fc169df1e0938d36155b1972bc2fa5ccaa49a45c3e824ef149e84d29e905b2456a56ead6a10eb91651",
+    "client_seed": "1798665258113",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 73801,
+    "max_tickets": 75000,
+    "combined_hash": "cb8236095bef32aaab1f16a96f1d981797a768131a99c8b96f216d395f493241",
+    "result": "67372",
+    "external_round_id": "35287300",
+    "processing_status": "completed",
+    "created_at": "2026-12-30T21:14:18.000000Z",
+    "revealed_at": "2026-12-30T21:14:24.000000Z"
+}
