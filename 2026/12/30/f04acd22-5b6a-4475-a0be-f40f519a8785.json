@@ -1,0 +1,22 @@
+{
+    "round_id": "f04acd22-5b6a-4475-a0be-f40f519a8785",
+    "draw_title": "WINNERS ONLY - EVERY TICKET WINS UPTO £1,000 CASH",
+    "competition_url": "https://acecompetitions.co.uk/admin/products/winners-only",
+    "operator": {
+        "name": "ACE COMPS GROUP LTD",
+        "website": "https://acecompetitions.co.uk",
+        "company_number": "SC686957"
+    },
+    "drand_server_seed": "37fa395da02e8bb3b4c664726b30b9694e055ff8e688cfd48e4a81f5d64f0f58",
+    "drand_seed_hash": "aa397c8b60444fa7f3f5b63bcc6d9295a549947836a71b18c191b91b81e0cc1c55710bbac4e8f6496b99333e47714000",
+    "client_seed": "1798665009674",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1477,
+    "max_tickets": 10000,
+    "combined_hash": "8889cf755aaef66b5ec2e96f15c946d2e7d0e7d81d8d6a79758240a9429a1def",
+    "result": "5433",
+    "external_round_id": "35287217",
+    "processing_status": "completed",
+    "created_at": "2026-12-30T21:10:09.000000Z",
+    "revealed_at": "2026-12-30T21:10:15.000000Z"
+}
