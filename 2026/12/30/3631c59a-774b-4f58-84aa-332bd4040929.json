@@ -1,0 +1,22 @@
+{
+    "round_id": "3631c59a-774b-4f58-84aa-332bd4040929",
+    "draw_title": "444 Frenzy",
+    "competition_url": "https://chaotic.co.uk/competition/444-frenzy-4068",
+    "operator": {
+        "name": "Chaoss Entertainment Ltd",
+        "website": "https://chaotic.co.uk",
+        "company_number": "14973439"
+    },
+    "drand_server_seed": "d1cae5cf3ffff6a099cf70fd304d565adea439399f47a0d1e46115a269cbed3b",
+    "drand_seed_hash": "b539d2c65e8e82661965a0321063e19b7ef2496c9245a613195cff69bf6fe7a319f2c221eb4cf175bea80d366a2851da",
+    "client_seed": "1798663529788",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 444444,
+    "max_tickets": 444444,
+    "combined_hash": "0e6672d452e1187e4410ebdeb72ed9ad69b9f6d0d8086623f62d89426eaf8fc6",
+    "result": "270587",
+    "external_round_id": "35286724",
+    "processing_status": "completed",
+    "created_at": "2026-12-30T20:45:29.000000Z",
+    "revealed_at": "2026-12-30T20:45:36.000000Z"
+}
