@@ -1,0 +1,22 @@
+{
+    "round_id": "a5fb4adc-cbe6-40ed-b8e8-7420f1355b3f",
+    "draw_title": "Winner Wednesday End Of Year Special (Child Draw)",
+    "competition_url": "https://ogcompetitions.co.uk/lists/winner-wednesday-end-of-year-special",
+    "operator": {
+        "name": "OG Competitions",
+        "website": "https://ogcompetitions.co.uk",
+        "company_number": "OG Competitions"
+    },
+    "drand_server_seed": "b8bc879eb9ea9f70b6ebf5e962e1ec03a74014ee7d83793604ebc30e3f4013e0",
+    "drand_seed_hash": "996a76a5e158f6b34aacb47002b374cca6745ad884c1c802f9200608d39b579cb9f491eca49abc2359db02f686914ac1",
+    "client_seed": "1798669401436",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1,
+    "max_tickets": 500,
+    "combined_hash": "7294a267c82d5b59a2cec5fdc01a29aa45b2094cf4a831d3b24611a4422aff71",
+    "result": "83",
+    "external_round_id": "35288681",
+    "processing_status": "completed",
+    "created_at": "2026-12-30T22:23:21.000000Z",
+    "revealed_at": "2026-12-30T22:23:30.000000Z"
+}
