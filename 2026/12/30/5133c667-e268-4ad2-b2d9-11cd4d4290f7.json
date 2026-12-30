@@ -1,0 +1,22 @@
+{
+    "round_id": "5133c667-e268-4ad2-b2d9-11cd4d4290f7",
+    "draw_title": "🎉 THE BIG NEW YEAR'S CASH PAWTY 🎉",
+    "competition_url": "https://twintailscompetitions.co.uk/admin/products/the-big-new-years-cash-pawty",
+    "operator": {
+        "name": "TwinTails Competitions Ltd",
+        "website": "https://twintailscompetitions.co.uk",
+        "company_number": "17048936"
+    },
+    "drand_server_seed": "d7000f575d27a2879ab1b7e4577c20fe530329495ee6bca82d8da78b2b6c31d0",
+    "drand_seed_hash": "ac58d249f59a36ece28b591cbbdd3e5157f0b1ff35c9253ac3577f24ba6ef7788bcb4128a3dfdd0bbf3c0915ac1d8d2b",
+    "client_seed": "1798660949561",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 8000,
+    "max_tickets": 8000,
+    "combined_hash": "b728ef4dc437dc437ecc3211da4c740fcd2aa797981be7100a2c06f79defbd1d",
+    "result": "7160",
+    "external_round_id": "35285864",
+    "processing_status": "completed",
+    "created_at": "2026-12-30T20:02:29.000000Z",
+    "revealed_at": "2026-12-30T20:02:36.000000Z"
+}
