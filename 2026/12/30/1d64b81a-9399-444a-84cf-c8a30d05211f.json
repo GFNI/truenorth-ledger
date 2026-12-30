@@ -1,0 +1,22 @@
+{
+    "round_id": "1d64b81a-9399-444a-84cf-c8a30d05211f",
+    "draw_title": "WIN A £50 MYSTERY FIDGET BOX",
+    "competition_url": "https://redhotraffles.co.uk/admin/products/win-a-ps50-mystery-fidget-box",
+    "operator": {
+        "name": "Red Hot Raffles Ltd",
+        "website": "https://redhotraffles.rafflex.uk",
+        "company_number": "13853424"
+    },
+    "drand_server_seed": "cabbafeb60aaa7e09344356d08ee9bdc8561fa69efc3f4fc4a6a515ffdd50f37",
+    "drand_seed_hash": "975c9df348c6babbe13792547c14a8a0e949d825e53e5e042ec29f3cdf31f862b4db94c2c95dcbd6e0b4a3c8df10e233",
+    "client_seed": "1798623576088",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 8500,
+    "max_tickets": 8500,
+    "combined_hash": "72dbe684ff123e8fe2cb0824441d86424ad7130e3fc5b9ba05844d68e4f5fd02",
+    "result": "1971",
+    "external_round_id": "35273406",
+    "processing_status": "completed",
+    "created_at": "2026-12-30T09:39:36.000000Z",
+    "revealed_at": "2026-12-30T09:39:42.000000Z"
+}
