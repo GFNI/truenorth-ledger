@@ -1,0 +1,22 @@
+{
+    "round_id": "d111b364-a282-4a50-b351-83f6de86d810",
+    "draw_title": "Penny Chime - £250 End Prize",
+    "competition_url": "https://enhancedlifecompetitions.co.uk/admin/products/pennychime",
+    "operator": {
+        "name": "Enhanced Life Competitions",
+        "website": "https://enhancedlifecompetitions.co.uk",
+        "company_number": "15187903"
+    },
+    "drand_server_seed": "5fbf45868706e35d833293529c27a532f3869cdc42b7a6878dd513ab04f41d08",
+    "drand_seed_hash": "8be49ef82b89d8034d9c9de3480f7847a9fcc9ff6077bf740d7cb4cb018ddadd92103b2e19db73c0d6ab64a6ff8e4c7b",
+    "client_seed": "1798663312845",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 254715,
+    "max_tickets": 700000,
+    "combined_hash": "f37a21a8a1b8f8c92ece1c5d0e067708cee6b67dac6c6afb467361d3eb63cb70",
+    "result": "466452",
+    "external_round_id": "35286652",
+    "processing_status": "completed",
+    "created_at": "2026-12-30T20:41:52.000000Z",
+    "revealed_at": "2026-12-30T20:42:00.000000Z"
+}
