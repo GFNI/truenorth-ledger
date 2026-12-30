@@ -1,0 +1,22 @@
+{
+    "round_id": "29c66f3d-d9aa-450c-aabc-7d0ce0a2954c",
+    "draw_title": "AUTODRAW - THE TIGUAN TICKET TAKEOVER! WIN UP TO £350 WORTH OF TICKETS. 1000 TICKETS!",
+    "competition_url": "https://prizehubuk.co.uk/admin/products/autodraw-the-tiguan-ticket-takeover-win-up-to-ps350-worth-of-tickets-1000",
+    "operator": {
+        "name": "Prize Hub UK Ltd",
+        "website": "https://prizehubuk.co.uk",
+        "company_number": "15802523"
+    },
+    "drand_server_seed": "336ddeb116874de3f5a4f6f201408204838f762df9e1456c5fab56ed8b036c7b",
+    "drand_seed_hash": "a23a890e8e7bddc9875b8bbb6fc6839187e1dea0533c885b295eaccef6f23aaaa9301c9910e9f359ad73d5e81d3a2f62",
+    "client_seed": "1798656010898",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 61997,
+    "max_tickets": 199999,
+    "combined_hash": "5a6c481fefbc6982b04fed148719f222bc7fbb6977fccfd22152a371f53643f3",
+    "result": "42651",
+    "external_round_id": "35284218",
+    "processing_status": "completed",
+    "created_at": "2026-12-30T18:40:10.000000Z",
+    "revealed_at": "2026-12-30T18:40:18.000000Z"
+}
