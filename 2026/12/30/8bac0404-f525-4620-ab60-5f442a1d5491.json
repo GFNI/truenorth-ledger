@@ -1,0 +1,22 @@
+{
+    "round_id": "8bac0404-f525-4620-ab60-5f442a1d5491",
+    "draw_title": "Dab Into 2027 - £250 End Prize",
+    "competition_url": "https://enhancedlifecompetitions.co.uk/admin/products/dab2027",
+    "operator": {
+        "name": "Enhanced Life Competitions",
+        "website": "https://enhancedlifecompetitions.co.uk",
+        "company_number": "15187903"
+    },
+    "drand_server_seed": "5c4218a0ebf3a8f40dd83ab611d6c68d958a73634eb5801243c5b56f03572e37",
+    "drand_seed_hash": "80e87ff2d11c285b3989a9a037523af61a11eff150165cbc0fe9af59e05b456fb05c7f8d7630b2092d1b34c22e29fd4e",
+    "client_seed": "1798663434730",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 11198,
+    "max_tickets": 30000,
+    "combined_hash": "6954ffe64ba1d0d47fb2412440429654f8b553f826203151018f936e55ecd414",
+    "result": "2970",
+    "external_round_id": "35286692",
+    "processing_status": "completed",
+    "created_at": "2026-12-30T20:43:54.000000Z",
+    "revealed_at": "2026-12-30T20:44:00.000000Z"
+}
