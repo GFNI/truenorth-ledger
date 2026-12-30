@@ -1,0 +1,22 @@
+{
+    "round_id": "efa77664-e236-43bb-96f5-1502b825b3db",
+    "draw_title": "Hidden Vault - £1,500 Jet2 Holiday Free To Enter",
+    "competition_url": "https://allstarprizes.co.uk/admin/products/hidden-vault-ps1500-jet2-holiday-free-to-enter",
+    "operator": {
+        "name": "All Star Prizes Limited",
+        "website": "https://allstar.rafflex.uk",
+        "company_number": "13128010"
+    },
+    "drand_server_seed": "ca2b9296cf67673f4149810f4d90a28d3d2d8fbc7471599fa42f1b333db6f75a",
+    "drand_seed_hash": "acd3691c394e9aa7b78629f1a88855350bab2563dbce1dc068d807896088a49cfe061de3a038f7acb3643c63d7655c85",
+    "client_seed": "1798668588875",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 4000,
+    "max_tickets": 4000,
+    "combined_hash": "c6725e80ff7e5935424b0b9e9736f26e653174bb8cbb4341732d005f901507d3",
+    "result": "1415",
+    "external_round_id": "35288410",
+    "processing_status": "completed",
+    "created_at": "2026-12-30T22:09:48.000000Z",
+    "revealed_at": "2026-12-30T22:09:54.000000Z"
+}
