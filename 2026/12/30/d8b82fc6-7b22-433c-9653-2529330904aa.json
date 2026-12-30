@@ -1,0 +1,22 @@
+{
+    "round_id": "d8b82fc6-7b22-433c-9653-2529330904aa",
+    "draw_title": "4K Trail Cam with Colour Screen",
+    "competition_url": "https://woldscompetitions.co.uk/admin/products/4k-trail-cam-with-colour-screen-3",
+    "operator": {
+        "name": "Wolds Competitions Ltd",
+        "website": "https://woldscompetitions.co.uk",
+        "company_number": "16194134"
+    },
+    "drand_server_seed": "f64f3476c29f5e801212691664b6f3cb8048ca4664d05cc89f069680bd1b899e",
+    "drand_seed_hash": "a95a3198089dd18c836723d829a0a642ed58c817455bf845d5d636a563617a3fbb9ffc15894b4b7bc88fa297f00dcc42",
+    "client_seed": "1798662295744",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 119,
+    "max_tickets": 250,
+    "combined_hash": "2feb4ba29f318f7a675ceaa4449446a151fd1d2d11c4d837458d565e2b18e344",
+    "result": "150",
+    "external_round_id": "35286313",
+    "processing_status": "completed",
+    "created_at": "2026-12-30T20:24:55.000000Z",
+    "revealed_at": "2026-12-30T20:25:03.000000Z"
+}
