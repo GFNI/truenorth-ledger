@@ -1,0 +1,22 @@
+{
+    "round_id": "927fe38c-5686-4fb3-95bf-586ebc298fad",
+    "draw_title": "test",
+    "competition_url": "https://dark.demo.rafflex.io/competition/find-the-gems",
+    "operator": {
+        "name": "DOGTANIAN COMPETITIONS LTD",
+        "website": "https://preppersprize.rafflex.uk",
+        "company_number": "DOGTANIAN COMPETITIONS LTD"
+    },
+    "drand_server_seed": "64094d4390e2329bd7b9fdc032d4dfcd1aae309605f6f99f0f646cfacc72c532",
+    "drand_seed_hash": "b582a307ed3b12f06d2ccb00d1df2d7bc67cc16785bc285932494394458d0b5a14c1692fd6be6c63e25a43300808b18f",
+    "client_seed": "1798663800954",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1,
+    "max_tickets": 500,
+    "combined_hash": "b94c2022d83fed5b417462d2dc924da287d95672ce4de62b200dfdaff9a69ae6",
+    "result": "138",
+    "external_round_id": "35286814",
+    "processing_status": "completed",
+    "created_at": "2026-12-30T20:50:00.000000Z",
+    "revealed_at": "2026-12-30T20:50:11.000000Z"
+}
