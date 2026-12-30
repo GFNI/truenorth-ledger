@@ -1,0 +1,22 @@
+{
+    "round_id": "56158a86-23e6-451c-a205-2f83ca3e3462",
+    "draw_title": "🎆 Marv's New Year's Eve Kitty 🎆",
+    "competition_url": "https://marvalouscompetitions.co.uk/admin/products/marvs-new-years-eve-kitty",
+    "operator": {
+        "name": "Marvalous Competitions LTD",
+        "website": "https://marvalouscompetitions.co.uk",
+        "company_number": "16752993"
+    },
+    "drand_server_seed": "b95bf309d45cf5282e2a61a836e9b939fda0fad0d4d797e8c7d21c8e6237d7f7",
+    "drand_seed_hash": "a35cb91a600761498c128a095eac3c089388a9c7f60e2116ed59d77d19adabf5e462332b000c564d7889c1d03300b920",
+    "client_seed": "1798659013514",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 58368,
+    "max_tickets": 300000,
+    "combined_hash": "95330d927d9e25692157826288b8ed100fd910dd2173a01b3d4c8f41cdd9dcde",
+    "result": "238710",
+    "external_round_id": "35285219",
+    "processing_status": "completed",
+    "created_at": "2026-12-30T19:30:13.000000Z",
+    "revealed_at": "2026-12-30T19:30:21.000000Z"
+}
