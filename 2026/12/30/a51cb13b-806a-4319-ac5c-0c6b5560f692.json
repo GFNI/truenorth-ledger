@@ -1,0 +1,22 @@
+{
+    "round_id": "a51cb13b-806a-4319-ac5c-0c6b5560f692",
+    "draw_title": "WIN £100 Kilted Site Credit #2",
+    "competition_url": "https://kiltedcompetitions.co.uk/admin/products/win-ps100-kilted-site-credit-2-8",
+    "operator": {
+        "name": "Kilted Competitions Limited",
+        "website": "https://kilted.rafflex.uk",
+        "company_number": "Kilted Competitions Limited"
+    },
+    "drand_server_seed": "9277a2c6a15613806e141aa9589958621d4d1672c9cb0c3ca9519cdecff222d3",
+    "drand_seed_hash": "a83c1d01bee6a032bfbeea8f4eab34c93f9290e191dc6bd5b9a29da06567011d053fa32048df4a21155d25872b3fe8c6",
+    "client_seed": "1798664731648",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 40,
+    "max_tickets": 40,
+    "combined_hash": "ff08a8db4fa4e59709735cf4e197ba037dcc1b2938e725cbc427a4e71c06d090",
+    "result": "16",
+    "external_round_id": "35287125",
+    "processing_status": "completed",
+    "created_at": "2026-12-30T21:05:31.000000Z",
+    "revealed_at": "2026-12-30T21:05:39.000000Z"
+}
