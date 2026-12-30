@@ -1,0 +1,22 @@
+{
+    "round_id": "92f49027-0b65-4c7c-a97f-5936cfa5f079",
+    "draw_title": "£500 Argos Gift Card",
+    "competition_url": "https://allstarprizes.co.uk/admin/products/ps500-argos-gift-card-3",
+    "operator": {
+        "name": "All Star Prizes Limited",
+        "website": "https://allstar.rafflex.uk",
+        "company_number": "13128010"
+    },
+    "drand_server_seed": "d8be56be15612761798f635a3ce008d50b97acecb540bc940cf9d02a5166eec5",
+    "drand_seed_hash": "881cf3bd9dd3e6f1ba741dd476c913fbf879a6ae5abf7bcc82307a3b998ad8e4220eebe5ba33ccb8f84bd832b0663b7b",
+    "client_seed": "1798666246503",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 21920,
+    "max_tickets": 22000,
+    "combined_hash": "9d4d5b6a799bc9ae8285ede51f4b6751b0373a8d68183aa4a1f261f2faf81fa9",
+    "result": "14542",
+    "external_round_id": "35287630",
+    "processing_status": "completed",
+    "created_at": "2026-12-30T21:30:46.000000Z",
+    "revealed_at": "2026-12-30T21:30:54.000000Z"
+}
