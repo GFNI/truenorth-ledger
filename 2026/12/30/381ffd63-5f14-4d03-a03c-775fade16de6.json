@@ -1,0 +1,22 @@
+{
+    "round_id": "381ffd63-5f14-4d03-a03c-775fade16de6",
+    "draw_title": "WATCH WONDERLAND! 100 WATCHES TO BE WON!",
+    "competition_url": "https://whiskyclubuk.com/admin/products/watch-wonderland-100-watches-to-be-won",
+    "operator": {
+        "name": "Club Comps LTD",
+        "website": "https://whiskyclubuk.com",
+        "company_number": "SC691153"
+    },
+    "drand_server_seed": "63908296d367caa7b4cfd78d49ea662fc4de9b559745f2db156572c00681b8cf",
+    "drand_seed_hash": "aba67b704b8e5c2e234fc6dd24a85097369d1208970754ff7b61ead78934113ebf5954a68d836994e76811a5db2a7c35",
+    "client_seed": "1798668763129",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 61297,
+    "max_tickets": 299999,
+    "combined_hash": "e8fa14c5e88bb81b52f10825c7bb50f52263e62574bd82f0bed80df39c83f066",
+    "result": "197526",
+    "external_round_id": "35288469",
+    "processing_status": "completed",
+    "created_at": "2026-12-30T22:12:43.000000Z",
+    "revealed_at": "2026-12-30T22:12:51.000000Z"
+}
