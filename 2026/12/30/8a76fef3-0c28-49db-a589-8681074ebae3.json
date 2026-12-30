@@ -1,0 +1,22 @@
+{
+    "round_id": "8a76fef3-0c28-49db-a589-8681074ebae3",
+    "draw_title": "£250 CASH FOR JUST 25P!",
+    "competition_url": "https://magmacomps.co.uk/admin/products/ps250-cash-for-just-25p",
+    "operator": {
+        "name": "Magma Competitions Ltd",
+        "website": "https://magmacomps.rafflex.uk",
+        "company_number": "16657592"
+    },
+    "drand_server_seed": "88d1ffa74faf48acbf04850722c23856ecdec03f07f492d268550619d0db5bcf",
+    "drand_seed_hash": "b90cd61e2a1c87d09aa26340ab8414dde82f885a962dbfd2d785fb2885eb812019fca3be5d5ee43d17aaf4c80277c44c",
+    "client_seed": "1798665042582",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 988,
+    "max_tickets": 1999,
+    "combined_hash": "edb083762097c6676d613ed27b9f499bac8d731d826c2f484e70725eab970d9b",
+    "result": "666",
+    "external_round_id": "35287228",
+    "processing_status": "completed",
+    "created_at": "2026-12-30T21:10:42.000000Z",
+    "revealed_at": "2026-12-30T21:10:48.000000Z"
+}
