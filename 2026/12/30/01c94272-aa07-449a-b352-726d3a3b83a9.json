@@ -1,0 +1,22 @@
+{
+    "round_id": "01c94272-aa07-449a-b352-726d3a3b83a9",
+    "draw_title": "Overnight Bingo #4",
+    "competition_url": "https://odpcompetitions.com/admin/products/overnight-bingo-4",
+    "operator": {
+        "name": "ODP Competitions",
+        "website": "https://odpcompetitions.com",
+        "company_number": "16160056"
+    },
+    "drand_server_seed": "fba659fecf7e2edcd97acefcecbf12db1daeda4718bdb05b7dc71f76570ec4da",
+    "drand_seed_hash": "86b569d32ff8e46ac598539f7ef506f4569955b920030e177aec4d79c59a2aa4363bc9634825a3a1ef47c2cc64dc607a",
+    "client_seed": "1798674013769",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 90,
+    "max_tickets": 90,
+    "combined_hash": "d44f6826e887a182dbb8c9ab6cf466e94be87c23d43f0f9667073daac05b6a76",
+    "result": "89",
+    "external_round_id": "35290219",
+    "processing_status": "completed",
+    "created_at": "2026-12-30T23:40:13.000000Z",
+    "revealed_at": "2026-12-30T23:40:21.000000Z"
+}
