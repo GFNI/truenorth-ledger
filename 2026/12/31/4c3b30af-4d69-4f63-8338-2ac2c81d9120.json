@@ -1,0 +1,22 @@
+{
+    "round_id": "4c3b30af-4d69-4f63-8338-2ac2c81d9120",
+    "draw_title": "Balvenie 12 Year Old - The 1931 Collection",
+    "competition_url": "https://whiskyclubuk.com/admin/products/clubhouse-classics-balvenie-12-year-old-the-1931-collection",
+    "operator": {
+        "name": "Club Comps LTD",
+        "website": "https://whiskyclubuk.com",
+        "company_number": "SC691153"
+    },
+    "drand_server_seed": "284bfe35d1442981eafe1abbbc8d1fbecf97c24db7508025d0775b1ee4c8f884",
+    "drand_seed_hash": "94717bcac3ddf16b522399e402303cd86b00085a8049777674bca739f85bddfb7fe7206d0b30f57b91ed937f79437f58",
+    "client_seed": "1798701667571",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 60,
+    "max_tickets": 60,
+    "combined_hash": "a5c31c35f0b53171530a06eb672c88d63f2d91c3a16ba13d36c0c11dec52d80e",
+    "result": "22",
+    "external_round_id": "35299437",
+    "processing_status": "completed",
+    "created_at": "2026-12-31T07:21:07.000000Z",
+    "revealed_at": "2026-12-31T07:21:15.000000Z"
+}
