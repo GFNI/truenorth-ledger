@@ -1,0 +1,22 @@
+{
+    "round_id": "bd7484b8-f3e5-4cf1-b97f-1e854c05d338",
+    "draw_title": "TIS THE SEASON 🎄 🧑‍🎄",
+    "competition_url": "https://qualityprizesqp.com/admin/products/tis-the-season",
+    "operator": {
+        "name": "Quality Prizes QP LTD",
+        "website": "https://qualityprizesqp.com",
+        "company_number": "13193494"
+    },
+    "drand_server_seed": "96ff67cbb27a2d7c7b6d57fbfa98becde1e76a122e7589ea99854e9204cc3245",
+    "drand_seed_hash": "83cb4913fdf679e26682aa42615dca5fe4eccc1b839a1476848244fd144988983a7403cd200c6d3f54b38c61cb438015",
+    "client_seed": "1798721981642",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1342,
+    "max_tickets": 11200,
+    "combined_hash": "99eb4536e9116e91a78184ed35efaf93a57815ce09d939fc6e0d7a59b54fa698",
+    "result": "3162",
+    "external_round_id": "35306208",
+    "processing_status": "completed",
+    "created_at": "2026-12-31T12:59:41.000000Z",
+    "revealed_at": "2026-12-31T12:59:48.000000Z"
+}
