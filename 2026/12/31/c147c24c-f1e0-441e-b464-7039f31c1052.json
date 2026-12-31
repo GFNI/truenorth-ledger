@@ -1,0 +1,22 @@
+{
+    "round_id": "c147c24c-f1e0-441e-b464-7039f31c1052",
+    "draw_title": "New Year New Watch £250k | 2 Rolex Jackpot Instants + £2,000 End Prize",
+    "competition_url": "https://dreamtechcompetitions.co.uk/admin/products/new-year-new-watch-ps250k-2-rolex-jackpot-instants-ps2000-end-prize",
+    "operator": {
+        "name": "DreamTech Competitions Ltd",
+        "website": "https://dreamtechcompetitions.co.uk",
+        "company_number": "11789110"
+    },
+    "drand_server_seed": "f6039e5ec484f834b7c53271613ab9943695cd52160cde997208a125de833a1e",
+    "drand_seed_hash": "b38decc4ca280cf3407cb799e442d4589dae0db59b3dd7869b51474410c00d9f90b3d5af54e0dc3def0e9a95ad8ebc12",
+    "client_seed": "1798749612895",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 99487,
+    "max_tickets": 690000,
+    "combined_hash": "f9d4397204a53e09936a45272b26117cbc83ee41e43bb4d19e44af3dcc4a71df",
+    "result": "262698",
+    "external_round_id": "35315418",
+    "processing_status": "completed",
+    "created_at": "2026-12-31T20:40:12.000000Z",
+    "revealed_at": "2026-12-31T20:40:18.000000Z"
+}
