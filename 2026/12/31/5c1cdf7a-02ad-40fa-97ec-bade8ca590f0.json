@@ -1,0 +1,22 @@
+{
+    "round_id": "5c1cdf7a-02ad-40fa-97ec-bade8ca590f0",
+    "draw_title": "WIN £5,000 New Years CASH",
+    "competition_url": "https://kiltedcompetitions.co.uk/admin/products/win-ps5000-new-years-cash",
+    "operator": {
+        "name": "Kilted Competitions Limited",
+        "website": "https://kilted.rafflex.uk",
+        "company_number": "Kilted Competitions Limited"
+    },
+    "drand_server_seed": "c23a746641f4087384da8d2412bf6167693bdc69906dfd19a3cbe3224f80ba09",
+    "drand_seed_hash": "b4ac483a3791f109307d3b02b7239068b4323802d8a3d6cffb320641f33ace8272433dd3974bba8824107df7e2f3cddd",
+    "client_seed": "1798751752545",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 2721,
+    "max_tickets": 2999,
+    "combined_hash": "6b3f3e05a1a9d5d2eb09978f116a854b8a536ba6b209dac1698e593c034435c5",
+    "result": "1879",
+    "external_round_id": "35316132",
+    "processing_status": "completed",
+    "created_at": "2026-12-31T21:15:52.000000Z",
+    "revealed_at": "2026-12-31T21:16:00.000000Z"
+}
