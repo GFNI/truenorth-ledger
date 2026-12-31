@@ -1,0 +1,22 @@
+{
+    "round_id": "edcf23c6-6baf-475f-bff4-18e5db8ef86f",
+    "draw_title": "£150 Site Credit",
+    "competition_url": "https://paramountprizes.co.uk/admin/products/ps150-site-credit-12",
+    "operator": {
+        "name": "Paramount Prizes",
+        "website": "https://paramountprizes.co.uk",
+        "company_number": "Paramount Prizes"
+    },
+    "drand_server_seed": "7a4e819c79350c3cd2b65afeb1282b1333b66418cac70f34a73bab4577284043",
+    "drand_seed_hash": "a0b1bbfd0f28b6715059e7d8161689e451d3df7a87e59f938d78eda1a5dfe438eeb9a3764645de48af0519f9ef049736",
+    "client_seed": "1798747845949",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 123,
+    "max_tickets": 200,
+    "combined_hash": "2d075b5d669f1582d1f3c0e3106db4857591c7305b79ea3c82c28dcc863f1fc0",
+    "result": "102",
+    "external_round_id": "35314830",
+    "processing_status": "completed",
+    "created_at": "2026-12-31T20:10:46.000000Z",
+    "revealed_at": "2026-12-31T20:10:54.000000Z"
+}
