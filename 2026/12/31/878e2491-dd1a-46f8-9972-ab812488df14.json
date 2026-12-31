@@ -1,0 +1,22 @@
+{
+    "round_id": "878e2491-dd1a-46f8-9972-ab812488df14",
+    "draw_title": "Win the brand new Batmobiles",
+    "competition_url": "https://xpdraws.co.uk/admin/products/win-the-brand-new-batmobiles",
+    "operator": {
+        "name": "XP DRAWS",
+        "website": "https://xpdraws.co.uk",
+        "company_number": "16686875"
+    },
+    "drand_server_seed": "bb29ccffcbb81293b2c7e66aaa194090fd9e4e7725c7139680754ef9f1c13c7b",
+    "drand_seed_hash": "a12068ea8a763fbc4512cebe499deb7aece06d18d96d305e6dc3fd81ef8ca78d564cd6d0bfaeeebaaec436d5e268f5cd",
+    "client_seed": "1798737863260",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 41,
+    "max_tickets": 55,
+    "combined_hash": "d8294cb53eff312fa62f22cbb77525f5692053f522cb6b13dd0a00933805a997",
+    "result": "15",
+    "external_round_id": "35311502",
+    "processing_status": "completed",
+    "created_at": "2026-12-31T17:24:23.000000Z",
+    "revealed_at": "2026-12-31T17:24:30.000000Z"
+}
