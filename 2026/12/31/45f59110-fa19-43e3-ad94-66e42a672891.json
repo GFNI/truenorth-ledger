@@ -1,0 +1,22 @@
+{
+    "round_id": "45f59110-fa19-43e3-ad94-66e42a672891",
+    "draw_title": "2016 FIVE SOVEREIGN PIECE OR £3,250 CASH + 10 SILVER INSTANT WINS",
+    "competition_url": "https://goldbankcomps.co.uk/admin/products/2016-five-sovereign-piece-or-ps3250-cash-10-silver-instant-wins",
+    "operator": {
+        "name": "JWE Competitions Limited",
+        "website": "https://www.goldbankcomps.co.uk",
+        "company_number": "16174576"
+    },
+    "drand_server_seed": "0182c235ecf088b2e0972074edf55740b07b2fa46eab39d0b295a85649e0e72a",
+    "drand_seed_hash": "ad23f67cd929151c5e164fb77346a16b7fa09ce63dc0997f341fb8d4b24da181707e89e2a498c5dbbeef5e62814ad141",
+    "client_seed": "1798751762866",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 6538,
+    "max_tickets": 7000,
+    "combined_hash": "a5e69f85f586389f1e6d5f9f6c2aa612f4643c3bffd219384c7c6f88710a1c69",
+    "result": "998",
+    "external_round_id": "35316135",
+    "processing_status": "completed",
+    "created_at": "2026-12-31T21:16:02.000000Z",
+    "revealed_at": "2026-12-31T21:16:09.000000Z"
+}
