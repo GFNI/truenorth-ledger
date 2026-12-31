@@ -1,0 +1,22 @@
+{
+    "round_id": "6c2821cc-f8ad-4ea2-b57f-51a31f63e3c2",
+    "draw_title": "GET TOOLED UP!! - INSTANT WIN COMP!!",
+    "competition_url": "https://sparkcompetitions.com/admin/products/get-tooled-up-instant-win-comp",
+    "operator": {
+        "name": "Spark Competitions Ltd",
+        "website": "https://sparkcompetitions.com",
+        "company_number": "14887831"
+    },
+    "drand_server_seed": "a19e4ccbd8dbff9d5cb9b960a158f222ce9f5eb4260c7791fdd67d129773127b",
+    "drand_seed_hash": "a4397a14705466fe8b24b6559b95d2a3b4f529a1bb7bc8e71728ec226f00d93cb9027140c2dfef7d506112a69083e5c8",
+    "client_seed": "1798756883968",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 10407,
+    "max_tickets": 220000,
+    "combined_hash": "5fd3d0452445bdf00e445b4c170bf4b134ccb43f6099463133cb43f3cb3da61d",
+    "result": "33504",
+    "external_round_id": "35317842",
+    "processing_status": "completed",
+    "created_at": "2026-12-31T22:41:24.000000Z",
+    "revealed_at": "2026-12-31T22:41:30.000000Z"
+}
