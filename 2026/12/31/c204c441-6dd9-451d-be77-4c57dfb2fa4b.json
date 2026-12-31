@@ -1,0 +1,22 @@
+{
+    "round_id": "c204c441-6dd9-451d-be77-4c57dfb2fa4b",
+    "draw_title": "£1,000,000 OF INSTANT WINS - £5,000 END DRAW DOUBLED AT 90% SOLD",
+    "competition_url": "https://carpgeargiveaways.co.uk/admin/products/ps1000000-of-instant-wins-ps5000-end-draw-doubled-at-90-sold",
+    "operator": {
+        "name": "Carp Gear Giveaways Ltd",
+        "website": "https://carpgeargiveaways.co.uk",
+        "company_number": "12385280"
+    },
+    "drand_server_seed": "09471ac2b18ecdf2afd2b7c3855cbffeea4f7da403e1a40128a0d6b4fbc7331f",
+    "drand_seed_hash": "abb6561e794f15409de6360f71e12d0b4da99825639e4a23331b2ecd5c9b3e46b353b1c55a9cbb7bbcc7976e4cdb23b5",
+    "client_seed": "1798755000737",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 4818,
+    "max_tickets": 252436,
+    "combined_hash": "35cda67d3b84434a54c8e6b3272ae7b8e632f5cc7f10abd794b4258389b8f616",
+    "result": "242910",
+    "external_round_id": "35317214",
+    "processing_status": "completed",
+    "created_at": "2026-12-31T22:10:00.000000Z",
+    "revealed_at": "2026-12-31T22:10:06.000000Z"
+}
