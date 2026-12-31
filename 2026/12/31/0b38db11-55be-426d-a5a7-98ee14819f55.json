@@ -1,0 +1,22 @@
+{
+    "round_id": "0b38db11-55be-426d-a5a7-98ee14819f55",
+    "draw_title": "1kg FINE SILVER (2 × 500g UMICORE BARS) OR £1,100 CASH + 10 SILVER INSTANT WINS",
+    "competition_url": "https://goldbankcomps.co.uk/admin/products/1kg-fine-silver-2x500g-umicore-bars-or-ps1100-cash-10-silver-instant-wins",
+    "operator": {
+        "name": "JWE Competitions Limited",
+        "website": "https://www.goldbankcomps.co.uk",
+        "company_number": "16174576"
+    },
+    "drand_server_seed": "497e40a220d12831595fd9a70b8682b428bd76a0cbab71175a03879107ce0f8e",
+    "drand_seed_hash": "a53e16896a23287432aeaecf7ff00cfd85e12f9776bcb84b793d48a7d5dadc638db9966514344267b5fea813af1435e5",
+    "client_seed": "1798751641934",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 6000,
+    "max_tickets": 6000,
+    "combined_hash": "4c6b34d1e1663875da21d7991b007003e8f10641ac3fb71518d9468cd6612d24",
+    "result": "5485",
+    "external_round_id": "35316095",
+    "processing_status": "completed",
+    "created_at": "2026-12-31T21:14:02.000000Z",
+    "revealed_at": "2026-12-31T21:14:09.000000Z"
+}
