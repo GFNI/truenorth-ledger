@@ -1,0 +1,22 @@
+{
+    "round_id": "41484df8-2b20-40bc-b79e-a482c4cf371d",
+    "draw_title": "New Years Eve - 5 End Winners of £100",
+    "competition_url": "https://enhancedlifecompetitions.co.uk/admin/products/nyetreat",
+    "operator": {
+        "name": "Enhanced Life Competitions",
+        "website": "https://enhancedlifecompetitions.co.uk",
+        "company_number": "15187903"
+    },
+    "drand_server_seed": "4ca19056cc370d49022f3ea1193f2b3b20f5218e01f6b5984a3238602d4c88cb",
+    "drand_seed_hash": "9362a5727c1d71d50fd5040c0c31314a0546df64b348dab28ed1e0ef4116466a550eaf4ee83670264538e9af00b892fd",
+    "client_seed": "1798760401440",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 104,
+    "max_tickets": 200,
+    "combined_hash": "b6ef723d42da2dfbba0840a4aed86a2eb2e0cd46d456288d6ce43071bca963ee",
+    "result": "47",
+    "external_round_id": "35319015",
+    "processing_status": "completed",
+    "created_at": "2026-12-31T23:40:01.000000Z",
+    "revealed_at": "2026-12-31T23:40:09.000000Z"
+}
