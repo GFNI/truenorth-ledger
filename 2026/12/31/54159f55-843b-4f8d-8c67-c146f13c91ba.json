@@ -1,0 +1,22 @@
+{
+    "round_id": "54159f55-843b-4f8d-8c67-c146f13c91ba",
+    "draw_title": "€100 Cash Auto",
+    "competition_url": "https://primecompetitions.com/admin/products/eur100-cash-auto",
+    "operator": {
+        "name": "Prime Competitionz Limited",
+        "website": "https://primecompetitions.eu",
+        "company_number": "14920535"
+    },
+    "drand_server_seed": "d02e472c04152b6c2a614ead7290196a69fb36c156e3116d3cd8f4a2d867e072",
+    "drand_seed_hash": "995342a544a2e98bf6aeb4a4dbbb6402224389b70bb50ad45d3b621743f7ceb4db79a12a4d81ecb56b169e7105ed274f",
+    "client_seed": "1798682642576",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 147,
+    "max_tickets": 299,
+    "combined_hash": "2ca061ae2718f771b80b908d0413cd5e330da9d01e76f41bdf14523e254b59c0",
+    "result": "208",
+    "external_round_id": "35293095",
+    "processing_status": "completed",
+    "created_at": "2026-12-31T02:04:02.000000Z",
+    "revealed_at": "2026-12-31T02:04:09.000000Z"
+}
