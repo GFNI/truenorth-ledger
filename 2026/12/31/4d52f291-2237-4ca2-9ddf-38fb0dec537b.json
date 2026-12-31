@@ -1,0 +1,22 @@
+{
+    "round_id": "4d52f291-2237-4ca2-9ddf-38fb0dec537b",
+    "draw_title": "💵£1000 CASH💵",
+    "competition_url": "https://bountycompetitions.co.uk/admin/products/ps1000-cash",
+    "operator": {
+        "name": "Bounty Competitions",
+        "website": "https://bountycompetitions.co.uk",
+        "company_number": "SC659814"
+    },
+    "drand_server_seed": "1418b98291d133ab214280b936cc12a3af72c872dc496b16ab65ff3f7915b8d1",
+    "drand_seed_hash": "88c147a4219f0c2c98b48814e2ccf809cd3b1f47266031434b8d8e74d4988469e9ff2c132fe4956d1f013fca3c47db78",
+    "client_seed": "1798713902351",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 16000,
+    "max_tickets": 16000,
+    "combined_hash": "724eee7aff58168d2f8c3f72bed5da6c98c8ce9a24cddf3cbd7acb5dd90fecfc",
+    "result": "6003",
+    "external_round_id": "35303515",
+    "processing_status": "completed",
+    "created_at": "2026-12-31T10:45:02.000000Z",
+    "revealed_at": "2026-12-31T10:45:09.000000Z"
+}
