@@ -1,0 +1,22 @@
+{
+    "round_id": "0d9b0f0d-94d7-4279-8a32-20e60d243a6e",
+    "draw_title": "Tails Never Fails 🪙",
+    "competition_url": "https://punterprizes.com/admin/products/tails-never-fails",
+    "operator": {
+        "name": "Punter Prizes",
+        "website": "https://punterprizes.com",
+        "company_number": "16092650"
+    },
+    "drand_server_seed": "58ee84cbcd356b43adf9dfe911661333d0152f6991c4c0990d609de167131cf2",
+    "drand_seed_hash": "8e796c5922c3a87f1238ad317be574eea96086bd2cc6848edca346ff81a0ab3247936c39bd9bbf82abc1081b12732af9",
+    "client_seed": "1798739495533",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 7385,
+    "max_tickets": 30000,
+    "combined_hash": "88339944c29b86bc934297d9bdcf9ba96f8437726033f3ea788cae35634f4c8e",
+    "result": "889",
+    "external_round_id": "35312046",
+    "processing_status": "completed",
+    "created_at": "2026-12-31T17:51:35.000000Z",
+    "revealed_at": "2026-12-31T17:51:42.000000Z"
+}
