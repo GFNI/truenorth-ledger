@@ -1,0 +1,22 @@
+{
+    "round_id": "aba4dfe7-596b-4a38-8aa9-27e8f8aec405",
+    "draw_title": "New Year New Me! ✨",
+    "competition_url": "https://paramountprizes.co.uk/admin/products/new-year-new-me",
+    "operator": {
+        "name": "Paramount Prizes",
+        "website": "https://paramountprizes.co.uk",
+        "company_number": "Paramount Prizes"
+    },
+    "drand_server_seed": "a3d9a365169b2a27d225919b014b91983f014b1888c37aa4e07983d30f2497ba",
+    "drand_seed_hash": "a23c3ac3f9fc07fb16a1a46c75276388a7a8b7b623d0275904d12c39262a6a57e235da82d923740bcd8899a80741e271",
+    "client_seed": "1798747832496",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 54092,
+    "max_tickets": 70000,
+    "combined_hash": "ef67b60791ec88d23d3512c046d9f9111bfab22cfe385ce9dffd450ebf0ec656",
+    "result": "34672",
+    "external_round_id": "35314825",
+    "processing_status": "completed",
+    "created_at": "2026-12-31T20:10:32.000000Z",
+    "revealed_at": "2026-12-31T20:10:39.000000Z"
+}
