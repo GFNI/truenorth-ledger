@@ -1,0 +1,22 @@
+{
+    "round_id": "a837fa96-d2ca-43fd-9800-4b1e9c0376ba",
+    "draw_title": "WIN 50 TICKETS INTO OUR AUDI SQ5 COMPETITION #2",
+    "competition_url": "https://redhotraffles.co.uk/admin/products/win-50-tickets-into-our-audi-sq5-competition-2",
+    "operator": {
+        "name": "Red Hot Raffles Ltd",
+        "website": "https://redhotraffles.rafflex.uk",
+        "company_number": "13853424"
+    },
+    "drand_server_seed": "ae9ad592ce0591007444efe076267b4e017a009cdc20f82c9efe338b735a99d8",
+    "drand_seed_hash": "b2eb1508a092f4380661fc767f3cda299d832046a059e6e5701255f7a288e236255ad27643466a6c99e740c6d3f2d4ec",
+    "client_seed": "1798735227874",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 15000,
+    "max_tickets": 15000,
+    "combined_hash": "99cc1a9345721c4bfad407482b939ab81bc0e40e1a169012ff35283207203281",
+    "result": "12066",
+    "external_round_id": "35310623",
+    "processing_status": "completed",
+    "created_at": "2026-12-31T16:40:27.000000Z",
+    "revealed_at": "2026-12-31T16:40:33.000000Z"
+}
