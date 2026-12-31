@@ -1,0 +1,22 @@
+{
+    "round_id": "1b795cb6-4b57-4e1d-8888-04ea67cae981",
+    "draw_title": "FREE NYE Takeaway Treat – £30 Takeaway Voucher",
+    "competition_url": "https://entryempire.co.uk/admin/products/free-nye-takeaway-treat-ps30-takeaway-voucher",
+    "operator": {
+        "name": "Entry Empire Limited",
+        "website": "https://entryempire.co.uk",
+        "company_number": "16882846"
+    },
+    "drand_server_seed": "5cadcae09f80ee4bfee8dd47df8d9ac4198444e2f2cef9e365bae52ab952aa00",
+    "drand_seed_hash": "91a7d083db1552669a2edb6b5a3d598a0be64bdd1373d77e5051c0b4cb1b780304fad5578a95709793719227be11ab73",
+    "client_seed": "1798747822484",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 40,
+    "max_tickets": 100,
+    "combined_hash": "d8a39d43f86fa12a9443e912e537ab3ab032a7b20a84334a3da3ac802185c0a7",
+    "result": "69",
+    "external_round_id": "35314822",
+    "processing_status": "completed",
+    "created_at": "2026-12-31T20:10:22.000000Z",
+    "revealed_at": "2026-12-31T20:10:30.000000Z"
+}
