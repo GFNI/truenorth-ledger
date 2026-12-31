@@ -1,0 +1,22 @@
+{
+    "round_id": "5a50ce17-9e3c-4128-8180-622ab38c03cb",
+    "draw_title": "Daily Giveaway - Odeon £50 Gift Card",
+    "competition_url": "https://allstarprizes.co.uk/admin/products/daily-giveaway-odeon-ps50-gift-card-5",
+    "operator": {
+        "name": "All Star Prizes Limited",
+        "website": "https://allstar.rafflex.uk",
+        "company_number": "13128010"
+    },
+    "drand_server_seed": "cac4511dca466596bd1fff30cc8002ed118a2149a534a79c29b728fda637cfac",
+    "drand_seed_hash": "b7debcaa5c7a10e2333823ccdaca0645cca55cde9268b3b83c744665d20dd06c70068590a5875824727b4877d8159b9d",
+    "client_seed": "1798675764598",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1101,
+    "max_tickets": 2000,
+    "combined_hash": "470662ce4f37098fd53ad08b017eaca4da0d92d4daa07b8fc0c245fa20d39dc9",
+    "result": "632",
+    "external_round_id": "35290802",
+    "processing_status": "completed",
+    "created_at": "2026-12-31T00:09:24.000000Z",
+    "revealed_at": "2026-12-31T00:09:30.000000Z"
+}
