@@ -1,0 +1,22 @@
+{
+    "round_id": "b068d208-c5c6-4cf5-ba82-feda2571283d",
+    "draw_title": "⚙️£500 CURRY'S SPENDS⚙️",
+    "competition_url": "https://bountycompetitions.co.uk/admin/products/ps500-currys-spends-2",
+    "operator": {
+        "name": "Bounty Competitions",
+        "website": "https://bountycompetitions.co.uk",
+        "company_number": "SC659814"
+    },
+    "drand_server_seed": "a3f087e643f41b23c9bf2aa86a4d049714d695e51876597fdce18ff762cabb81",
+    "drand_seed_hash": "b89f1a3f1f09bd8fdfe90f19e20ae2acf1ead6a31403c6c65e8e9c51983d17614bf0e4dec88f16740cbdfef70d7a6f11",
+    "client_seed": "1798713184824",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 995,
+    "max_tickets": 995,
+    "combined_hash": "60f9327ce12474d1453fbf309bae5dc0f09650745da6db5e3158a6c96b29e57e",
+    "result": "355",
+    "external_round_id": "35303276",
+    "processing_status": "completed",
+    "created_at": "2026-12-31T10:33:04.000000Z",
+    "revealed_at": "2026-12-31T10:33:12.000000Z"
+}
