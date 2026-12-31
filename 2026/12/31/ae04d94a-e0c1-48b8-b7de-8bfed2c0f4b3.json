@@ -1,0 +1,22 @@
+{
+    "round_id": "ae04d94a-e0c1-48b8-b7de-8bfed2c0f4b3",
+    "draw_title": "Odds Booster 3 Seamaster WIN 50 TICKETS",
+    "competition_url": "https://classycompetitions.co.uk/admin/products/odds-booster-3-seamaster-win-50-tickets",
+    "operator": {
+        "name": "Classy Competitions Ltd",
+        "website": "https://classycompetitions.rafflex.uk",
+        "company_number": "17126704"
+    },
+    "drand_server_seed": "0be2919c5d982ff9acab49d7819bdc8eeecb2d0abda9456a336beee0eaef8427",
+    "drand_seed_hash": "ad44fe55c31345d5ef7f2e77a087375c0cc8f70e18d398d1a6cc2ea726b90a9dd7cd7dc171ba279ae3885cef41632a2f",
+    "client_seed": "1798756857621",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 500,
+    "max_tickets": 500,
+    "combined_hash": "3fcdf45887a13a04ab66f0efd8e364e02b30406fe2fef395e2b0a2d79638e3ae",
+    "result": "336",
+    "external_round_id": "35317833",
+    "processing_status": "completed",
+    "created_at": "2026-12-31T22:40:57.000000Z",
+    "revealed_at": "2026-12-31T22:41:03.000000Z"
+}
