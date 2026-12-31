@@ -1,0 +1,22 @@
+{
+    "round_id": "32239542-13ba-4ce3-9487-5bf95c8ba9df",
+    "draw_title": "EVERY TICKET WINS A PRIZE! 🔥 🌶️",
+    "competition_url": "https://qualityprizesqp.com/admin/products/every-ticket-wins-a-prize",
+    "operator": {
+        "name": "Quality Prizes QP LTD",
+        "website": "https://qualityprizesqp.com",
+        "company_number": "13193494"
+    },
+    "drand_server_seed": "92dcbcf212260759628149a9fe0926c1b96539a00e9093c0728db385a887b89e",
+    "drand_seed_hash": "ac5dab43d45bbd9b0bc39cc7d9ee48f261b3f585d88c63fa7cbd69317ffa8c1380b59b7613fc15b0ac9ad3150fb3e6fe",
+    "client_seed": "1798721933432",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 4186,
+    "max_tickets": 8000,
+    "combined_hash": "fcc9d686d555fdde239e00d6e6f2818db753bcd17bf3d68badca2cb7d5e74fd1",
+    "result": "7357",
+    "external_round_id": "35306192",
+    "processing_status": "completed",
+    "created_at": "2026-12-31T12:58:53.000000Z",
+    "revealed_at": "2026-12-31T12:59:00.000000Z"
+}
