@@ -1,0 +1,22 @@
+{
+    "round_id": "477e4b12-09db-4b03-9a7b-476021235d4f",
+    "draw_title": "The Grand Tourer",
+    "competition_url": "https://thegentsdraw.com/admin/products/the-grand-tourer",
+    "operator": {
+        "name": "The Gentleman's Draw",
+        "website": "https://thegentsdraw.com",
+        "company_number": "17012993"
+    },
+    "drand_server_seed": "bb00c8f4f49854c93d290eaf95d12d65dc97d6520aedbb4b1f04da5997660e12",
+    "drand_seed_hash": "934168241f785a59dc87d2957b898ddcde228b082c2909b225400d3faa4b0af568c0e915bd5a95e3785c767e3d13145c",
+    "client_seed": "1798751505606",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 668,
+    "max_tickets": 2500,
+    "combined_hash": "1adae560f14cda044ed5cdb99beb7e6cd3fa602672aa7f2d20c602c038995267",
+    "result": "1315",
+    "external_round_id": "35316049",
+    "processing_status": "completed",
+    "created_at": "2026-12-31T21:11:45.000000Z",
+    "revealed_at": "2026-12-31T21:11:51.000000Z"
+}
