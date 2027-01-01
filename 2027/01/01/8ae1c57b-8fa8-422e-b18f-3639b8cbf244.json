@@ -1,0 +1,22 @@
+{
+    "round_id": "8ae1c57b-8fa8-422e-b18f-3639b8cbf244",
+    "draw_title": "Demi’s Den: £100 Amazon.co.uk Gift Voucher",
+    "competition_url": "https://everlastingluck.co.uk/admin/products/demis-den-ps100-amazoncouk-gift-voucher",
+    "operator": {
+        "name": "Everlasting Luck LTD",
+        "website": "https://everlastingluck.co.uk",
+        "company_number": "16132653"
+    },
+    "drand_server_seed": "245a48251400a1eb7234aa286b00463952461e15a8e076352a55fb069633fb81",
+    "drand_seed_hash": "aa247f7f2698c6583c64f11588b57222b05b2762ba44aba9c0ba6b913a06019e88b95c64f6a4a6d849c9535638f20e91",
+    "client_seed": "1798838766344",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 2150,
+    "max_tickets": 4000,
+    "combined_hash": "619fedc6d9d32b6a2e948c6cfa5380609e73b7b4f2059f2468921c6ce0636b80",
+    "result": "1602",
+    "external_round_id": "35345136",
+    "processing_status": "completed",
+    "created_at": "2027-01-01T21:26:06.000000Z",
+    "revealed_at": "2027-01-01T21:26:12.000000Z"
+}
