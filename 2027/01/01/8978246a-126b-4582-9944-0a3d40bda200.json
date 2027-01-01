@@ -1,0 +1,22 @@
+{
+    "round_id": "8978246a-126b-4582-9944-0a3d40bda200",
+    "draw_title": "£1,000 Cash",
+    "competition_url": "https://allstarprizes.co.uk/admin/products/ps1000-cash",
+    "operator": {
+        "name": "All Star Prizes Limited",
+        "website": "https://allstar.rafflex.uk",
+        "company_number": "13128010"
+    },
+    "drand_server_seed": "585bc02b02b75a7f5cf17ffcbb5f13b190604542a82d966c8d644628716e511a",
+    "drand_seed_hash": "815534a604537bcb06b58447992d99149b14a8634f0f9869c64ea9228d040aa430053af8a19e209eb738c70b760a73e6",
+    "client_seed": "1798837878731",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 43616,
+    "max_tickets": 44000,
+    "combined_hash": "7ed64f44274bdb781b7e4e56d999294ad5533997820cd4fabad6cebd7111313f",
+    "result": "14943",
+    "external_round_id": "35344840",
+    "processing_status": "completed",
+    "created_at": "2027-01-01T21:11:18.000000Z",
+    "revealed_at": "2027-01-01T21:11:24.000000Z"
+}
