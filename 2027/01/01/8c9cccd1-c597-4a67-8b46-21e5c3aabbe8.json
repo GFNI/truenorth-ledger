@@ -1,0 +1,22 @@
+{
+    "round_id": "8c9cccd1-c597-4a67-8b46-21e5c3aabbe8",
+    "draw_title": "Beat The Jan Blues With Abbeyview FC",
+    "competition_url": "https://ecnicompetitions.com/admin/products/beat-the-jan-blues-with-abbeyview-fc",
+    "operator": {
+        "name": "ecni competitions",
+        "website": "https://ecnicompetitions.com",
+        "company_number": "ni726050"
+    },
+    "drand_server_seed": "3107052693a4995f621cf8b5cc76058d2c99e34b83126867dadba74a718369fb",
+    "drand_seed_hash": "aca72a1353305357e77a7af4bd8956354af9695f4268f9ffbdbbbd1fcc794866303bf14a3a39d146e9d227d1d085e239",
+    "client_seed": "1798824426435",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 188,
+    "max_tickets": 500,
+    "combined_hash": "eff266a0090ac2c1d26a1a6a240b9267df826bf75db25104ccc201706ec1684b",
+    "result": "424",
+    "external_round_id": "35340356",
+    "processing_status": "completed",
+    "created_at": "2027-01-01T17:27:06.000000Z",
+    "revealed_at": "2027-01-01T17:27:12.000000Z"
+}
