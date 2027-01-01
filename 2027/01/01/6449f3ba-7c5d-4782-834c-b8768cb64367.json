@@ -1,0 +1,22 @@
+{
+    "round_id": "6449f3ba-7c5d-4782-834c-b8768cb64367",
+    "draw_title": "WIN A BRAND NEW KTM 300 HARD ENDURO!",
+    "competition_url": "https://sparkcompetitions.com/admin/products/win-a-brand-new-ktm-300-hard-enduro",
+    "operator": {
+        "name": "Spark Competitions Ltd",
+        "website": "https://sparkcompetitions.com",
+        "company_number": "14887831"
+    },
+    "drand_server_seed": "6f12c06dfb57da39d36bf58963e1f60119238f5f2de6197e3dc4996ceb0c4b38",
+    "drand_seed_hash": "897e32d8b8943748d0a8526b3c602ad01653e1e795c5aef0e5cfbc4589eaf5323a115fbb78c3d6d499ceec03da8f95ec",
+    "client_seed": "1798837628311",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1099,
+    "max_tickets": 1099,
+    "combined_hash": "65af31908150ebb6f9eee7f858e1491341dfab67dada5c45968ac6d679547b73",
+    "result": "421",
+    "external_round_id": "35344757",
+    "processing_status": "completed",
+    "created_at": "2027-01-01T21:07:08.000000Z",
+    "revealed_at": "2027-01-01T21:07:15.000000Z"
+}
