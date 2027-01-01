@@ -1,0 +1,22 @@
+{
+    "round_id": "d752761a-28f5-45b8-a00c-569eb2695f66",
+    "draw_title": "WIN A £50 VOUCHER FOR THE GROUSE!! 01/01",
+    "competition_url": "https://goatcompetitionsni.co.uk/admin/products/win-a-ps50-voucher-for-the-grouse-0101-2",
+    "operator": {
+        "name": "GOAT COMPETITIONS NI",
+        "website": "https://goatcompetitionsni.co.uk",
+        "company_number": "NI696153"
+    },
+    "drand_server_seed": "0448835dcf44ca612d51439aef0af01745e0a7a69ed79b8bf2f948de5a6baa6f",
+    "drand_seed_hash": "87e7621ef1d47b4b26faddb332deee95ba57a15fcf77bf7a677e9f8e3d9452c621262ebda5801e17dc4fbaa59fd79202",
+    "client_seed": "1798840956387",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 250,
+    "max_tickets": 250,
+    "combined_hash": "f6613660924b9d87a13be7e7f7419779a3dd08c9899a05b7d554d0c263c76dd4",
+    "result": "9",
+    "external_round_id": "35345866",
+    "processing_status": "completed",
+    "created_at": "2027-01-01T22:02:36.000000Z",
+    "revealed_at": "2027-01-01T22:02:42.000000Z"
+}
