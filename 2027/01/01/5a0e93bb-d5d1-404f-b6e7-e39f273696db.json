@@ -1,0 +1,22 @@
+{
+    "round_id": "5a0e93bb-d5d1-404f-b6e7-e39f273696db",
+    "draw_title": "WIN £50 CASH!! 01/01",
+    "competition_url": "https://goatcompetitionsni.co.uk/admin/products/win-ps50-cash-0101",
+    "operator": {
+        "name": "GOAT COMPETITIONS NI",
+        "website": "https://goatcompetitionsni.co.uk",
+        "company_number": "NI696153"
+    },
+    "drand_server_seed": "35f8ac43b0abbb7e4b06cb284434ab9a692e99bc5b74d86517390d070065e062",
+    "drand_seed_hash": "a0841fb5281cbfbc7618ab14faaec9a829b6b0846247b5d694dfefbe01538d0b231358532a90f91eecc49a03927aaa8d",
+    "client_seed": "1798841421339",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 300,
+    "max_tickets": 300,
+    "combined_hash": "8741a85a627f7e55539533f37af6b084f6176bb4bffe2de8b2451c1d9b46a0e9",
+    "result": "264",
+    "external_round_id": "35346021",
+    "processing_status": "completed",
+    "created_at": "2027-01-01T22:10:21.000000Z",
+    "revealed_at": "2027-01-01T22:10:27.000000Z"
+}
