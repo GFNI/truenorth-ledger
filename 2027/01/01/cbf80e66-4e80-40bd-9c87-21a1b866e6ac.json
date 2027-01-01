@@ -1,0 +1,22 @@
+{
+    "round_id": "cbf80e66-4e80-40bd-9c87-21a1b866e6ac",
+    "draw_title": "1P TO ENTER - WIN EXTRA TICKETS INTO THE 50K COMP!! (100 TICKETS MAIN PRIZE WINNER)",
+    "competition_url": "https://goatcompetitionsni.co.uk/admin/products/1p-to-enter-win-extra-tickets-into-the-50k-comp-100-tickets-main-prize",
+    "operator": {
+        "name": "GOAT COMPETITIONS NI",
+        "website": "https://goatcompetitionsni.co.uk",
+        "company_number": "NI696153"
+    },
+    "drand_server_seed": "3160030a7afbdfb542d3554c8ea6c773c011e42b59eaeb2d3ae863faa75eb8c2",
+    "drand_seed_hash": "acb93eadc2c4dfde591eb2cc269fa81ab8c671bfa04b019dcc490c18d2847a190d8f4630045d418541c65b451887f441",
+    "client_seed": "1798830608770",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 364314,
+    "max_tickets": 2500000,
+    "combined_hash": "5bef7804103ccc933379d4bd07babc480639a490895f977a8e12228a1b9b4a2f",
+    "result": "34460",
+    "external_round_id": "35342417",
+    "processing_status": "completed",
+    "created_at": "2027-01-01T19:10:08.000000Z",
+    "revealed_at": "2027-01-01T19:10:15.000000Z"
+}
