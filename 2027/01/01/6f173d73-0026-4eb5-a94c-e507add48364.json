@@ -1,0 +1,22 @@
+{
+    "round_id": "6f173d73-0026-4eb5-a94c-e507add48364",
+    "draw_title": "WIN £1,000 CASH EVERY MONTH FOR 2027",
+    "competition_url": "https://acecompetitions.co.uk/admin/products/ps1000-cash-every-month",
+    "operator": {
+        "name": "ACE COMPS GROUP LTD",
+        "website": "https://acecompetitions.co.uk",
+        "company_number": "SC686957"
+    },
+    "drand_server_seed": "29504dfdbcd68c35cec71e51473ee6f2fd6084b32b764aa23a030b7c07b6fbeb",
+    "drand_seed_hash": "a38118ecfe50b04c36e0fb5da61b7b790b3e30ea8e7a70fe11db9dec2d12e6700eb45310fe61661636c711b0b68c80b9",
+    "client_seed": "1798837849385",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1406,
+    "max_tickets": 2400,
+    "combined_hash": "6e722eaa689c081ef8b296776a0c84b6ea5eca32a3526390d1c8e3a32495c75a",
+    "result": "1071",
+    "external_round_id": "35344830",
+    "processing_status": "completed",
+    "created_at": "2027-01-01T21:10:49.000000Z",
+    "revealed_at": "2027-01-01T21:10:54.000000Z"
+}
