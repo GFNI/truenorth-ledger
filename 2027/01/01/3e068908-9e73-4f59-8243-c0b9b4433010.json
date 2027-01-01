@@ -1,0 +1,22 @@
+{
+    "round_id": "3e068908-9e73-4f59-8243-c0b9b4433010",
+    "draw_title": "🎅🎁💰 SCRATCH SANTA’S SACK – CASH INSTANT WINS 💰🎁🎅",
+    "competition_url": "https://checkoutcompetitions.co.uk/admin/products/scratch-santas-sack-cash-instant-wins",
+    "operator": {
+        "name": "BULLSEYE COMPETITIONS LTD",
+        "website": "https://checkoutcompetitions.co.uk",
+        "company_number": "16496446"
+    },
+    "drand_server_seed": "9672a253d92de2d7200b1c016e018f13400f9c6730f510679223cc7c833e7855",
+    "drand_seed_hash": "9919ab9b8d946c4b7a633202254a06dd394af161986d9c06c388761c9629c137cb4bc8067a440845c289b669de1a2199",
+    "client_seed": "1798802521329",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 20000,
+    "max_tickets": 20000,
+    "combined_hash": "c8eb5a53afe7dbdf11125a799b8b8b6bae2ff908b1713d7d6522f6ab44fa6e2a",
+    "result": "7529",
+    "external_round_id": "35333055",
+    "processing_status": "completed",
+    "created_at": "2027-01-01T11:22:01.000000Z",
+    "revealed_at": "2027-01-01T11:22:09.000000Z"
+}
