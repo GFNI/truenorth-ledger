@@ -1,0 +1,22 @@
+{
+    "round_id": "e613aa46-0a46-412d-b784-fad0b01a6d4a",
+    "draw_title": "500 TICKETS FOR 2K A MONTH",
+    "competition_url": "https://epiccompetitions.co.uk/admin/products/500-tickets-for-2k-a-month",
+    "operator": {
+        "name": "Epic Competitions",
+        "website": "https://epiccompetitions.co.uk",
+        "company_number": "Epic Competitions"
+    },
+    "drand_server_seed": "f6d8176d694785479260cfe61e9d3246bdc6f3386a3865c68709144b88386500",
+    "drand_seed_hash": "8fdee5c93e8a88e4a44cadd3930a60aa80a40fae02ea13eeaec55908c6aa0d4c4a69672303178cb0aa441390eb499af3",
+    "client_seed": "1798837977493",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 2500,
+    "max_tickets": 2500,
+    "combined_hash": "5e1bf92e34d8ec1a43a73a8b654b4157da31d0b2f54e9ea6da492eabcf975675",
+    "result": "2407",
+    "external_round_id": "35344873",
+    "processing_status": "completed",
+    "created_at": "2027-01-01T21:12:57.000000Z",
+    "revealed_at": "2027-01-01T21:13:03.000000Z"
+}
