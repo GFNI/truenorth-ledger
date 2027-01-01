@@ -1,0 +1,22 @@
+{
+    "round_id": "657e2d00-4c09-406f-b87f-0548b25404b7",
+    "draw_title": "Credit Gems",
+    "competition_url": "https://fireprizes.co.uk/admin/products/credit-gems",
+    "operator": {
+        "name": "Fire Prizes Ltd",
+        "website": "https://fireprizes.co.uk",
+        "company_number": "12693046"
+    },
+    "drand_server_seed": "b65eaa2ff66f5075a08f4a69e70f0c7891347b717972b65dba53a12344d6223b",
+    "drand_seed_hash": "8d691ca776cdfe2e740e893ec5e3a354964f53d521d9df53d23d1f4bfb21bc8275f00854deb13a217939b11f45c8a7e5",
+    "client_seed": "1798762210774",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 161,
+    "max_tickets": 9999,
+    "combined_hash": "4ba3dcab1bf988d5edeb70b139b3a60e79bfc98b888451bab9ee75eaacdf0d7b",
+    "result": "2025",
+    "external_round_id": "35319618",
+    "processing_status": "completed",
+    "created_at": "2027-01-01T00:10:10.000000Z",
+    "revealed_at": "2027-01-01T00:10:18.000000Z"
+}
