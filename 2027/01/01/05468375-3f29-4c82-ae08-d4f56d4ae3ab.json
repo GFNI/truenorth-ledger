@@ -1,0 +1,22 @@
+{
+    "round_id": "05468375-3f29-4c82-ae08-d4f56d4ae3ab",
+    "draw_title": "Rapid Fire 🎯",
+    "competition_url": "https://punterprizes.com/admin/products/rapid-fire-16",
+    "operator": {
+        "name": "Punter Prizes",
+        "website": "https://punterprizes.com",
+        "company_number": "16092650"
+    },
+    "drand_server_seed": "ed00a04994de02e17f1e9749812d7f742fbd60047c777ec82506be75886409c9",
+    "drand_seed_hash": "8a0aea6ced09b6cb0910d50ca6d6283c534e45e9fc1a4137e9e2eb2bf51d20820fddd0ba02ec6b74cf9bbdb76324cc85",
+    "client_seed": "1798818728945",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 20000,
+    "max_tickets": 20000,
+    "combined_hash": "fb69cda805977e2280b1313e7a42d3b9f8a5c6d74500dd56ef4f19d52993aa58",
+    "result": "14300",
+    "external_round_id": "35338457",
+    "processing_status": "completed",
+    "created_at": "2027-01-01T15:52:09.000000Z",
+    "revealed_at": "2027-01-01T15:52:15.000000Z"
+}
