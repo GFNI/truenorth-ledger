@@ -1,0 +1,22 @@
+{
+    "round_id": "60b0aa16-5e5d-47ee-94cd-0c9d6635c4bc",
+    "draw_title": "SPARK SLOTS - 20P TO SPIN",
+    "competition_url": "https://sparkcompetitions.com/admin/products/spark-slots-20p-to-spin-3",
+    "operator": {
+        "name": "Spark Competitions Ltd",
+        "website": "https://sparkcompetitions.com",
+        "company_number": "14887831"
+    },
+    "drand_server_seed": "561bd6226fd80a1713244ccb16a5ed17a68e65cac11df0882c06adc646ac0765",
+    "drand_seed_hash": "9162699230fbb027ad2c4654a0062ccd2d77695394f762bd26db12ce91dec7e793b66da12e44d4ca94bdd06650f1a798",
+    "client_seed": "1798762221668",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 21932,
+    "max_tickets": 230000,
+    "combined_hash": "749eba9f8bb15d381da7ef3c1742243497beb5062160c9ffc3bcb965287ebeef",
+    "result": "77605",
+    "external_round_id": "35319621",
+    "processing_status": "completed",
+    "created_at": "2027-01-01T00:10:21.000000Z",
+    "revealed_at": "2027-01-01T00:10:27.000000Z"
+}
