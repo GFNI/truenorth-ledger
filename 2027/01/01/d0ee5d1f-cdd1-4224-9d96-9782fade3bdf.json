@@ -1,0 +1,22 @@
+{
+    "round_id": "d0ee5d1f-cdd1-4224-9d96-9782fade3bdf",
+    "draw_title": "20K Duck Hunt",
+    "competition_url": "https://epiccompetitions.co.uk/admin/products/20k-duck-hunt",
+    "operator": {
+        "name": "Epic Competitions",
+        "website": "https://epiccompetitions.co.uk",
+        "company_number": "Epic Competitions"
+    },
+    "drand_server_seed": "249e6b61541c8238b3d0ad5783404c56d15e4287f94dfce83a063d0a20e1aae9",
+    "drand_seed_hash": "b07de737f32363a06e4e991a537e7fafc0b861a488d026a580658283727a1c68b317d8fd18fef3947220ff410d33e7c3",
+    "client_seed": "1798838087836",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 130157,
+    "max_tickets": 450000,
+    "combined_hash": "04daea0f453f4409393b9f4da5aa807288ebd675f58efb3352bd4c3f911e21c3",
+    "result": "199477",
+    "external_round_id": "35344910",
+    "processing_status": "completed",
+    "created_at": "2027-01-01T21:14:47.000000Z",
+    "revealed_at": "2027-01-01T21:14:54.000000Z"
+}
