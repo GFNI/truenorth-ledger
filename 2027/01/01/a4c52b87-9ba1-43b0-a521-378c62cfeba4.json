@@ -1,0 +1,22 @@
+{
+    "round_id": "a4c52b87-9ba1-43b0-a521-378c62cfeba4",
+    "draw_title": "£1250 Cash",
+    "competition_url": "https://luxuriousgiveaways.com/admin/products/ps1250-cash-111",
+    "operator": {
+        "name": "Luxurious Giveaways Ltd",
+        "website": "https://luxuriousgiveaways.com",
+        "company_number": "12979755"
+    },
+    "drand_server_seed": "b74c394d4a7fe20f5e93e3d160613469b79301783341b900ed61b1beca667aba",
+    "drand_seed_hash": "a489ed25998e840de8f9e0229d3c3def4c15db893c6463a4080539267744f44904011d792f0b6305ae70cb10fb1bef1e",
+    "client_seed": "1798847040634",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 2173,
+    "max_tickets": 2500,
+    "combined_hash": "de3436d84cfd6d3d03223f264e3c793863664378c60d840b6d66ffb978e2ee18",
+    "result": "1135",
+    "external_round_id": "35347894",
+    "processing_status": "completed",
+    "created_at": "2027-01-01T23:44:00.000000Z",
+    "revealed_at": "2027-01-01T23:44:06.000000Z"
+}
