@@ -1,0 +1,22 @@
+{
+    "round_id": "45652318-5571-4a73-a25c-5887c3a837d5",
+    "draw_title": "WIN A £50 JD VOUCHER!! 01/01",
+    "competition_url": "https://goatcompetitionsni.co.uk/admin/products/win-a-ps50-jd-voucher-01010-2",
+    "operator": {
+        "name": "GOAT COMPETITIONS NI",
+        "website": "https://goatcompetitionsni.co.uk",
+        "company_number": "NI696153"
+    },
+    "drand_server_seed": "235158a7d07c4ce17254f6d129006ed89f18359d84c86e52a28816b30c5477c7",
+    "drand_seed_hash": "b2a16c5bef1dcacbe704d46911026e1d9fa0330e253e09639d5a084faff529f680a0738dca9b3d01fcc3917783d2cab8",
+    "client_seed": "1798841053137",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 250,
+    "max_tickets": 250,
+    "combined_hash": "6c1ed36d8163ce55fc8cd7712fa61cd8209ac9357188ebb7410220ad9218c62f",
+    "result": "179",
+    "external_round_id": "35345899",
+    "processing_status": "completed",
+    "created_at": "2027-01-01T22:04:13.000000Z",
+    "revealed_at": "2027-01-01T22:04:21.000000Z"
+}
