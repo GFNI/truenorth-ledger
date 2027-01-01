@@ -1,0 +1,22 @@
+{
+    "round_id": "1aadca9f-5cd9-4a13-9604-b1b94ace45ee",
+    "draw_title": "£100 Free Entry",
+    "competition_url": "https://ogcompetitions.co.uk/lists/ps100-free-entry-12",
+    "operator": {
+        "name": "OG Competitions",
+        "website": "https://ogcompetitions.co.uk",
+        "company_number": "OG Competitions"
+    },
+    "drand_server_seed": "9f73f13dd596901ee13d15e9cb923d6931d02743d50bdf61c77d431b912b17b2",
+    "drand_seed_hash": "a7d8748888dc1fdff73d50ec3df9beb3b1a7dda41f8184a6531f6e9120c2d1f27a4c964df90e8a6a0b3a164121bee2a0",
+    "client_seed": "1798827677358",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 1,
+    "max_tickets": 400,
+    "combined_hash": "75cff2ac86d8bc817d770f367e406df5b6737d76e6b880aa8d50d2bc50c75f71",
+    "result": "374",
+    "external_round_id": "35341440",
+    "processing_status": "completed",
+    "created_at": "2027-01-01T18:21:17.000000Z",
+    "revealed_at": "2027-01-01T18:21:26.000000Z"
+}
