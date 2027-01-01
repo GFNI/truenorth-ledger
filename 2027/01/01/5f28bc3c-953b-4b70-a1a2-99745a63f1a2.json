@@ -1,0 +1,22 @@
+{
+    "round_id": "5f28bc3c-953b-4b70-a1a2-99745a63f1a2",
+    "draw_title": "£1,000 Butlin’s Gift Card",
+    "competition_url": "https://allstarprizes.co.uk/admin/products/ps1000-butlins-gift-card",
+    "operator": {
+        "name": "All Star Prizes Limited",
+        "website": "https://allstar.rafflex.uk",
+        "company_number": "13128010"
+    },
+    "drand_server_seed": "957e0ee657bc7d056de9524311b73bba2ea806f0c565720bf1bd87af456b048e",
+    "drand_seed_hash": "a691dac3b7207cfb20121c3ae9cdb041bc4f9d2aba67413389e4c0598c764bdc514c0cdbe25779383460d7e2cfd52f31",
+    "client_seed": "1798837866784",
+    "static_salt": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "tickets_sold": 18738,
+    "max_tickets": 44000,
+    "combined_hash": "ca6f0d8ae1179c066aa0d8ed64fe7253acba84274b24ef736fceba93dc7413bf",
+    "result": "20395",
+    "external_round_id": "35344836",
+    "processing_status": "completed",
+    "created_at": "2027-01-01T21:11:06.000000Z",
+    "revealed_at": "2027-01-01T21:11:12.000000Z"
+}
